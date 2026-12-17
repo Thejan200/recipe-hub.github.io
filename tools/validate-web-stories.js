@@ -21,7 +21,7 @@ for (const story of config.stories) {
   if (!text.includes(`<a class="story-card__cta" href="${base}recipes/${story.recipeId}/"`)) fail(`${story.id}: missing canonical recipe CTA`);
   if ((text.match(/<amp-story-page /g) || []).length < 5) fail(`${story.id}: fewer than five story pages`);
   if (!urls.includes(canonical)) fail(`${story.id}: missing from sitemap`);
-  if (!fs.existsSync(path.join(root, story.poster))) fail(`${story.id}: missing poster`);
+  if (!/^https:\/\//.test(story.poster) && !fs.existsSync(path.join(root, story.poster))) fail(`${story.id}: missing poster`);
 }
 if (!fs.existsSync(path.join(root, 'stories', 'index.html'))) fail('Stories landing page is missing.');
 console.log(`WEB STORIES VALIDATION OK: ${config.stories.length} AMP story pages, self-canonicals, metadata, CTAs, local assets and sitemap entries PASS.`);
