@@ -282,7 +282,6 @@ CookieConsent.run({
   },
   categories: {
     necessary: { enabled: true, readOnly: true },
-    analytics: {},
     ads: {}
   },
   language: {
@@ -291,7 +290,7 @@ CookieConsent.run({
       en: {
         consentModal: {
           title: 'Your privacy matters',
-          description: 'We use essential cookies to make BiteSparks work. With your permission, we may also use analytics and advertising technologies to improve the site and show relevant ads.',
+          description: 'We use essential cookies to make BiteSparks work. With your permission, we may also use advertising technologies to show relevant ads.',
           acceptAllBtn: 'Accept all',
           acceptNecessaryBtn: 'Reject all',
           showPreferencesBtn: 'Manage preferences',
@@ -306,7 +305,6 @@ CookieConsent.run({
           sections: [
             { title: 'Your privacy choices', description: 'Choose which optional technologies BiteSparks may use. You can change your choices at any time.' },
             { title: 'Strictly necessary', description: 'These are required for core site functions and cannot be switched off.', linkedCategory: 'necessary' },
-            { title: 'Analytics', description: 'These help us understand how visitors use BiteSparks and improve recipes.', linkedCategory: 'analytics' },
             { title: 'Advertising', description: 'These may be used by advertising partners to show and measure relevant ads. Advertising technology remains off unless you allow it.', linkedCategory: 'ads' },
             { title: 'More information', description: 'Read our <a href="/cookie-policy.html">Cookie Policy</a> and <a href="/privacy.html">Privacy Policy</a>.' }
           ]
