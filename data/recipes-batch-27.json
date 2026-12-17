@@ -1,0 +1,85 @@
+[
+  {
+    "id": "spaghetti-carbonara",
+    "slug": "spaghetti-carbonara",
+    "title": "Spaghetti Carbonara",
+    "status": "draft",
+    "category": "Pasta",
+    "tags": [
+      "Italy",
+      "Dinner",
+      "Pork",
+      "Quick & Easy",
+      "Italian",
+      "spaghetti carbonara",
+      "carbonara pasta",
+      "creamy carbonara",
+      "Roman carbonara",
+      "guanciale pasta",
+      "easy carbonara recipe",
+      "carbonara without cream"
+    ],
+    "country": "Italy",
+    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Spaghetti%20alla%20Carbonara.jpg",
+    "description": "Silky Roman spaghetti carbonara with crisp guanciale, Pecorino Romano, egg yolks, and plenty of cracked black pepper, and no cream in sight.",
+    "prepTime": "PT10M",
+    "cookTime": "PT15M",
+    "totalTime": "PT25M",
+    "servings": 4,
+    "calories": 780,
+    "cuisine": "Italian",
+    "course": "Main Course",
+    "difficulty": "Easy",
+    "ingredients": [
+      "400 g (14 oz) spaghetti",
+      "180 g (6 1/2 oz) guanciale, rind removed and cut into short thick strips",
+      "3 large egg yolks, at room temperature",
+      "1 large whole egg, at room temperature",
+      "100 g (3 1/2 oz) Pecorino Romano, very finely grated, plus extra for serving",
+      "2 teaspoons coarsely cracked black pepper, plus more for serving",
+      "Fine salt, for the pasta water"
+    ],
+    "instructions": [
+      "Bring a large pot of water to a rolling boil and salt it moderately, remembering that both the guanciale and the Pecorino will bring plenty of salt to the finished dish.",
+      "While the water heats, put the guanciale into a cold wide skillet and set it over medium-low heat, letting the fat melt out slowly instead of shocking the meat in a hot pan.",
+      "Cook the guanciale for 8 to 10 minutes, stirring now and then, until the edges are deep golden and crisp while the centres still look tender, then take the skillet off the heat and leave the meat sitting in its fat.",
+      "In a roomy bowl, whisk the egg yolks and whole egg until smooth, then stir in the grated Pecorino and cracked pepper a little at a time until you have a thick, spoonable paste.",
+      "Drop the spaghetti into the boiling water, stir well so the strands do not clump, and cook until just shy of al dente, about a minute less than the packet suggests.",
+      "Before draining, dip out a mug of the cloudy pasta water, then whisk a few spoonfuls of it into the egg mixture to warm it gently and loosen the paste.",
+      "Lift the spaghetti straight into the skillet with tongs and toss it through the warm guanciale fat for about 30 seconds, letting a little cooking water cling to the strands as you go.",
+      "Take the skillet well away from the heat, pour in the egg mixture, and toss quickly and constantly, adding splashes of pasta water until the sauce turns glossy and coats every strand instead of pooling in the pan.",
+      "Taste before adding any extra salt, then serve straight away in warm bowls with more Pecorino and a final shower of cracked pepper over the top."
+    ],
+    "tips": [
+      "Warm bowls matter here, because carbonara sauce tightens quickly as it cools.",
+      "Grate the Pecorino as finely as you can so it melts into the eggs instead of clumping.",
+      "If lightly cooked egg worries you, use pasteurised eggs and keep the tossing gentle and off the heat."
+    ],
+    "commonMistakes": [
+      "Adding the eggs over direct heat scrambles them instead of making a sauce.",
+      "Draining away all the pasta water leaves nothing to loosen the sauce.",
+      "Over-salting the water makes the finished dish harsh, since the pork and cheese are already salty."
+    ],
+    "substitutions": [
+      "Use pancetta if guanciale is hard to find, and expect a slightly milder result.",
+      "Swap part of the Pecorino for Parmigiano Reggiano for a gentler, nuttier sauce.",
+      "Bucatini or rigatoni work well if spaghetti is not in the cupboard."
+    ],
+    "storage": [
+      "Carbonara is best eaten immediately, while the sauce is still glossy.",
+      "Refrigerate leftovers for up to 2 days in a sealed container.",
+      "Reheat gently in a skillet over low heat with a splash of water, tossing until just warm."
+    ],
+    "nutrition": {
+      "calories": 780,
+      "protein": "30 g",
+      "carbohydrates": "75 g",
+      "fat": "38 g",
+      "fiber": "3 g",
+      "sugar": "2 g",
+      "sodium": "1100 mg"
+    },
+    "datePublished": "2026-12-18",
+    "author": "Thejan Mahakumbura"
+  }
+]

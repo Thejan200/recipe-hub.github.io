@@ -45,7 +45,8 @@
         "UK",
         "Canada",
         "Australia",
-        "Germany"
+        "Germany",
+        "Italy"
       ]
     },
     {
@@ -171,6 +172,12 @@
       "label": "🇩🇪 Germany — German Classics",
       "description": "German comfort-food classics, from crisp schnitzel and sausages to slow braises, potato sides, and hearty soups.",
       "icon": "🇩🇪",
+      "showOnLanding": true
+    },
+    "Italy": {
+      "label": "🇮🇹 Italy — Italian Classics",
+      "description": "Italian classics built on good pasta, cured pork, hard cheese, tomatoes, and olive oil, from Roman carbonara to slow Sunday sauces.",
+      "icon": "🇮🇹",
       "showOnLanding": true
     },
     "UK": {
