@@ -1066,6 +1066,446 @@
           "cta": "Get the full Spider Deviled Eggs recipe"
         }
       ]
+    },
+    {
+      "id": "spaghetti-carbonara",
+      "title": "Spaghetti Carbonara: A Roman Classic Story",
+      "description": "Silky Roman spaghetti carbonara with crisp guanciale, Pecorino Romano, egg yolks and cracked black pepper, with no cream.",
+      "recipeId": "spaghetti-carbonara",
+      "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Spaghetti%20alla%20Carbonara.jpg",
+      "slides": [
+        {
+          "eyebrow": "ITALIAN CLASSICS",
+          "headline": "Silky carbonara, no cream",
+          "body": "400 g spaghetti, 180 g guanciale, egg yolks, Pecorino Romano and cracked black pepper make this Roman classic."
+        },
+        {
+          "eyebrow": "THE GUANCIALE",
+          "headline": "Start in a cold pan",
+          "body": "Put the guanciale strips into a cold wide skillet over medium-low heat and cook 8 to 10 minutes until deep golden and crisp at the edges."
+        },
+        {
+          "eyebrow": "THE SAUCE",
+          "headline": "A thick, spoonable paste",
+          "body": "Whisk 3 egg yolks and 1 whole egg, then stir in 100 g finely grated Pecorino and 2 teaspoons cracked black pepper."
+        },
+        {
+          "eyebrow": "THE PASTA",
+          "headline": "Just shy of al dente",
+          "body": "Cook the spaghetti about a minute less than the packet suggests, and save a mug of the cloudy pasta water before draining."
+        },
+        {
+          "eyebrow": "THE TOSS",
+          "headline": "Off the heat, toss fast",
+          "body": "Toss the spaghetti through the warm guanciale fat for about 30 seconds, then add the egg mixture away from the heat with splashes of pasta water until glossy."
+        },
+        {
+          "eyebrow": "READY TO SERVE",
+          "headline": "Serve straight away",
+          "body": "Carbonara is best eaten immediately, in warm bowls with more Pecorino and cracked pepper.",
+          "cta": "Get the full Spaghetti Carbonara recipe"
+        }
+      ]
+    },
+    {
+      "id": "spinach-artichoke-dip",
+      "title": "Spinach Artichoke Dip: A Party Story",
+      "description": "Warm, cheesy spinach artichoke dip with a golden top, made for scooping with toasted bread, crackers or vegetable sticks.",
+      "recipeId": "spinach-artichoke-dip",
+      "poster": "https://pd.w.org/2022/09/5826329e008a580d7.42929757.jpg",
+      "slides": [
+        {
+          "eyebrow": "NEW YEAR PARTY FOOD",
+          "headline": "Warm, cheesy and golden",
+          "body": "A baked dip for scooping with toasted baguette, crackers or crisp vegetable sticks."
+        },
+        {
+          "eyebrow": "THE SECRET",
+          "headline": "Squeeze the spinach dry",
+          "body": "Squeeze 200 g thawed spinach hard in a clean tea towel until almost no water comes out, then chop 400 g drained artichoke hearts."
+        },
+        {
+          "eyebrow": "THE BASE",
+          "headline": "Smooth and glossy",
+          "body": "Beat 225 g softened cream cheese until smooth, then stir in 120 g sour cream and 80 g mayonnaise."
+        },
+        {
+          "eyebrow": "THE FOLD",
+          "headline": "Coat every green piece",
+          "body": "Fold in Parmesan, most of the 120 g mozzarella, garlic, salt and pepper, then the spinach and artichokes."
+        },
+        {
+          "eyebrow": "THE BAKE",
+          "headline": "190°C for 22 to 25 minutes",
+          "body": "Bake at 190°C (375°F) until the edges bubble and the cheese top melts into golden patches. Rest 5 minutes."
+        },
+        {
+          "eyebrow": "READY TO SERVE",
+          "headline": "Serve warm",
+          "body": "The full recipe includes exact amounts, make-ahead guidance and reheating at 170°C (340°F).",
+          "cta": "Get the full Spinach Artichoke Dip recipe"
+        }
+      ]
+    },
+    {
+      "id": "baked-brie-with-honey",
+      "title": "Baked Brie with Honey: A Party Story",
+      "description": "A whole wheel of brie baked until it slumps, finished with honey, toasted walnuts and thyme.",
+      "recipeId": "baked-brie-with-honey",
+      "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Baked%20Brie.jpg",
+      "slides": [
+        {
+          "eyebrow": "NEW YEAR PARTY FOOD",
+          "headline": "A molten party centrepiece",
+          "body": "One 250 g wheel of brie, honey, walnuts and thyme, ready in about 25 minutes."
+        },
+        {
+          "eyebrow": "BEFORE BAKING",
+          "headline": "30 minutes out of the fridge",
+          "body": "Take the brie out about 30 minutes before baking so it warms evenly instead of staying firm in the middle."
+        },
+        {
+          "eyebrow": "THE TOP",
+          "headline": "Score, honey, walnuts",
+          "body": "Score the top rind in a shallow criss-cross, spoon over 2 tablespoons honey, and scatter 40 g chopped walnuts and thyme."
+        },
+        {
+          "eyebrow": "THE BAKE",
+          "headline": "180°C for 12 to 15 minutes",
+          "body": "Bake at 180°C (350°F) until the sides feel soft and giving and the centre is on the verge of oozing."
+        },
+        {
+          "eyebrow": "THE REST",
+          "headline": "Stand 5 minutes",
+          "body": "Leave it to stand 5 minutes, drizzle with a little more honey, and keep the rind on to hold the melted centre."
+        },
+        {
+          "eyebrow": "READY TO SERVE",
+          "headline": "Scoop it up warm",
+          "body": "Serve with crackers, toasted baguette and apple or pear slices, best within about 30 minutes.",
+          "cta": "Get the full Baked Brie with Honey recipe"
+        }
+      ]
+    },
+    {
+      "id": "cocktail-meatballs",
+      "title": "Cocktail Meatballs: A Party Story",
+      "description": "Small, tender beef and pork meatballs simmered in a sweet, tangy glaze for cocktail sticks.",
+      "recipeId": "cocktail-meatballs",
+      "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Filipino%20bola-bola%20%28meatballs%29.jpg",
+      "slides": [
+        {
+          "eyebrow": "NEW YEAR PARTY FOOD",
+          "headline": "Small meatballs, shiny glaze",
+          "body": "Beef and pork meatballs in a sweet, tangy glaze, made for cocktail sticks."
+        },
+        {
+          "eyebrow": "THE MIX",
+          "headline": "Mix just until it holds",
+          "body": "Combine 450 g ground beef, 250 g ground pork, 60 g breadcrumbs, egg, grated onion, garlic, salt, pepper and smoked paprika."
+        },
+        {
+          "eyebrow": "THE SHAPE",
+          "headline": "2.5 cm balls, then chill",
+          "body": "Roll balls of about 2.5 cm and chill the tray for 15 minutes so they keep their shape in the heat."
+        },
+        {
+          "eyebrow": "THE BAKE",
+          "headline": "200°C for 14 to 16 minutes",
+          "body": "Bake at 200°C (400°F) until browned and cooked through."
+        },
+        {
+          "eyebrow": "THE GLAZE",
+          "headline": "Simmer 4 to 5 minutes",
+          "body": "Turn the meatballs in the ketchup, brown sugar, vinegar, Worcestershire and mustard glaze until shiny and well coated."
+        },
+        {
+          "eyebrow": "READY TO SERVE",
+          "headline": "Serve warm with sticks",
+          "body": "Scatter with chopped parsley and serve warm from the pan or a warmed bowl.",
+          "cta": "Get the full Cocktail Meatballs recipe"
+        }
+      ]
+    },
+    {
+      "id": "jalapeno-poppers",
+      "title": "Jalapeño Poppers: A Party Story",
+      "description": "Fresh jalapeños filled with a cheesy, garlicky centre, crumbed and baked until crisp and golden.",
+      "recipeId": "jalapeno-poppers",
+      "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cooking-food-stuffed-jalapenos-peppers.jpg",
+      "slides": [
+        {
+          "eyebrow": "NEW YEAR PARTY FOOD",
+          "headline": "Crisp, cheesy, golden",
+          "body": "12 large jalapeños with a cheesy centre and a crisp panko crumb."
+        },
+        {
+          "eyebrow": "THE PEPPERS",
+          "headline": "Halve and scrape clean",
+          "body": "Halve the jalapeños lengthways and scrape out the seeds and pale membranes with a small spoon."
+        },
+        {
+          "eyebrow": "THE FILLING",
+          "headline": "Cream cheese and cheddar",
+          "body": "Stir 225 g cream cheese with 100 g sharp cheddar, spring onions, garlic, smoked paprika and salt."
+        },
+        {
+          "eyebrow": "THE CHILL",
+          "headline": "15 minutes to firm up",
+          "body": "Fill each pepper half, mounding slightly, then chill 15 minutes so the cheese firms before crumbing."
+        },
+        {
+          "eyebrow": "THE BAKE",
+          "headline": "200°C for 18 to 20 minutes",
+          "body": "Coat in flour, egg and 90 g panko, drizzle with oil, and bake at 200°C (400°F) until deep golden and crisp."
+        },
+        {
+          "eyebrow": "READY TO SERVE",
+          "headline": "Rest 5 minutes first",
+          "body": "The filling is molten, so rest 5 minutes, then serve with sour cream or a cool dip.",
+          "cta": "Get the full Jalapeño Poppers recipe"
+        }
+      ]
+    },
+    {
+      "id": "tomato-bruschetta",
+      "title": "Tomato Bruschetta: A Party Story",
+      "description": "Crisp garlic-rubbed toast piled with juicy tomatoes, basil and olive oil, assembled at the last minute.",
+      "recipeId": "tomato-bruschetta",
+      "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/FreshMozzarellaBruschetta.jpg",
+      "slides": [
+        {
+          "eyebrow": "NEW YEAR PARTY FOOD",
+          "headline": "Crunchy toast, juicy tomatoes",
+          "body": "Garlic-rubbed baguette piled with tomatoes, basil and good olive oil."
+        },
+        {
+          "eyebrow": "THE TOMATOES",
+          "headline": "Drain for 10 minutes",
+          "body": "Dice 500 g ripe tomatoes and let the excess juice drain in a sieve for about 10 minutes to keep the toast crisp."
+        },
+        {
+          "eyebrow": "THE MIX",
+          "headline": "Let the flavours mingle",
+          "body": "Stir the tomatoes with red onion, 2 tablespoons olive oil, balsamic vinegar, torn basil, salt and pepper."
+        },
+        {
+          "eyebrow": "THE TOAST",
+          "headline": "200°C for 6 to 8 minutes",
+          "body": "Brush 12 baguette slices with olive oil and bake at 200°C (400°F), turning once, until crisp and golden at the edges."
+        },
+        {
+          "eyebrow": "THE GARLIC",
+          "headline": "Rub while hot",
+          "body": "Rub one side of each hot toast with the cut garlic clove, then spoon the tomato mixture over the garlic side."
+        },
+        {
+          "eyebrow": "READY TO SERVE",
+          "headline": "Serve immediately",
+          "body": "Finish with extra basil and a thread of olive oil before the juices soften the crunch.",
+          "cta": "Get the full Tomato Bruschetta recipe"
+        }
+      ]
+    },
+    {
+      "id": "mini-quiches",
+      "title": "Mini Quiches: A Party Story",
+      "description": "Little pastry cases filled with soft egg custard, cheese, spinach and sweet peppers, baked until just set.",
+      "recipeId": "mini-quiches",
+      "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Quiche%20lorraine%2004.jpg",
+      "slides": [
+        {
+          "eyebrow": "NEW YEAR PARTY FOOD",
+          "headline": "Two-bite pastry cases",
+          "body": "12 mini quiches with egg custard, cheese, spinach and sweet red pepper."
+        },
+        {
+          "eyebrow": "THE VEGETABLES",
+          "headline": "Soften, wilt, squeeze dry",
+          "body": "Soften onion and red pepper about 5 minutes, wilt 60 g spinach, then press out as much liquid as you can."
+        },
+        {
+          "eyebrow": "THE PASTRY",
+          "headline": "Chill 10 minutes",
+          "body": "Press 12 pastry rounds of about 9 cm into a muffin tin and chill 10 minutes so they hold their shape."
+        },
+        {
+          "eyebrow": "THE CUSTARD",
+          "headline": "Eggs, cream and cheese",
+          "body": "Whisk 4 eggs with 180 ml cream, salt, pepper and nutmeg, then stir in 80 g grated Gruyère or mature cheddar."
+        },
+        {
+          "eyebrow": "THE BAKE",
+          "headline": "190°C for 20 to 22 minutes",
+          "body": "Fill each case about three-quarters full and bake at 190°C (375°F) until golden with only the faintest wobble."
+        },
+        {
+          "eyebrow": "READY TO SERVE",
+          "headline": "Warm or room temperature",
+          "body": "Rest 5 minutes in the tin, then lift out and serve warm or at room temperature.",
+          "cta": "Get the full Mini Quiches recipe"
+        }
+      ]
+    },
+    {
+      "id": "bacon-wrapped-dates",
+      "title": "Bacon Wrapped Dates: A Party Story",
+      "description": "Sweet Medjool dates stuffed with almonds, wrapped in streaky bacon and roasted until crisp and caramelised.",
+      "recipeId": "bacon-wrapped-dates",
+      "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Grilled%20dates%2C%20wrapped%20in%20prosciutto%2C%20stuffed%20with%20blue%20cheese%20-%20San%20Francisco%2C%20CA.jpg",
+      "slides": [
+        {
+          "eyebrow": "NEW YEAR PARTY FOOD",
+          "headline": "Sweet, salty and crisp",
+          "body": "24 Medjool dates, each stuffed with an almond and wrapped in streaky bacon."
+        },
+        {
+          "eyebrow": "THE STUFFING",
+          "headline": "One almond per date",
+          "body": "Slit each date, remove the stone, and press a whole blanched almond into the middle."
+        },
+        {
+          "eyebrow": "THE WRAP",
+          "headline": "Seam underneath",
+          "body": "Wrap each date snugly in a half slice of bacon, keeping the seam underneath so it stays closed."
+        },
+        {
+          "eyebrow": "THE SEASONING",
+          "headline": "Paprika and pepper",
+          "body": "Arrange seam-side down with space between them, then dust with 1/2 teaspoon smoked paprika and black pepper."
+        },
+        {
+          "eyebrow": "THE ROAST",
+          "headline": "200°C for 16 to 18 minutes",
+          "body": "Roast at 200°C (400°F), turning once halfway, until the bacon is crisp and the date edges caramelise."
+        },
+        {
+          "eyebrow": "READY TO SERVE",
+          "headline": "Serve warm",
+          "body": "Drain briefly on kitchen paper and serve warm, with cocktail sticks if you like.",
+          "cta": "Get the full Bacon Wrapped Dates recipe"
+        }
+      ]
+    },
+    {
+      "id": "chocolate-fondue",
+      "title": "Chocolate Fondue: A Party Story",
+      "description": "A pot of glossy melted chocolate for dipping strawberries, banana, marshmallows and cake cubes.",
+      "recipeId": "chocolate-fondue",
+      "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Chocolate%20strawberries.jpg",
+      "slides": [
+        {
+          "eyebrow": "NEW YEAR DESSERT",
+          "headline": "A pot of glossy chocolate",
+          "body": "300 g dark chocolate melted with cream, ready for strawberries, banana, marshmallows and cake cubes."
+        },
+        {
+          "eyebrow": "THE CREAM",
+          "headline": "Steaming, never boiling",
+          "body": "Heat 200 ml cream with milk and honey until steaming with small bubbles at the edge, but do not let it boil."
+        },
+        {
+          "eyebrow": "THE MELT",
+          "headline": "Wait 2 minutes",
+          "body": "Pour the hot cream over the chopped chocolate, wait 2 minutes without touching it, then stir slowly from the centre."
+        },
+        {
+          "eyebrow": "THE FINISH",
+          "headline": "Vanilla and a pinch of salt",
+          "body": "Stir in 1 teaspoon vanilla and salt until the fondue coats a strawberry thickly and falls in a slow ribbon."
+        },
+        {
+          "eyebrow": "THE TEXTURE",
+          "headline": "Loosen or thicken gently",
+          "body": "Add a splash more warm milk if too thick, or a few extra chocolate pieces if it seems thin."
+        },
+        {
+          "eyebrow": "READY TO SERVE",
+          "headline": "Dip straight away",
+          "body": "Serve in a warmed bowl or fondue pot over a low flame, with the dippers arranged around it.",
+          "cta": "Get the full Chocolate Fondue recipe"
+        }
+      ]
+    },
+    {
+      "id": "sparkling-party-punch",
+      "title": "Sparkling Party Punch: A Party Story",
+      "description": "A bright, fizzy non-alcoholic punch with cranberry, orange and pineapple, poured over ice.",
+      "recipeId": "sparkling-party-punch",
+      "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Fruit%20drink.jpg",
+      "slides": [
+        {
+          "eyebrow": "NEW YEAR PARTY DRINK",
+          "headline": "Everyone can raise a glass",
+          "body": "A non-alcoholic cranberry, orange and pineapple punch with plenty of fizz."
+        },
+        {
+          "eyebrow": "THE CHILL",
+          "headline": "Cold keeps the fizz alive",
+          "body": "Chill every juice and the sparkling water well in advance so the ice melts slowly."
+        },
+        {
+          "eyebrow": "THE BASE",
+          "headline": "Taste before the fizz",
+          "body": "Stir 750 ml cranberry, 500 ml orange and 500 ml pineapple juice with 2 tablespoons lime juice, then taste and adjust."
+        },
+        {
+          "eyebrow": "THE ICE",
+          "headline": "Plenty of it",
+          "body": "Add plenty of ice, orange and lime slices, and 150 g cranberries that float like little decorations."
+        },
+        {
+          "eyebrow": "THE FIZZ",
+          "headline": "Last moment, one gentle stir",
+          "body": "Pour in 750 ml sparkling water or lemon-lime soda at the very last moment, stirring once gently."
+        },
+        {
+          "eyebrow": "READY TO SERVE",
+          "headline": "Ladle while lively",
+          "body": "Scatter mint leaves over the top and serve straight away while it is still fizzy.",
+          "cta": "Get the full Sparkling Party Punch recipe"
+        }
+      ]
+    },
+    {
+      "id": "tiramisu",
+      "title": "Tiramisu: A Make-Ahead Dessert Story",
+      "description": "Coffee-soaked ladyfingers layered with light mascarpone cream and cocoa, chilled until slices hold their shape.",
+      "recipeId": "tiramisu",
+      "poster": "https://pd.w.org/2026/04/27569f2114503a8b2.88800969.jpeg",
+      "slides": [
+        {
+          "eyebrow": "NEW YEAR DESSERT",
+          "headline": "Layers that slice cleanly",
+          "body": "Coffee-soaked ladyfingers, mascarpone cream and a dusting of cocoa."
+        },
+        {
+          "eyebrow": "THE CREAM",
+          "headline": "Soft peaks only",
+          "body": "Beat 500 g room-temperature mascarpone with icing sugar, vanilla and salt, then whip 300 ml cold cream to soft peaks."
+        },
+        {
+          "eyebrow": "THE FOLD",
+          "headline": "Three additions",
+          "body": "Fold the whipped cream into the mascarpone in three additions, keeping as much air as you can."
+        },
+        {
+          "eyebrow": "THE DIP",
+          "headline": "2 seconds per side",
+          "body": "Dip each of the 24 ladyfingers in cooled coffee with cocoa for about 2 seconds per side, moistened not falling apart."
+        },
+        {
+          "eyebrow": "THE LAYERS",
+          "headline": "Half, then half again",
+          "body": "Layer half the biscuits and half the cream in a dish of about 20 by 20 cm, then repeat and smooth the top."
+        },
+        {
+          "eyebrow": "READY TO SERVE",
+          "headline": "Chill at least 6 hours",
+          "body": "Chill at least 6 hours, ideally overnight, dust with cocoa before serving, and cut with a hot, dry knife.",
+          "cta": "Get the full Tiramisu recipe"
+        }
+      ]
     }
   ]
 }
