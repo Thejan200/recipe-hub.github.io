@@ -224,7 +224,7 @@ function recipeFocus(recipe) {
   const index = [...recipe.id].reduce((sum, character) => sum + character.charCodeAt(0), 0) % variants.length;
   return `<aside class="recipe-focus"><p class="eyebrow">KITCHEN NOTE</p><p>${esc(variants[index])}</p></aside>`;
 }
-function recipePage(recipe, recipes) {
+function recipePage(recipe, recipes, guide) {
   const prefix = relativeRoot(2);
   const canonical = `${siteUrl}recipes/${encodeURIComponent(recipe.id)}/`;
   const recipeImage = new URL(recipe.image, siteUrl).href;
@@ -237,7 +237,7 @@ function recipePage(recipe, recipes) {
   const video = recipe.video?.youtubeId ? `<section class="recipe-video"><div class="section-head"><h2>Watch the tutorial</h2></div><div class="video-frame"><iframe src="https://www.youtube.com/embed/${encodeURIComponent(recipe.video.youtubeId)}" title="${esc(recipe.video.title || `${recipe.title} video tutorial`)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="video-credit">Video: <a href="${esc(recipe.video.url || `https://www.youtube.com/watch?v=${recipe.video.youtubeId}`)}" rel="noopener noreferrer">${esc(recipe.video.channel || 'YouTube')}</a></p></section>` : '';
   const related = relatedFor(recipe, recipes);
   const rating = `<section class="recipe-rating" data-recipe-rating="${esc(recipe.id)}" aria-labelledby="recipe-rating-title"><p class="eyebrow">READER RATING</p><h2 id="recipe-rating-title">Rate this recipe</h2><p class="recipe-rating-summary" data-rating-summary aria-live="polite">Loading reader ratings…</p><div class="rating-stars" role="radiogroup" aria-label="Choose a rating from 1 to 5 stars">${[1, 2, 3, 4, 5].map(value => `<button type="button" class="rating-star" data-rating-value="${value}" role="radio" aria-checked="false" aria-label="${value} out of 5 stars">★</button>`).join('')}</div><p class="rating-status" data-rating-status aria-live="polite">Choose a rating to begin.</p><div class="rating-verification" data-rating-verify hidden><p>A quick security check helps keep reader ratings genuine.</p><div data-turnstile-container></div></div><button class="btn btn-dark rating-submit" type="button" data-rating-submit disabled>Submit rating</button><p class="rating-disclosure">Ratings are submitted voluntarily. One current rating is saved per browser for each recipe.</p></section>`;
-  const body = `<div class="breadcrumbs-wrap">${breadcrumbNav(breadcrumbs)}</div><section class="recipe-hero"><div><p class="eyebrow">${esc(recipe.category)} · ${esc(recipe.difficulty || 'Easy')}</p><h1>${esc(recipe.title)}</h1><p class="lead">${esc(recipe.description)}</p>${recipeFocus(recipe)}<p class="recipe-published-date">Published <time datetime="${esc(recipe.datePublished)}">${esc(recipe.datePublished)}</time></p><div class="recipe-meta"><span>⏱ ${displayDuration(recipe.total)}</span><span>🍽 ${esc(recipe.servings)} servings</span><span>🔥 ${esc(recipe.calories)} cal</span></div><div class="recipe-taxonomy-chips" aria-label="Recipe categories">${categories.map(category => `<a class="recipe-taxonomy-chip" href="${prefix}categories/${slugify(category)}/">${esc(category)}</a>`).join('')}</div><div class="recipe-actions"><a class="btn btn-primary" href="#recipe-card">↓ Jump to recipe</a><button class="btn btn-outline" type="button" data-save-recipe="${esc(recipe.id)}">♡ Save recipe</button><button class="btn btn-outline" type="button" onclick="window.print()">Print</button></div></div><img class="detail-image" src="${esc(assetUrl(recipe.image, prefix))}" alt="${esc(recipe.title)}" width="900" height="675"></section>${video}<article id="recipe-card" class="recipe-layout"><div><h2>Ingredients</h2><ul class="ingredients">${recipe.ingredients.map(item => `<li>${esc(item)}</li>`).join('')}</ul><h2>Instructions</h2><p class="instruction-intro">Follow each step in order. The directions below are written so a beginner can understand what to do, what to look for, and when to move on to the next step.</p><ol class="instructions">${recipe.instructions.map((item, index) => `<li id="step-${index + 1}"><strong>Step ${index + 1}.</strong><span>${esc(item)}</span></li>`).join('')}</ol></div><aside class="recipe-box"><p class="eyebrow">RECIPE CARD</p><h2>${esc(recipe.title)}</h2><div class="stats"><span><b>Prep</b>${displayDuration(recipe.prep)}</span><span><b>Cook</b>${displayDuration(recipe.cook)}</span><span><b>Total</b>${displayDuration(recipe.total)}</span><span><b>Servings</b>${esc(recipe.servings)}</span></div><h3>Nutrition</h3><p>${esc(recipe.calories)} calories · Nutrition values are estimates and may vary by ingredients and portions.</p><p class="recipe-author">Author: Thejan Mahakumbura</p><button class="btn btn-dark" type="button" onclick="window.print()">Print recipe</button></aside></article>${rating}${editorialBlock(recipe)}<section class="section related"><div class="section-head"><h2>You might also like</h2></div><div class="recipe-grid">${related.map(item => recipeCard(item, prefix)).join('')}</div></section>`;
+  const body = `<div class="breadcrumbs-wrap">${breadcrumbNav(breadcrumbs)}</div><section class="recipe-hero"><div><p class="eyebrow">${esc(recipe.category)} · ${esc(recipe.difficulty || 'Easy')}</p><h1>${esc(recipe.title)}</h1><p class="lead">${esc(recipe.description)}</p>${recipeFocus(recipe)}<p class="recipe-published-date">Published <time datetime="${esc(recipe.datePublished)}">${esc(recipe.datePublished)}</time></p><div class="recipe-meta"><span>⏱ ${displayDuration(recipe.total)}</span><span>🍽 ${esc(recipe.servings)} servings</span><span>🔥 ${esc(recipe.calories)} cal</span></div><div class="recipe-taxonomy-chips" aria-label="Recipe categories">${categories.map(category => `<a class="recipe-taxonomy-chip" href="${prefix}categories/${slugify(category)}/">${esc(category)}</a>`).join('')}</div><div class="recipe-actions"><a class="btn btn-primary" href="#recipe-card">↓ Jump to recipe</a><button class="btn btn-outline" type="button" data-save-recipe="${esc(recipe.id)}">♡ Save recipe</button><button class="btn btn-outline" type="button" onclick="window.print()">Print</button>${guide ? `<a class="btn btn-outline" href="${prefix}guides/${encodeURIComponent(guide.id)}/">Read the full guide</a>` : ''}</div></div><img class="detail-image" src="${esc(assetUrl(recipe.image, prefix))}" alt="${esc(recipe.title)}" width="900" height="675"></section>${video}<article id="recipe-card" class="recipe-layout"><div><h2>Ingredients</h2><ul class="ingredients">${recipe.ingredients.map(item => `<li>${esc(item)}</li>`).join('')}</ul><h2>Instructions</h2><p class="instruction-intro">Follow each step in order. The directions below are written so a beginner can understand what to do, what to look for, and when to move on to the next step.</p><ol class="instructions">${recipe.instructions.map((item, index) => `<li id="step-${index + 1}"><strong>Step ${index + 1}.</strong><span>${esc(item)}</span></li>`).join('')}</ol></div><aside class="recipe-box"><p class="eyebrow">RECIPE CARD</p><h2>${esc(recipe.title)}</h2><div class="stats"><span><b>Prep</b>${displayDuration(recipe.prep)}</span><span><b>Cook</b>${displayDuration(recipe.cook)}</span><span><b>Total</b>${displayDuration(recipe.total)}</span><span><b>Servings</b>${esc(recipe.servings)}</span></div><h3>Nutrition</h3><p>${esc(recipe.calories)} calories · Nutrition values are estimates and may vary by ingredients and portions.</p><p class="recipe-author">Author: Thejan Mahakumbura</p><button class="btn btn-dark" type="button" onclick="window.print()">Print recipe</button></aside></article>${rating}${editorialBlock(recipe)}<section class="section related"><div class="section-head"><h2>You might also like</h2></div><div class="recipe-grid">${related.map(item => recipeCard(item, prefix)).join('')}</div></section>`;
   return documentShell({ title: `${recipe.title} Recipe | BiteSparks`, description: recipe.description, canonical, prefix, schema: recipeSchema(recipe, canonical), body, image: recipeImage, imageAlt: recipe.title, breadcrumbs, ratingAssets: true });
 }
 function categoryPage(category, definition, recipes) {
@@ -275,6 +275,55 @@ function sitemap(urls) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(url => `  <url><loc>${esc(url)}</loc><changefreq>weekly</changefreq><priority>${url.includes('/recipes/') ? '0.8' : '0.7'}</priority></url>`).join('\n')}\n</urlset>\n`;
 }
 
+function readGuides() {
+  const source = path.join(root, 'data', 'guides.json');
+  if (!fs.existsSync(source)) return [];
+  return readJson('data/guides.json').guides || [];
+}
+function guideUrls(guides) {
+  return guides.length ? ['guides/', ...guides.map(guide => `guides/${encodeURIComponent(guide.id)}/`)] : [];
+}
+function guidePage(guide, recipe) {
+  const prefix = relativeRoot(2);
+  const canonical = `${siteUrl}guides/${encodeURIComponent(guide.id)}/`;
+  const recipeCanonical = `${siteUrl}recipes/${encodeURIComponent(recipe.id)}/`;
+  const image = new URL(recipe.image, siteUrl).href;
+  const breadcrumbs = [
+    { name: 'Home', url: siteUrl },
+    { name: 'Recipe Guides', url: `${siteUrl}guides/` },
+    { name: guide.headline, url: canonical }
+  ];
+  const nutrition = recipe.nutrition || {};
+  const nutritionRows = [
+    ['Calories', `${recipe.calories} kcal`],
+    ['Protein', nutrition.protein], ['Carbohydrates', nutrition.carbohydrates],
+    ['Fat', nutrition.fat], ['Fiber', nutrition.fiber],
+    ['Sugar', nutrition.sugar], ['Sodium', nutrition.sodium]
+  ].filter(([, value]) => value);
+  const sections = guide.sections.map(section => `<section><h2>${esc(section.heading)}</h2>${section.paragraphs.map(text => `<p>${esc(text)}</p>`).join('')}</section>`).join('');
+  const faq = guide.faq.map(item => `<section class="editorial-card"><h3>${esc(item.question)}</h3><p>${esc(item.answer)}</p></section>`).join('');
+  const sources = guide.sources.map(source => `<li><a href="${esc(source.url)}" rel="noopener noreferrer">${esc(source.label)}</a></li>`).join('');
+  const body = `<div class="breadcrumbs-wrap">${breadcrumbNav(breadcrumbs)}</div><section class="recipe-hero"><div><p class="eyebrow">${esc(guide.eyebrow)}</p><h1>${esc(guide.headline)}</h1>${guide.intro.map(text => `<p class="lead">${esc(text)}</p>`).join('')}<p class="recipe-published-date">By ${esc(guide.author)} · Published <time datetime="${esc(guide.datePublished)}">${esc(guide.datePublished)}</time></p><div class="recipe-actions"><a class="btn btn-primary" href="${prefix}recipes/${encodeURIComponent(recipe.id)}/">Get the full ${esc(recipe.title)} recipe</a><a class="btn btn-outline" href="${prefix}stories/${encodeURIComponent(recipe.id)}/">Watch the ${esc(recipe.title)} story</a></div></div><img class="detail-image" src="${esc(image)}" alt="${esc(recipe.title)}" width="900" height="675"></section><article class="recipe-layout"><div>${sections}<section><h2>Nutrition per serving</h2><p>Estimated values for one serving of the BiteSparks ${esc(recipe.title)} recipe (${esc(recipe.servings)} servings). Nutrition figures are estimates and vary with ingredients and portions.</p><table><tbody>${nutritionRows.map(([label, value]) => `<tr><th scope="row">${esc(label)}</th><td>${esc(value)}</td></tr>`).join('')}</tbody></table></section><section><h2>Frequently asked questions</h2><div class="editorial-grid">${faq}</div></section><section><h2>Sources</h2><p>Historical and food-safety statements in this guide were checked against the sources below. The writing is original to BiteSparks.</p><ul>${sources}</ul></section><section><h2>Cook it now</h2><p>Ready to make it? The full recipe has exact ingredients, timings and step-by-step instructions, and it sits in our <a href="${prefix}categories/italy/">Italy collection</a> and <a href="${prefix}categories/pasta/">Pasta collection</a> if you want to keep exploring.</p><p><a class="btn btn-primary" href="${prefix}recipes/${encodeURIComponent(recipe.id)}/">Get the full ${esc(recipe.title)} recipe</a></p></section></div></article>`;
+  const schema = [
+    { '@context': 'https://schema.org', '@type': 'Article', headline: guide.title, description: guide.description, image: [image], author: { '@type': 'Person', name: guide.author, url: `${siteUrl}about.html` }, datePublished: guide.datePublished, mainEntityOfPage: canonical, about: { '@type': 'Thing', name: recipe.title, url: recipeCanonical } },
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: guide.faq.map(item => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })) }
+  ];
+  return documentShell({ title: `${guide.title} | BiteSparks`, description: guide.description, canonical, prefix, schema, body, image, imageAlt: recipe.title, breadcrumbs });
+}
+function guidesLandingPage(guides, recipes) {
+  const prefix = relativeRoot(1);
+  const canonical = `${siteUrl}guides/`;
+  const byId = new Map(recipes.map(recipe => [recipe.id, recipe]));
+  const breadcrumbs = [{ name: 'Home', url: siteUrl }, { name: 'Recipe Guides', url: canonical }];
+  const cards = guides.map(guide => {
+    const recipe = byId.get(guide.recipeId);
+    return `<a class="recipe-card" href="${prefix}guides/${encodeURIComponent(guide.id)}/"><div class="recipe-image"><img src="${esc(new URL(recipe.image, siteUrl).href)}" alt="${esc(recipe.title)}" loading="lazy" width="900" height="675"></div><p class="eyebrow">RECIPE GUIDE</p><h3>${esc(guide.headline)}</h3><p>${esc(guide.description)}</p></a>`;
+  }).join('');
+  const body = `<div class="breadcrumbs-wrap">${breadcrumbNav(breadcrumbs)}</div><section class="page-head"><div class="container"><p class="eyebrow">BITESPARKS GUIDES</p><h1>Recipe Guides</h1><p>Deep-dive companions to BiteSparks recipes: history, technique, common mistakes, nutrition and storage, researched and written to help you cook with confidence.</p></div></section><section class="section"><div class="container"><div class="recipe-grid">${cards}</div></div></section>`;
+  const schema = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Recipe Guides | BiteSparks', description: 'Deep-dive BiteSparks recipe guides covering history, technique, common mistakes, nutrition and storage.', url: canonical, mainEntity: { '@type': 'ItemList', itemListElement: guides.map((guide, index) => ({ '@type': 'ListItem', position: index + 1, name: guide.title, url: `${siteUrl}guides/${guide.id}/` })) } };
+  const first = guides[0] ? byId.get(guides[0].recipeId) : null;
+  return documentShell({ title: 'Recipe Guides | BiteSparks', description: 'Deep-dive BiteSparks recipe guides covering history, technique, common mistakes, nutrition and storage.', canonical, prefix, schema, body, image: first ? new URL(first.image, siteUrl).href : '', imageAlt: 'BiteSparks recipe guides', breadcrumbs });
+}
 function storyUrls() {
   const source = path.join(root, 'data', 'web-stories.json');
   if (!fs.existsSync(source)) return [];
@@ -290,12 +339,17 @@ function storyUrls() {
     if (!recipe.title || !recipe.description || !recipe.ingredients.length || !recipe.instructions.length || (!videoOptional(recipe) && !recipe.video?.youtubeId)) throw new Error(`Recipe ${recipe.id} is incomplete for static publishing.`);
   }
   const taxonomy = readJson('data/category-taxonomy.json');
+  const guides = readGuides();
+  const guideByRecipe = new Map(guides.map(guide => [guide.recipeId, guide]));
+  for (const guide of guides) {
+    if (!ids.has(guide.recipeId)) throw new Error(`Guide ${guide.id} references missing recipe ${guide.recipeId}.`);
+  }
   prepareOutput('recipes');
   prepareOutput('categories');
   for (const recipe of recipes) {
     const directory = path.join(root, 'recipes', recipe.id);
     fs.mkdirSync(directory, { recursive: true });
-    fs.writeFileSync(path.join(directory, 'index.html'), recipePage(recipe, recipes));
+    fs.writeFileSync(path.join(directory, 'index.html'), recipePage(recipe, recipes, guideByRecipe.get(recipe.id)));
   }
   fs.writeFileSync(path.join(root, 'recipes', 'index.html'), allRecipesPage(recipes));
   for (const [category, definition] of Object.entries(taxonomy.categories)) {
@@ -303,9 +357,19 @@ function storyUrls() {
     fs.mkdirSync(directory, { recursive: true });
     fs.writeFileSync(path.join(directory, 'index.html'), categoryPage(category, definition, recipes));
   }
+  if (guides.length) {
+    prepareOutput('guides');
+    const byId = new Map(recipes.map(recipe => [recipe.id, recipe]));
+    for (const guide of guides) {
+      const directory = path.join(root, 'guides', guide.id);
+      fs.mkdirSync(directory, { recursive: true });
+      fs.writeFileSync(path.join(directory, 'index.html'), guidePage(guide, byId.get(guide.recipeId)));
+    }
+    fs.writeFileSync(path.join(root, 'guides', 'index.html'), guidesLandingPage(guides, recipes));
+  }
   const staticPages = ['','recipes/','categories.html','about.html','contact.html','privacy.html','terms.html','disclaimer.html','cookie-policy.html','editorial-standards.html'];
   const categoryUrls = Object.keys(taxonomy.categories).map(category => `categories/${slugify(category)}/`);
   const recipeUrls = recipes.map(recipe => `recipes/${recipe.id}/`);
-  fs.writeFileSync(path.join(root, 'sitemap.xml'), sitemap([...staticPages, ...storyUrls(), ...categoryUrls, ...recipeUrls].map(value => new URL(value, siteUrl).href)));
+  fs.writeFileSync(path.join(root, 'sitemap.xml'), sitemap([...staticPages, ...storyUrls(), ...guideUrls(guides), ...categoryUrls, ...recipeUrls].map(value => new URL(value, siteUrl).href)));
   console.log(`STATIC SEO OK: generated ${recipes.length} recipe pages and ${categoryUrls.length} category pages.`);
 })().catch(error => { console.error(`Static SEO build failed: ${error.message}`); process.exitCode = 1; });
