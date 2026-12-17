@@ -12,7 +12,7 @@ const siteUrl = 'https://bitesparks.com/';
 const marker = '.bitesparks-static-output';
 const cookieConsentHead = '<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.2.1/dist/cookieconsent.css">';
 const cookieConsentScript = prefix => `<script type="module" src="${prefix}assets/js/cookieconsent-config.js?v=1"></script>`;
-const staticCategoryNames = new Set(['Breakfast', 'Lunch', 'Dinner', 'Chicken', 'Beef', 'Pork', 'Seafood', 'Soup', 'Dessert', 'Pasta', 'Salad', 'Appetizer', 'USA', 'Canada', 'Australia', 'UK', 'Germany', 'Healthy', 'Vegetarian', 'Quick & Easy', 'Christmas', 'New Year', 'Scary Halloween Recipes']);
+const staticCategoryNames = new Set(['Breakfast', 'Lunch', 'Dinner', 'Chicken', 'Beef', 'Pork', 'Seafood', 'Soup', 'Dessert', 'Pasta', 'Salad', 'Appetizer', 'USA', 'Canada', 'Australia', 'UK', 'Germany', 'Italy', 'Healthy', 'Vegetarian', 'Quick & Easy', 'Christmas', 'New Year', 'Scary Halloween Recipes']);
 // The established exception is limited to the existing Halloween novelty pages.
 // Every other recipe requires a relevant, embeddable English tutorial.
 const videoOptional = recipe => Array.isArray(recipe.tags) && recipe.tags.includes('Scary Halloween Recipes');
