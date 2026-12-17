@@ -1,5 +1,5 @@
 let recipes=[];
-const SITE_URL='https://thejan200.github.io/recipe-hub.github.io/';
+const SITE_URL='https://bitesparks.com/';
 const PAGE_SIZE=9;
 const RECIPE_PUBLISHED_DATES={
  'lemon-chicken-pasta':'2026-08-31','avocado-toast':'2026-08-31','salmon-bowl':'2026-08-31','berry-parfait':'2026-08-31','chocolate-cake':'2026-09-13','vegetable-soup':'2026-08-31',
