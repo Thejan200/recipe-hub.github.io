@@ -2226,6 +2226,806 @@
      "cta": "Get the full Classic Chicken Casserole recipe"
     }
    ]
+  },
+  {
+   "id": "creamy-soup-baked-chicken",
+   "title": "Creamy Soup-Baked Chicken: A Step-by-Step Story",
+   "description": "Chicken baked under a silky mushroom soup sauce with onion, mushrooms and a Parmesan top, spooned over rice for an easy, comforting dinner.",
+   "recipeId": "creamy-soup-baked-chicken",
+   "poster": "assets/images/recipes/creamy-soup-baked-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Creamy Soup-Baked Chicken",
+     "body": "Chicken baked under a silky mushroom soup sauce with onion, mushrooms and a Parmesan top, spooned over rice for an easy, comforting dinner."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Heat the oven to 190°C (375°F)",
+     "body": "Heat the oven to 190°C (375°F). Scatter the sliced onion and mushrooms over the base of a baking dish large enough to hold the chicken in one layer."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Lay the chicken on top of the vegetables and season with...",
+     "body": "Lay the chicken on top of the vegetables and season with the thyme and black pepper."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "Whisk the condensed mushroom soup, milk and garlic...",
+     "body": "Whisk the condensed mushroom soup, milk and garlic together until smooth, then pour the sauce evenly over the chicken."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Cover the dish tightly with foil and bake for 30...",
+     "body": "Cover the dish tightly with foil and bake for 30 minutes, so the chicken steams gently in the sauce and stays tender."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Rest for 5 minutes, scatter with parsley, and serve over cooked rice with plenty of the mushroom sauce spooned over.",
+     "cta": "Get the full Creamy Soup-Baked Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "slow-cooker-chicken-soup",
+   "title": "Slow Cooker Chicken Soup: A Step-by-Step Story",
+   "description": "A hands-off slow cooker chicken soup with carrots, celery, peas and egg noodles, finished with lemon and parsley so it tastes fresh, not flat.",
+   "recipeId": "slow-cooker-chicken-soup",
+   "poster": "assets/images/recipes/slow-cooker-chicken-soup-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Slow Cooker Chicken Soup",
+     "body": "A hands-off slow cooker chicken soup with carrots, celery, peas and egg noodles, finished with lemon and parsley so it tastes fresh, not flat."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Put the chicken thighs, onion, carrots, celery, garlic,...",
+     "body": "Put the chicken thighs, onion, carrots, celery, garlic, stock, bay leaves, thyme, salt and pepper into the slow cooker and stir once to settle everything under the liquid."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Cover and cook on low for 6 hours or on high for 3...",
+     "body": "Cover and cook on low for 6 hours or on high for 3 hours, until the chicken is very tender and shreds easily with a fork and has reached at least 74°C (165°F)."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "Lift the chicken out onto a board, shred it into...",
+     "body": "Lift the chicken out onto a board, shred it into bite-size pieces, discard the bay leaves, and return the chicken to the pot."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Stir in the egg noodles and frozen peas, cover again,...",
+     "body": "Stir in the egg noodles and frozen peas, cover again, and cook on high for 15 to 20 minutes, until the noodles are tender but not falling apart."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Stir in the lemon juice and parsley, taste, and adjust the salt. Serve hot with warm bread for dunking.",
+     "cta": "Get the full Slow Cooker Chicken Soup recipe"
+    }
+   ]
+  },
+  {
+   "id": "greek-chicken",
+   "title": "Greek Chicken: A Step-by-Step Story",
+   "description": "Lemon, oregano and garlic marinated chicken, grilled until charred at the edges and served over a tomato, cucumber, olive and feta salad with warm pita.",
+   "recipeId": "greek-chicken",
+   "poster": "assets/images/recipes/greek-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Greek Chicken",
+     "body": "Lemon, oregano and garlic marinated chicken, grilled until charred at the edges and served over a tomato, cucumber, olive and feta salad with warm pita."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Whisk the olive oil, lemon juice, garlic, oregano, salt...",
+     "body": "Whisk the olive oil, lemon juice, garlic, oregano, salt and pepper together in a large bowl. Add the chicken, turn to coat well, cover and marinate in the fridge for at least 30 minutes."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Heat a grill or heavy frying pan over medium-high heat",
+     "body": "Heat a grill or heavy frying pan over medium-high heat. Lift the chicken out of the marinade, letting the excess drip off, and grill for 6 to 7 minutes per side until charred at the edges and the thickest part reaches 74°C (165°F)."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "Rest the chicken on a warm plate for 5 minutes so the...",
+     "body": "Rest the chicken on a warm plate for 5 minutes so the juices settle, then slice it into strips."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Meanwhile, toss the tomatoes, cucumber, olives, red...",
+     "body": "Meanwhile, toss the tomatoes, cucumber, olives, red onion and parsley with a little olive oil and lemon juice."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Spread the salad over a platter, lay the sliced chicken over the top, crumble the feta over everything, and serve with warm pita.",
+     "cta": "Get the full Greek Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "perfect-roast-chicken",
+   "title": "Perfect Roast Chicken: A Step-by-Step Story",
+   "description": "A whole chicken roasted hot then gentle for crisp, golden skin and juicy meat, stuffed with lemon, garlic and thyme, with a quick pan gravy.",
+   "recipeId": "perfect-roast-chicken",
+   "poster": "assets/images/recipes/perfect-roast-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Perfect Roast Chicken",
+     "body": "A whole chicken roasted hot then gentle for crisp, golden skin and juicy meat, stuffed with lemon, garlic and thyme, with a quick pan gravy."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Heat the oven to 210°C (410°F)",
+     "body": "Heat the oven to 210°C (410°F). Pat the chicken very dry inside and out with kitchen paper; dry skin is what crisps."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Rub the butter, olive oil, salt, pepper and paprika all...",
+     "body": "Rub the butter, olive oil, salt, pepper and paprika all over the chicken, working some of the butter under the breast skin where you can loosen it gently with your fingers."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "Put the lemon halves, garlic and thyme inside the...",
+     "body": "Put the lemon halves, garlic and thyme inside the cavity, tie the legs loosely with kitchen string, and sit the chicken on the onion quarters in a roasting pan."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Roast for 20 minutes, then reduce the heat to 190°C...",
+     "body": "Roast for 20 minutes, then reduce the heat to 190°C (375°F) and roast for 55 to 65 minutes more, until the skin is deep golden and a thermometer in the thickest part of the thigh, away from the bone, reads 74°C (165°F)."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Carve the chicken and serve with the gravy spooned over.",
+     "cta": "Get the full Perfect Roast Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "mediterranean-chicken-breast",
+   "title": "Mediterranean Chicken Breast: A Step-by-Step Story",
+   "description": "Chicken breast seared with paprika and oregano, then simmered in a tomato and olive sauce and finished with lemon, basil and feta.",
+   "recipeId": "mediterranean-chicken-breast",
+   "poster": "assets/images/recipes/mediterranean-chicken-breast-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Mediterranean Chicken Breast",
+     "body": "Chicken breast seared with paprika and oregano, then simmered in a tomato and olive sauce and finished with lemon, basil and feta."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Season the chicken breasts with the paprika, oregano,...",
+     "body": "Season the chicken breasts with the paprika, oregano, salt and pepper. Heat the olive oil in a large pan over medium-high heat and sear the chicken for about 5 minutes per side until golden; set aside on a plate."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Cook the onion in the same pan for about 5 minutes until...",
+     "body": "Cook the onion in the same pan for about 5 minutes until soft, then add the garlic for 30 seconds until fragrant."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "Add the chopped tomatoes, olives and honey, and simmer...",
+     "body": "Add the chopped tomatoes, olives and honey, and simmer for about 6 minutes until the sauce thickens slightly."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Return the chicken and any resting juices to the pan and...",
+     "body": "Return the chicken and any resting juices to the pan and simmer for 5 to 7 minutes, until the thickest part of the chicken reaches 74°C (165°F)."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Finish with the lemon juice and basil, crumble the feta over the top, and serve with couscous or crusty bread to catch the sauce.",
+     "cta": "Get the full Mediterranean Chicken Breast recipe"
+    }
+   ]
+  },
+  {
+   "id": "sweet-and-sour-chicken",
+   "title": "Sweet and Sour Chicken: A Step-by-Step Story",
+   "description": "Crisp cornstarch-coated chicken tossed in a glossy sweet and sour pineapple sauce with peppers and onion, served over rice.",
+   "recipeId": "sweet-and-sour-chicken",
+   "poster": "assets/images/recipes/sweet-and-sour-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Sweet and Sour Chicken",
+     "body": "Crisp cornstarch-coated chicken tossed in a glossy sweet and sour pineapple sauce with peppers and onion, served over rice."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Toss the chicken chunks in the cornstarch and salt until...",
+     "body": "Toss the chicken chunks in the cornstarch and salt until every piece is coated, shaking off the excess."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Heat the oil in a large pan or wok over medium-high heat...",
+     "body": "Heat the oil in a large pan or wok over medium-high heat and fry the chicken in batches for 6 to 7 minutes, turning, until crisp and golden and cooked through to 74°C (165°F). Set aside; do not crowd the pan or the coating will steam instead of crisp."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "In the same pan, stir-fry the peppers and onion for...",
+     "body": "In the same pan, stir-fry the peppers and onion for about 3 minutes until the edges soften but the colours stay bright."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Whisk the pineapple juice, rice vinegar, ketchup, brown...",
+     "body": "Whisk the pineapple juice, rice vinegar, ketchup, brown sugar and soy sauce together, pour into the pan with the pineapple chunks, and simmer for about 2 minutes until glossy and slightly thick."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Scatter with spring onions and serve straight away over rice.",
+     "cta": "Get the full Sweet and Sour Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "juicy-boneless-chicken-breast",
+   "title": "Juicy Boneless Chicken Breast: A Step-by-Step Story",
+   "description": "Evenly pounded chicken breast, seared until golden and served with a silky garlic, mustard and lemon pan sauce made in the same pan.",
+   "recipeId": "juicy-boneless-chicken-breast",
+   "poster": "assets/images/recipes/juicy-boneless-chicken-breast-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Juicy Boneless Chicken Breast",
+     "body": "Evenly pounded chicken breast, seared until golden and served with a silky garlic, mustard and lemon pan sauce made in the same pan."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Place the chicken breasts between sheets of baking paper...",
+     "body": "Place the chicken breasts between sheets of baking paper and pound the thick end gently until each breast is an even thickness. Season both sides with the salt, paprika, garlic powder and pepper."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Heat the olive oil in a large pan over medium-high heat",
+     "body": "Heat the olive oil in a large pan over medium-high heat. Sear the chicken for about 6 minutes on the first side without moving it, until a golden crust forms."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "Flip and cook for 5 to 7 minutes more, until the...",
+     "body": "Flip and cook for 5 to 7 minutes more, until the thickest part reaches 74°C (165°F). Move the chicken to a warm plate to rest; this resting time is not optional."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Melt the butter in the same pan, add the garlic for 30...",
+     "body": "Melt the butter in the same pan, add the garlic for 30 seconds, then pour in the stock and mustard, scraping up the browned bits from the base."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Slice the chicken, spoon the sauce over, scatter with parsley and serve immediately.",
+     "cta": "Get the full Juicy Boneless Chicken Breast recipe"
+    }
+   ]
+  },
+  {
+   "id": "chicken-sausage-and-peppers",
+   "title": "Chicken Sausage and Peppers: A Step-by-Step Story",
+   "description": "Chicken sausages browned, then braised with sweet peppers, onion and tomatoes with smoked paprika and oregano, ready for rolls or polenta.",
+   "recipeId": "chicken-sausage-and-peppers",
+   "poster": "assets/images/recipes/chicken-sausage-and-peppers-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Chicken Sausage and Peppers",
+     "body": "Chicken sausages browned, then braised with sweet peppers, onion and tomatoes with smoked paprika and oregano, ready for rolls or polenta."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Heat the olive oil in a large pan over medium-high heat...",
+     "body": "Heat the olive oil in a large pan over medium-high heat and brown the sausages for 6 to 8 minutes, turning them so they colour on all sides. Set aside."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Cook the peppers and onion in the same pan for about 7...",
+     "body": "Cook the peppers and onion in the same pan for about 7 minutes, stirring now and then, until soft and sweet at the edges."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "Add the garlic, smoked paprika, oregano and chilli...",
+     "body": "Add the garlic, smoked paprika, oregano and chilli flakes and cook for 30 seconds until fragrant."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Pour in the chopped tomatoes, season with salt and...",
+     "body": "Pour in the chopped tomatoes, season with salt and pepper, and return the sausages to the pan."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Scatter with basil and serve piled into crusty rolls or spooned over polenta.",
+     "cta": "Get the full Chicken Sausage and Peppers recipe"
+    }
+   ]
+  },
+  {
+   "id": "oven-baked-chicken-thighs",
+   "title": "Oven-Baked Chicken Thighs: A Step-by-Step Story",
+   "description": "Bone-in, skin-on chicken thighs roasted with a honey and Dijon glaze, lemon, garlic and rosemary until the skin turns deep golden.",
+   "recipeId": "oven-baked-chicken-thighs",
+   "poster": "assets/images/recipes/oven-baked-chicken-thighs-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Oven-Baked Chicken Thighs",
+     "body": "Bone-in, skin-on chicken thighs roasted with a honey and Dijon glaze, lemon, garlic and rosemary until the skin turns deep golden."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Heat the oven to 210°C (410°F)",
+     "body": "Heat the oven to 210°C (410°F). Whisk the mustard, honey, olive oil, lemon juice, garlic, salt, pepper and rosemary together in a large bowl."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Pat the chicken thighs dry with kitchen paper, add them...",
+     "body": "Pat the chicken thighs dry with kitchen paper, add them to the bowl and coat well, keeping most of the glaze on the skin side."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "Arrange the thighs skin-side up in a roasting pan in a...",
+     "body": "Arrange the thighs skin-side up in a roasting pan in a single layer, tucking the lemon slices around them."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Roast for 32 to 38 minutes, until the skin is deep...",
+     "body": "Roast for 32 to 38 minutes, until the skin is deep golden and the thickest part of a thigh, away from the bone, reaches 74°C (165°F). If the honey glaze darkens too fast, cover loosely with foil for the last few minutes."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Rest for 5 minutes, spoon the pan glaze over the thighs, and serve with green beans and roasted potatoes.",
+     "cta": "Get the full Oven-Baked Chicken Thighs recipe"
+    }
+   ]
+  },
+  {
+   "id": "easy-chicken-parmesan",
+   "title": "Easy Chicken Parmesan: A Step-by-Step Story",
+   "description": "Crisp panko-crumbed chicken topped with a quick garlic tomato sauce and bubbling mozzarella, baked until golden and served with basil.",
+   "recipeId": "easy-chicken-parmesan",
+   "poster": "assets/images/recipes/easy-chicken-parmesan-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Easy Chicken Parmesan",
+     "body": "Crisp panko-crumbed chicken topped with a quick garlic tomato sauce and bubbling mozzarella, baked until golden and served with basil."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Heat the oven to 200°C (400°F)",
+     "body": "Heat the oven to 200°C (400°F). Simmer the passata with the garlic, a pinch of salt and pepper for about 8 minutes until slightly thickened; set aside."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Season the flour with salt and pepper in one shallow...",
+     "body": "Season the flour with salt and pepper in one shallow dish, put the beaten eggs in a second, and mix the panko, Parmesan and Italian herbs in a third."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "Coat each piece of chicken in flour, then egg, then the...",
+     "body": "Coat each piece of chicken in flour, then egg, then the panko mixture, pressing the crumbs on firmly so they stick."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Heat the olive oil in a large pan over medium-high heat...",
+     "body": "Heat the olive oil in a large pan over medium-high heat and fry the chicken for 3 to 4 minutes per side, in batches if needed, until crisp and golden."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Bake for 10 to 12 minutes, until the cheese is bubbling and the chicken reaches 74°C (165°F) in the centre. Scatter with basil and serve with spaghetti or a green salad.",
+     "cta": "Get the full Easy Chicken Parmesan recipe"
+    }
+   ]
+  },
+  {
+   "id": "million-dollar-chicken-casserole",
+   "title": "Million Dollar Chicken Casserole: A Step-by-Step Story",
+   "description": "Cooked chicken folded through cream cheese, sour cream and cheddar, baked under a buttery crushed-cracker topping until bubbling and golden.",
+   "recipeId": "million-dollar-chicken-casserole",
+   "poster": "assets/images/recipes/million-dollar-chicken-casserole-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Million Dollar Chicken Casserole",
+     "body": "Cooked chicken folded through cream cheese, sour cream and cheddar, baked under a buttery crushed-cracker topping until bubbling and golden."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Heat the oven to 190°C (375°F) and lightly grease a...",
+     "body": "Heat the oven to 190°C (375°F) and lightly grease a casserole dish."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Beat the cream cheese, sour cream and chicken stock...",
+     "body": "Beat the cream cheese, sour cream and chicken stock together until smooth, with no lumps of cream cheese left."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "Stir in the cheddar, garlic powder, onion powder,...",
+     "body": "Stir in the cheddar, garlic powder, onion powder, paprika, salt and pepper, then fold in the cooked chicken until every piece is coated."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Spread the mixture evenly in the dish",
+     "body": "Spread the mixture evenly in the dish. Mix the crushed crackers with the melted butter and scatter them over the top in an even layer."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Rest for 5 minutes so it settles and serves neatly, scatter with spring onions, and serve with a crisp salad.",
+     "cta": "Get the full Million Dollar Chicken Casserole recipe"
+    }
+   ]
+  },
+  {
+   "id": "parmesan-crusted-chicken",
+   "title": "Parmesan Crusted Chicken: A Step-by-Step Story",
+   "description": "Chicken breasts in a crunchy Parmesan and panko crust, pan-fried until deep golden and served with lemon wedges and parsley.",
+   "recipeId": "parmesan-crusted-chicken",
+   "poster": "assets/images/recipes/parmesan-crusted-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Parmesan Crusted Chicken",
+     "body": "Chicken breasts in a crunchy Parmesan and panko crust, pan-fried until deep golden and served with lemon wedges and parsley."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Pound the chicken breasts gently to an even thickness...",
+     "body": "Pound the chicken breasts gently to an even thickness and season both sides with salt and pepper."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Set up three shallow dishes: flour in the first, beaten...",
+     "body": "Set up three shallow dishes: flour in the first, beaten eggs in the second, and panko mixed with the Parmesan, garlic powder and paprika in the third."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "Coat each breast in flour, then egg, then the Parmesan...",
+     "body": "Coat each breast in flour, then egg, then the Parmesan crumb, pressing the crumbs on firmly with your hands."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Heat the olive oil in a large pan over medium heat and...",
+     "body": "Heat the olive oil in a large pan over medium heat and cook the chicken for 6 to 7 minutes per side, until deep golden and the centre reaches 74°C (165°F). Adjust the heat if the Parmesan browns too fast."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Rest the chicken on a rack for 5 minutes so the crust stays crisp, then serve with lemon wedges and parsley.",
+     "cta": "Get the full Parmesan Crusted Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "sheet-pan-chicken-and-potatoes",
+   "title": "Sheet Pan Chicken and Potatoes: A Step-by-Step Story",
+   "description": "Chicken thighs and baby potatoes roasted on one tray with smoked paprika, thyme, red onion and lemon, served straight from the pan.",
+   "recipeId": "sheet-pan-chicken-and-potatoes",
+   "poster": "assets/images/recipes/sheet-pan-chicken-and-potatoes-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Sheet Pan Chicken and Potatoes",
+     "body": "Chicken thighs and baby potatoes roasted on one tray with smoked paprika, thyme, red onion and lemon, served straight from the pan."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Heat the oven to 220°C (425°F)",
+     "body": "Heat the oven to 220°C (425°F). Toss the potatoes and red onion with half the olive oil and half the paprika, garlic powder, thyme, salt and pepper."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Spread them on a large roasting tray in a single layer...",
+     "body": "Spread them on a large roasting tray in a single layer and roast for 15 minutes to give the potatoes a head start."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "Rub the chicken thighs with the remaining oil and seasonings",
+     "body": "Rub the chicken thighs with the remaining oil and seasonings. Nestle them skin-side up among the potatoes with the lemon slices."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Roast for 28 to 32 minutes more, until the potatoes are...",
+     "body": "Roast for 28 to 32 minutes more, until the potatoes are crisp at the edges, the chicken skin is golden, and the thickest part of a thigh reaches 74°C (165°F)."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Rest for 5 minutes, squeeze the roasted lemon over everything, scatter with parsley, and serve straight from the tray.",
+     "cta": "Get the full Sheet Pan Chicken and Potatoes recipe"
+    }
+   ]
+  },
+  {
+   "id": "crockpot-honey-garlic-chicken",
+   "title": "Crockpot Honey Garlic Chicken: A Step-by-Step Story",
+   "description": "Chicken thighs slow-cooked in a honey, soy and garlic sauce with ginger and chilli, thickened at the end until glossy and served over rice.",
+   "recipeId": "crockpot-honey-garlic-chicken",
+   "poster": "assets/images/recipes/crockpot-honey-garlic-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Crockpot Honey Garlic Chicken",
+     "body": "Chicken thighs slow-cooked in a honey, soy and garlic sauce with ginger and chilli, thickened at the end until glossy and served over rice."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Whisk the honey, soy sauce, stock, garlic, rice vinegar,...",
+     "body": "Whisk the honey, soy sauce, stock, garlic, rice vinegar, ginger and chilli flakes together in the slow cooker."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Add the chicken thighs and turn them over so every piece...",
+     "body": "Add the chicken thighs and turn them over so every piece is coated in the sauce."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "Cover and cook on low for 4 1/2 hours or on high for 2...",
+     "body": "Cover and cook on low for 4 1/2 hours or on high for 2 1/2 hours, until the chicken is very tender and has reached at least 74°C (165°F)."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Mix the cornstarch with 3 tablespoons of cold water...",
+     "body": "Mix the cornstarch with 3 tablespoons of cold water until smooth, stir it into the sauce, cover, and cook on high for 15 minutes until the sauce turns glossy and thickens."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Serve over rice with steamed greens, scattered with sesame seeds and spring onions.",
+     "cta": "Get the full Crockpot Honey Garlic Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "healthy-grilled-chicken-breast",
+   "title": "Healthy Grilled Chicken Breast: A Step-by-Step Story",
+   "description": "Chicken breast marinated in Greek yogurt, lemon and herbs, grilled until char-marked and juicy, then sliced over salad leaves with tomatoes and cucumber.",
+   "recipeId": "healthy-grilled-chicken-breast",
+   "poster": "assets/images/recipes/healthy-grilled-chicken-breast-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Healthy Grilled Chicken Breast",
+     "body": "Chicken breast marinated in Greek yogurt, lemon and herbs, grilled until char-marked and juicy, then sliced over salad leaves with tomatoes and cucumber."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Mix the yogurt, lemon juice, olive oil, garlic, paprika,...",
+     "body": "Mix the yogurt, lemon juice, olive oil, garlic, paprika, oregano, salt and pepper in a large bowl. Coat the chicken well, cover, and marinate in the fridge for 30 minutes to 4 hours."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Heat a grill or grill pan over medium-high heat",
+     "body": "Heat a grill or grill pan over medium-high heat. Lift the chicken out and shake off the excess marinade so it chars rather than steams."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "Grill for 6 to 7 minutes per side, until char marks form...",
+     "body": "Grill for 6 to 7 minutes per side, until char marks form and the thickest part reaches 74°C (165°F)."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Rest for 5 minutes, then slice against the grain",
+     "body": "Rest for 5 minutes, then slice against the grain."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Arrange the slices over salad leaves with the tomatoes and cucumber, and drizzle with a little olive oil and lemon juice to serve.",
+     "cta": "Get the full Healthy Grilled Chicken Breast recipe"
+    }
+   ]
+  },
+  {
+   "id": "honey-chicken",
+   "title": "Honey Chicken: A Step-by-Step Story",
+   "description": "Crisp cornstarch-coated chicken pieces tossed in a sticky honey and soy glaze with garlic, ginger, sesame and spring onions.",
+   "recipeId": "honey-chicken",
+   "poster": "assets/images/recipes/honey-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Honey Chicken",
+     "body": "Crisp cornstarch-coated chicken pieces tossed in a sticky honey and soy glaze with garlic, ginger, sesame and spring onions."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Toss the chicken chunks in the cornstarch and salt until...",
+     "body": "Toss the chicken chunks in the cornstarch and salt until evenly coated, shaking off any excess."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Heat the oil in a large pan over medium-high heat and...",
+     "body": "Heat the oil in a large pan over medium-high heat and fry the chicken in batches for 6 to 7 minutes, turning, until crisp, golden and cooked through to 74°C (165°F). Set aside."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "In the same pan, simmer the honey, soy sauce, rice...",
+     "body": "In the same pan, simmer the honey, soy sauce, rice vinegar, garlic, ginger and chilli flakes for 2 to 3 minutes, until the sauce thickens enough to coat the back of a spoon."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Return the chicken to the pan and toss for 1 minute so...",
+     "body": "Return the chicken to the pan and toss for 1 minute so every piece is glazed."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Rest off the heat for 2 minutes; the glaze will cling more as it cools slightly. Scatter with sesame seeds and spring onions and serve with rice.",
+     "cta": "Get the full Honey Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "nashville-hot-chicken",
+   "title": "Nashville Hot Chicken: A Step-by-Step Story",
+   "description": "Buttermilk-marinated fried chicken brushed with a fiery cayenne hot oil, served Nashville style on white bread with pickles.",
+   "recipeId": "nashville-hot-chicken",
+   "poster": "assets/images/recipes/nashville-hot-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Nashville Hot Chicken",
+     "body": "Buttermilk-marinated fried chicken brushed with a fiery cayenne hot oil, served Nashville style on white bread with pickles."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Stir the buttermilk and hot sauce together, add the...",
+     "body": "Stir the buttermilk and hot sauce together, add the chicken pieces, cover and marinate in the fridge for at least 2 hours."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Mix the flour, cornstarch, paprika, garlic powder and...",
+     "body": "Mix the flour, cornstarch, paprika, garlic powder and salt in a large dish. Lift each piece of chicken from the marinade, let the excess drip off, and dredge firmly in the flour mixture, pressing it into every fold."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "Heat oil in a deep, heavy pan to 165°C (330°F)",
+     "body": "Heat oil in a deep, heavy pan to 165°C (330°F). Fry the chicken in batches for 12 to 15 minutes, turning once, until deep golden, crisp, and the thickest part reaches 74°C (165°F). Drain on a rack, not kitchen paper, so the crust stays crisp."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Carefully ladle 80 ml (1/3 cup) of the hot frying oil...",
+     "body": "Carefully ladle 80 ml (1/3 cup) of the hot frying oil into a heatproof bowl and whisk in the cayenne, brown sugar and chilli powder."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Serve straight away on white bread with pickles on top to cut through the heat.",
+     "cta": "Get the full Nashville Hot Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "pulled-chicken-sandwiches",
+   "title": "Pulled Chicken Sandwiches: A Step-by-Step Story",
+   "description": "Chicken thighs simmered in smoky barbecue sauce until they pull apart, shredded back into the sauce and piled into brioche buns with slaw and pickles.",
+   "recipeId": "pulled-chicken-sandwiches",
+   "poster": "assets/images/recipes/pulled-chicken-sandwiches-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Pulled Chicken Sandwiches",
+     "body": "Chicken thighs simmered in smoky barbecue sauce until they pull apart, shredded back into the sauce and piled into brioche buns with slaw and pickles."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Spread the sliced onion over the base of a heavy pot,...",
+     "body": "Spread the sliced onion over the base of a heavy pot, lay the chicken thighs on top, and sprinkle with the smoked paprika and garlic powder."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Whisk the barbecue sauce, stock, brown sugar and mustard...",
+     "body": "Whisk the barbecue sauce, stock, brown sugar and mustard together and pour over the chicken."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "Cover and simmer gently for 28 to 32 minutes, until the...",
+     "body": "Cover and simmer gently for 28 to 32 minutes, until the chicken is very tender, pulls apart easily, and has reached at least 74°C (165°F)."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Shred the chicken in the pot with two forks, then simmer...",
+     "body": "Shred the chicken in the pot with two forks, then simmer uncovered for about 5 minutes so the sauce thickens and coats the strands."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Serve with extra barbecue sauce at the table.",
+     "cta": "Get the full Pulled Chicken Sandwiches recipe"
+    }
+   ]
+  },
+  {
+   "id": "stuffed-chicken-breast",
+   "title": "Stuffed Chicken Breast: A Step-by-Step Story",
+   "description": "Chicken breasts filled with spinach, cream cheese and mozzarella, seared until golden and baked until the centre turns molten.",
+   "recipeId": "stuffed-chicken-breast",
+   "poster": "assets/images/recipes/stuffed-chicken-breast-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Stuffed Chicken Breast",
+     "body": "Chicken breasts filled with spinach, cream cheese and mozzarella, seared until golden and baked until the centre turns molten."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Heat the oven to 200°C (400°F)",
+     "body": "Heat the oven to 200°C (400°F). Mix the cream cheese, mozzarella, squeezed spinach, garlic and Italian herbs together until evenly combined."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Cut a deep pocket into the thick side of each chicken...",
+     "body": "Cut a deep pocket into the thick side of each chicken breast without slicing all the way through. Season the chicken inside and out with salt, pepper and the smoked paprika."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "Fill each pocket generously with the spinach mixture and...",
+     "body": "Fill each pocket generously with the spinach mixture and secure the opening with toothpicks."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Heat the olive oil in a large ovenproof pan over...",
+     "body": "Heat the olive oil in a large ovenproof pan over medium-high heat and sear the chicken for about 4 minutes per side until golden."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Rest for 5 minutes, remove every toothpick, and slice to show the filling before serving.",
+     "cta": "Get the full Stuffed Chicken Breast recipe"
+    }
+   ]
+  },
+  {
+   "id": "classic-chicken-noodle-soup",
+   "title": "Classic Chicken Noodle Soup: A Step-by-Step Story",
+   "description": "A clear golden broth with tender shredded chicken, sweet carrots, celery and soft egg noodles, finished with lemon and parsley.",
+   "recipeId": "classic-chicken-noodle-soup",
+   "poster": "assets/images/recipes/classic-chicken-noodle-soup-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPE",
+     "headline": "Classic Chicken Noodle Soup",
+     "body": "A clear golden broth with tender shredded chicken, sweet carrots, celery and soft egg noodles, finished with lemon and parsley."
+    },
+    {
+     "eyebrow": "STEP ONE",
+     "headline": "Heat the olive oil in a large pot over medium heat and...",
+     "body": "Heat the olive oil in a large pot over medium heat and soften the onion, carrots and celery for about 7 minutes, stirring now and then. Add the garlic for 30 seconds until fragrant."
+    },
+    {
+     "eyebrow": "STEP TWO",
+     "headline": "Pour in the stock, add the chicken thighs, bay leaves...",
+     "body": "Pour in the stock, add the chicken thighs, bay leaves and thyme, and bring to a gentle simmer. Cook for 18 to 20 minutes, until the chicken is cooked through to 74°C (165°F) and tender."
+    },
+    {
+     "eyebrow": "STEP THREE",
+     "headline": "Lift the chicken out, shred it into bite-size pieces,...",
+     "body": "Lift the chicken out, shred it into bite-size pieces, discard the bay leaves, and return the chicken to the pot."
+    },
+    {
+     "eyebrow": "STEP FOUR",
+     "headline": "Add the egg noodles and simmer for 6 to 8 minutes, until...",
+     "body": "Add the egg noodles and simmer for 6 to 8 minutes, until just tender."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve and enjoy",
+     "body": "Season with salt, pepper and the lemon juice, scatter with parsley, and serve steaming hot.",
+     "cta": "Get the full Classic Chicken Noodle Soup recipe"
+    }
+   ]
   }
  ]
 }
