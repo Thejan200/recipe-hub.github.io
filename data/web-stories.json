@@ -3026,6 +3026,671 @@
      "cta": "Get the full Classic Chicken Noodle Soup recipe"
     }
    ]
+  },
+  {
+   "id": "savory-chicken-livers-with-onions",
+   "title": "Savory Chicken Livers with Onions: A Chicken Recipe Story",
+   "description": "Rich, deeply savoury chicken livers seared fast with sweet golden onions, garlic, smoked paprika and a splash of balsamic vinegar. Serve them on toast or over creamy mashed potato.",
+   "recipeId": "savory-chicken-livers-with-onions",
+   "poster": "assets/images/recipes/savory-chicken-livers-with-onions-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN DINNER",
+     "headline": "Rich livers, sweet onions",
+     "body": "Chicken livers seared fast with golden onions, garlic, smoked paprika and balsamic vinegar."
+    },
+    {
+     "eyebrow": "THE SOAK",
+     "headline": "Milk mellows the flavour",
+     "body": "Soak the livers in milk for 20 minutes, then drain and pat them very dry so they brown."
+    },
+    {
+     "eyebrow": "THE SEAR",
+     "headline": "Fast and hot",
+     "body": "Sear 2 to 3 minutes per side until browned, tender and cooked through to 74°C (165°F)."
+    },
+    {
+     "eyebrow": "TO SERVE",
+     "headline": "Toast or creamy mash",
+     "body": "Scatter parsley and spoon the livers, onions and pan juices over toast or mashed potato."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Make Savory Chicken Livers with Onions tonight",
+     "body": "The full recipe includes exact ingredient amounts, timing, tips and storage guidance.",
+     "cta": "Get the full Savory Chicken Livers with Onions recipe"
+    }
+   ]
+  },
+  {
+   "id": "chicken-and-spinach-skillet",
+   "title": "Chicken and Spinach Skillet: A Chicken Recipe Story",
+   "description": "Golden chicken breasts simmered in a creamy garlic and Parmesan spinach sauce, all in one pan. It feels indulgent, eats light, and is ready for rice, pasta or crusty bread.",
+   "recipeId": "chicken-and-spinach-skillet",
+   "poster": "assets/images/recipes/chicken-and-spinach-skillet-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "ONE PAN DINNER",
+     "headline": "Golden chicken, creamy spinach",
+     "body": "Chicken breasts in a garlic and Parmesan spinach sauce, all made in one skillet."
+    },
+    {
+     "eyebrow": "THE SEAR",
+     "headline": "Six minutes per side",
+     "body": "Season with smoked paprika and sear until golden and cooked through to 74°C (165°F)."
+    },
+    {
+     "eyebrow": "THE SAUCE",
+     "headline": "Stock, cream and Parmesan",
+     "body": "Simmer stock and cream in the same pan, then melt in Parmesan for a silky sauce."
+    },
+    {
+     "eyebrow": "THE FINISH",
+     "headline": "Spinach, lemon, chilli",
+     "body": "Wilt in the spinach, return the chicken and finish with lemon zest and chilli flakes."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Make Chicken and Spinach Skillet tonight",
+     "body": "The full recipe includes exact ingredient amounts, timing, tips and storage guidance.",
+     "cta": "Get the full Chicken and Spinach Skillet recipe"
+    }
+   ]
+  },
+  {
+   "id": "chicken-vegetable-soup",
+   "title": "Chicken Vegetable Soup: A Chicken Recipe Story",
+   "description": "A garden-full soup of tender chicken, potatoes, carrots, celery, green beans and tomatoes in a herby broth. Hearty enough for dinner and gentle enough for any day.",
+   "recipeId": "chicken-vegetable-soup",
+   "poster": "assets/images/recipes/chicken-vegetable-soup-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN SOUP",
+     "headline": "A garden-full bowl",
+     "body": "Chicken, potatoes, carrots, celery, green beans and tomatoes in a herby broth."
+    },
+    {
+     "eyebrow": "THE BASE",
+     "headline": "Brown, then soften",
+     "body": "Brown the chicken first, then cook onion, carrot and celery until sweet."
+    },
+    {
+     "eyebrow": "THE SIMMER",
+     "headline": "Potatoes and thyme",
+     "body": "Simmer tomatoes, stock, potatoes and chicken for about 18 minutes."
+    },
+    {
+     "eyebrow": "THE FINISH",
+     "headline": "Green beans last",
+     "body": "Add green beans for the final minutes so they stay bright, then scatter parsley."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Make Chicken Vegetable Soup tonight",
+     "body": "The full recipe includes exact ingredient amounts, timing, tips and storage guidance.",
+     "cta": "Get the full Chicken Vegetable Soup recipe"
+    }
+   ]
+  },
+  {
+   "id": "chicken-wild-rice-soup",
+   "title": "Chicken Wild Rice Soup: A Chicken Recipe Story",
+   "description": "Nutty wild rice, tender shredded chicken, mushrooms and herbs in a creamy broth. A cosy, filling bowl that works for lunch or dinner with good bread.",
+   "recipeId": "chicken-wild-rice-soup",
+   "poster": "assets/images/recipes/chicken-wild-rice-soup-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN SOUP",
+     "headline": "Cosy in a bowl",
+     "body": "Nutty wild rice, shredded chicken and mushrooms in a creamy herb broth."
+    },
+    {
+     "eyebrow": "THE BASE",
+     "headline": "Mushrooms and vegetables",
+     "body": "Cook onion, carrot, celery and mushrooms until softened and savoury."
+    },
+    {
+     "eyebrow": "THE SIMMER",
+     "headline": "Rice and chicken together",
+     "body": "Simmer wild rice and chicken in stock for 35 to 40 minutes until tender."
+    },
+    {
+     "eyebrow": "THE FINISH",
+     "headline": "Cream, gently",
+     "body": "Shred the chicken, stir in cream without boiling, and finish with parsley."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Make Chicken Wild Rice Soup tonight",
+     "body": "The full recipe includes exact ingredient amounts, timing, tips and storage guidance.",
+     "cta": "Get the full Chicken Wild Rice Soup recipe"
+    }
+   ]
+  },
+  {
+   "id": "chipotle-honey-chicken",
+   "title": "Chipotle Honey Chicken: A Chicken Recipe Story",
+   "description": "Sweet honey meets smoky chipotle in a sticky glaze that caramelises at the edges of tender chicken thighs. Serve with lime rice, charred corn or a crunchy slaw.",
+   "recipeId": "chipotle-honey-chicken",
+   "poster": "assets/images/recipes/chipotle-honey-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN DINNER",
+     "headline": "Sweet heat, sticky glaze",
+     "body": "Honey and smoky chipotle caramelise at the edges of tender chicken thighs."
+    },
+    {
+     "eyebrow": "THE MARINADE",
+     "headline": "Reserve the glaze",
+     "body": "Whisk chipotle, honey, lime and soy; keep one third clean for glazing later."
+    },
+    {
+     "eyebrow": "THE SEAR",
+     "headline": "Charred edges",
+     "body": "Sear the marinated thighs until cooked through to 74°C (165°F)."
+    },
+    {
+     "eyebrow": "THE GLAZE",
+     "headline": "One sticky minute",
+     "body": "Pour over the reserved glaze and turn the chicken until shiny and coated."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Make Chipotle Honey Chicken tonight",
+     "body": "The full recipe includes exact ingredient amounts, timing, tips and storage guidance.",
+     "cta": "Get the full Chipotle Honey Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "crockpot-chicken-and-rice",
+   "title": "Crockpot Chicken and Rice: A Chicken Recipe Story",
+   "description": "Creamy, comforting chicken and rice from the slow cooker, finished with peas and Parmesan. A complete one-pot family meal with very little hands-on work.",
+   "recipeId": "crockpot-chicken-and-rice",
+   "poster": "assets/images/recipes/crockpot-chicken-and-rice-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "SLOW COOKER",
+     "headline": "Creamy chicken and rice",
+     "body": "Chicken, rice, peas and Parmesan from the slow cooker, with almost no hands-on work."
+    },
+    {
+     "eyebrow": "THE SETUP",
+     "headline": "Rice under, chicken over",
+     "body": "Stir rice, stock and seasonings in the pot, then lay chicken thighs on top."
+    },
+    {
+     "eyebrow": "THE COOK",
+     "headline": "Four hours on low",
+     "body": "Cook until the rice is tender and the chicken shreds easily."
+    },
+    {
+     "eyebrow": "THE FINISH",
+     "headline": "Peas and Parmesan",
+     "body": "Shred the chicken, stir in cream, Parmesan and peas, and rest before serving."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Make Crockpot Chicken and Rice tonight",
+     "body": "The full recipe includes exact ingredient amounts, timing, tips and storage guidance.",
+     "cta": "Get the full Crockpot Chicken and Rice recipe"
+    }
+   ]
+  },
+  {
+   "id": "easy-crockpot-chicken",
+   "title": "Easy Crockpot Chicken: A Chicken Recipe Story",
+   "description": "Herby, creamy slow-cooker chicken with almost no prep. Shred it over mashed potato, rice or buttered noodles and spoon plenty of the sauce over the top.",
+   "recipeId": "easy-crockpot-chicken",
+   "poster": "assets/images/recipes/easy-crockpot-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "SLOW COOKER",
+     "headline": "Almost no prep",
+     "body": "Herby, creamy slow-cooker chicken to shred over mash, rice or buttered noodles."
+    },
+    {
+     "eyebrow": "THE SETUP",
+     "headline": "Season and dot",
+     "body": "Layer onion, chicken and ranch-style seasoning, then dot cream cheese over the top."
+    },
+    {
+     "eyebrow": "THE COOK",
+     "headline": "Low and slow",
+     "body": "Cook on low for about 4 1/2 hours until the chicken is very tender."
+    },
+    {
+     "eyebrow": "THE FINISH",
+     "headline": "Shred into the sauce",
+     "body": "Shred the chicken, stir the cream cheese into a smooth sauce and add peas."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Make Easy Crockpot Chicken tonight",
+     "body": "The full recipe includes exact ingredient amounts, timing, tips and storage guidance.",
+     "cta": "Get the full Easy Crockpot Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "marry-me-chicken-pasta",
+   "title": "Marry Me Chicken Pasta: A Chicken Recipe Story",
+   "description": "Creamy sun-dried tomato sauce, golden chicken and tender penne in one pan. This is the well-loved marry me chicken, written as a reliable pasta dinner.",
+   "recipeId": "marry-me-chicken-pasta",
+   "poster": "assets/images/recipes/marry-me-chicken-pasta-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "PASTA DINNER",
+     "headline": "Creamy sun-dried tomato sauce",
+     "body": "Golden chicken and penne in the well-loved marry me chicken sauce."
+    },
+    {
+     "eyebrow": "THE CHICKEN",
+     "headline": "Golden strips",
+     "body": "Sear seasoned chicken strips until cooked through to 74°C (165°F)."
+    },
+    {
+     "eyebrow": "THE SAUCE",
+     "headline": "Garlic, cream, Parmesan",
+     "body": "Simmer stock and cream with sun-dried tomatoes, then melt in Parmesan."
+    },
+    {
+     "eyebrow": "THE TOSS",
+     "headline": "Glossy and clingy",
+     "body": "Toss penne, chicken and spinach with pasta water until the sauce clings."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Make Marry Me Chicken Pasta tonight",
+     "body": "The full recipe includes exact ingredient amounts, timing, tips and storage guidance.",
+     "cta": "Get the full Marry Me Chicken Pasta recipe"
+    }
+   ]
+  },
+  {
+   "id": "italian-style-chicken-gnocchi-soup",
+   "title": "Italian-Style Chicken Gnocchi Soup: A Chicken Recipe Story",
+   "description": "Pillowy potato gnocchi, shredded chicken and spinach in a creamy herb broth, in the style of Italian-American restaurant soup. Cosy, filling and simple to make at home.",
+   "recipeId": "italian-style-chicken-gnocchi-soup",
+   "poster": "assets/images/recipes/italian-style-chicken-gnocchi-soup-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN SOUP",
+     "headline": "Pillowy gnocchi, creamy broth",
+     "body": "Shredded chicken and spinach with potato gnocchi in an Italian-style herb broth."
+    },
+    {
+     "eyebrow": "THE BASE",
+     "headline": "Softened vegetables",
+     "body": "Cook onion, carrot and celery, then add garlic and Italian herbs."
+    },
+    {
+     "eyebrow": "THE BROTH",
+     "headline": "Stock, cream, chicken",
+     "body": "Simmer the vegetables, then stir in cream and shredded chicken."
+    },
+    {
+     "eyebrow": "THE GNOCCHI",
+     "headline": "They float when done",
+     "body": "Cook gnocchi 3 to 4 minutes, fold in spinach and Parmesan, and serve."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Make Italian-Style Chicken Gnocchi Soup tonight",
+     "body": "The full recipe includes exact ingredient amounts, timing, tips and storage guidance.",
+     "cta": "Get the full Italian-Style Chicken Gnocchi Soup recipe"
+    }
+   ]
+  },
+  {
+   "id": "herb-roasted-chicken-thighs",
+   "title": "Herb-Roasted Chicken Thighs: A Chicken Recipe Story",
+   "description": "Rosemary, thyme, garlic and lemon rubbed over and under crisp chicken skin, roasted over onions that melt into the pan juices. Simple, fragrant and made for a Sunday-style dinner any night.",
+   "recipeId": "herb-roasted-chicken-thighs",
+   "poster": "assets/images/recipes/herb-roasted-chicken-thighs-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN DINNER",
+     "headline": "Crisp skin, fragrant herbs",
+     "body": "Rosemary, thyme, garlic and lemon roasted over onions that melt into the juices."
+    },
+    {
+     "eyebrow": "THE RUB",
+     "headline": "Over and under the skin",
+     "body": "Rub the herb paste under the loosened skin and over it for flavour and crispness."
+    },
+    {
+     "eyebrow": "THE ROAST",
+     "headline": "Hot oven, skin up",
+     "body": "Roast at 215°C (420°F) until crisp and cooked through to 74°C (165°F)."
+    },
+    {
+     "eyebrow": "TO SERVE",
+     "headline": "Onions and pan juices",
+     "body": "Rest five minutes, then serve with the soft onions and lemony juices."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Make Herb-Roasted Chicken Thighs tonight",
+     "body": "The full recipe includes exact ingredient amounts, timing, tips and storage guidance.",
+     "cta": "Get the full Herb-Roasted Chicken Thighs recipe"
+    }
+   ]
+  },
+  {
+   "id": "rotisserie-style-chicken",
+   "title": "Rotisserie-Style Chicken: A Chicken Recipe Story",
+   "description": "All the savoury, bronzed flavour of a rotisserie bird from a home oven, with a paprika-herb rub and a hot start for crisp skin. Rest it well and carve at the table.",
+   "recipeId": "rotisserie-style-chicken",
+   "poster": "assets/images/recipes/rotisserie-style-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN DINNER",
+     "headline": "Bronzed like a rotisserie bird",
+     "body": "A paprika-herb rub and a hot oven start give crisp, savoury skin at home."
+    },
+    {
+     "eyebrow": "THE RUB",
+     "headline": "Paprika, herbs, a little sugar",
+     "body": "Massage oil and seasoning over the whole dry chicken, including under the breast skin."
+    },
+    {
+     "eyebrow": "THE ROAST",
+     "headline": "Hot start, then gentler",
+     "body": "Roast at 220°C (425°F), then reduce to 190°C (375°F) until the thigh reaches 74°C (165°F)."
+    },
+    {
+     "eyebrow": "THE REST",
+     "headline": "Fifteen minutes",
+     "body": "Rest before carving so the juices settle back into the meat."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Make Rotisserie-Style Chicken tonight",
+     "body": "The full recipe includes exact ingredient amounts, timing, tips and storage guidance.",
+     "cta": "Get the full Rotisserie-Style Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "simple-chicken-alfredo",
+   "title": "Simple Chicken Alfredo: A Chicken Recipe Story",
+   "description": "A true, simple Alfredo of butter, cream, Parmesan and garlic, tossed with golden chicken and fettuccine. Rich, silky and ready fast, with no flour or shortcuts in the sauce.",
+   "recipeId": "simple-chicken-alfredo",
+   "poster": "assets/images/recipes/simple-chicken-alfredo-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "PASTA DINNER",
+     "headline": "True, simple Alfredo",
+     "body": "Butter, cream, Parmesan and garlic with golden chicken over fettuccine."
+    },
+    {
+     "eyebrow": "THE CHICKEN",
+     "headline": "Golden strips",
+     "body": "Sear seasoned chicken until cooked through to 74°C (165°F), then set aside."
+    },
+    {
+     "eyebrow": "THE SAUCE",
+     "headline": "No flour, just cream",
+     "body": "Simmer butter, garlic and cream, then whisk in finely grated Parmesan."
+    },
+    {
+     "eyebrow": "THE TOSS",
+     "headline": "Serve immediately",
+     "body": "Toss fettuccine and chicken through the glossy sauce and serve at once."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Make Simple Chicken Alfredo tonight",
+     "body": "The full recipe includes exact ingredient amounts, timing, tips and storage guidance.",
+     "cta": "Get the full Simple Chicken Alfredo recipe"
+    }
+   ]
+  },
+  {
+   "id": "10-best-slow-cooker-chicken-dinners",
+   "title": "10 Best Slow Cooker Chicken Dinners: A Chicken Recipe Story",
+   "description": "One master slow-cooker method, ten dinners. Cook the herby base chicken, shred it, then finish it any of ten ways, from honey garlic and barbecue to salsa verde and chicken curry.",
+   "recipeId": "10-best-slow-cooker-chicken-dinners",
+   "poster": "assets/images/recipes/10-best-slow-cooker-chicken-dinners-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "SLOW COOKER",
+     "headline": "One base, ten dinners",
+     "body": "Cook herby base chicken once, shred it, then finish it ten different ways."
+    },
+    {
+     "eyebrow": "THE BASE",
+     "headline": "Thighs, stock, paprika",
+     "body": "Slow-cook chicken thighs with onion, garlic, stock and seasonings until shreddable."
+    },
+    {
+     "eyebrow": "THE FINISHES",
+     "headline": "Pick your sauce",
+     "body": "Honey garlic, barbecue, salsa verde, buffalo, teriyaki, curry and more."
+    },
+    {
+     "eyebrow": "TO SERVE",
+     "headline": "Rice, mash, noodles or rolls",
+     "body": "Simmer the chosen sauce through for 15 minutes and serve with fresh herbs."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Make 10 Best Slow Cooker Chicken Dinners tonight",
+     "body": "The full recipe includes exact ingredient amounts, timing, tips and storage guidance.",
+     "cta": "Get the full 10 Best Slow Cooker Chicken Dinners recipe"
+    }
+   ]
+  },
+  {
+   "id": "air-fryer-chicken-tenders",
+   "title": "Air Fryer Chicken Tenders: A Chicken Recipe Story",
+   "description": "Crunchy outside, juicy inside and made for dipping. A seasoned panko crust crisps beautifully in the air fryer with just a spray of oil.",
+   "recipeId": "air-fryer-chicken-tenders",
+   "poster": "assets/images/recipes/air-fryer-chicken-tenders-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN DINNER",
+     "headline": "Crunchy outside, juicy inside",
+     "body": "Seasoned panko tenders crisp in the air fryer with just a spray of oil."
+    },
+    {
+     "eyebrow": "THE COATING",
+     "headline": "Flour, egg, panko",
+     "body": "Press each tenderloin firmly into paprika and garlic panko on all sides."
+    },
+    {
+     "eyebrow": "THE COOK",
+     "headline": "Flip halfway",
+     "body": "Air fry at 200°C (400°F), flipping and spraying again, until crisp and 74°C (165°F)."
+    },
+    {
+     "eyebrow": "TO SERVE",
+     "headline": "Made for dipping",
+     "body": "Rest on a rack for three minutes and serve hot with your favourite sauce."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Make Air Fryer Chicken Tenders tonight",
+     "body": "The full recipe includes exact ingredient amounts, timing, tips and storage guidance.",
+     "cta": "Get the full Air Fryer Chicken Tenders recipe"
+    }
+   ]
+  },
+  {
+   "id": "chicken-and-biscuits",
+   "title": "Chicken and Biscuits: A Chicken Recipe Story",
+   "description": "Creamy chicken stew with carrots, celery and peas under fluffy golden buttermilk biscuits, baked in one dish. Comfort food at its most generous.",
+   "recipeId": "chicken-and-biscuits",
+   "poster": "assets/images/recipes/chicken-and-biscuits-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN DINNER",
+     "headline": "Stew under golden biscuits",
+     "body": "Creamy chicken stew baked under fluffy buttermilk biscuits in one dish."
+    },
+    {
+     "eyebrow": "THE STEW",
+     "headline": "Thick and creamy",
+     "body": "Build a smooth stock and cream sauce, then stir in chicken, peas and thyme."
+    },
+    {
+     "eyebrow": "THE BISCUITS",
+     "headline": "Cold butter, soft dough",
+     "body": "Rub cold butter into flour, stir in buttermilk and cut eight biscuits."
+    },
+    {
+     "eyebrow": "THE BAKE",
+     "headline": "On hot stew",
+     "body": "Bake biscuits on the hot stew until golden and the edges bubble."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Make Chicken and Biscuits tonight",
+     "body": "The full recipe includes exact ingredient amounts, timing, tips and storage guidance.",
+     "cta": "Get the full Chicken and Biscuits recipe"
+    }
+   ]
+  },
+  {
+   "id": "chicken-and-broccoli-rice-casserole",
+   "title": "Chicken and Broccoli Rice Casserole: A Chicken Recipe Story",
+   "description": "Tender chicken, bright broccoli and fluffy rice baked under a golden cheddar blanket. A complete family dinner in one dish, with a creamy homemade sauce.",
+   "recipeId": "chicken-and-broccoli-rice-casserole",
+   "poster": "assets/images/recipes/chicken-and-broccoli-rice-casserole-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN DINNER",
+     "headline": "A golden cheddar blanket",
+     "body": "Chicken, broccoli and rice in a creamy homemade sauce, baked in one dish."
+    },
+    {
+     "eyebrow": "THE PREP",
+     "headline": "Rice just tender",
+     "body": "Cook rice until just tender and blanch broccoli for two minutes, draining well."
+    },
+    {
+     "eyebrow": "THE SAUCE",
+     "headline": "Creamy and seasoned",
+     "body": "Whisk stock and cream into a butter and flour base with smoked paprika."
+    },
+    {
+     "eyebrow": "THE BAKE",
+     "headline": "Bubbling and golden",
+     "body": "Fold everything together, top with cheddar and bake until heated through."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Make Chicken and Broccoli Rice Casserole tonight",
+     "body": "The full recipe includes exact ingredient amounts, timing, tips and storage guidance.",
+     "cta": "Get the full Chicken and Broccoli Rice Casserole recipe"
+    }
+   ]
+  },
+  {
+   "id": "golden-chicken-bone-broth",
+   "title": "Golden Chicken Bone Broth: A Chicken Recipe Story",
+   "description": "A slow-simmered broth with a deep golden colour from roasted chicken bones, vegetables and herbs. Sip it from a mug or use it to enrich soups, sauces and grains.",
+   "recipeId": "golden-chicken-bone-broth",
+   "poster": "assets/images/recipes/golden-chicken-bone-broth-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN SOUP",
+     "headline": "Deep golden broth",
+     "body": "Roasted bones, vegetables and herbs simmered slowly for a rich, clear broth."
+    },
+    {
+     "eyebrow": "THE ROAST",
+     "headline": "Colour starts here",
+     "body": "Roast the bones at 220°C (425°F) until deeply browned for flavour and colour."
+    },
+    {
+     "eyebrow": "THE SIMMER",
+     "headline": "Barely a bubble",
+     "body": "Simmer very gently for 6 to 8 hours; never boil hard."
+    },
+    {
+     "eyebrow": "THE FINISH",
+     "headline": "Strain, chill, skim",
+     "body": "Strain, chill, lift off the fat and season lightly with salt."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Make Golden Chicken Bone Broth tonight",
+     "body": "The full recipe includes exact ingredient amounts, timing, tips and storage guidance.",
+     "cta": "Get the full Golden Chicken Bone Broth recipe"
+    }
+   ]
+  },
+  {
+   "id": "chicken-and-dumpling-soup",
+   "title": "Chicken and Dumpling Soup: A Chicken Recipe Story",
+   "description": "Fluffy dumplings poached right in a creamy chicken soup with sweet vegetables and peas. Pure comfort, spoonful after spoonful, all from one pot.",
+   "recipeId": "chicken-and-dumpling-soup",
+   "poster": "assets/images/recipes/chicken-and-dumpling-soup-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN SOUP",
+     "headline": "Fluffy dumplings, creamy soup",
+     "body": "Dumplings poached right in chicken soup with sweet vegetables and peas."
+    },
+    {
+     "eyebrow": "THE SOUP",
+     "headline": "Chicken simmered tender",
+     "body": "Simmer chicken thighs in stock, then shred and return with peas and cream."
+    },
+    {
+     "eyebrow": "THE DOUGH",
+     "headline": "Soft and sticky",
+     "body": "Rub butter into flour and stir in milk without overmixing."
+    },
+    {
+     "eyebrow": "THE POACH",
+     "headline": "Lid on, no peeking",
+     "body": "Drop spoonfuls onto the simmering soup and cook covered 14 to 16 minutes."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Make Chicken and Dumpling Soup tonight",
+     "body": "The full recipe includes exact ingredient amounts, timing, tips and storage guidance.",
+     "cta": "Get the full Chicken and Dumpling Soup recipe"
+    }
+   ]
+  },
+  {
+   "id": "chicken-pad-thai",
+   "title": "Chicken Pad Thai: A Chicken Recipe Story",
+   "description": "Sweet, sour and savoury rice noodles with chicken, egg, crunchy peanuts and bean sprouts, finished with plenty of lime. A balanced homemade pad thai from one wok.",
+   "recipeId": "chicken-pad-thai",
+   "poster": "assets/images/recipes/chicken-pad-thai-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN DINNER",
+     "headline": "Sweet, sour and savoury",
+     "body": "Rice noodles with chicken, egg, peanuts and bean sprouts, finished with lime."
+    },
+    {
+     "eyebrow": "THE NOODLES",
+     "headline": "Soak, do not boil",
+     "body": "Soak noodles until pliable but firm; they finish cooking in the sauce."
+    },
+    {
+     "eyebrow": "THE WOK",
+     "headline": "Chicken, egg, noodles",
+     "body": "Stir-fry chicken, scramble egg, then toss noodles with tamarind sauce."
+    },
+    {
+     "eyebrow": "THE BALANCE",
+     "headline": "Taste and adjust",
+     "body": "Add sprouts and spring onions, balance sweet, sour and salty, and top with peanuts."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Make Chicken Pad Thai tonight",
+     "body": "The full recipe includes exact ingredient amounts, timing, tips and storage guidance.",
+     "cta": "Get the full Chicken Pad Thai recipe"
+    }
+   ]
   }
  ]
 }

@@ -91,6 +91,25 @@
   <url><loc>https://bitesparks.com/stories/pulled-chicken-sandwiches/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://bitesparks.com/stories/stuffed-chicken-breast/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://bitesparks.com/stories/classic-chicken-noodle-soup/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/savory-chicken-livers-with-onions/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/chicken-and-spinach-skillet/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/chicken-vegetable-soup/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/chicken-wild-rice-soup/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/chipotle-honey-chicken/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/crockpot-chicken-and-rice/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/easy-crockpot-chicken/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/marry-me-chicken-pasta/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/italian-style-chicken-gnocchi-soup/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/herb-roasted-chicken-thighs/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/rotisserie-style-chicken/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/simple-chicken-alfredo/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/10-best-slow-cooker-chicken-dinners/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/air-fryer-chicken-tenders/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/chicken-and-biscuits/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/chicken-and-broccoli-rice-casserole/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/golden-chicken-bone-broth/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/chicken-and-dumpling-soup/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/chicken-pad-thai/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://bitesparks.com/categories/breakfast/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://bitesparks.com/categories/lunch/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://bitesparks.com/categories/dinner/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -430,4 +449,23 @@
   <url><loc>https://bitesparks.com/recipes/pulled-chicken-sandwiches/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bitesparks.com/recipes/stuffed-chicken-breast/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bitesparks.com/recipes/classic-chicken-noodle-soup/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/savory-chicken-livers-with-onions/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/chicken-and-spinach-skillet/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/chicken-vegetable-soup/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/chicken-wild-rice-soup/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/chipotle-honey-chicken/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/crockpot-chicken-and-rice/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/easy-crockpot-chicken/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/marry-me-chicken-pasta/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/italian-style-chicken-gnocchi-soup/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/herb-roasted-chicken-thighs/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/rotisserie-style-chicken/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/simple-chicken-alfredo/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/10-best-slow-cooker-chicken-dinners/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/air-fryer-chicken-tenders/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/chicken-and-biscuits/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/chicken-and-broccoli-rice-casserole/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/golden-chicken-bone-broth/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/chicken-and-dumpling-soup/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/chicken-pad-thai/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
