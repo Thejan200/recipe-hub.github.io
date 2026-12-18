@@ -379,7 +379,7 @@
    "dump and go chicken",
    "creamy slow cooker chicken"
   ],
-  "image": "assets/images/recipes/mississippi-style-ranch-chicken-generated.svg?v=2",
+  "image": "assets/images/recipes/mississippi-style-ranch-chicken-generated.svg",
   "description": "Tangy, buttery slow-cooker chicken with pepperoncini peppers, shredded into a creamy ranch sauce for serving over mashed potatoes.",
   "prepTime": "PT10M",
   "cookTime": "PT4H30M",
