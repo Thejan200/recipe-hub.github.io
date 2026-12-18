@@ -1,1511 +1,2231 @@
 {
-  "publisher": "BiteSparks",
-  "publisherLogo": "icon-192.png",
-  "stories": [
+ "publisher": "BiteSparks",
+ "publisherLogo": "icon-192.png",
+ "stories": [
+  {
+   "id": "monster-face-pie",
+   "title": "Monster Face Pie: A Halloween Dinner Story",
+   "description": "A quick visual guide to building a crisp, golden Monster Face Pie with a rich beef-and-vegetable filling.",
+   "recipeId": "monster-face-pie",
+   "poster": "assets/images/stories/monster-face-pie-story.webp",
+   "slides": [
     {
-      "id": "monster-face-pie",
-      "title": "Monster Face Pie: A Halloween Dinner Story",
-      "description": "A quick visual guide to building a crisp, golden Monster Face Pie with a rich beef-and-vegetable filling.",
-      "recipeId": "monster-face-pie",
-      "poster": "assets/images/stories/monster-face-pie-story.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "A golden pie with a playful monster face",
-          "body": "A warm beef-and-vegetable pie becomes a Halloween centrepiece with a few simple pastry decorations."
-        },
-        {
-          "eyebrow": "THE FILLING",
-          "headline": "Keep the filling thick, not wet",
-          "body": "Cook onion and carrot until soft, brown the beef, then simmer with tomato paste, thyme and stock until the mixture holds on a spoon."
-        },
-        {
-          "eyebrow": "THE CRUST",
-          "headline": "Cool first for a crisp base",
-          "body": "Let the filling lose its steam before it meets the pastry. This helps the lower crust bake rather than turn soft."
-        },
-        {
-          "eyebrow": "THE FACE",
-          "headline": "Seal, vent and decorate",
-          "body": "Crimp the pastry edge firmly. Add olive, cheese and pepper pieces for the face, leaving a few small vents clear."
-        },
-        {
-          "eyebrow": "THE BAKE",
-          "headline": "Bake until deeply golden",
-          "body": "Bake at 200°C until the pastry is crisp and richly coloured. Rest the pie for ten minutes so the slices hold together."
-        },
-        {
-          "eyebrow": "READY TO SERVE",
-          "headline": "Dinner with a Halloween twist",
-          "body": "The full recipe includes exact ingredient amounts, timing and storage guidance.",
-          "cta": "Get the full Monster Face Pie recipe"
-        }
-      ]
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "A golden pie with a playful monster face",
+     "body": "A warm beef-and-vegetable pie becomes a Halloween centrepiece with a few simple pastry decorations."
     },
     {
-      "id": "pizza-skulls",
-      "title": "Pizza Skulls: A Halloween Snack Story",
-      "description": "A quick visual guide to making crisp, cheese-filled Pizza Skulls for a Halloween snack table.",
-      "recipeId": "pizza-skulls",
-      "poster": "assets/images/stories/pizza-skulls-story.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Crisp pizza pockets in a skull shape",
-          "body": "Pizza dough, sauce, cheese and a mould are all you need for a shareable spooky snack."
-        },
-        {
-          "eyebrow": "PREP THE PAN",
-          "headline": "Grease every small detail",
-          "body": "Coat the eye sockets and edges of the skull mould well so the hot pockets release cleanly after baking."
-        },
-        {
-          "eyebrow": "BUILD THE BASE",
-          "headline": "Press dough into each cavity",
-          "body": "Use dough slightly larger than the mould. Ease it into the contours without stretching it thin at the edges."
-        },
-        {
-          "eyebrow": "FILL LIGHTLY",
-          "headline": "A little filling gives a better shape",
-          "body": "Add sauce, mozzarella, sausage and pepper below the rim. Overfilling is the main reason pockets split."
-        },
-        {
-          "eyebrow": "SEAL AND BAKE",
-          "headline": "Close the skulls before the oven",
-          "body": "Top with dough, press the edges closed and bake at 190°C until firm and browned around the details."
-        },
-        {
-          "eyebrow": "SERVE SAFELY",
-          "headline": "Let the cheese cool briefly",
-          "body": "Turn the skulls out carefully and serve with warm pizza sauce. The full recipe has the exact portions.",
-          "cta": "Get the full Pizza Skulls recipe"
-        }
-      ]
+     "eyebrow": "THE FILLING",
+     "headline": "Keep the filling thick, not wet",
+     "body": "Cook onion and carrot until soft, brown the beef, then simmer with tomato paste, thyme and stock until the mixture holds on a spoon."
     },
     {
-      "id": "mummy-pizza",
-      "title": "Mummy Pizza: A Halloween Dinner Story",
-      "description": "A quick visual guide to making a crisp personal Mummy Pizza with mozzarella bandages and olive eyes.",
-      "recipeId": "mummy-pizza",
-      "poster": "assets/images/stories/mummy-pizza-story.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "A fast pizza dressed as a mummy",
-          "body": "This easy personal pizza uses pita, tomato sauce, mozzarella strips and olive eyes for a fun dinner."
-        },
-        {
-          "eyebrow": "START CRISP",
-          "headline": "Heat the oven to 220°C",
-          "body": "Place the pitas on a baking sheet so their bases can crisp while the cheese melts."
-        },
-        {
-          "eyebrow": "ADD A THIN LAYER",
-          "headline": "Keep the sauce light",
-          "body": "Spread sauce over each pita, leaving a narrow border. A thin coating keeps the base from becoming soft."
-        },
-        {
-          "eyebrow": "MAKE THE BANDAGES",
-          "headline": "Leave gaps between cheese strips",
-          "body": "Lay mozzarella in uneven bands so the red sauce remains visible. Save a small open space for olive eyes."
-        },
-        {
-          "eyebrow": "BAKE UNTIL BUBBLY",
-          "headline": "Look for crisp edges",
-          "body": "Bake until the pita is firm and the mozzarella has melted and lightly browned at the edges."
-        },
-        {
-          "eyebrow": "HALLOWEEN DINNER",
-          "headline": "Slice after a short rest",
-          "body": "Let the pizza cool just enough to set the cheese. The full recipe includes exact amounts and substitutions.",
-          "cta": "Get the full Mummy Pizza recipe"
-        }
-      ]
+     "eyebrow": "THE CRUST",
+     "headline": "Cool first for a crisp base",
+     "body": "Let the filling lose its steam before it meets the pastry. This helps the lower crust bake rather than turn soft."
     },
     {
-      "id": "finger-cheese-sticks",
-      "title": "Finger-Shaped Cheese Sticks: A Halloween Snack Story",
-      "description": "A practical guide to crisp cheese pastry sticks with almond nails and a warm marinara dip.",
-      "recipeId": "finger-cheese-sticks",
-      "poster": "assets/images/recipes/finger-cheese-sticks-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "A crisp snack with a spooky silhouette",
-          "body": "Golden pastry and melted cheese turn simple sticks into a playful Halloween platter."
-        },
-        {
-          "eyebrow": "SHAPE",
-          "headline": "Make even fingers",
-          "body": "Cut pastry into similar-width strips so they bake at the same pace and are easy to arrange."
-        },
-        {
-          "eyebrow": "FILL",
-          "headline": "Keep cheese away from the edge",
-          "body": "Leave a narrow border before sealing; this helps the cheese stay inside instead of escaping."
-        },
-        {
-          "eyebrow": "DETAIL",
-          "headline": "Add the nail before baking",
-          "body": "Press one blanched almond into each tip gently, then score small knuckle lines with a knife."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Bake until crisp and deeply golden",
-          "body": "Cool briefly before moving the sticks. The full recipe has exact amounts and dipping ideas.",
-          "cta": "Get the full Finger-Shaped Cheese Sticks recipe"
-        }
-      ]
+     "eyebrow": "THE FACE",
+     "headline": "Seal, vent and decorate",
+     "body": "Crimp the pastry edge firmly. Add olive, cheese and pepper pieces for the face, leaving a few small vents clear."
     },
     {
-      "id": "zombie-meatloaf",
-      "title": "Zombie Meatloaf: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to a tender glazed meatloaf with olive eyes and pepper hair, designed as a cheerful halloween centrepiece rather than a scary dish.",
-      "recipeId": "zombie-meatloaf",
-      "poster": "assets/images/recipes/zombie-meatloaf-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Zombie Meatloaf",
-          "body": "A tender glazed meatloaf with olive eyes and pepper hair, designed as a cheerful Halloween centrepiece rather than a scary dish."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather g lean ground beef, small onion, grated, cup soft breadcrumbs and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Heat the oven to 180°C and line a loaf pan or small roasting dish so the cooked meatloaf can be lifted out without breaking its shape."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Return it to the oven until the centre reaches a safe cooked temperature, then let it rest so its juices redistribute before decorating."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Slice with a sharp knife and serve with roasted vegetables, keeping the decorated end intact for a fun first presentation.",
-          "cta": "Get the full Zombie Meatloaf recipe"
-        }
-      ]
+     "eyebrow": "THE BAKE",
+     "headline": "Bake until deeply golden",
+     "body": "Bake at 200°C until the pastry is crisp and richly coloured. Rest the pie for ten minutes so the slices hold together."
     },
     {
-      "id": "monster-hand-ham-cheese-board",
-      "title": "Monster Hand Ham and Cheese Board: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to an easy halloween grazing board that turns ham, cheese, crackers and fresh produce into a friendly monster-hand display.",
-      "recipeId": "monster-hand-ham-cheese-board",
-      "poster": "assets/images/recipes/monster-hand-ham-cheese-board-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Monster Hand Ham and Cheese Board",
-          "body": "An easy Halloween grazing board that turns ham, cheese, crackers and fresh produce into a friendly monster-hand display."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather g sliced ham, g mixed cheese cubes, cups assorted crackers and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Choose a large clean board and place a small bowl of olives or mustard near one corner so the board has an anchor before the hand shape is built."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Fill the centre of the palm with cheese cubes, then frame it with cucumber, carrots and grapes so the hand silhouette remains clear from above."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Keep chilled until serving time and refresh any cut vegetables with a paper towel if moisture begins to collect on the board.",
-          "cta": "Get the full Monster Hand Ham and Cheese Board recipe"
-        }
-      ]
-    },
-    {
-      "id": "sausage-monster-board",
-      "title": "Sausage Monster Charcuterie Board: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to a playful halloween charcuterie board with a sausage-and-cheese monster face, crisp crackers and fresh produce for contrast.",
-      "recipeId": "sausage-monster-board",
-      "poster": "assets/images/recipes/sausage-monster-board-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Sausage Monster Charcuterie Board",
-          "body": "A playful Halloween charcuterie board with a sausage-and-cheese monster face, crisp crackers and fresh produce for contrast."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather g cooked cocktail sausages, sliced, g cheddar cubes, g mozzarella pearls and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Set a wide board on a stable surface and gather all the components first, separating crisp crackers from ingredients that can release moisture."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Create colourful hair around the top with red pepper strips, then use cucumber rounds and cherry tomatoes to widen the board without hiding the face."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Serve immediately or cover loosely and chill for a short time, bringing the board out before crackers lose their crunch.",
-          "cta": "Get the full Sausage Monster Charcuterie Board recipe"
-        }
-      ]
-    },
-    {
-      "id": "wrapped-cheese-ball",
-      "title": "Wrapped Halloween Cheese Ball: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to a creamy herb cheese ball wrapped in cucumber ribbons for a fresh, playful halloween party centrepiece.",
-      "recipeId": "wrapped-cheese-ball",
-      "poster": "assets/images/recipes/wrapped-cheese-ball-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Wrapped Halloween Cheese Ball",
-          "body": "A creamy herb cheese ball wrapped in cucumber ribbons for a fresh, playful Halloween party centrepiece."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather g cream cheese, softened, cup shredded cheddar, tablespoons chopped chives and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Beat the softened cream cheese, cheddar, chives, lemon juice and garlic powder until the mixture is evenly seasoned and can hold a rounded shape."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Lay the ribbons across the chilled ball in criss-crossing bands, leaving narrow gaps so the pale cheese still reads as a mummy-style wrap."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Use a small spreading knife for the cheese ball and replace it with a clean utensil if it touches crackers or other shared food.",
-          "cta": "Get the full Wrapped Halloween Cheese Ball recipe"
-        }
-      ]
-    },
-    {
-      "id": "edible-red-party-sauce",
-      "title": "Edible Red Party Sauce: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to a bright berry dipping sauce with a glossy finish for fruit, cookies and halloween dessert boards.",
-      "recipeId": "edible-red-party-sauce",
-      "poster": "assets/images/recipes/edible-red-party-sauce-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Edible Red Party Sauce",
-          "body": "A bright berry dipping sauce with a glossy finish for fruit, cookies and Halloween dessert boards."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather cups mixed berries, cup sugar, tablespoon lemon juice and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Combine the berries, sugar, lemon juice and salt in a small saucepan and warm over medium heat until the fruit starts to release its juices."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Remove the pan from the heat and cool the sauce for ten minutes, because it will thicken further as the natural fruit pectin sets."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Refrigerate leftovers promptly and rewarm gently if a softer dipping consistency is wanted the next day.",
-          "cta": "Get the full Edible Red Party Sauce recipe"
-        }
-      ]
-    },
-    {
-      "id": "deviled-egg-eyeballs",
-      "title": "Creepy Deviled Egg Eyeballs: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to classic deviled eggs dressed with olive pupils and fine pepper details for an easy halloween platter.",
-      "recipeId": "deviled-egg-eyeballs",
-      "poster": "assets/images/recipes/deviled-egg-eyeballs-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Creepy Deviled Egg Eyeballs",
-          "body": "Classic deviled eggs dressed with olive pupils and fine pepper details for an easy Halloween platter."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather large eggs, tablespoons mayonnaise, teaspoon Dijon mustard and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Place the eggs in a saucepan, cover with cold water, bring just to a boil, then cover and remove from the heat for a gentle, even cook."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Pipe or spoon the filling into each white half, building a small rounded mound that gives the olive eye decoration a stable base."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Serve cold and return the platter to refrigeration if it sits out for more than two hours.",
-          "cta": "Get the full Creepy Deviled Egg Eyeballs recipe"
-        }
-      ]
-    },
-    {
-      "id": "spooky-baked-brie",
-      "title": "Spooky Baked Brie: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to warm baked brie topped with a pastry spiderweb and olive spider for a simple halloween starter.",
-      "recipeId": "spooky-baked-brie",
-      "poster": "assets/images/recipes/spooky-baked-brie-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Spooky Baked Brie",
-          "body": "Warm baked brie topped with a pastry spiderweb and olive spider for a simple Halloween starter."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather small wheel Brie, sheet puff pastry, tablespoons fig jam and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Heat the oven to 190°C and line a small baking sheet with parchment, giving the brie enough flat space so melted cheese stays contained."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Shape a small olive spider from one olive half and thin slivers, placing it near the centre after the pastry has been brushed with egg."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Rest five minutes, then serve with crackers and pear slices while the centre is creamy but not dangerously hot.",
-          "cta": "Get the full Spooky Baked Brie recipe"
-        }
-      ]
-    },
-    {
-      "id": "ratloaf-meatloaf",
-      "title": "Ratloaf Meatloaf: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to a savory mouse-shaped meatloaf with herb potatoes and roasted vegetables for a playful halloween supper.",
-      "recipeId": "ratloaf-meatloaf",
-      "poster": "assets/images/recipes/ratloaf-meatloaf-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Ratloaf Meatloaf",
-          "body": "A savory mouse-shaped meatloaf with herb potatoes and roasted vegetables for a playful Halloween supper."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather g ground beef, egg, cup breadcrumbs and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Heat the oven to 190°C and line a rimmed pan so any rendered fat stays contained."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Shape the mixture into a long teardrop with a rounded nose and a narrower tail end, then place it on the lined pan."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Slice with a sharp knife and serve with roasted vegetables or mashed potatoes while the decorative details stay in place.",
-          "cta": "Get the full Ratloaf Meatloaf recipe"
-        }
-      ]
-    },
-    {
-      "id": "chocolate-mice",
-      "title": "Chocolate Mice: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to small chocolate truffle mice with almond ears and licorice tails for a gentle halloween dessert tray.",
-      "recipeId": "chocolate-mice",
-      "poster": "assets/images/recipes/chocolate-mice-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Chocolate Mice",
-          "body": "Small chocolate truffle mice with almond ears and licorice tails for a gentle Halloween dessert tray."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather g dark chocolate, cup heavy cream, tablespoon butter and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Chop the chocolate finely so the warm cream can melt it evenly without scorching."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Chill the ganache until it is firm enough to scoop, then roll tablespoon portions into slightly pointed ovals."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Add candy eyes just before serving and keep the mice chilled until the tray is needed.",
-          "cta": "Get the full Chocolate Mice recipe"
-        }
-      ]
-    },
-    {
-      "id": "black-bat-chicken-wings",
-      "title": "Black Bat Chicken Wings: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to crisp oven wings glazed with a dark balsamic barbecue sauce and served with a bat-themed garnish.",
-      "recipeId": "black-bat-chicken-wings",
-      "poster": "assets/images/recipes/black-bat-chicken-wings-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Black Bat Chicken Wings",
-          "body": "Crisp oven wings glazed with a dark balsamic barbecue sauce and served with a bat-themed garnish."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather kg chicken wings, tablespoon baking powder, teaspoon smoked paprika and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Pat the wings very dry, then toss with baking powder, paprika, salt and pepper for a crisper oven finish."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Simmer barbecue sauce, balsamic and molasses briefly until the glaze is shiny and deep brown."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Serve immediately with a separate bowl of sauce and vegetable sticks.",
-          "cta": "Get the full Black Bat Chicken Wings recipe"
-        }
-      ]
-    },
-    {
-      "id": "mini-monster-meatloaf-bites",
-      "title": "Mini Monster Meatloaf Bites: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to individual glazed meatloaf bites with vegetable faces, sized for a halloween buffet or family dinner.",
-      "recipeId": "mini-monster-meatloaf-bites",
-      "poster": "assets/images/recipes/mini-monster-meatloaf-bites-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Mini Monster Meatloaf Bites",
-          "body": "Individual glazed meatloaf bites with vegetable faces, sized for a Halloween buffet or family dinner."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather g ground beef, egg, cup oats and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Heat the oven to 190°C and grease twelve muffin cups."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Divide into the cups and smooth the tops, leaving room for the glaze to set around the edges."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Rest five minutes, then add olive and pepper faces before serving.",
-          "cta": "Get the full Mini Monster Meatloaf Bites recipe"
-        }
-      ]
-    },
-    {
-      "id": "monster-cheese-ball",
-      "title": "Monster Cheese Ball: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to a bright herb-and-cheddar cheese ball decorated with vegetable eyes for a cheerful halloween snack table.",
-      "recipeId": "monster-cheese-ball",
-      "poster": "assets/images/recipes/monster-cheese-ball-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Monster Cheese Ball",
-          "body": "A bright herb-and-cheddar cheese ball decorated with vegetable eyes for a cheerful Halloween snack table."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather g cream cheese, cup cheddar, tablespoons parsley and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Beat cream cheese, cheddar, parsley and onion powder until no streaks remain."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Roll the chilled ball through pistachios, pressing them lightly into the surface."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Serve cold with crackers, celery and apple slices.",
-          "cta": "Get the full Monster Cheese Ball recipe"
-        }
-      ]
-    },
-    {
-      "id": "jack-o-lantern-stuffed-peppers",
-      "title": "Jack-O-Lantern Stuffed Peppers: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to orange bell peppers carved with friendly faces and filled with seasoned rice, beans and cheese.",
-      "recipeId": "jack-o-lantern-stuffed-peppers",
-      "poster": "assets/images/recipes/jack-o-lantern-stuffed-peppers-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Jack-O-Lantern Stuffed Peppers",
-          "body": "Orange bell peppers carved with friendly faces and filled with seasoned rice, beans and cheese."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather orange bell peppers, cups cooked rice, can black beans, drained and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Heat the oven to 190°C and cut lids from the peppers, removing seeds and membranes."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Mix rice, beans, corn, salsa, cumin and half the cheese in a bowl."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Bake until peppers are tender and filling is hot throughout, then serve upright.",
-          "cta": "Get the full Jack-O-Lantern Stuffed Peppers recipe"
-        }
-      ]
-    },
-    {
-      "id": "witch-hat-dippers",
-      "title": "Witch Hat Dippers: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to crisp tortilla cones with seasoned cream-cheese filling, shaped as savory witch hats for dipping.",
-      "recipeId": "witch-hat-dippers",
-      "poster": "assets/images/recipes/witch-hat-dippers-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Witch Hat Dippers",
-          "body": "Crisp tortilla cones with seasoned cream-cheese filling, shaped as savory witch hats for dipping."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather small flour tortillas, tablespoon olive oil, g cream cheese and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Heat the oven to 190°C and brush both sides of tortilla wedges lightly with oil."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Mix cream cheese, cheddar, scallions and taco seasoning until spreadable."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Serve with salsa alongside so guests can dip without softening the hats in advance.",
-          "cta": "Get the full Witch Hat Dippers recipe"
-        }
-      ]
-    },
-    {
-      "id": "jack-o-lantern-beef-hand-pies",
-      "title": "Jack-O-Lantern Beef Hand Pies: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to flaky individual beef pies with carved pumpkin-style pastry tops for a portable halloween meal.",
-      "recipeId": "jack-o-lantern-beef-hand-pies",
-      "poster": "assets/images/recipes/jack-o-lantern-beef-hand-pies-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Jack-O-Lantern Beef Hand Pies",
-          "body": "Flaky individual beef pies with carved pumpkin-style pastry tops for a portable Halloween meal."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather g ground beef, onion, diced, tablespoon tomato paste and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Cook onion and beef until browned, then stir in tomato paste, thyme and stock and reduce until thick."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Cut pastry rounds, spoon filling onto half, and cut simple jack-o-lantern faces into the matching top rounds."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Bake at 200°C until golden and rest five minutes before serving.",
-          "cta": "Get the full Jack-O-Lantern Beef Hand Pies recipe"
-        }
-      ]
-    },
-    {
-      "id": "spooky-calzone-snake",
-      "title": "Spooky Calzone Snake: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to a long mozzarella-and-pepperoni calzone coiled into a friendly snake for a halloween pizza night.",
-      "recipeId": "spooky-calzone-snake",
-      "poster": "assets/images/recipes/spooky-calzone-snake-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Spooky Calzone Snake",
-          "body": "A long mozzarella-and-pepperoni calzone coiled into a friendly snake for a Halloween pizza night."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather lb pizza dough, cup mozzarella, cup chopped pepperoni and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Heat the oven to 200°C and line a wide tray with baking paper."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Add mozzarella and pepperoni, fold over the dough and pinch the seam closed."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Brush with egg, add olive eyes and a pepper tongue, then bake until golden and hot in the centre.",
-          "cta": "Get the full Spooky Calzone Snake recipe"
-        }
-      ]
-    },
-    {
-      "id": "octodogs",
-      "title": "Octodogs: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to hot dog octopuses with crisp curled legs, served with a simple mustard and ketchup dip.",
-      "recipeId": "octodogs",
-      "poster": "assets/images/recipes/octodogs-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Octodogs",
-          "body": "Hot dog octopuses with crisp curled legs, served with a simple mustard and ketchup dip."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather hot dogs, tablespoon oil, mustard and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Cut each hot dog in half, leaving the rounded end intact for the head."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Pan-sear in a little oil, turning gently as the legs curl and the cut edges brown."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Serve hot with ketchup and mustard for dipping.",
-          "cta": "Get the full Octodogs recipe"
-        }
-      ]
-    },
-    {
-      "id": "hot-dog-mummies",
-      "title": "Hot Dog Mummies: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to tender hot dogs wrapped in golden pastry strips with tiny mustard eyes for a quick halloween tray.",
-      "recipeId": "hot-dog-mummies",
-      "poster": "assets/images/recipes/hot-dog-mummies-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Hot Dog Mummies",
-          "body": "Tender hot dogs wrapped in golden pastry strips with tiny mustard eyes for a quick Halloween tray."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather hot dogs, sheet crescent dough, egg and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Heat the oven to 190°C and line a baking tray."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Wind strips around each hot dog, leaving a small open space near one end for the face."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Add two mustard dots after baking and serve warm with ketchup.",
-          "cta": "Get the full Hot Dog Mummies recipe"
-        }
-      ]
-    },
-    {
-      "id": "spider-hot-dogs",
-      "title": "Spider Hot Dogs: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to mini hot dog spiders with pretzel-stick legs, made for a quick kid-friendly halloween platter.",
-      "recipeId": "spider-hot-dogs",
-      "poster": "assets/images/recipes/spider-hot-dogs-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Spider Hot Dogs",
-          "body": "Mini hot dog spiders with pretzel-stick legs, made for a quick kid-friendly Halloween platter."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather hot dogs, pretzel sticks, tablespoon oil and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Cut each hot dog into two short pieces and make four shallow holes along each side."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Warm in a skillet with a small amount of oil until the hot dogs are heated through."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Serve at once with ketchup, replacing pretzels if any soften on the platter.",
-          "cta": "Get the full Spider Hot Dogs recipe"
-        }
-      ]
-    },
-    {
-      "id": "mini-meatloaf-ghosts",
-      "title": "Mini Meatloaf Ghosts: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to tender individual meatloaves topped with piped potato ghosts for a warm halloween dinner.",
-      "recipeId": "mini-meatloaf-ghosts",
-      "poster": "assets/images/recipes/mini-meatloaf-ghosts-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Mini Meatloaf Ghosts",
-          "body": "Tender individual meatloaves topped with piped potato ghosts for a warm Halloween dinner."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather g ground beef, egg, cup breadcrumbs and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Heat the oven to 190°C and divide the seasoned meatloaf mixture into greased muffin cups."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Pipe the potatoes in tall swirls over each meatloaf to create a ghost shape."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Return to the oven for a few minutes only to warm the topping, then serve.",
-          "cta": "Get the full Mini Meatloaf Ghosts recipe"
-        }
-      ]
-    },
-    {
-      "id": "mummy-jalapeno-poppers",
-      "title": "Baked Mummy Jalapeño Poppers: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to cream-cheese jalapeño poppers wrapped in light pastry strips and baked until crisp.",
-      "recipeId": "mummy-jalapeno-poppers",
-      "poster": "assets/images/recipes/mummy-jalapeno-poppers-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Baked Mummy Jalapeño Poppers",
-          "body": "Cream-cheese jalapeño poppers wrapped in light pastry strips and baked until crisp."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather jalapeños, g cream cheese, cup cheddar and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Heat the oven to 190°C, halve the jalapeños and scrape out seeds and membranes with gloves if sensitive to chile oil."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Cut dough into thin strips and wind them over the filling, leaving a small face gap."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Add olive eyes after baking and cool five minutes before serving because the filling stays very hot.",
-          "cta": "Get the full Baked Mummy Jalapeño Poppers recipe"
-        }
-      ]
-    },
-    {
-      "id": "shrimp-cocktail-brain-dip",
-      "title": "Shrimp Cocktail Brain Dip: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to a chilled shrimp cocktail dip piped into a playful brain-like swirl for a halloween seafood starter.",
-      "recipeId": "shrimp-cocktail-brain-dip",
-      "poster": "assets/images/recipes/shrimp-cocktail-brain-dip-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Shrimp Cocktail Brain Dip",
-          "body": "A chilled shrimp cocktail dip piped into a playful brain-like swirl for a Halloween seafood starter."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather g cream cheese, cup cocktail sauce, tablespoon horseradish and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Blend cream cheese, half the cocktail sauce and horseradish until smooth enough to pipe."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Spoon the mixture into a piping bag with a round tip and pipe two winding brain-like lobes onto a chilled plate."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Serve cold with crackers and keep refrigerated between servings.",
-          "cta": "Get the full Shrimp Cocktail Brain Dip recipe"
-        }
-      ]
-    },
-    {
-      "id": "mummified-meatballs-potato-coffins",
-      "title": "Mummified Meatballs in Potato Skin Coffins: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to crisp potato-skin coffins holding saucy meatballs with cheese-strip mummy wraps.",
-      "recipeId": "mummified-meatballs-potato-coffins",
-      "poster": "assets/images/recipes/mummified-meatballs-potato-coffins-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Mummified Meatballs in Potato Skin Coffins",
-          "body": "Crisp potato-skin coffins holding saucy meatballs with cheese-strip mummy wraps."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather small baked potatoes, cooked meatballs, cup marinara and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Halve baked potatoes and scoop out most of the flesh, leaving a sturdy potato-skin shell."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Warm meatballs in marinara until hot throughout, then place one or two in each potato coffin."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Broil briefly until cheese melts and finish with olive eyes before serving.",
-          "cta": "Get the full Mummified Meatballs in Potato Skin Coffins recipe"
-        }
-      ]
-    },
-    {
-      "id": "crescent-mummy-hot-dogs",
-      "title": "Crescent Mummy Hot Dogs: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to bite-size crescent-wrapped hot dogs with a crisp flaky finish for halloween party snacking.",
-      "recipeId": "crescent-mummy-hot-dogs",
-      "poster": "assets/images/recipes/crescent-mummy-hot-dogs-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Crescent Mummy Hot Dogs",
-          "body": "Bite-size crescent-wrapped hot dogs with a crisp flaky finish for Halloween party snacking."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather package cocktail sausages, tube crescent dough, egg and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Heat the oven to 190°C and line a tray with parchment."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Leave a small open face area and brush pastry with egg for even browning."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Add mustard eyes after baking and serve warm.",
-          "cta": "Get the full Crescent Mummy Hot Dogs recipe"
-        }
-      ]
-    },
-    {
-      "id": "pumpkin-sloppy-joes",
-      "title": "Pumpkin Sloppy Joes: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to savory ground-beef sandwiches enriched with pumpkin purée, tomato and warm spices for autumn.",
-      "recipeId": "pumpkin-sloppy-joes",
-      "poster": "assets/images/recipes/pumpkin-sloppy-joes-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Pumpkin Sloppy Joes",
-          "body": "Savory ground-beef sandwiches enriched with pumpkin purée, tomato and warm spices for autumn."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather g ground beef, onion, diced, cup pumpkin purée and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Brown the beef and onion in a skillet, breaking the meat into small pieces and draining excess fat if needed."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Simmer gently until thick enough to spoon onto buns without running off."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Fill buns just before serving and offer pickles or slaw alongside.",
-          "cta": "Get the full Pumpkin Sloppy Joes recipe"
-        }
-      ]
-    },
-    {
-      "id": "spider-deviled-eggs",
-      "title": "Spider Deviled Eggs: A Halloween Recipe Story",
-      "description": "A short, practical visual guide to creamy deviled eggs topped with olive spiders for a classic, protein-rich halloween appetizer.",
-      "recipeId": "spider-deviled-eggs",
-      "poster": "assets/images/recipes/spider-deviled-eggs-generated.webp",
-      "slides": [
-        {
-          "eyebrow": "SCARY HALLOWEEN RECIPES",
-          "headline": "Spider Deviled Eggs",
-          "body": "Creamy deviled eggs topped with olive spiders for a classic, protein-rich Halloween appetizer."
-        },
-        {
-          "eyebrow": "GET READY",
-          "headline": "Start with the key components",
-          "body": "Gather large eggs, tablespoons mayonnaise, teaspoon Dijon mustard and set up your workspace before you begin."
-        },
-        {
-          "eyebrow": "PREP",
-          "headline": "Build the Halloween detail with care",
-          "body": "Hard-cook the eggs, cool in ice water and peel them carefully."
-        },
-        {
-          "eyebrow": "COOK",
-          "headline": "Let texture lead the timing",
-          "body": "Spoon or pipe the filling into the egg whites."
-        },
-        {
-          "eyebrow": "SERVE",
-          "headline": "Finish, cool, and share",
-          "body": "Keep chilled until serving and refrigerate promptly after the buffet.",
-          "cta": "Get the full Spider Deviled Eggs recipe"
-        }
-      ]
-    },
-    {
-      "id": "spaghetti-carbonara",
-      "title": "Spaghetti Carbonara: A Roman Classic Story",
-      "description": "Silky Roman spaghetti carbonara with crisp guanciale, Pecorino Romano, egg yolks and cracked black pepper, with no cream.",
-      "recipeId": "spaghetti-carbonara",
-      "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Spaghetti%20alla%20Carbonara.jpg",
-      "slides": [
-        {
-          "eyebrow": "ITALIAN CLASSICS",
-          "headline": "Silky carbonara, no cream",
-          "body": "400 g spaghetti, 180 g guanciale, egg yolks, Pecorino Romano and cracked black pepper make this Roman classic."
-        },
-        {
-          "eyebrow": "THE GUANCIALE",
-          "headline": "Start in a cold pan",
-          "body": "Put the guanciale strips into a cold wide skillet over medium-low heat and cook 8 to 10 minutes until deep golden and crisp at the edges."
-        },
-        {
-          "eyebrow": "THE SAUCE",
-          "headline": "A thick, spoonable paste",
-          "body": "Whisk 3 egg yolks and 1 whole egg, then stir in 100 g finely grated Pecorino and 2 teaspoons cracked black pepper."
-        },
-        {
-          "eyebrow": "THE PASTA",
-          "headline": "Just shy of al dente",
-          "body": "Cook the spaghetti about a minute less than the packet suggests, and save a mug of the cloudy pasta water before draining."
-        },
-        {
-          "eyebrow": "THE TOSS",
-          "headline": "Off the heat, toss fast",
-          "body": "Toss the spaghetti through the warm guanciale fat for about 30 seconds, then add the egg mixture away from the heat with splashes of pasta water until glossy."
-        },
-        {
-          "eyebrow": "READY TO SERVE",
-          "headline": "Serve straight away",
-          "body": "Carbonara is best eaten immediately, in warm bowls with more Pecorino and cracked pepper.",
-          "cta": "Get the full Spaghetti Carbonara recipe"
-        }
-      ]
-    },
-    {
-      "id": "spinach-artichoke-dip",
-      "title": "Spinach Artichoke Dip: A Party Story",
-      "description": "Warm, cheesy spinach artichoke dip with a golden top, made for scooping with toasted bread, crackers or vegetable sticks.",
-      "recipeId": "spinach-artichoke-dip",
-      "poster": "https://pd.w.org/2022/09/5826329e008a580d7.42929757.jpg",
-      "slides": [
-        {
-          "eyebrow": "NEW YEAR PARTY FOOD",
-          "headline": "Warm, cheesy and golden",
-          "body": "A baked dip for scooping with toasted baguette, crackers or crisp vegetable sticks."
-        },
-        {
-          "eyebrow": "THE SECRET",
-          "headline": "Squeeze the spinach dry",
-          "body": "Squeeze 200 g thawed spinach hard in a clean tea towel until almost no water comes out, then chop 400 g drained artichoke hearts."
-        },
-        {
-          "eyebrow": "THE BASE",
-          "headline": "Smooth and glossy",
-          "body": "Beat 225 g softened cream cheese until smooth, then stir in 120 g sour cream and 80 g mayonnaise."
-        },
-        {
-          "eyebrow": "THE FOLD",
-          "headline": "Coat every green piece",
-          "body": "Fold in Parmesan, most of the 120 g mozzarella, garlic, salt and pepper, then the spinach and artichokes."
-        },
-        {
-          "eyebrow": "THE BAKE",
-          "headline": "190°C for 22 to 25 minutes",
-          "body": "Bake at 190°C (375°F) until the edges bubble and the cheese top melts into golden patches. Rest 5 minutes."
-        },
-        {
-          "eyebrow": "READY TO SERVE",
-          "headline": "Serve warm",
-          "body": "The full recipe includes exact amounts, make-ahead guidance and reheating at 170°C (340°F).",
-          "cta": "Get the full Spinach Artichoke Dip recipe"
-        }
-      ]
-    },
-    {
-      "id": "baked-brie-with-honey",
-      "title": "Baked Brie with Honey: A Party Story",
-      "description": "A whole wheel of brie baked until it slumps, finished with honey, toasted walnuts and thyme.",
-      "recipeId": "baked-brie-with-honey",
-      "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Baked%20Brie.jpg",
-      "slides": [
-        {
-          "eyebrow": "NEW YEAR PARTY FOOD",
-          "headline": "A molten party centrepiece",
-          "body": "One 250 g wheel of brie, honey, walnuts and thyme, ready in about 25 minutes."
-        },
-        {
-          "eyebrow": "BEFORE BAKING",
-          "headline": "30 minutes out of the fridge",
-          "body": "Take the brie out about 30 minutes before baking so it warms evenly instead of staying firm in the middle."
-        },
-        {
-          "eyebrow": "THE TOP",
-          "headline": "Score, honey, walnuts",
-          "body": "Score the top rind in a shallow criss-cross, spoon over 2 tablespoons honey, and scatter 40 g chopped walnuts and thyme."
-        },
-        {
-          "eyebrow": "THE BAKE",
-          "headline": "180°C for 12 to 15 minutes",
-          "body": "Bake at 180°C (350°F) until the sides feel soft and giving and the centre is on the verge of oozing."
-        },
-        {
-          "eyebrow": "THE REST",
-          "headline": "Stand 5 minutes",
-          "body": "Leave it to stand 5 minutes, drizzle with a little more honey, and keep the rind on to hold the melted centre."
-        },
-        {
-          "eyebrow": "READY TO SERVE",
-          "headline": "Scoop it up warm",
-          "body": "Serve with crackers, toasted baguette and apple or pear slices, best within about 30 minutes.",
-          "cta": "Get the full Baked Brie with Honey recipe"
-        }
-      ]
-    },
-    {
-      "id": "cocktail-meatballs",
-      "title": "Cocktail Meatballs: A Party Story",
-      "description": "Small, tender beef and pork meatballs simmered in a sweet, tangy glaze for cocktail sticks.",
-      "recipeId": "cocktail-meatballs",
-      "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Filipino%20bola-bola%20%28meatballs%29.jpg",
-      "slides": [
-        {
-          "eyebrow": "NEW YEAR PARTY FOOD",
-          "headline": "Small meatballs, shiny glaze",
-          "body": "Beef and pork meatballs in a sweet, tangy glaze, made for cocktail sticks."
-        },
-        {
-          "eyebrow": "THE MIX",
-          "headline": "Mix just until it holds",
-          "body": "Combine 450 g ground beef, 250 g ground pork, 60 g breadcrumbs, egg, grated onion, garlic, salt, pepper and smoked paprika."
-        },
-        {
-          "eyebrow": "THE SHAPE",
-          "headline": "2.5 cm balls, then chill",
-          "body": "Roll balls of about 2.5 cm and chill the tray for 15 minutes so they keep their shape in the heat."
-        },
-        {
-          "eyebrow": "THE BAKE",
-          "headline": "200°C for 14 to 16 minutes",
-          "body": "Bake at 200°C (400°F) until browned and cooked through."
-        },
-        {
-          "eyebrow": "THE GLAZE",
-          "headline": "Simmer 4 to 5 minutes",
-          "body": "Turn the meatballs in the ketchup, brown sugar, vinegar, Worcestershire and mustard glaze until shiny and well coated."
-        },
-        {
-          "eyebrow": "READY TO SERVE",
-          "headline": "Serve warm with sticks",
-          "body": "Scatter with chopped parsley and serve warm from the pan or a warmed bowl.",
-          "cta": "Get the full Cocktail Meatballs recipe"
-        }
-      ]
-    },
-    {
-      "id": "jalapeno-poppers",
-      "title": "Jalapeño Poppers: A Party Story",
-      "description": "Fresh jalapeños filled with a cheesy, garlicky centre, crumbed and baked until crisp and golden.",
-      "recipeId": "jalapeno-poppers",
-      "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cooking-food-stuffed-jalapenos-peppers.jpg",
-      "slides": [
-        {
-          "eyebrow": "NEW YEAR PARTY FOOD",
-          "headline": "Crisp, cheesy, golden",
-          "body": "12 large jalapeños with a cheesy centre and a crisp panko crumb."
-        },
-        {
-          "eyebrow": "THE PEPPERS",
-          "headline": "Halve and scrape clean",
-          "body": "Halve the jalapeños lengthways and scrape out the seeds and pale membranes with a small spoon."
-        },
-        {
-          "eyebrow": "THE FILLING",
-          "headline": "Cream cheese and cheddar",
-          "body": "Stir 225 g cream cheese with 100 g sharp cheddar, spring onions, garlic, smoked paprika and salt."
-        },
-        {
-          "eyebrow": "THE CHILL",
-          "headline": "15 minutes to firm up",
-          "body": "Fill each pepper half, mounding slightly, then chill 15 minutes so the cheese firms before crumbing."
-        },
-        {
-          "eyebrow": "THE BAKE",
-          "headline": "200°C for 18 to 20 minutes",
-          "body": "Coat in flour, egg and 90 g panko, drizzle with oil, and bake at 200°C (400°F) until deep golden and crisp."
-        },
-        {
-          "eyebrow": "READY TO SERVE",
-          "headline": "Rest 5 minutes first",
-          "body": "The filling is molten, so rest 5 minutes, then serve with sour cream or a cool dip.",
-          "cta": "Get the full Jalapeño Poppers recipe"
-        }
-      ]
-    },
-    {
-      "id": "tomato-bruschetta",
-      "title": "Tomato Bruschetta: A Party Story",
-      "description": "Crisp garlic-rubbed toast piled with juicy tomatoes, basil and olive oil, assembled at the last minute.",
-      "recipeId": "tomato-bruschetta",
-      "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/FreshMozzarellaBruschetta.jpg",
-      "slides": [
-        {
-          "eyebrow": "NEW YEAR PARTY FOOD",
-          "headline": "Crunchy toast, juicy tomatoes",
-          "body": "Garlic-rubbed baguette piled with tomatoes, basil and good olive oil."
-        },
-        {
-          "eyebrow": "THE TOMATOES",
-          "headline": "Drain for 10 minutes",
-          "body": "Dice 500 g ripe tomatoes and let the excess juice drain in a sieve for about 10 minutes to keep the toast crisp."
-        },
-        {
-          "eyebrow": "THE MIX",
-          "headline": "Let the flavours mingle",
-          "body": "Stir the tomatoes with red onion, 2 tablespoons olive oil, balsamic vinegar, torn basil, salt and pepper."
-        },
-        {
-          "eyebrow": "THE TOAST",
-          "headline": "200°C for 6 to 8 minutes",
-          "body": "Brush 12 baguette slices with olive oil and bake at 200°C (400°F), turning once, until crisp and golden at the edges."
-        },
-        {
-          "eyebrow": "THE GARLIC",
-          "headline": "Rub while hot",
-          "body": "Rub one side of each hot toast with the cut garlic clove, then spoon the tomato mixture over the garlic side."
-        },
-        {
-          "eyebrow": "READY TO SERVE",
-          "headline": "Serve immediately",
-          "body": "Finish with extra basil and a thread of olive oil before the juices soften the crunch.",
-          "cta": "Get the full Tomato Bruschetta recipe"
-        }
-      ]
-    },
-    {
-      "id": "mini-quiches",
-      "title": "Mini Quiches: A Party Story",
-      "description": "Little pastry cases filled with soft egg custard, cheese, spinach and sweet peppers, baked until just set.",
-      "recipeId": "mini-quiches",
-      "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Quiche%20lorraine%2004.jpg",
-      "slides": [
-        {
-          "eyebrow": "NEW YEAR PARTY FOOD",
-          "headline": "Two-bite pastry cases",
-          "body": "12 mini quiches with egg custard, cheese, spinach and sweet red pepper."
-        },
-        {
-          "eyebrow": "THE VEGETABLES",
-          "headline": "Soften, wilt, squeeze dry",
-          "body": "Soften onion and red pepper about 5 minutes, wilt 60 g spinach, then press out as much liquid as you can."
-        },
-        {
-          "eyebrow": "THE PASTRY",
-          "headline": "Chill 10 minutes",
-          "body": "Press 12 pastry rounds of about 9 cm into a muffin tin and chill 10 minutes so they hold their shape."
-        },
-        {
-          "eyebrow": "THE CUSTARD",
-          "headline": "Eggs, cream and cheese",
-          "body": "Whisk 4 eggs with 180 ml cream, salt, pepper and nutmeg, then stir in 80 g grated Gruyère or mature cheddar."
-        },
-        {
-          "eyebrow": "THE BAKE",
-          "headline": "190°C for 20 to 22 minutes",
-          "body": "Fill each case about three-quarters full and bake at 190°C (375°F) until golden with only the faintest wobble."
-        },
-        {
-          "eyebrow": "READY TO SERVE",
-          "headline": "Warm or room temperature",
-          "body": "Rest 5 minutes in the tin, then lift out and serve warm or at room temperature.",
-          "cta": "Get the full Mini Quiches recipe"
-        }
-      ]
-    },
-    {
-      "id": "bacon-wrapped-dates",
-      "title": "Bacon Wrapped Dates: A Party Story",
-      "description": "Sweet Medjool dates stuffed with almonds, wrapped in streaky bacon and roasted until crisp and caramelised.",
-      "recipeId": "bacon-wrapped-dates",
-      "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Grilled%20dates%2C%20wrapped%20in%20prosciutto%2C%20stuffed%20with%20blue%20cheese%20-%20San%20Francisco%2C%20CA.jpg",
-      "slides": [
-        {
-          "eyebrow": "NEW YEAR PARTY FOOD",
-          "headline": "Sweet, salty and crisp",
-          "body": "24 Medjool dates, each stuffed with an almond and wrapped in streaky bacon."
-        },
-        {
-          "eyebrow": "THE STUFFING",
-          "headline": "One almond per date",
-          "body": "Slit each date, remove the stone, and press a whole blanched almond into the middle."
-        },
-        {
-          "eyebrow": "THE WRAP",
-          "headline": "Seam underneath",
-          "body": "Wrap each date snugly in a half slice of bacon, keeping the seam underneath so it stays closed."
-        },
-        {
-          "eyebrow": "THE SEASONING",
-          "headline": "Paprika and pepper",
-          "body": "Arrange seam-side down with space between them, then dust with 1/2 teaspoon smoked paprika and black pepper."
-        },
-        {
-          "eyebrow": "THE ROAST",
-          "headline": "200°C for 16 to 18 minutes",
-          "body": "Roast at 200°C (400°F), turning once halfway, until the bacon is crisp and the date edges caramelise."
-        },
-        {
-          "eyebrow": "READY TO SERVE",
-          "headline": "Serve warm",
-          "body": "Drain briefly on kitchen paper and serve warm, with cocktail sticks if you like.",
-          "cta": "Get the full Bacon Wrapped Dates recipe"
-        }
-      ]
-    },
-    {
-      "id": "chocolate-fondue",
-      "title": "Chocolate Fondue: A Party Story",
-      "description": "A pot of glossy melted chocolate for dipping strawberries, banana, marshmallows and cake cubes.",
-      "recipeId": "chocolate-fondue",
-      "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Chocolate%20strawberries.jpg",
-      "slides": [
-        {
-          "eyebrow": "NEW YEAR DESSERT",
-          "headline": "A pot of glossy chocolate",
-          "body": "300 g dark chocolate melted with cream, ready for strawberries, banana, marshmallows and cake cubes."
-        },
-        {
-          "eyebrow": "THE CREAM",
-          "headline": "Steaming, never boiling",
-          "body": "Heat 200 ml cream with milk and honey until steaming with small bubbles at the edge, but do not let it boil."
-        },
-        {
-          "eyebrow": "THE MELT",
-          "headline": "Wait 2 minutes",
-          "body": "Pour the hot cream over the chopped chocolate, wait 2 minutes without touching it, then stir slowly from the centre."
-        },
-        {
-          "eyebrow": "THE FINISH",
-          "headline": "Vanilla and a pinch of salt",
-          "body": "Stir in 1 teaspoon vanilla and salt until the fondue coats a strawberry thickly and falls in a slow ribbon."
-        },
-        {
-          "eyebrow": "THE TEXTURE",
-          "headline": "Loosen or thicken gently",
-          "body": "Add a splash more warm milk if too thick, or a few extra chocolate pieces if it seems thin."
-        },
-        {
-          "eyebrow": "READY TO SERVE",
-          "headline": "Dip straight away",
-          "body": "Serve in a warmed bowl or fondue pot over a low flame, with the dippers arranged around it.",
-          "cta": "Get the full Chocolate Fondue recipe"
-        }
-      ]
-    },
-    {
-      "id": "sparkling-party-punch",
-      "title": "Sparkling Party Punch: A Party Story",
-      "description": "A bright, fizzy non-alcoholic punch with cranberry, orange and pineapple, poured over ice.",
-      "recipeId": "sparkling-party-punch",
-      "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Fruit%20drink.jpg",
-      "slides": [
-        {
-          "eyebrow": "NEW YEAR PARTY DRINK",
-          "headline": "Everyone can raise a glass",
-          "body": "A non-alcoholic cranberry, orange and pineapple punch with plenty of fizz."
-        },
-        {
-          "eyebrow": "THE CHILL",
-          "headline": "Cold keeps the fizz alive",
-          "body": "Chill every juice and the sparkling water well in advance so the ice melts slowly."
-        },
-        {
-          "eyebrow": "THE BASE",
-          "headline": "Taste before the fizz",
-          "body": "Stir 750 ml cranberry, 500 ml orange and 500 ml pineapple juice with 2 tablespoons lime juice, then taste and adjust."
-        },
-        {
-          "eyebrow": "THE ICE",
-          "headline": "Plenty of it",
-          "body": "Add plenty of ice, orange and lime slices, and 150 g cranberries that float like little decorations."
-        },
-        {
-          "eyebrow": "THE FIZZ",
-          "headline": "Last moment, one gentle stir",
-          "body": "Pour in 750 ml sparkling water or lemon-lime soda at the very last moment, stirring once gently."
-        },
-        {
-          "eyebrow": "READY TO SERVE",
-          "headline": "Ladle while lively",
-          "body": "Scatter mint leaves over the top and serve straight away while it is still fizzy.",
-          "cta": "Get the full Sparkling Party Punch recipe"
-        }
-      ]
-    },
-    {
-      "id": "tiramisu",
-      "title": "Tiramisu: A Make-Ahead Dessert Story",
-      "description": "Coffee-soaked ladyfingers layered with light mascarpone cream and cocoa, chilled until slices hold their shape.",
-      "recipeId": "tiramisu",
-      "poster": "https://pd.w.org/2026/04/27569f2114503a8b2.88800969.jpeg",
-      "slides": [
-        {
-          "eyebrow": "NEW YEAR DESSERT",
-          "headline": "Layers that slice cleanly",
-          "body": "Coffee-soaked ladyfingers, mascarpone cream and a dusting of cocoa."
-        },
-        {
-          "eyebrow": "THE CREAM",
-          "headline": "Soft peaks only",
-          "body": "Beat 500 g room-temperature mascarpone with icing sugar, vanilla and salt, then whip 300 ml cold cream to soft peaks."
-        },
-        {
-          "eyebrow": "THE FOLD",
-          "headline": "Three additions",
-          "body": "Fold the whipped cream into the mascarpone in three additions, keeping as much air as you can."
-        },
-        {
-          "eyebrow": "THE DIP",
-          "headline": "2 seconds per side",
-          "body": "Dip each of the 24 ladyfingers in cooled coffee with cocoa for about 2 seconds per side, moistened not falling apart."
-        },
-        {
-          "eyebrow": "THE LAYERS",
-          "headline": "Half, then half again",
-          "body": "Layer half the biscuits and half the cream in a dish of about 20 by 20 cm, then repeat and smooth the top."
-        },
-        {
-          "eyebrow": "READY TO SERVE",
-          "headline": "Chill at least 6 hours",
-          "body": "Chill at least 6 hours, ideally overnight, dust with cocoa before serving, and cut with a hot, dry knife.",
-          "cta": "Get the full Tiramisu recipe"
-        }
-      ]
+     "eyebrow": "READY TO SERVE",
+     "headline": "Dinner with a Halloween twist",
+     "body": "The full recipe includes exact ingredient amounts, timing and storage guidance.",
+     "cta": "Get the full Monster Face Pie recipe"
     }
-  ]
+   ]
+  },
+  {
+   "id": "pizza-skulls",
+   "title": "Pizza Skulls: A Halloween Snack Story",
+   "description": "A quick visual guide to making crisp, cheese-filled Pizza Skulls for a Halloween snack table.",
+   "recipeId": "pizza-skulls",
+   "poster": "assets/images/stories/pizza-skulls-story.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Crisp pizza pockets in a skull shape",
+     "body": "Pizza dough, sauce, cheese and a mould are all you need for a shareable spooky snack."
+    },
+    {
+     "eyebrow": "PREP THE PAN",
+     "headline": "Grease every small detail",
+     "body": "Coat the eye sockets and edges of the skull mould well so the hot pockets release cleanly after baking."
+    },
+    {
+     "eyebrow": "BUILD THE BASE",
+     "headline": "Press dough into each cavity",
+     "body": "Use dough slightly larger than the mould. Ease it into the contours without stretching it thin at the edges."
+    },
+    {
+     "eyebrow": "FILL LIGHTLY",
+     "headline": "A little filling gives a better shape",
+     "body": "Add sauce, mozzarella, sausage and pepper below the rim. Overfilling is the main reason pockets split."
+    },
+    {
+     "eyebrow": "SEAL AND BAKE",
+     "headline": "Close the skulls before the oven",
+     "body": "Top with dough, press the edges closed and bake at 190°C until firm and browned around the details."
+    },
+    {
+     "eyebrow": "SERVE SAFELY",
+     "headline": "Let the cheese cool briefly",
+     "body": "Turn the skulls out carefully and serve with warm pizza sauce. The full recipe has the exact portions.",
+     "cta": "Get the full Pizza Skulls recipe"
+    }
+   ]
+  },
+  {
+   "id": "mummy-pizza",
+   "title": "Mummy Pizza: A Halloween Dinner Story",
+   "description": "A quick visual guide to making a crisp personal Mummy Pizza with mozzarella bandages and olive eyes.",
+   "recipeId": "mummy-pizza",
+   "poster": "assets/images/stories/mummy-pizza-story.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "A fast pizza dressed as a mummy",
+     "body": "This easy personal pizza uses pita, tomato sauce, mozzarella strips and olive eyes for a fun dinner."
+    },
+    {
+     "eyebrow": "START CRISP",
+     "headline": "Heat the oven to 220°C",
+     "body": "Place the pitas on a baking sheet so their bases can crisp while the cheese melts."
+    },
+    {
+     "eyebrow": "ADD A THIN LAYER",
+     "headline": "Keep the sauce light",
+     "body": "Spread sauce over each pita, leaving a narrow border. A thin coating keeps the base from becoming soft."
+    },
+    {
+     "eyebrow": "MAKE THE BANDAGES",
+     "headline": "Leave gaps between cheese strips",
+     "body": "Lay mozzarella in uneven bands so the red sauce remains visible. Save a small open space for olive eyes."
+    },
+    {
+     "eyebrow": "BAKE UNTIL BUBBLY",
+     "headline": "Look for crisp edges",
+     "body": "Bake until the pita is firm and the mozzarella has melted and lightly browned at the edges."
+    },
+    {
+     "eyebrow": "HALLOWEEN DINNER",
+     "headline": "Slice after a short rest",
+     "body": "Let the pizza cool just enough to set the cheese. The full recipe includes exact amounts and substitutions.",
+     "cta": "Get the full Mummy Pizza recipe"
+    }
+   ]
+  },
+  {
+   "id": "finger-cheese-sticks",
+   "title": "Finger-Shaped Cheese Sticks: A Halloween Snack Story",
+   "description": "A practical guide to crisp cheese pastry sticks with almond nails and a warm marinara dip.",
+   "recipeId": "finger-cheese-sticks",
+   "poster": "assets/images/recipes/finger-cheese-sticks-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "A crisp snack with a spooky silhouette",
+     "body": "Golden pastry and melted cheese turn simple sticks into a playful Halloween platter."
+    },
+    {
+     "eyebrow": "SHAPE",
+     "headline": "Make even fingers",
+     "body": "Cut pastry into similar-width strips so they bake at the same pace and are easy to arrange."
+    },
+    {
+     "eyebrow": "FILL",
+     "headline": "Keep cheese away from the edge",
+     "body": "Leave a narrow border before sealing; this helps the cheese stay inside instead of escaping."
+    },
+    {
+     "eyebrow": "DETAIL",
+     "headline": "Add the nail before baking",
+     "body": "Press one blanched almond into each tip gently, then score small knuckle lines with a knife."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Bake until crisp and deeply golden",
+     "body": "Cool briefly before moving the sticks. The full recipe has exact amounts and dipping ideas.",
+     "cta": "Get the full Finger-Shaped Cheese Sticks recipe"
+    }
+   ]
+  },
+  {
+   "id": "zombie-meatloaf",
+   "title": "Zombie Meatloaf: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to a tender glazed meatloaf with olive eyes and pepper hair, designed as a cheerful halloween centrepiece rather than a scary dish.",
+   "recipeId": "zombie-meatloaf",
+   "poster": "assets/images/recipes/zombie-meatloaf-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Zombie Meatloaf",
+     "body": "A tender glazed meatloaf with olive eyes and pepper hair, designed as a cheerful Halloween centrepiece rather than a scary dish."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather g lean ground beef, small onion, grated, cup soft breadcrumbs and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Heat the oven to 180°C and line a loaf pan or small roasting dish so the cooked meatloaf can be lifted out without breaking its shape."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Return it to the oven until the centre reaches a safe cooked temperature, then let it rest so its juices redistribute before decorating."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Slice with a sharp knife and serve with roasted vegetables, keeping the decorated end intact for a fun first presentation.",
+     "cta": "Get the full Zombie Meatloaf recipe"
+    }
+   ]
+  },
+  {
+   "id": "monster-hand-ham-cheese-board",
+   "title": "Monster Hand Ham and Cheese Board: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to an easy halloween grazing board that turns ham, cheese, crackers and fresh produce into a friendly monster-hand display.",
+   "recipeId": "monster-hand-ham-cheese-board",
+   "poster": "assets/images/recipes/monster-hand-ham-cheese-board-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Monster Hand Ham and Cheese Board",
+     "body": "An easy Halloween grazing board that turns ham, cheese, crackers and fresh produce into a friendly monster-hand display."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather g sliced ham, g mixed cheese cubes, cups assorted crackers and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Choose a large clean board and place a small bowl of olives or mustard near one corner so the board has an anchor before the hand shape is built."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Fill the centre of the palm with cheese cubes, then frame it with cucumber, carrots and grapes so the hand silhouette remains clear from above."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Keep chilled until serving time and refresh any cut vegetables with a paper towel if moisture begins to collect on the board.",
+     "cta": "Get the full Monster Hand Ham and Cheese Board recipe"
+    }
+   ]
+  },
+  {
+   "id": "sausage-monster-board",
+   "title": "Sausage Monster Charcuterie Board: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to a playful halloween charcuterie board with a sausage-and-cheese monster face, crisp crackers and fresh produce for contrast.",
+   "recipeId": "sausage-monster-board",
+   "poster": "assets/images/recipes/sausage-monster-board-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Sausage Monster Charcuterie Board",
+     "body": "A playful Halloween charcuterie board with a sausage-and-cheese monster face, crisp crackers and fresh produce for contrast."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather g cooked cocktail sausages, sliced, g cheddar cubes, g mozzarella pearls and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Set a wide board on a stable surface and gather all the components first, separating crisp crackers from ingredients that can release moisture."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Create colourful hair around the top with red pepper strips, then use cucumber rounds and cherry tomatoes to widen the board without hiding the face."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Serve immediately or cover loosely and chill for a short time, bringing the board out before crackers lose their crunch.",
+     "cta": "Get the full Sausage Monster Charcuterie Board recipe"
+    }
+   ]
+  },
+  {
+   "id": "wrapped-cheese-ball",
+   "title": "Wrapped Halloween Cheese Ball: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to a creamy herb cheese ball wrapped in cucumber ribbons for a fresh, playful halloween party centrepiece.",
+   "recipeId": "wrapped-cheese-ball",
+   "poster": "assets/images/recipes/wrapped-cheese-ball-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Wrapped Halloween Cheese Ball",
+     "body": "A creamy herb cheese ball wrapped in cucumber ribbons for a fresh, playful Halloween party centrepiece."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather g cream cheese, softened, cup shredded cheddar, tablespoons chopped chives and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Beat the softened cream cheese, cheddar, chives, lemon juice and garlic powder until the mixture is evenly seasoned and can hold a rounded shape."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Lay the ribbons across the chilled ball in criss-crossing bands, leaving narrow gaps so the pale cheese still reads as a mummy-style wrap."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Use a small spreading knife for the cheese ball and replace it with a clean utensil if it touches crackers or other shared food.",
+     "cta": "Get the full Wrapped Halloween Cheese Ball recipe"
+    }
+   ]
+  },
+  {
+   "id": "edible-red-party-sauce",
+   "title": "Edible Red Party Sauce: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to a bright berry dipping sauce with a glossy finish for fruit, cookies and halloween dessert boards.",
+   "recipeId": "edible-red-party-sauce",
+   "poster": "assets/images/recipes/edible-red-party-sauce-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Edible Red Party Sauce",
+     "body": "A bright berry dipping sauce with a glossy finish for fruit, cookies and Halloween dessert boards."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather cups mixed berries, cup sugar, tablespoon lemon juice and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Combine the berries, sugar, lemon juice and salt in a small saucepan and warm over medium heat until the fruit starts to release its juices."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Remove the pan from the heat and cool the sauce for ten minutes, because it will thicken further as the natural fruit pectin sets."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Refrigerate leftovers promptly and rewarm gently if a softer dipping consistency is wanted the next day.",
+     "cta": "Get the full Edible Red Party Sauce recipe"
+    }
+   ]
+  },
+  {
+   "id": "deviled-egg-eyeballs",
+   "title": "Creepy Deviled Egg Eyeballs: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to classic deviled eggs dressed with olive pupils and fine pepper details for an easy halloween platter.",
+   "recipeId": "deviled-egg-eyeballs",
+   "poster": "assets/images/recipes/deviled-egg-eyeballs-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Creepy Deviled Egg Eyeballs",
+     "body": "Classic deviled eggs dressed with olive pupils and fine pepper details for an easy Halloween platter."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather large eggs, tablespoons mayonnaise, teaspoon Dijon mustard and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Place the eggs in a saucepan, cover with cold water, bring just to a boil, then cover and remove from the heat for a gentle, even cook."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Pipe or spoon the filling into each white half, building a small rounded mound that gives the olive eye decoration a stable base."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Serve cold and return the platter to refrigeration if it sits out for more than two hours.",
+     "cta": "Get the full Creepy Deviled Egg Eyeballs recipe"
+    }
+   ]
+  },
+  {
+   "id": "spooky-baked-brie",
+   "title": "Spooky Baked Brie: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to warm baked brie topped with a pastry spiderweb and olive spider for a simple halloween starter.",
+   "recipeId": "spooky-baked-brie",
+   "poster": "assets/images/recipes/spooky-baked-brie-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Spooky Baked Brie",
+     "body": "Warm baked brie topped with a pastry spiderweb and olive spider for a simple Halloween starter."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather small wheel Brie, sheet puff pastry, tablespoons fig jam and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Heat the oven to 190°C and line a small baking sheet with parchment, giving the brie enough flat space so melted cheese stays contained."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Shape a small olive spider from one olive half and thin slivers, placing it near the centre after the pastry has been brushed with egg."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Rest five minutes, then serve with crackers and pear slices while the centre is creamy but not dangerously hot.",
+     "cta": "Get the full Spooky Baked Brie recipe"
+    }
+   ]
+  },
+  {
+   "id": "ratloaf-meatloaf",
+   "title": "Ratloaf Meatloaf: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to a savory mouse-shaped meatloaf with herb potatoes and roasted vegetables for a playful halloween supper.",
+   "recipeId": "ratloaf-meatloaf",
+   "poster": "assets/images/recipes/ratloaf-meatloaf-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Ratloaf Meatloaf",
+     "body": "A savory mouse-shaped meatloaf with herb potatoes and roasted vegetables for a playful Halloween supper."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather g ground beef, egg, cup breadcrumbs and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Heat the oven to 190°C and line a rimmed pan so any rendered fat stays contained."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Shape the mixture into a long teardrop with a rounded nose and a narrower tail end, then place it on the lined pan."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Slice with a sharp knife and serve with roasted vegetables or mashed potatoes while the decorative details stay in place.",
+     "cta": "Get the full Ratloaf Meatloaf recipe"
+    }
+   ]
+  },
+  {
+   "id": "chocolate-mice",
+   "title": "Chocolate Mice: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to small chocolate truffle mice with almond ears and licorice tails for a gentle halloween dessert tray.",
+   "recipeId": "chocolate-mice",
+   "poster": "assets/images/recipes/chocolate-mice-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Chocolate Mice",
+     "body": "Small chocolate truffle mice with almond ears and licorice tails for a gentle Halloween dessert tray."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather g dark chocolate, cup heavy cream, tablespoon butter and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Chop the chocolate finely so the warm cream can melt it evenly without scorching."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Chill the ganache until it is firm enough to scoop, then roll tablespoon portions into slightly pointed ovals."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Add candy eyes just before serving and keep the mice chilled until the tray is needed.",
+     "cta": "Get the full Chocolate Mice recipe"
+    }
+   ]
+  },
+  {
+   "id": "black-bat-chicken-wings",
+   "title": "Black Bat Chicken Wings: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to crisp oven wings glazed with a dark balsamic barbecue sauce and served with a bat-themed garnish.",
+   "recipeId": "black-bat-chicken-wings",
+   "poster": "assets/images/recipes/black-bat-chicken-wings-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Black Bat Chicken Wings",
+     "body": "Crisp oven wings glazed with a dark balsamic barbecue sauce and served with a bat-themed garnish."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather kg chicken wings, tablespoon baking powder, teaspoon smoked paprika and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Pat the wings very dry, then toss with baking powder, paprika, salt and pepper for a crisper oven finish."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Simmer barbecue sauce, balsamic and molasses briefly until the glaze is shiny and deep brown."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Serve immediately with a separate bowl of sauce and vegetable sticks.",
+     "cta": "Get the full Black Bat Chicken Wings recipe"
+    }
+   ]
+  },
+  {
+   "id": "mini-monster-meatloaf-bites",
+   "title": "Mini Monster Meatloaf Bites: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to individual glazed meatloaf bites with vegetable faces, sized for a halloween buffet or family dinner.",
+   "recipeId": "mini-monster-meatloaf-bites",
+   "poster": "assets/images/recipes/mini-monster-meatloaf-bites-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Mini Monster Meatloaf Bites",
+     "body": "Individual glazed meatloaf bites with vegetable faces, sized for a Halloween buffet or family dinner."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather g ground beef, egg, cup oats and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Heat the oven to 190°C and grease twelve muffin cups."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Divide into the cups and smooth the tops, leaving room for the glaze to set around the edges."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Rest five minutes, then add olive and pepper faces before serving.",
+     "cta": "Get the full Mini Monster Meatloaf Bites recipe"
+    }
+   ]
+  },
+  {
+   "id": "monster-cheese-ball",
+   "title": "Monster Cheese Ball: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to a bright herb-and-cheddar cheese ball decorated with vegetable eyes for a cheerful halloween snack table.",
+   "recipeId": "monster-cheese-ball",
+   "poster": "assets/images/recipes/monster-cheese-ball-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Monster Cheese Ball",
+     "body": "A bright herb-and-cheddar cheese ball decorated with vegetable eyes for a cheerful Halloween snack table."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather g cream cheese, cup cheddar, tablespoons parsley and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Beat cream cheese, cheddar, parsley and onion powder until no streaks remain."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Roll the chilled ball through pistachios, pressing them lightly into the surface."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Serve cold with crackers, celery and apple slices.",
+     "cta": "Get the full Monster Cheese Ball recipe"
+    }
+   ]
+  },
+  {
+   "id": "jack-o-lantern-stuffed-peppers",
+   "title": "Jack-O-Lantern Stuffed Peppers: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to orange bell peppers carved with friendly faces and filled with seasoned rice, beans and cheese.",
+   "recipeId": "jack-o-lantern-stuffed-peppers",
+   "poster": "assets/images/recipes/jack-o-lantern-stuffed-peppers-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Jack-O-Lantern Stuffed Peppers",
+     "body": "Orange bell peppers carved with friendly faces and filled with seasoned rice, beans and cheese."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather orange bell peppers, cups cooked rice, can black beans, drained and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Heat the oven to 190°C and cut lids from the peppers, removing seeds and membranes."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Mix rice, beans, corn, salsa, cumin and half the cheese in a bowl."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Bake until peppers are tender and filling is hot throughout, then serve upright.",
+     "cta": "Get the full Jack-O-Lantern Stuffed Peppers recipe"
+    }
+   ]
+  },
+  {
+   "id": "witch-hat-dippers",
+   "title": "Witch Hat Dippers: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to crisp tortilla cones with seasoned cream-cheese filling, shaped as savory witch hats for dipping.",
+   "recipeId": "witch-hat-dippers",
+   "poster": "assets/images/recipes/witch-hat-dippers-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Witch Hat Dippers",
+     "body": "Crisp tortilla cones with seasoned cream-cheese filling, shaped as savory witch hats for dipping."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather small flour tortillas, tablespoon olive oil, g cream cheese and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Heat the oven to 190°C and brush both sides of tortilla wedges lightly with oil."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Mix cream cheese, cheddar, scallions and taco seasoning until spreadable."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Serve with salsa alongside so guests can dip without softening the hats in advance.",
+     "cta": "Get the full Witch Hat Dippers recipe"
+    }
+   ]
+  },
+  {
+   "id": "jack-o-lantern-beef-hand-pies",
+   "title": "Jack-O-Lantern Beef Hand Pies: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to flaky individual beef pies with carved pumpkin-style pastry tops for a portable halloween meal.",
+   "recipeId": "jack-o-lantern-beef-hand-pies",
+   "poster": "assets/images/recipes/jack-o-lantern-beef-hand-pies-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Jack-O-Lantern Beef Hand Pies",
+     "body": "Flaky individual beef pies with carved pumpkin-style pastry tops for a portable Halloween meal."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather g ground beef, onion, diced, tablespoon tomato paste and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Cook onion and beef until browned, then stir in tomato paste, thyme and stock and reduce until thick."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Cut pastry rounds, spoon filling onto half, and cut simple jack-o-lantern faces into the matching top rounds."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Bake at 200°C until golden and rest five minutes before serving.",
+     "cta": "Get the full Jack-O-Lantern Beef Hand Pies recipe"
+    }
+   ]
+  },
+  {
+   "id": "spooky-calzone-snake",
+   "title": "Spooky Calzone Snake: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to a long mozzarella-and-pepperoni calzone coiled into a friendly snake for a halloween pizza night.",
+   "recipeId": "spooky-calzone-snake",
+   "poster": "assets/images/recipes/spooky-calzone-snake-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Spooky Calzone Snake",
+     "body": "A long mozzarella-and-pepperoni calzone coiled into a friendly snake for a Halloween pizza night."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather lb pizza dough, cup mozzarella, cup chopped pepperoni and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Heat the oven to 200°C and line a wide tray with baking paper."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Add mozzarella and pepperoni, fold over the dough and pinch the seam closed."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Brush with egg, add olive eyes and a pepper tongue, then bake until golden and hot in the centre.",
+     "cta": "Get the full Spooky Calzone Snake recipe"
+    }
+   ]
+  },
+  {
+   "id": "octodogs",
+   "title": "Octodogs: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to hot dog octopuses with crisp curled legs, served with a simple mustard and ketchup dip.",
+   "recipeId": "octodogs",
+   "poster": "assets/images/recipes/octodogs-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Octodogs",
+     "body": "Hot dog octopuses with crisp curled legs, served with a simple mustard and ketchup dip."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather hot dogs, tablespoon oil, mustard and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Cut each hot dog in half, leaving the rounded end intact for the head."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Pan-sear in a little oil, turning gently as the legs curl and the cut edges brown."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Serve hot with ketchup and mustard for dipping.",
+     "cta": "Get the full Octodogs recipe"
+    }
+   ]
+  },
+  {
+   "id": "hot-dog-mummies",
+   "title": "Hot Dog Mummies: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to tender hot dogs wrapped in golden pastry strips with tiny mustard eyes for a quick halloween tray.",
+   "recipeId": "hot-dog-mummies",
+   "poster": "assets/images/recipes/hot-dog-mummies-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Hot Dog Mummies",
+     "body": "Tender hot dogs wrapped in golden pastry strips with tiny mustard eyes for a quick Halloween tray."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather hot dogs, sheet crescent dough, egg and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Heat the oven to 190°C and line a baking tray."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Wind strips around each hot dog, leaving a small open space near one end for the face."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Add two mustard dots after baking and serve warm with ketchup.",
+     "cta": "Get the full Hot Dog Mummies recipe"
+    }
+   ]
+  },
+  {
+   "id": "spider-hot-dogs",
+   "title": "Spider Hot Dogs: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to mini hot dog spiders with pretzel-stick legs, made for a quick kid-friendly halloween platter.",
+   "recipeId": "spider-hot-dogs",
+   "poster": "assets/images/recipes/spider-hot-dogs-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Spider Hot Dogs",
+     "body": "Mini hot dog spiders with pretzel-stick legs, made for a quick kid-friendly Halloween platter."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather hot dogs, pretzel sticks, tablespoon oil and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Cut each hot dog into two short pieces and make four shallow holes along each side."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Warm in a skillet with a small amount of oil until the hot dogs are heated through."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Serve at once with ketchup, replacing pretzels if any soften on the platter.",
+     "cta": "Get the full Spider Hot Dogs recipe"
+    }
+   ]
+  },
+  {
+   "id": "mini-meatloaf-ghosts",
+   "title": "Mini Meatloaf Ghosts: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to tender individual meatloaves topped with piped potato ghosts for a warm halloween dinner.",
+   "recipeId": "mini-meatloaf-ghosts",
+   "poster": "assets/images/recipes/mini-meatloaf-ghosts-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Mini Meatloaf Ghosts",
+     "body": "Tender individual meatloaves topped with piped potato ghosts for a warm Halloween dinner."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather g ground beef, egg, cup breadcrumbs and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Heat the oven to 190°C and divide the seasoned meatloaf mixture into greased muffin cups."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Pipe the potatoes in tall swirls over each meatloaf to create a ghost shape."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Return to the oven for a few minutes only to warm the topping, then serve.",
+     "cta": "Get the full Mini Meatloaf Ghosts recipe"
+    }
+   ]
+  },
+  {
+   "id": "mummy-jalapeno-poppers",
+   "title": "Baked Mummy Jalapeño Poppers: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to cream-cheese jalapeño poppers wrapped in light pastry strips and baked until crisp.",
+   "recipeId": "mummy-jalapeno-poppers",
+   "poster": "assets/images/recipes/mummy-jalapeno-poppers-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Baked Mummy Jalapeño Poppers",
+     "body": "Cream-cheese jalapeño poppers wrapped in light pastry strips and baked until crisp."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather jalapeños, g cream cheese, cup cheddar and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Heat the oven to 190°C, halve the jalapeños and scrape out seeds and membranes with gloves if sensitive to chile oil."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Cut dough into thin strips and wind them over the filling, leaving a small face gap."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Add olive eyes after baking and cool five minutes before serving because the filling stays very hot.",
+     "cta": "Get the full Baked Mummy Jalapeño Poppers recipe"
+    }
+   ]
+  },
+  {
+   "id": "shrimp-cocktail-brain-dip",
+   "title": "Shrimp Cocktail Brain Dip: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to a chilled shrimp cocktail dip piped into a playful brain-like swirl for a halloween seafood starter.",
+   "recipeId": "shrimp-cocktail-brain-dip",
+   "poster": "assets/images/recipes/shrimp-cocktail-brain-dip-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Shrimp Cocktail Brain Dip",
+     "body": "A chilled shrimp cocktail dip piped into a playful brain-like swirl for a Halloween seafood starter."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather g cream cheese, cup cocktail sauce, tablespoon horseradish and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Blend cream cheese, half the cocktail sauce and horseradish until smooth enough to pipe."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Spoon the mixture into a piping bag with a round tip and pipe two winding brain-like lobes onto a chilled plate."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Serve cold with crackers and keep refrigerated between servings.",
+     "cta": "Get the full Shrimp Cocktail Brain Dip recipe"
+    }
+   ]
+  },
+  {
+   "id": "mummified-meatballs-potato-coffins",
+   "title": "Mummified Meatballs in Potato Skin Coffins: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to crisp potato-skin coffins holding saucy meatballs with cheese-strip mummy wraps.",
+   "recipeId": "mummified-meatballs-potato-coffins",
+   "poster": "assets/images/recipes/mummified-meatballs-potato-coffins-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Mummified Meatballs in Potato Skin Coffins",
+     "body": "Crisp potato-skin coffins holding saucy meatballs with cheese-strip mummy wraps."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather small baked potatoes, cooked meatballs, cup marinara and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Halve baked potatoes and scoop out most of the flesh, leaving a sturdy potato-skin shell."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Warm meatballs in marinara until hot throughout, then place one or two in each potato coffin."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Broil briefly until cheese melts and finish with olive eyes before serving.",
+     "cta": "Get the full Mummified Meatballs in Potato Skin Coffins recipe"
+    }
+   ]
+  },
+  {
+   "id": "crescent-mummy-hot-dogs",
+   "title": "Crescent Mummy Hot Dogs: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to bite-size crescent-wrapped hot dogs with a crisp flaky finish for halloween party snacking.",
+   "recipeId": "crescent-mummy-hot-dogs",
+   "poster": "assets/images/recipes/crescent-mummy-hot-dogs-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Crescent Mummy Hot Dogs",
+     "body": "Bite-size crescent-wrapped hot dogs with a crisp flaky finish for Halloween party snacking."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather package cocktail sausages, tube crescent dough, egg and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Heat the oven to 190°C and line a tray with parchment."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Leave a small open face area and brush pastry with egg for even browning."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Add mustard eyes after baking and serve warm.",
+     "cta": "Get the full Crescent Mummy Hot Dogs recipe"
+    }
+   ]
+  },
+  {
+   "id": "pumpkin-sloppy-joes",
+   "title": "Pumpkin Sloppy Joes: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to savory ground-beef sandwiches enriched with pumpkin purée, tomato and warm spices for autumn.",
+   "recipeId": "pumpkin-sloppy-joes",
+   "poster": "assets/images/recipes/pumpkin-sloppy-joes-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Pumpkin Sloppy Joes",
+     "body": "Savory ground-beef sandwiches enriched with pumpkin purée, tomato and warm spices for autumn."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather g ground beef, onion, diced, cup pumpkin purée and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Brown the beef and onion in a skillet, breaking the meat into small pieces and draining excess fat if needed."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Simmer gently until thick enough to spoon onto buns without running off."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Fill buns just before serving and offer pickles or slaw alongside.",
+     "cta": "Get the full Pumpkin Sloppy Joes recipe"
+    }
+   ]
+  },
+  {
+   "id": "spider-deviled-eggs",
+   "title": "Spider Deviled Eggs: A Halloween Recipe Story",
+   "description": "A short, practical visual guide to creamy deviled eggs topped with olive spiders for a classic, protein-rich halloween appetizer.",
+   "recipeId": "spider-deviled-eggs",
+   "poster": "assets/images/recipes/spider-deviled-eggs-generated.webp",
+   "slides": [
+    {
+     "eyebrow": "SCARY HALLOWEEN RECIPES",
+     "headline": "Spider Deviled Eggs",
+     "body": "Creamy deviled eggs topped with olive spiders for a classic, protein-rich Halloween appetizer."
+    },
+    {
+     "eyebrow": "GET READY",
+     "headline": "Start with the key components",
+     "body": "Gather large eggs, tablespoons mayonnaise, teaspoon Dijon mustard and set up your workspace before you begin."
+    },
+    {
+     "eyebrow": "PREP",
+     "headline": "Build the Halloween detail with care",
+     "body": "Hard-cook the eggs, cool in ice water and peel them carefully."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Let texture lead the timing",
+     "body": "Spoon or pipe the filling into the egg whites."
+    },
+    {
+     "eyebrow": "SERVE",
+     "headline": "Finish, cool, and share",
+     "body": "Keep chilled until serving and refrigerate promptly after the buffet.",
+     "cta": "Get the full Spider Deviled Eggs recipe"
+    }
+   ]
+  },
+  {
+   "id": "spaghetti-carbonara",
+   "title": "Spaghetti Carbonara: A Roman Classic Story",
+   "description": "Silky Roman spaghetti carbonara with crisp guanciale, Pecorino Romano, egg yolks and cracked black pepper, with no cream.",
+   "recipeId": "spaghetti-carbonara",
+   "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Spaghetti%20alla%20Carbonara.jpg",
+   "slides": [
+    {
+     "eyebrow": "ITALIAN CLASSICS",
+     "headline": "Silky carbonara, no cream",
+     "body": "400 g spaghetti, 180 g guanciale, egg yolks, Pecorino Romano and cracked black pepper make this Roman classic."
+    },
+    {
+     "eyebrow": "THE GUANCIALE",
+     "headline": "Start in a cold pan",
+     "body": "Put the guanciale strips into a cold wide skillet over medium-low heat and cook 8 to 10 minutes until deep golden and crisp at the edges."
+    },
+    {
+     "eyebrow": "THE SAUCE",
+     "headline": "A thick, spoonable paste",
+     "body": "Whisk 3 egg yolks and 1 whole egg, then stir in 100 g finely grated Pecorino and 2 teaspoons cracked black pepper."
+    },
+    {
+     "eyebrow": "THE PASTA",
+     "headline": "Just shy of al dente",
+     "body": "Cook the spaghetti about a minute less than the packet suggests, and save a mug of the cloudy pasta water before draining."
+    },
+    {
+     "eyebrow": "THE TOSS",
+     "headline": "Off the heat, toss fast",
+     "body": "Toss the spaghetti through the warm guanciale fat for about 30 seconds, then add the egg mixture away from the heat with splashes of pasta water until glossy."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve straight away",
+     "body": "Carbonara is best eaten immediately, in warm bowls with more Pecorino and cracked pepper.",
+     "cta": "Get the full Spaghetti Carbonara recipe"
+    }
+   ]
+  },
+  {
+   "id": "spinach-artichoke-dip",
+   "title": "Spinach Artichoke Dip: A Party Story",
+   "description": "Warm, cheesy spinach artichoke dip with a golden top, made for scooping with toasted bread, crackers or vegetable sticks.",
+   "recipeId": "spinach-artichoke-dip",
+   "poster": "https://pd.w.org/2022/09/5826329e008a580d7.42929757.jpg",
+   "slides": [
+    {
+     "eyebrow": "NEW YEAR PARTY FOOD",
+     "headline": "Warm, cheesy and golden",
+     "body": "A baked dip for scooping with toasted baguette, crackers or crisp vegetable sticks."
+    },
+    {
+     "eyebrow": "THE SECRET",
+     "headline": "Squeeze the spinach dry",
+     "body": "Squeeze 200 g thawed spinach hard in a clean tea towel until almost no water comes out, then chop 400 g drained artichoke hearts."
+    },
+    {
+     "eyebrow": "THE BASE",
+     "headline": "Smooth and glossy",
+     "body": "Beat 225 g softened cream cheese until smooth, then stir in 120 g sour cream and 80 g mayonnaise."
+    },
+    {
+     "eyebrow": "THE FOLD",
+     "headline": "Coat every green piece",
+     "body": "Fold in Parmesan, most of the 120 g mozzarella, garlic, salt and pepper, then the spinach and artichokes."
+    },
+    {
+     "eyebrow": "THE BAKE",
+     "headline": "190°C for 22 to 25 minutes",
+     "body": "Bake at 190°C (375°F) until the edges bubble and the cheese top melts into golden patches. Rest 5 minutes."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve warm",
+     "body": "The full recipe includes exact amounts, make-ahead guidance and reheating at 170°C (340°F).",
+     "cta": "Get the full Spinach Artichoke Dip recipe"
+    }
+   ]
+  },
+  {
+   "id": "baked-brie-with-honey",
+   "title": "Baked Brie with Honey: A Party Story",
+   "description": "A whole wheel of brie baked until it slumps, finished with honey, toasted walnuts and thyme.",
+   "recipeId": "baked-brie-with-honey",
+   "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Baked%20Brie.jpg",
+   "slides": [
+    {
+     "eyebrow": "NEW YEAR PARTY FOOD",
+     "headline": "A molten party centrepiece",
+     "body": "One 250 g wheel of brie, honey, walnuts and thyme, ready in about 25 minutes."
+    },
+    {
+     "eyebrow": "BEFORE BAKING",
+     "headline": "30 minutes out of the fridge",
+     "body": "Take the brie out about 30 minutes before baking so it warms evenly instead of staying firm in the middle."
+    },
+    {
+     "eyebrow": "THE TOP",
+     "headline": "Score, honey, walnuts",
+     "body": "Score the top rind in a shallow criss-cross, spoon over 2 tablespoons honey, and scatter 40 g chopped walnuts and thyme."
+    },
+    {
+     "eyebrow": "THE BAKE",
+     "headline": "180°C for 12 to 15 minutes",
+     "body": "Bake at 180°C (350°F) until the sides feel soft and giving and the centre is on the verge of oozing."
+    },
+    {
+     "eyebrow": "THE REST",
+     "headline": "Stand 5 minutes",
+     "body": "Leave it to stand 5 minutes, drizzle with a little more honey, and keep the rind on to hold the melted centre."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Scoop it up warm",
+     "body": "Serve with crackers, toasted baguette and apple or pear slices, best within about 30 minutes.",
+     "cta": "Get the full Baked Brie with Honey recipe"
+    }
+   ]
+  },
+  {
+   "id": "cocktail-meatballs",
+   "title": "Cocktail Meatballs: A Party Story",
+   "description": "Small, tender beef and pork meatballs simmered in a sweet, tangy glaze for cocktail sticks.",
+   "recipeId": "cocktail-meatballs",
+   "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Filipino%20bola-bola%20%28meatballs%29.jpg",
+   "slides": [
+    {
+     "eyebrow": "NEW YEAR PARTY FOOD",
+     "headline": "Small meatballs, shiny glaze",
+     "body": "Beef and pork meatballs in a sweet, tangy glaze, made for cocktail sticks."
+    },
+    {
+     "eyebrow": "THE MIX",
+     "headline": "Mix just until it holds",
+     "body": "Combine 450 g ground beef, 250 g ground pork, 60 g breadcrumbs, egg, grated onion, garlic, salt, pepper and smoked paprika."
+    },
+    {
+     "eyebrow": "THE SHAPE",
+     "headline": "2.5 cm balls, then chill",
+     "body": "Roll balls of about 2.5 cm and chill the tray for 15 minutes so they keep their shape in the heat."
+    },
+    {
+     "eyebrow": "THE BAKE",
+     "headline": "200°C for 14 to 16 minutes",
+     "body": "Bake at 200°C (400°F) until browned and cooked through."
+    },
+    {
+     "eyebrow": "THE GLAZE",
+     "headline": "Simmer 4 to 5 minutes",
+     "body": "Turn the meatballs in the ketchup, brown sugar, vinegar, Worcestershire and mustard glaze until shiny and well coated."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve warm with sticks",
+     "body": "Scatter with chopped parsley and serve warm from the pan or a warmed bowl.",
+     "cta": "Get the full Cocktail Meatballs recipe"
+    }
+   ]
+  },
+  {
+   "id": "jalapeno-poppers",
+   "title": "Jalapeño Poppers: A Party Story",
+   "description": "Fresh jalapeños filled with a cheesy, garlicky centre, crumbed and baked until crisp and golden.",
+   "recipeId": "jalapeno-poppers",
+   "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cooking-food-stuffed-jalapenos-peppers.jpg",
+   "slides": [
+    {
+     "eyebrow": "NEW YEAR PARTY FOOD",
+     "headline": "Crisp, cheesy, golden",
+     "body": "12 large jalapeños with a cheesy centre and a crisp panko crumb."
+    },
+    {
+     "eyebrow": "THE PEPPERS",
+     "headline": "Halve and scrape clean",
+     "body": "Halve the jalapeños lengthways and scrape out the seeds and pale membranes with a small spoon."
+    },
+    {
+     "eyebrow": "THE FILLING",
+     "headline": "Cream cheese and cheddar",
+     "body": "Stir 225 g cream cheese with 100 g sharp cheddar, spring onions, garlic, smoked paprika and salt."
+    },
+    {
+     "eyebrow": "THE CHILL",
+     "headline": "15 minutes to firm up",
+     "body": "Fill each pepper half, mounding slightly, then chill 15 minutes so the cheese firms before crumbing."
+    },
+    {
+     "eyebrow": "THE BAKE",
+     "headline": "200°C for 18 to 20 minutes",
+     "body": "Coat in flour, egg and 90 g panko, drizzle with oil, and bake at 200°C (400°F) until deep golden and crisp."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Rest 5 minutes first",
+     "body": "The filling is molten, so rest 5 minutes, then serve with sour cream or a cool dip.",
+     "cta": "Get the full Jalapeño Poppers recipe"
+    }
+   ]
+  },
+  {
+   "id": "tomato-bruschetta",
+   "title": "Tomato Bruschetta: A Party Story",
+   "description": "Crisp garlic-rubbed toast piled with juicy tomatoes, basil and olive oil, assembled at the last minute.",
+   "recipeId": "tomato-bruschetta",
+   "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/FreshMozzarellaBruschetta.jpg",
+   "slides": [
+    {
+     "eyebrow": "NEW YEAR PARTY FOOD",
+     "headline": "Crunchy toast, juicy tomatoes",
+     "body": "Garlic-rubbed baguette piled with tomatoes, basil and good olive oil."
+    },
+    {
+     "eyebrow": "THE TOMATOES",
+     "headline": "Drain for 10 minutes",
+     "body": "Dice 500 g ripe tomatoes and let the excess juice drain in a sieve for about 10 minutes to keep the toast crisp."
+    },
+    {
+     "eyebrow": "THE MIX",
+     "headline": "Let the flavours mingle",
+     "body": "Stir the tomatoes with red onion, 2 tablespoons olive oil, balsamic vinegar, torn basil, salt and pepper."
+    },
+    {
+     "eyebrow": "THE TOAST",
+     "headline": "200°C for 6 to 8 minutes",
+     "body": "Brush 12 baguette slices with olive oil and bake at 200°C (400°F), turning once, until crisp and golden at the edges."
+    },
+    {
+     "eyebrow": "THE GARLIC",
+     "headline": "Rub while hot",
+     "body": "Rub one side of each hot toast with the cut garlic clove, then spoon the tomato mixture over the garlic side."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve immediately",
+     "body": "Finish with extra basil and a thread of olive oil before the juices soften the crunch.",
+     "cta": "Get the full Tomato Bruschetta recipe"
+    }
+   ]
+  },
+  {
+   "id": "mini-quiches",
+   "title": "Mini Quiches: A Party Story",
+   "description": "Little pastry cases filled with soft egg custard, cheese, spinach and sweet peppers, baked until just set.",
+   "recipeId": "mini-quiches",
+   "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Quiche%20lorraine%2004.jpg",
+   "slides": [
+    {
+     "eyebrow": "NEW YEAR PARTY FOOD",
+     "headline": "Two-bite pastry cases",
+     "body": "12 mini quiches with egg custard, cheese, spinach and sweet red pepper."
+    },
+    {
+     "eyebrow": "THE VEGETABLES",
+     "headline": "Soften, wilt, squeeze dry",
+     "body": "Soften onion and red pepper about 5 minutes, wilt 60 g spinach, then press out as much liquid as you can."
+    },
+    {
+     "eyebrow": "THE PASTRY",
+     "headline": "Chill 10 minutes",
+     "body": "Press 12 pastry rounds of about 9 cm into a muffin tin and chill 10 minutes so they hold their shape."
+    },
+    {
+     "eyebrow": "THE CUSTARD",
+     "headline": "Eggs, cream and cheese",
+     "body": "Whisk 4 eggs with 180 ml cream, salt, pepper and nutmeg, then stir in 80 g grated Gruyère or mature cheddar."
+    },
+    {
+     "eyebrow": "THE BAKE",
+     "headline": "190°C for 20 to 22 minutes",
+     "body": "Fill each case about three-quarters full and bake at 190°C (375°F) until golden with only the faintest wobble."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Warm or room temperature",
+     "body": "Rest 5 minutes in the tin, then lift out and serve warm or at room temperature.",
+     "cta": "Get the full Mini Quiches recipe"
+    }
+   ]
+  },
+  {
+   "id": "bacon-wrapped-dates",
+   "title": "Bacon Wrapped Dates: A Party Story",
+   "description": "Sweet Medjool dates stuffed with almonds, wrapped in streaky bacon and roasted until crisp and caramelised.",
+   "recipeId": "bacon-wrapped-dates",
+   "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Grilled%20dates%2C%20wrapped%20in%20prosciutto%2C%20stuffed%20with%20blue%20cheese%20-%20San%20Francisco%2C%20CA.jpg",
+   "slides": [
+    {
+     "eyebrow": "NEW YEAR PARTY FOOD",
+     "headline": "Sweet, salty and crisp",
+     "body": "24 Medjool dates, each stuffed with an almond and wrapped in streaky bacon."
+    },
+    {
+     "eyebrow": "THE STUFFING",
+     "headline": "One almond per date",
+     "body": "Slit each date, remove the stone, and press a whole blanched almond into the middle."
+    },
+    {
+     "eyebrow": "THE WRAP",
+     "headline": "Seam underneath",
+     "body": "Wrap each date snugly in a half slice of bacon, keeping the seam underneath so it stays closed."
+    },
+    {
+     "eyebrow": "THE SEASONING",
+     "headline": "Paprika and pepper",
+     "body": "Arrange seam-side down with space between them, then dust with 1/2 teaspoon smoked paprika and black pepper."
+    },
+    {
+     "eyebrow": "THE ROAST",
+     "headline": "200°C for 16 to 18 minutes",
+     "body": "Roast at 200°C (400°F), turning once halfway, until the bacon is crisp and the date edges caramelise."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Serve warm",
+     "body": "Drain briefly on kitchen paper and serve warm, with cocktail sticks if you like.",
+     "cta": "Get the full Bacon Wrapped Dates recipe"
+    }
+   ]
+  },
+  {
+   "id": "chocolate-fondue",
+   "title": "Chocolate Fondue: A Party Story",
+   "description": "A pot of glossy melted chocolate for dipping strawberries, banana, marshmallows and cake cubes.",
+   "recipeId": "chocolate-fondue",
+   "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Chocolate%20strawberries.jpg",
+   "slides": [
+    {
+     "eyebrow": "NEW YEAR DESSERT",
+     "headline": "A pot of glossy chocolate",
+     "body": "300 g dark chocolate melted with cream, ready for strawberries, banana, marshmallows and cake cubes."
+    },
+    {
+     "eyebrow": "THE CREAM",
+     "headline": "Steaming, never boiling",
+     "body": "Heat 200 ml cream with milk and honey until steaming with small bubbles at the edge, but do not let it boil."
+    },
+    {
+     "eyebrow": "THE MELT",
+     "headline": "Wait 2 minutes",
+     "body": "Pour the hot cream over the chopped chocolate, wait 2 minutes without touching it, then stir slowly from the centre."
+    },
+    {
+     "eyebrow": "THE FINISH",
+     "headline": "Vanilla and a pinch of salt",
+     "body": "Stir in 1 teaspoon vanilla and salt until the fondue coats a strawberry thickly and falls in a slow ribbon."
+    },
+    {
+     "eyebrow": "THE TEXTURE",
+     "headline": "Loosen or thicken gently",
+     "body": "Add a splash more warm milk if too thick, or a few extra chocolate pieces if it seems thin."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Dip straight away",
+     "body": "Serve in a warmed bowl or fondue pot over a low flame, with the dippers arranged around it.",
+     "cta": "Get the full Chocolate Fondue recipe"
+    }
+   ]
+  },
+  {
+   "id": "sparkling-party-punch",
+   "title": "Sparkling Party Punch: A Party Story",
+   "description": "A bright, fizzy non-alcoholic punch with cranberry, orange and pineapple, poured over ice.",
+   "recipeId": "sparkling-party-punch",
+   "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Fruit%20drink.jpg",
+   "slides": [
+    {
+     "eyebrow": "NEW YEAR PARTY DRINK",
+     "headline": "Everyone can raise a glass",
+     "body": "A non-alcoholic cranberry, orange and pineapple punch with plenty of fizz."
+    },
+    {
+     "eyebrow": "THE CHILL",
+     "headline": "Cold keeps the fizz alive",
+     "body": "Chill every juice and the sparkling water well in advance so the ice melts slowly."
+    },
+    {
+     "eyebrow": "THE BASE",
+     "headline": "Taste before the fizz",
+     "body": "Stir 750 ml cranberry, 500 ml orange and 500 ml pineapple juice with 2 tablespoons lime juice, then taste and adjust."
+    },
+    {
+     "eyebrow": "THE ICE",
+     "headline": "Plenty of it",
+     "body": "Add plenty of ice, orange and lime slices, and 150 g cranberries that float like little decorations."
+    },
+    {
+     "eyebrow": "THE FIZZ",
+     "headline": "Last moment, one gentle stir",
+     "body": "Pour in 750 ml sparkling water or lemon-lime soda at the very last moment, stirring once gently."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Ladle while lively",
+     "body": "Scatter mint leaves over the top and serve straight away while it is still fizzy.",
+     "cta": "Get the full Sparkling Party Punch recipe"
+    }
+   ]
+  },
+  {
+   "id": "tiramisu",
+   "title": "Tiramisu: A Make-Ahead Dessert Story",
+   "description": "Coffee-soaked ladyfingers layered with light mascarpone cream and cocoa, chilled until slices hold their shape.",
+   "recipeId": "tiramisu",
+   "poster": "https://pd.w.org/2026/04/27569f2114503a8b2.88800969.jpeg",
+   "slides": [
+    {
+     "eyebrow": "NEW YEAR DESSERT",
+     "headline": "Layers that slice cleanly",
+     "body": "Coffee-soaked ladyfingers, mascarpone cream and a dusting of cocoa."
+    },
+    {
+     "eyebrow": "THE CREAM",
+     "headline": "Soft peaks only",
+     "body": "Beat 500 g room-temperature mascarpone with icing sugar, vanilla and salt, then whip 300 ml cold cream to soft peaks."
+    },
+    {
+     "eyebrow": "THE FOLD",
+     "headline": "Three additions",
+     "body": "Fold the whipped cream into the mascarpone in three additions, keeping as much air as you can."
+    },
+    {
+     "eyebrow": "THE DIP",
+     "headline": "2 seconds per side",
+     "body": "Dip each of the 24 ladyfingers in cooled coffee with cocoa for about 2 seconds per side, moistened not falling apart."
+    },
+    {
+     "eyebrow": "THE LAYERS",
+     "headline": "Half, then half again",
+     "body": "Layer half the biscuits and half the cream in a dish of about 20 by 20 cm, then repeat and smooth the top."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Chill at least 6 hours",
+     "body": "Chill at least 6 hours, ideally overnight, dust with cocoa before serving, and cut with a hot, dry knife.",
+     "cta": "Get the full Tiramisu recipe"
+    }
+   ]
+  },
+  {
+   "id": "orange-chicken",
+   "title": "Orange Chicken: A BiteSparks Recipe Story",
+   "description": "Crisp golden chicken pieces coated in a bright, sticky orange sauce with ginger and a gentle chili warmth, ready to serve over jasmine rice with steamed broccoli.",
+   "recipeId": "orange-chicken",
+   "poster": "assets/images/recipes/orange-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CRISP AND STICKY",
+     "headline": "Orange chicken, homemade",
+     "body": "Golden chicken pieces in a bright orange glaze with ginger and gentle chili warmth."
+    },
+    {
+     "eyebrow": "THE COATING",
+     "headline": "Cornstarch does the crisping",
+     "body": "Toss 700 g chicken thigh pieces in 60 g cornstarch with salt and pepper."
+    },
+    {
+     "eyebrow": "THE FRY",
+     "headline": "Batches, 5 to 6 minutes",
+     "body": "Cook in hot oil until crisp and 74°C (165°F) through the centre."
+    },
+    {
+     "eyebrow": "THE SAUCE",
+     "headline": "Orange, honey and soy",
+     "body": "Simmer orange juice, zest, soy sauce, honey, vinegar, garlic and ginger for 3 to 4 minutes."
+    },
+    {
+     "eyebrow": "THE GLAZE",
+     "headline": "Glossy in a minute",
+     "body": "Stir in a cornstarch slurry, toss the chicken through and rest 2 minutes."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Rice and broccoli",
+     "body": "Scatter spring onions and sesame seeds and serve hot.",
+     "cta": "Get the full Orange Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "chicken-spaghetti",
+   "title": "Chicken Spaghetti: A BiteSparks Recipe Story",
+   "description": "A comforting baked spaghetti with tender chicken, sweet peppers and a creamy tomato-cheese sauce that stays saucy, never dry.",
+   "recipeId": "chicken-spaghetti",
+   "poster": "assets/images/recipes/chicken-spaghetti-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "COMFORT IN A DISH",
+     "headline": "Baked chicken spaghetti",
+     "body": "Tender chicken and spaghetti in a creamy tomato-cheese sauce that stays saucy."
+    },
+    {
+     "eyebrow": "THE PASTA",
+     "headline": "2 minutes shy",
+     "body": "Cook 350 g spaghetti 2 minutes less than the packet time and save the pasta water."
+    },
+    {
+     "eyebrow": "THE SAUCE",
+     "headline": "Tomato meets cream cheese",
+     "body": "Simmer tomatoes and stock for 8 minutes, then melt in 150 g cream cheese."
+    },
+    {
+     "eyebrow": "THE MIX",
+     "headline": "Glossy, not stiff",
+     "body": "Fold in chicken and pasta with splashes of pasta water until it shines."
+    },
+    {
+     "eyebrow": "THE BAKE",
+     "headline": "15 minutes at 190°C",
+     "body": "Top with cheddar and Parmesan and bake at 190°C (375°F) until bubbling."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Rest, then parsley",
+     "body": "Rest 5 minutes, scatter parsley and serve from the dish.",
+     "cta": "Get the full Chicken Spaghetti recipe"
+    }
+   ]
+  },
+  {
+   "id": "savory-ground-chicken-skillet",
+   "title": "Savory Ground Chicken Skillet: A BiteSparks Recipe Story",
+   "description": "A fast, flexible ground chicken dinner with garlic, ginger and crunchy vegetables, ready to spoon into lettuce cups, rice bowls or warm flatbreads.",
+   "recipeId": "savory-ground-chicken-skillet",
+   "poster": "assets/images/recipes/savory-ground-chicken-skillet-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "ONE PAN, BIG FLAVOUR",
+     "headline": "Ground chicken skillet",
+     "body": "Garlic, ginger and crunchy vegetables in a glossy soy-lime sauce."
+    },
+    {
+     "eyebrow": "THE BROWN",
+     "headline": "Leave it alone 3 minutes",
+     "body": "Undisturbed contact with the hot pan builds the savoury crust."
+    },
+    {
+     "eyebrow": "THE CRUMBLE",
+     "headline": "No pink remains",
+     "body": "Break into small pieces and cook to 74°C (165°F)."
+    },
+    {
+     "eyebrow": "THE VEGETABLES",
+     "headline": "Just tender, still crunchy",
+     "body": "Onion, carrot and red pepper need only 4 minutes."
+    },
+    {
+     "eyebrow": "THE SAUCE",
+     "headline": "Soy, honey and lime",
+     "body": "Add peas and simmer 2 minutes until glossy."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Rice bowls or lettuce cups",
+     "body": "Finish with spring onions and sesame seeds.",
+     "cta": "Get the full Savory Ground Chicken Skillet recipe"
+    }
+   ]
+  },
+  {
+   "id": "chicken-shawarma",
+   "title": "Chicken Shawarma: A BiteSparks Recipe Story",
+   "description": "Warmly spiced chicken with crisp edges, garlic yogurt and crunchy salad, wrapped in soft flatbread for a generous homemade shawarma.",
+   "recipeId": "chicken-shawarma",
+   "poster": "assets/images/recipes/chicken-shawarma-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "WRAPPED AND WARM",
+     "headline": "Homemade chicken shawarma",
+     "body": "Warmly spiced chicken, garlic yogurt and crunchy salad in soft flatbread."
+    },
+    {
+     "eyebrow": "THE MARINADE",
+     "headline": "Yogurt and warm spices",
+     "body": "Coat 700 g chicken thigh and marinate at least 30 minutes, ideally 4 hours."
+    },
+    {
+     "eyebrow": "THE ROAST",
+     "headline": "220°C for crisp edges",
+     "body": "Roast 16 to 18 minutes at 220°C (425°F) to 74°C (165°F)."
+    },
+    {
+     "eyebrow": "THE SLICE",
+     "headline": "Rest, then ribbon",
+     "body": "Rest 5 minutes and slice thinly across the grain."
+    },
+    {
+     "eyebrow": "THE WRAP",
+     "headline": "Cabbage, tomato, yogurt",
+     "body": "Fill warm flatbreads generously and roll tightly."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Toast the seam",
+     "body": "One minute seam-side down gives a crisp outside.",
+     "cta": "Get the full Chicken Shawarma recipe"
+    }
+   ]
+  },
+  {
+   "id": "juicy-shredded-chicken",
+   "title": "Juicy Shredded Chicken: A BiteSparks Recipe Story",
+   "description": "Simple poached chicken that shreds into moist strands, ready for tacos, salads, soups, sandwiches and meal prep all week.",
+   "recipeId": "juicy-shredded-chicken",
+   "poster": "assets/images/recipes/juicy-shredded-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "MEAL PREP STAPLE",
+     "headline": "Juicy shredded chicken",
+     "body": "Moist poached strands ready for tacos, salads, soups and sandwiches."
+    },
+    {
+     "eyebrow": "THE POACH",
+     "headline": "Gentle simmer only",
+     "body": "Cover 900 g chicken with stock, onion, garlic and bay; never boil hard."
+    },
+    {
+     "eyebrow": "THE TIMING",
+     "headline": "16 to 20 minutes",
+     "body": "Cook covered until the centre reaches 74°C (165°F)."
+    },
+    {
+     "eyebrow": "THE REST",
+     "headline": "8 minutes, save the liquid",
+     "body": "Reserve 250 ml of the poaching liquid before shredding."
+    },
+    {
+     "eyebrow": "THE SHRED",
+     "headline": "Two forks, warm chicken",
+     "body": "Toss with olive oil, lemon, paprika and spoonfuls of liquid."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "All week long",
+     "body": "Use at once or chill in its liquid for up to 4 days.",
+     "cta": "Get the full Juicy Shredded Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "tuscan-chicken",
+   "title": "Tuscan Chicken: A BiteSparks Recipe Story",
+   "description": "Golden chicken simmered in a creamy garlic sauce with sun-dried tomatoes and spinach — it tastes like a restaurant dish but comes together in one pan.",
+   "recipeId": "tuscan-chicken",
+   "poster": "assets/images/recipes/tuscan-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "ONE PAN, RESTAURANT FEEL",
+     "headline": "Tuscan chicken",
+     "body": "Golden chicken in creamy garlic sauce with sun-dried tomatoes and spinach."
+    },
+    {
+     "eyebrow": "THE SEAR",
+     "headline": "5 to 6 minutes a side",
+     "body": "Season with Italian herbs and paprika and sear until deeply golden."
+    },
+    {
+     "eyebrow": "THE SAUCE",
+     "headline": "Stock, cream, Parmesan",
+     "body": "Simmer 3 minutes in the same pan, scraping up the browned bits."
+    },
+    {
+     "eyebrow": "THE FINISH",
+     "headline": "Back in to simmer",
+     "body": "Cook 5 to 7 minutes more to 74°C (165°F) as the sauce thickens."
+    },
+    {
+     "eyebrow": "THE GREENS",
+     "headline": "Spinach last",
+     "body": "Fold in 100 g baby spinach until just wilted, plus lemon zest and basil."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Bread for the sauce",
+     "body": "Serve with pasta, mashed potato or crusty bread.",
+     "cta": "Get the full Tuscan Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "chipotle-chicken",
+   "title": "Chipotle Chicken: A BiteSparks Recipe Story",
+   "description": "Smoky, tangy and just spicy enough, this chipotle chicken is perfect sliced over rice bowls with corn, beans and avocado.",
+   "recipeId": "chipotle-chicken",
+   "poster": "assets/images/recipes/chipotle-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "SMOKY AND TANGY",
+     "headline": "Chipotle chicken",
+     "body": "Charred-edged chicken for rice bowls with corn, beans and avocado."
+    },
+    {
+     "eyebrow": "THE MARINADE",
+     "headline": "Chipotle, lime, honey",
+     "body": "Blend 2 chipotle peppers with adobo, lime, garlic and warm spices."
+    },
+    {
+     "eyebrow": "THE WAIT",
+     "headline": "30 minutes to 8 hours",
+     "body": "Longer marinating means deeper smoky flavour."
+    },
+    {
+     "eyebrow": "THE COOK",
+     "headline": "6 to 7 minutes a side",
+     "body": "Hot skillet or grill pan until charred at the edges and 74°C (165°F)."
+    },
+    {
+     "eyebrow": "THE REST",
+     "headline": "5 minutes, then slice",
+     "body": "Slice thickly and spoon over the pan juices."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Build the bowl",
+     "body": "Rice, corn, black beans, coriander and extra lime.",
+     "cta": "Get the full Chipotle Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "easy-chicken-pot-pie",
+   "title": "Easy Chicken Pot Pie: A BiteSparks Recipe Story",
+   "description": "Flaky pastry over a creamy filling of chicken, peas, carrots and herbs — the coziest way to turn leftover chicken into a celebration.",
+   "recipeId": "easy-chicken-pot-pie",
+   "poster": "assets/images/recipes/easy-chicken-pot-pie-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "COZY AND GOLDEN",
+     "headline": "Easy chicken pot pie",
+     "body": "Flaky puff pastry over creamy chicken, peas, carrots and herbs."
+    },
+    {
+     "eyebrow": "THE VEGETABLES",
+     "headline": "7 minutes in butter",
+     "body": "Onion, carrots and celery soften until sweet."
+    },
+    {
+     "eyebrow": "THE SAUCE",
+     "headline": "Flour, stock, milk",
+     "body": "Whisk gradually and simmer 4 minutes until thick and smooth."
+    },
+    {
+     "eyebrow": "THE FILLING",
+     "headline": "Chicken, peas, thyme",
+     "body": "Stir 600 g cooked chicken through the creamy sauce."
+    },
+    {
+     "eyebrow": "THE LID",
+     "headline": "Cold pastry, egg wash",
+     "body": "Crimp, vent and bake 25 to 30 minutes at 200°C (400°F)."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Rest 10 minutes",
+     "body": "Let the filling set, scatter parsley and spoon it out.",
+     "cta": "Get the full Easy Chicken Pot Pie recipe"
+    }
+   ]
+  },
+  {
+   "id": "lemon-chicken",
+   "title": "Lemon Chicken: A BiteSparks Recipe Story",
+   "description": "Bright lemon, garlic and herbs make this pan chicken fresh and glossy, with a sauce you will want to spoon over everything.",
+   "recipeId": "lemon-chicken",
+   "poster": "assets/images/recipes/lemon-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "BRIGHT AND GLOSSY",
+     "headline": "Lemon chicken",
+     "body": "Garlic, herbs and a lemon sauce worth spooning over everything."
+    },
+    {
+     "eyebrow": "THE PREP",
+     "headline": "Pound, then flour",
+     "body": "Even thickness plus a light flour coat for a golden sear."
+    },
+    {
+     "eyebrow": "THE SEAR",
+     "headline": "5 to 6 minutes a side",
+     "body": "Cook to 74°C (165°F) and set aside."
+    },
+    {
+     "eyebrow": "THE SAUCE",
+     "headline": "Lemon, stock, honey",
+     "body": "Simmer 4 minutes until slightly syrupy, lemon slices in at the end."
+    },
+    {
+     "eyebrow": "THE RETURN",
+     "headline": "2 minutes in the sauce",
+     "body": "Turn the chicken through the gloss and warm it through."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Parsley and plenty of sauce",
+     "body": "Rice, potatoes or green beans alongside.",
+     "cta": "Get the full Lemon Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "creamy-chicken-pasta",
+   "title": "Creamy Chicken Pasta: A BiteSparks Recipe Story",
+   "description": "Silky garlic-Parmesan sauce clings to every twist of pasta, with juicy chicken and sweet peas for a weeknight favourite.",
+   "recipeId": "creamy-chicken-pasta",
+   "poster": "assets/images/recipes/creamy-chicken-pasta-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "SILKY AND SIMPLE",
+     "headline": "Creamy chicken pasta",
+     "body": "Garlic-Parmesan sauce, juicy chicken and sweet peas in every bite."
+    },
+    {
+     "eyebrow": "THE PASTA",
+     "headline": "Save the water",
+     "body": "Cook 350 g penne al dente and reserve 250 ml pasta water."
+    },
+    {
+     "eyebrow": "THE CHICKEN",
+     "headline": "Paprika and herbs",
+     "body": "Sear 6 to 8 minutes until golden and 74°C (165°F)."
+    },
+    {
+     "eyebrow": "THE SAUCE",
+     "headline": "Stock, cream, Parmesan",
+     "body": "Simmer 4 minutes, melt in the cheese, add peas and chicken."
+    },
+    {
+     "eyebrow": "THE TOSS",
+     "headline": "Glossy, not heavy",
+     "body": "Splash in pasta water until the sauce clings to every twist."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Basil and extra Parmesan",
+     "body": "Rest 2 minutes and serve straight from the pan.",
+     "cta": "Get the full Creamy Chicken Pasta recipe"
+    }
+   ]
+  },
+  {
+   "id": "herb-butter-chicken-breast",
+   "title": "Herb-Butter Chicken Breast: A BiteSparks Recipe Story",
+   "description": "A reliable method for juicy chicken breast with a golden crust, finished in foaming herb butter with garlic and lemon.",
+   "recipeId": "herb-butter-chicken-breast",
+   "poster": "assets/images/recipes/herb-butter-chicken-breast-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "JUICY, EVERY TIME",
+     "headline": "Herb-butter chicken breast",
+     "body": "Golden crust, foaming garlic-thyme butter and a squeeze of lemon."
+    },
+    {
+     "eyebrow": "THE PREP",
+     "headline": "Even 2 cm thickness",
+     "body": "Pound, then season with paprika, garlic powder, salt and pepper."
+    },
+    {
+     "eyebrow": "THE SEAR",
+     "headline": "6 minutes, no touching",
+     "body": "Undisturbed contact builds the deep golden crust."
+    },
+    {
+     "eyebrow": "THE FLIP",
+     "headline": "5 to 7 minutes more",
+     "body": "Cook until the centre reaches 74°C (165°F)."
+    },
+    {
+     "eyebrow": "THE BASTE",
+     "headline": "Foaming herb butter",
+     "body": "Spoon butter, garlic and thyme over the chicken for 1 minute."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Rest, slice, spoon",
+     "body": "Rest 5 minutes, slice and pour over the pan butter.",
+     "cta": "Get the full Herb-Butter Chicken Breast recipe"
+    }
+   ]
+  },
+  {
+   "id": "crispy-baked-chicken-legs",
+   "title": "Crispy Baked Chicken Legs: A BiteSparks Recipe Story",
+   "description": "Crackling skin, juicy meat and a smoky spice rub, all from the oven with almost no hands-on time.",
+   "recipeId": "crispy-baked-chicken-legs",
+   "poster": "assets/images/recipes/crispy-baked-chicken-legs-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CRACKLING SKIN",
+     "headline": "Crispy baked chicken legs",
+     "body": "Smoky spice rub, juicy meat and almost no hands-on time."
+    },
+    {
+     "eyebrow": "THE DRY",
+     "headline": "Paper towel first",
+     "body": "Pat 8 drumsticks very dry — dry skin crisps, wet skin steams."
+    },
+    {
+     "eyebrow": "THE RUB",
+     "headline": "Smoky and a little sweet",
+     "body": "Paprika, garlic, onion, brown sugar and baking powder for blistering."
+    },
+    {
+     "eyebrow": "THE SETUP",
+     "headline": "Rack, skin-side up",
+     "body": "Space between pieces lets hot air crisp every side."
+    },
+    {
+     "eyebrow": "THE BAKE",
+     "headline": "38 to 42 minutes at 220°C",
+     "body": "Bake at 220°C (425°F), turning once, to at least 74°C (165°F)."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Rest uncovered",
+     "body": "Five minutes uncovered, then lemon wedges and parsley.",
+     "cta": "Get the full Crispy Baked Chicken Legs recipe"
+    }
+   ]
+  },
+  {
+   "id": "homemade-chicken-stock",
+   "title": "Homemade Chicken Stock: A BiteSparks Recipe Story",
+   "description": "A clear, golden stock that makes soups, sauces and rice taste homemade in the best way — freeze it in portions for easy cooking.",
+   "recipeId": "homemade-chicken-stock",
+   "poster": "assets/images/recipes/homemade-chicken-stock-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "LIQUID GOLD",
+     "headline": "Homemade chicken stock",
+     "body": "Clear and golden, ready to make soups, sauces and rice taste homemade."
+    },
+    {
+     "eyebrow": "THE POT",
+     "headline": "Bones and aromatics",
+     "body": "1.2 kg chicken bones with onion, carrot, celery, garlic and herbs."
+    },
+    {
+     "eyebrow": "THE START",
+     "headline": "Cold water, slow rise",
+     "body": "Cover with 2.5 litres cold water and skim the foam as it heats."
+    },
+    {
+     "eyebrow": "THE SIMMER",
+     "headline": "Barely bubbling, 2 1/2 hours",
+     "body": "A gentle simmer keeps it clear; a hard boil turns it cloudy."
+    },
+    {
+     "eyebrow": "THE STRAIN",
+     "headline": "Fine sieve, no pressing",
+     "body": "Chill, lift off the solid fat, then season lightly with salt."
+    },
+    {
+     "eyebrow": "READY TO USE",
+     "headline": "Freeze in portions",
+     "body": "Four days in the fridge or 3 months in the freezer.",
+     "cta": "Get the full Homemade Chicken Stock recipe"
+    }
+   ]
+  },
+  {
+   "id": "golden-chicken-thighs",
+   "title": "Golden Chicken Thighs: A BiteSparks Recipe Story",
+   "description": "Bone-in thighs roasted until the skin turns deep gold, with garlic and herbs tucked underneath for extra flavour.",
+   "recipeId": "golden-chicken-thighs",
+   "poster": "assets/images/recipes/golden-chicken-thighs-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "DEEP GOLD SKIN",
+     "headline": "Golden chicken thighs",
+     "body": "Bone-in thighs roasted crisp with garlic, lemon and herbs."
+    },
+    {
+     "eyebrow": "THE DRY",
+     "headline": "Pat them properly dry",
+     "body": "Dry skin is the secret to crispness."
+    },
+    {
+     "eyebrow": "THE RUB",
+     "headline": "Under the skin too",
+     "body": "Oil, salt, paprika, garlic powder and thyme, worked into every fold."
+    },
+    {
+     "eyebrow": "THE PAN",
+     "headline": "Garlic and lemon underneath",
+     "body": "Skin-side up with space between each thigh."
+    },
+    {
+     "eyebrow": "THE ROAST",
+     "headline": "30 to 35 minutes at 210°C",
+     "body": "Roast at 210°C (410°F) to at least 74°C (165°F)."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Pan juices over the top",
+     "body": "Rest 5 minutes and spoon over the garlicky juices.",
+     "cta": "Get the full Golden Chicken Thighs recipe"
+    }
+   ]
+  },
+  {
+   "id": "instant-pot-salsa-chicken",
+   "title": "Instant Pot Salsa Chicken: A BiteSparks Recipe Story",
+   "description": "Three-ingredient magic: chicken pressure-cooked in salsa until it shreds effortlessly for tacos, burrito bowls and nachos.",
+   "recipeId": "instant-pot-salsa-chicken",
+   "poster": "assets/images/recipes/instant-pot-salsa-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "THREE-INGREDIENT MAGIC",
+     "headline": "Instant Pot salsa chicken",
+     "body": "Pressure-cooked in salsa until it shreds effortlessly."
+    },
+    {
+     "eyebrow": "THE LAYER",
+     "headline": "Stock, chicken, seasoning",
+     "body": "900 g chicken in one layer with taco seasoning and cumin."
+    },
+    {
+     "eyebrow": "THE SALSA",
+     "headline": "On top, do not stir",
+     "body": "Spoon 350 g chunky salsa over to protect the base."
+    },
+    {
+     "eyebrow": "THE COOK",
+     "headline": "12 minutes on high",
+     "body": "12 minutes for breast, 14 for thigh, then 8 minutes natural release."
+    },
+    {
+     "eyebrow": "THE SHRED",
+     "headline": "Right in the pot",
+     "body": "Pull apart with two forks and stir through the sauce with lime."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Tacos or burrito bowls",
+     "body": "Warm tortillas, or rice with beans, avocado and coriander.",
+     "cta": "Get the full Instant Pot Salsa Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "korean-fried-chicken",
+   "title": "Korean Fried Chicken: A BiteSparks Recipe Story",
+   "description": "Double-fried for a shattering crust, then glazed in a sweet-spicy gochujang sauce with sesame and spring onion.",
+   "recipeId": "korean-fried-chicken",
+   "poster": "assets/images/recipes/korean-fried-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "SHATTERING CRUST",
+     "headline": "Korean fried chicken",
+     "body": "Double-fried, then glazed in sweet-spicy gochujang sauce."
+    },
+    {
+     "eyebrow": "THE COAT",
+     "headline": "Cornstarch and flour",
+     "body": "Coat 800 g chicken chunks and rest 10 minutes so it adheres."
+    },
+    {
+     "eyebrow": "THE FIRST FRY",
+     "headline": "5 minutes at 175°C",
+     "body": "Fry in batches at 175°C (350°F) until pale golden, then drain."
+    },
+    {
+     "eyebrow": "THE SECOND FRY",
+     "headline": "2 to 3 minutes more",
+     "body": "Back into hot oil until deeply crisp and 74°C (165°F)."
+    },
+    {
+     "eyebrow": "THE GLAZE",
+     "headline": "Gochujang and honey",
+     "body": "Simmer the sauce 2 minutes until glossy, toss at the last moment."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Sesame and spring onion",
+     "body": "Scatter and serve immediately, while it crackles.",
+     "cta": "Get the full Korean Fried Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "secret-chicken-sandwich-sauce",
+   "title": "Secret Chicken Sandwich Sauce: A BiteSparks Recipe Story",
+   "description": "A tangy, smoky, honey-kissed sauce for crispy chicken sandwiches, with a simple crunchy chicken fillet to carry it.",
+   "recipeId": "secret-chicken-sandwich-sauce",
+   "poster": "assets/images/recipes/secret-chicken-sandwich-sauce-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "THE SECRET IS THE SAUCE",
+     "headline": "Secret chicken sandwich sauce",
+     "body": "Tangy, smoky and honey-kissed, on a crunchy chicken fillet."
+    },
+    {
+     "eyebrow": "THE SAUCE",
+     "headline": "Whisk and chill",
+     "body": "Mayonnaise, honey, mustard, barbecue sauce, lemon and paprika."
+    },
+    {
+     "eyebrow": "THE COAT",
+     "headline": "Press it on firmly",
+     "body": "Seasoned flour pressed into a craggy crust on each fillet."
+    },
+    {
+     "eyebrow": "THE FRY",
+     "headline": "5 to 6 minutes a side",
+     "body": "Shallow-fry until crisp, golden and 74°C (165°F)."
+    },
+    {
+     "eyebrow": "THE BUN",
+     "headline": "Toasted brioche",
+     "body": "Golden edges stand up to plenty of sauce."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Sauce both halves",
+     "body": "Lettuce, pickles, hot chicken — serve at once.",
+     "cta": "Get the full Secret Chicken Sandwich Sauce recipe"
+    }
+   ]
+  },
+  {
+   "id": "classic-chicken-casserole",
+   "title": "Classic Chicken Casserole: A BiteSparks Recipe Story",
+   "description": "A bubbling family casserole with chicken, vegetables and a creamy sauce under a golden cheesy crumb.",
+   "recipeId": "classic-chicken-casserole",
+   "poster": "assets/images/recipes/classic-chicken-casserole-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "BUBBLING AND GOLDEN",
+     "headline": "Classic chicken casserole",
+     "body": "Chicken and vegetables in creamy sauce under a cheesy crumb."
+    },
+    {
+     "eyebrow": "THE BASE",
+     "headline": "Onion and carrot in butter",
+     "body": "Cook 6 minutes until softened and sweet."
+    },
+    {
+     "eyebrow": "THE SAUCE",
+     "headline": "Flour, stock, cream",
+     "body": "Add gradually and simmer until thick and smooth."
+    },
+    {
+     "eyebrow": "THE FILLING",
+     "headline": "Chicken, rice, peas",
+     "body": "Fold in 700 g cooked chicken with thyme and seasoning."
+    },
+    {
+     "eyebrow": "THE TOP",
+     "headline": "Cheddar and breadcrumbs",
+     "body": "Bake 25 to 30 minutes at 190°C (375°F) until golden."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Rest, then parsley",
+     "body": "Five minutes to settle, then serve from the dish.",
+     "cta": "Get the full Classic Chicken Casserole recipe"
+    }
+   ]
+  }
+ ]
 }
