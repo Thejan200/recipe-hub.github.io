@@ -3691,6 +3691,806 @@
      "cta": "Get the full Chicken Pad Thai recipe"
     }
    ]
+  },
+  {
+   "id": "chicken-pot-pie-with-biscuits",
+   "title": "Chicken Pot Pie with Biscuits: A Chicken Recipe Story",
+   "description": "A creamy chicken and vegetable filling baked under golden buttermilk biscuits that soak up a little of the sauce as they cook.",
+   "recipeId": "chicken-pot-pie-with-biscuits",
+   "poster": "assets/images/recipes/chicken-pot-pie-with-biscuits-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "Chicken Pot Pie with Biscuits",
+     "body": "A creamy chicken and vegetable filling baked under golden buttermilk biscuits that soak up a little of the sauce as they cook."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need g (1 1/2 lb) cooked chicken, g (3 1/2 tablespoons) butter, onion, carrots, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Heat the oven to 200°C (400°F). Melt the butter in a large ovenproof skillet over medium heat, add the onion, carrots and celery, and cook for about 7 minutes, stirring now and then, until softened but not browned."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "Fold in the cooked chicken, peas and thyme, season well with salt and pepper, and let the filling come back to a gentle bubble. Keep it hot while you make the biscuits; hot filling helps the biscuit bases cook through."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Arrange the biscuits over the hot filling with small gaps between them, then bake for 20 to 24 minutes until the biscuits are golden and cooked through and the filling bubbles at the edges."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Rest for 5 minutes before serving straight from the dish, spooning a biscuit and plenty of filling into each bowl.",
+     "cta": "Get the full Chicken Pot Pie with Biscuits recipe"
+    }
+   ]
+  },
+  {
+   "id": "creamy-chicken-pot-pie-soup",
+   "title": "Creamy Chicken Pot Pie Soup: A Chicken Recipe Story",
+   "description": "All the flavours of a chicken pot pie in a creamy, spoonable soup, finished with a crisp puff pastry disc for dunking.",
+   "recipeId": "creamy-chicken-pot-pie-soup",
+   "poster": "assets/images/recipes/creamy-chicken-pot-pie-soup-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "Creamy Chicken Pot Pie Soup",
+     "body": "All the flavours of a chicken pot pie in a creamy, spoonable soup, finished with a crisp puff pastry disc for dunking."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need g (1 1/4 lb) boneless chicken thigh, tablespoon olive oil, onion, carrots, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Heat the oven to 200°C (400°F). Place the puff pastry rounds on a lined baking tray and bake for 12 to 15 minutes until puffed and deep golden, then set aside for serving."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "Pour in the stock, add the potatoes, thyme and the chicken with any juices, and simmer for 16 to 18 minutes until the potatoes are tender and the chicken reaches 74°C (165°F) in the thickest piece."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Stir in the peas, season well with salt and pepper, and warm through for 2 minutes without letting it boil hard."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Ladle into warm bowls, float a pastry disc on each one and scatter with parsley before serving.",
+     "cta": "Get the full Creamy Chicken Pot Pie Soup recipe"
+    }
+   ]
+  },
+  {
+   "id": "general-tsos-chicken",
+   "title": "General Tso's Chicken: A Chicken Recipe Story",
+   "description": "Crisp fried chicken pieces tossed in a glossy sweet and spicy sauce with dried chillies, served over steamed rice.",
+   "recipeId": "general-tsos-chicken",
+   "poster": "assets/images/recipes/general-tsos-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "General Tso's Chicken",
+     "body": "Crisp fried chicken pieces tossed in a glossy sweet and spicy sauce with dried chillies, served over steamed rice."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need g (1 1/2 lb) boneless chicken thigh, g (1/2 cup) cornstarch, teaspoon fine salt, teaspoon black pepper, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Toss the chicken chunks with the cornstarch, salt and pepper until every piece is evenly coated, then leave them to rest for 10 minutes so the coating clings instead of falling off in the oil."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "Wipe out the wok, add a spoonful of oil over medium heat and fry the dried chillies, garlic and ginger for about 30 seconds until fragrant but not browned."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Return all the chicken to the wok and toss for about 1 minute until every piece shines with sauce."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Scatter over the spring onions and sesame seeds and serve at once over steamed rice.",
+     "cta": "Get the full General Tso's Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "mediterranean-lemon-olive-chicken",
+   "title": "Mediterranean Lemon-Olive Chicken: A Chicken Recipe Story",
+   "description": "Golden chicken thighs roasted with olives, cherry tomatoes and lemon, served over couscous that catches the pan juices.",
+   "recipeId": "mediterranean-lemon-olive-chicken",
+   "poster": "assets/images/recipes/mediterranean-lemon-olive-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "Mediterranean Lemon-Olive Chicken",
+     "body": "Golden chicken thighs roasted with olives, cherry tomatoes and lemon, served over couscous that catches the pan juices."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need bone-in, tablespoons olive oil, teaspoon smoked paprika, teaspoon dried oregano, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Heat the oven to 215°C (420°F). Pat the chicken thighs dry, then rub them all over with the olive oil, smoked paprika, oregano, salt and pepper, working some seasoning under the skin."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "While the chicken rests in the pan for 5 minutes, put the couscous in a heatproof bowl, pour over the hot stock, cover and leave for 5 minutes."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Fluff the couscous with a fork to separate the grains, then spoon it onto a warm platter in an even layer."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Lay the chicken and roasted vegetables over the couscous, pour every drop of the lemony pan juices over the top, scatter with parsley and serve.",
+     "cta": "Get the full Mediterranean Lemon-Olive Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "mississippi-style-ranch-chicken",
+   "title": "Mississippi-Style Ranch Chicken: A Chicken Recipe Story",
+   "description": "Tangy, buttery slow-cooker chicken with pepperoncini peppers, shredded into a creamy ranch sauce for serving over mashed potatoes.",
+   "recipeId": "mississippi-style-ranch-chicken",
+   "poster": "assets/images/recipes/mississippi-style-ranch-chicken-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "Mississippi-Style Ranch Chicken",
+     "body": "Tangy, buttery slow-cooker chicken with pepperoncini peppers, shredded into a creamy ranch sauce for serving over mashed potatoes."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need g (2 lb) boneless chicken breast or thigh, g (1 1/2 oz) ranch seasoning mix, teaspoon garlic powder, teaspoon black pepper, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Place the chicken in the slow cooker in a single layer as far as possible and sprinkle over the ranch seasoning, garlic powder and black pepper."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "Shred the chicken directly in the pot with two forks, then stir everything together until the cream cheese melts into a smooth, creamy sauce."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Leave it to stand for 5 minutes with the lid off; the sauce thickens slightly as it sits."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Scatter with parsley and serve over mashed potatoes with extra pepperoncini on top.",
+     "cta": "Get the full Mississippi-Style Ranch Chicken recipe"
+    }
+   ]
+  },
+  {
+   "id": "lemon-oregano-chicken-and-potatoes",
+   "title": "Lemon-Oregano Chicken and Potatoes: A Chicken Recipe Story",
+   "description": "Greek-style chicken roasted with lemony potato wedges that crisp at the edges and turn silky where they catch the juices.",
+   "recipeId": "lemon-oregano-chicken-and-potatoes",
+   "poster": "assets/images/recipes/lemon-oregano-chicken-and-potatoes-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "Lemon-Oregano Chicken and Potatoes",
+     "body": "Greek-style chicken roasted with lemony potato wedges that crisp at the edges and turn silky where they catch the juices."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need bone-in, g (1 3/4 lb) potatoes, ml (1/3 cup) olive oil, ml (1/3 cup) lemon juice, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Heat the oven to 210°C (410°F). Whisk the olive oil, lemon juice, garlic, oregano, salt and pepper together in a large bowl."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "Roast for 42 to 48 minutes, turning the potatoes once halfway, until the chicken skin is crisp and golden, the potatoes are tender, and the chicken reaches 74°C (165°F) in the thickest part."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Rest the pan for 5 minutes, then spoon the lemony pan juices over the chicken and potatoes."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Scatter with parsley and serve with a tomato and cucumber salad if you like.",
+     "cta": "Get the full Lemon-Oregano Chicken and Potatoes recipe"
+    }
+   ]
+  },
+  {
+   "id": "garlic-herb-grilled-chicken-breast",
+   "title": "Garlic-Herb Grilled Chicken Breast: A Chicken Recipe Story",
+   "description": "Chicken breast in a garlic, herb and lemon marinade, grilled until charred at the edges and juicy in the middle.",
+   "recipeId": "garlic-herb-grilled-chicken-breast",
+   "poster": "assets/images/recipes/garlic-herb-grilled-chicken-breast-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "Garlic-Herb Grilled Chicken Breast",
+     "body": "Chicken breast in a garlic, herb and lemon marinade, grilled until charred at the edges and juicy in the middle."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need chicken breasts, tablespoons olive oil, tablespoons lemon juice, garlic cloves, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Mix the olive oil, lemon juice, garlic, rosemary, thyme, smoked paprika, salt and pepper in a shallow dish or zip bag."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "Grill the chicken for 6 to 7 minutes on the first side without moving it, so proper grill marks form."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Turn and grill for a further 6 to 7 minutes until the thickest part reaches 74°C (165°F)."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Rest for 5 minutes, then slice against the grain and serve with lemon wedges and grilled vegetables.",
+     "cta": "Get the full Garlic-Herb Grilled Chicken Breast recipe"
+    }
+   ]
+  },
+  {
+   "id": "ground-chicken-lettuce-cups",
+   "title": "Ground Chicken Lettuce Cups: A Chicken Recipe Story",
+   "description": "Savoury ground chicken with water chestnuts, ginger and carrot, spooned into crisp lettuce cups with sesame and spring onions.",
+   "recipeId": "ground-chicken-lettuce-cups",
+   "poster": "assets/images/recipes/ground-chicken-lettuce-cups-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "Ground Chicken Lettuce Cups",
+     "body": "Savoury ground chicken with water chestnuts, ginger and carrot, spooned into crisp lettuce cups with sesame and spring onions."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need g (1 1/4 lb) ground chicken, tablespoon neutral oil, garlic cloves, tablespoon grated fresh ginger, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Heat the oil in a wok or large frying pan over high heat. Add the ground chicken in an even layer and leave it undisturbed for 3 minutes so it browns properly."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "Stir in the water chestnuts, soy sauce, hoisin-style sauce, rice vinegar, sesame oil and chilli sauce. Cook for 2 minutes, tossing, until the mixture looks glossy and the sauce clings to the chicken."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Taste and adjust with a little more soy for salt, vinegar for tang or chilli sauce for heat."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Spoon the warm filling into the lettuce leaves, top with spring onions and sesame seeds, and serve straight away to eat with your hands.",
+     "cta": "Get the full Ground Chicken Lettuce Cups recipe"
+    }
+   ]
+  },
+  {
+   "id": "rotisserie-chicken-salad",
+   "title": "Rotisserie Chicken Salad: A Chicken Recipe Story",
+   "description": "Shredded rotisserie chicken folded into a creamy dressing with grapes, celery and toasted pecans, for sandwiches or over greens.",
+   "recipeId": "rotisserie-chicken-salad",
+   "poster": "assets/images/recipes/rotisserie-chicken-salad-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "Rotisserie Chicken Salad",
+     "body": "Shredded rotisserie chicken folded into a creamy dressing with grapes, celery and toasted pecans, for sandwiches or over greens."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need g (1 1/4 lb) rotisserie chicken, g (2/3 cup) mayonnaise, g (1/3 cup) plain Greek yogurt, tablespoon Dijon mustard, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Toast the pecans in a dry pan over medium heat for 3 to 4 minutes, shaking often, until fragrant. Tip them out to cool so they stay crisp."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "Gently stir through the grapes and most of the pecans, keeping a few pecans back for the top."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Cover and chill for at least 30 minutes so the flavours come together and the salad firms up."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Taste and adjust the lemon or salt, scatter over the reserved pecans, and serve over lettuce with crackers or piled into soft rolls.",
+     "cta": "Get the full Rotisserie Chicken Salad recipe"
+    }
+   ]
+  },
+  {
+   "id": "sheet-pan-chicken-fajitas",
+   "title": "Sheet Pan Chicken Fajitas: A Chicken Recipe Story",
+   "description": "Smoky chicken strips roasted with sweet peppers and onion on one tray, ready to wrap in warm tortillas with lime and coriander.",
+   "recipeId": "sheet-pan-chicken-fajitas",
+   "poster": "assets/images/recipes/sheet-pan-chicken-fajitas-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "Sheet Pan Chicken Fajitas",
+     "body": "Smoky chicken strips roasted with sweet peppers and onion on one tray, ready to wrap in warm tortillas with lime and coriander."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need g (1 1/2 lb) boneless chicken breast, bell peppers, red onion, tablespoons olive oil, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Heat the oven to 220°C (425°F). Put the chicken strips, peppers and onion on a large baking tray."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "Roast for 20 to 24 minutes, tossing once halfway, until the chicken reaches 74°C (165°F) and the pepper edges have caught a little colour."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Rest the tray for 3 minutes and squeeze lime juice over everything while it is still hot."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Warm the tortillas until soft and pliable, then fill them with the fajita mixture, coriander, sour cream and avocado.",
+     "cta": "Get the full Sheet Pan Chicken Fajitas recipe"
+    }
+   ]
+  },
+  {
+   "id": "thin-sliced-chicken-piccata",
+   "title": "Thin-Sliced Chicken Piccata: A Chicken Recipe Story",
+   "description": "Thin chicken cutlets in a bright lemon, caper and butter sauce, served over angel hair pasta.",
+   "recipeId": "thin-sliced-chicken-piccata",
+   "poster": "assets/images/recipes/thin-sliced-chicken-piccata-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "Thin-Sliced Chicken Piccata",
+     "body": "Thin chicken cutlets in a bright lemon, caper and butter sauce, served over angel hair pasta."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need chicken breasts, g (1/2 cup) plain flour, teaspoon fine salt, teaspoon black pepper, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Stir the salt and pepper into the flour on a plate. Coat each thin chicken cutlet lightly on both sides, shaking off the excess so the coating stays delicate."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "Pour in the stock and lemon juice, add the capers, and simmer for 3 to 4 minutes, scraping up the browned bits, until the sauce turns slightly syrupy. Add the lemon slices for the last minute."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Return the chicken and any juices to the pan, turn the cutlets in the sauce and warm through for 1 minute."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Scatter with parsley and serve over angel hair pasta with plenty of sauce spooned over.",
+     "cta": "Get the full Thin-Sliced Chicken Piccata recipe"
+    }
+   ]
+  },
+  {
+   "id": "air-fryer-honey-garlic-drumsticks",
+   "title": "Air Fryer Honey-Garlic Drumsticks: A Chicken Recipe Story",
+   "description": "Crisp air-fried chicken drumsticks tossed in a sticky honey, garlic and soy glaze with sesame seeds and spring onions.",
+   "recipeId": "air-fryer-honey-garlic-drumsticks",
+   "poster": "assets/images/recipes/air-fryer-honey-garlic-drumsticks-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "Air Fryer Honey-Garlic Drumsticks",
+     "body": "Crisp air-fried chicken drumsticks tossed in a sticky honey, garlic and soy glaze with sesame seeds and spring onions."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need chicken drumsticks, tablespoon olive oil, teaspoon smoked paprika, teaspoon garlic powder, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Pat the drumsticks very dry with kitchen paper, then rub them with the olive oil, smoked paprika, garlic powder, salt and pepper until evenly coated."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "While the chicken cooks, put the honey, soy sauce, grated garlic and rice vinegar in a small pan and simmer for 2 to 3 minutes until glossy and slightly thickened."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Tip the hot drumsticks into a large bowl, pour over the glaze and toss until every piece looks lacquered."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Scatter with sesame seeds and spring onions and serve with rice and steamed greens.",
+     "cta": "Get the full Air Fryer Honey-Garlic Drumsticks recipe"
+    }
+   ]
+  },
+  {
+   "id": "air-fryer-lemon-pepper-chicken-legs",
+   "title": "Air Fryer Lemon-Pepper Chicken Legs: A Chicken Recipe Story",
+   "description": "Chicken legs with crackling skin, bright lemon zest and plenty of black pepper, cooked in the air fryer with very little oil.",
+   "recipeId": "air-fryer-lemon-pepper-chicken-legs",
+   "poster": "assets/images/recipes/air-fryer-lemon-pepper-chicken-legs-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "Air Fryer Lemon-Pepper Chicken Legs",
+     "body": "Chicken legs with crackling skin, bright lemon zest and plenty of black pepper, cooked in the air fryer with very little oil."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need chicken drumsticks, tablespoon olive oil, tablespoon lemon zest, teaspoons cracked black pepper, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Pat the drumsticks very dry on all sides; this is the step that decides how crisp the skin gets."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "Arrange the legs in one layer with space around each piece and air fry for 12 minutes."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Flip the legs, spray lightly again, and cook for 10 to 12 minutes more until the skin is crackling and the thickest part reaches 74°C (165°F)."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Rest for 5 minutes so the skin stays crisp, then serve with lemon wedges and thyme.",
+     "cta": "Get the full Air Fryer Lemon-Pepper Chicken Legs recipe"
+    }
+   ]
+  },
+  {
+   "id": "baked-chicken-tenderloins",
+   "title": "Baked Chicken Tenderloins: A Chicken Recipe Story",
+   "description": "Juicy chicken tenderloins in a golden herb and panko crumb, baked on a rack and served with honey mustard for dipping.",
+   "recipeId": "baked-chicken-tenderloins",
+   "poster": "assets/images/recipes/baked-chicken-tenderloins-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "Baked Chicken Tenderloins",
+     "body": "Juicy chicken tenderloins in a golden herb and panko crumb, baked on a rack and served with honey mustard for dipping."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need g (1 1/4 lb) chicken tenderloins, g (1/2 cup) plain flour, eggs, g (2 1/2 cups) panko breadcrumbs, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Heat the oven to 220°C (425°F). Set a wire rack over a baking tray and spray it lightly so the crumb crisps underneath as well as on top."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "Arrange the crumbed tenderloins on the rack with space between them and spray the tops lightly with oil."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Bake for 15 to 18 minutes, turning once halfway, until the crumb is golden and the chicken reaches 74°C (165°F) in the thickest part."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Whisk the mayonnaise, honey and Dijon mustard into a dipping sauce while the chicken bakes, then rest the tenderloins for 3 minutes and serve hot with the sauce.",
+     "cta": "Get the full Baked Chicken Tenderloins recipe"
+    }
+   ]
+  },
+  {
+   "id": "bone-in-chicken-breast-with-garlic-butter",
+   "title": "Bone-In Chicken Breast with Garlic Butter: A Chicken Recipe Story",
+   "description": "Bone-in chicken breasts roasted with garlic and herb butter tucked under the skin, so the meat stays juicy and the skin turns deep gold.",
+   "recipeId": "bone-in-chicken-breast-with-garlic-butter",
+   "poster": "assets/images/recipes/bone-in-chicken-breast-with-garlic-butter-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "Bone-In Chicken Breast with Garlic Butter",
+     "body": "Bone-in chicken breasts roasted with garlic and herb butter tucked under the skin, so the meat stays juicy and the skin turns deep gold."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need bone-in, g (4 tablespoons) softened butter, garlic cloves, tablespoon chopped fresh rosemary, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Heat the oven to 210°C (410°F). Mash the softened butter with the garlic, rosemary, lemon zest, salt and pepper until evenly mixed."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "Place the chicken skin-side up in a roasting pan with the lemon slices around them, leaving a little space between the pieces."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Roast for 36 to 42 minutes until the skin is deep golden and the thickest part of the meat, away from the bone, reaches 74°C (165°F)."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Rest for 8 minutes, spooning the pan butter over the top, then serve with roasted potatoes and green beans.",
+     "cta": "Get the full Bone-In Chicken Breast with Garlic Butter recipe"
+    }
+   ]
+  },
+  {
+   "id": "smoky-glazed-chicken-thighs",
+   "title": "Smoky Glazed Chicken Thighs: A Chicken Recipe Story",
+   "description": "Boneless chicken thighs seared until deeply browned, then finished in a smoky honey, soy and chipotle glaze.",
+   "recipeId": "smoky-glazed-chicken-thighs",
+   "poster": "assets/images/recipes/smoky-glazed-chicken-thighs-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "Smoky Glazed Chicken Thighs",
+     "body": "Boneless chicken thighs seared until deeply browned, then finished in a smoky honey, soy and chipotle glaze."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need g (1 3/4 lb) boneless, teaspoons smoked paprika, teaspoon garlic powder, teaspoon fine salt, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Pat the thighs dry and season them all over with the smoked paprika, garlic powder, salt and pepper."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "Whisk the honey, soy sauce, lime juice and chipotle paste together, then pour the glaze into the pan around the chicken."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Cook for 1 to 2 minutes, turning the thighs, until the glaze bubbles, turns sticky and coats the chicken in a shiny layer."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Rest for 5 minutes, slice thickly, scatter with coriander and serve with lime wedges over rice or salad.",
+     "cta": "Get the full Smoky Glazed Chicken Thighs recipe"
+    }
+   ]
+  },
+  {
+   "id": "buffalo-chicken-wraps",
+   "title": "Buffalo Chicken Wraps: A Chicken Recipe Story",
+   "description": "Crisp pan-fried chicken strips tossed in buffalo butter sauce, wrapped with lettuce, tomato and cool ranch dressing.",
+   "recipeId": "buffalo-chicken-wraps",
+   "poster": "assets/images/recipes/buffalo-chicken-wraps-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "Buffalo Chicken Wraps",
+     "body": "Crisp pan-fried chicken strips tossed in buffalo butter sauce, wrapped with lettuce, tomato and cool ranch dressing."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need g (1 1/4 lb) chicken breast, g (1/2 cup) plain flour, teaspoon smoked paprika, teaspoon garlic powder, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Mix the flour, smoked paprika, garlic powder and salt in a bowl and toss the chicken strips through it until lightly coated on all sides."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "Warm the tortillas in a dry pan or the microwave until soft and pliable so they roll without cracking."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Spread each tortilla with ranch dressing, then layer lettuce, tomato and buffalo chicken down the centre."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Roll the wraps up tightly, tucking in the ends, cut each in half and serve with celery sticks.",
+     "cta": "Get the full Buffalo Chicken Wraps recipe"
+    }
+   ]
+  },
+  {
+   "id": "slow-cooker-chicken-and-dressing",
+   "title": "Slow Cooker Chicken and Dressing: A Chicken Recipe Story",
+   "description": "Southern-style chicken thighs slow-cooked over herbed cornbread dressing that soaks up the savoury cooking juices.",
+   "recipeId": "slow-cooker-chicken-and-dressing",
+   "poster": "assets/images/recipes/slow-cooker-chicken-and-dressing-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "Slow Cooker Chicken and Dressing",
+     "body": "Southern-style chicken thighs slow-cooked over herbed cornbread dressing that soaks up the savoury cooking juices."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need g (1 3/4 lb) boneless chicken thighs, g (14 oz) cornbread, onion, celery stalks, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Put the dried cornbread cubes in the slow cooker with the onion, celery, garlic, sage, thyme, salt and pepper, and toss everything together."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "Cover and cook on low for about 4 1/2 hours, until the chicken is tender, reaches at least 74°C (165°F), and the dressing has set around the edges."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Take the lid off and rest for 10 minutes so the top of the dressing firms up slightly."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Scatter with parsley and serve with gravy and green beans.",
+     "cta": "Get the full Slow Cooker Chicken and Dressing recipe"
+    }
+   ]
+  },
+  {
+   "id": "chicken-and-sweet-potato-skillet",
+   "title": "Chicken and Sweet Potato Skillet: A Chicken Recipe Story",
+   "description": "Golden chicken and caramelised sweet potato roasted in one skillet with warm spices, spinach, lime and coriander.",
+   "recipeId": "chicken-and-sweet-potato-skillet",
+   "poster": "assets/images/recipes/chicken-and-sweet-potato-skillet-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "Chicken and Sweet Potato Skillet",
+     "body": "Golden chicken and caramelised sweet potato roasted in one skillet with warm spices, spinach, lime and coriander."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need g (1 1/2 lb) boneless chicken thigh, g (1 1/4 lb) sweet potatoes, red onion, tablespoons olive oil, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Heat the oven to 220°C (425°F). Toss the sweet potato cubes and onion wedges in a large ovenproof skillet with half the olive oil and half the smoked paprika, cumin, garlic powder, salt and pepper."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "Nestle the chicken among the vegetables and roast for 16 to 18 minutes more, until the chicken reaches 74°C (165°F) and the sweet potato edges have caramelised."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Fold in the baby spinach a handful at a time, letting the heat of the pan wilt it for about 1 minute."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Finish with the lime juice and coriander and serve straight from the skillet.",
+     "cta": "Get the full Chicken and Sweet Potato Skillet recipe"
+    }
+   ]
+  },
+  {
+   "id": "braised-chicken-feet",
+   "title": "Braised Chicken Feet: A Chicken Recipe Story",
+   "description": "Dim-sum style chicken feet braised in a glossy black bean sauce until tender and gelatinous, finished with chillies and spring onions.",
+   "recipeId": "braised-chicken-feet",
+   "poster": "assets/images/recipes/braised-chicken-feet-generated.svg",
+   "slides": [
+    {
+     "eyebrow": "CHICKEN RECIPES",
+     "headline": "Braised Chicken Feet",
+     "body": "Dim-sum style chicken feet braised in a glossy black bean sauce until tender and gelatinous, finished with chillies and spring onions."
+    },
+    {
+     "eyebrow": "WHAT YOU NEED",
+     "headline": "Gather the main ingredients",
+     "body": "You will need g (1 3/4 lb) chicken feet, tablespoons neutral oil, garlic cloves, tablespoon grated fresh ginger, plus the seasonings and finishing touches in the full ingredient list."
+    },
+    {
+     "eyebrow": "START",
+     "headline": "Begin with the base",
+     "body": "Bring a pan of water to the boil, blanch the chicken feet for 3 minutes to clean them, then drain, rinse and pat them very dry so they fry safely."
+    },
+    {
+     "eyebrow": "COOK",
+     "headline": "Build the flavour",
+     "body": "Stir in the soy sauce, oyster-style sauce, brown sugar, rice vinegar and stock, and bring everything to a gentle simmer."
+    },
+    {
+     "eyebrow": "FINISH",
+     "headline": "Bring it together",
+     "body": "Cover and braise on the lowest heat for 55 to 65 minutes, turning the feet now and then, until they are very tender and the sauce has turned glossy and coats them."
+    },
+    {
+     "eyebrow": "READY TO SERVE",
+     "headline": "Time to eat",
+     "body": "Scatter over the sliced chillies and spring onions and serve hot with steamed rice.",
+     "cta": "Get the full Braised Chicken Feet recipe"
+    }
+   ]
   }
  ]
 }

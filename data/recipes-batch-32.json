@@ -1,0 +1,1738 @@
+[
+ {
+  "id": "chicken-pot-pie-with-biscuits",
+  "slug": "chicken-pot-pie-with-biscuits",
+  "title": "Chicken Pot Pie with Biscuits",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Comfort Food",
+   "Baking",
+   "Family Dinner",
+   "chicken pot pie with biscuits",
+   "biscuit topped chicken pot pie",
+   "creamy chicken pot pie",
+   "chicken and biscuit casserole",
+   "homemade chicken pot pie",
+   "easy chicken pot pie recipe",
+   "buttermilk biscuit chicken pot pie",
+   "chicken pot pie skillet",
+   "comfort food chicken dinner",
+   "chicken pot pie from scratch"
+  ],
+  "image": "assets/images/recipes/chicken-pot-pie-with-biscuits-generated.svg",
+  "description": "A creamy chicken and vegetable filling baked under golden buttermilk biscuits that soak up a little of the sauce as they cook.",
+  "prepTime": "PT25M",
+  "cookTime": "PT40M",
+  "totalTime": "PT1H5M",
+  "servings": 6,
+  "calories": 620,
+  "cuisine": "American",
+  "course": "Main Course",
+  "difficulty": "Medium",
+  "ingredients": [
+   "700 g (1 1/2 lb) cooked chicken, cubed",
+   "50 g (3 1/2 tablespoons) butter",
+   "1 onion, diced",
+   "2 carrots, diced",
+   "2 celery stalks, diced",
+   "3 garlic cloves, minced",
+   "50 g (1/3 cup) plain flour",
+   "700 ml (3 cups) chicken stock",
+   "150 ml (2/3 cup) cream",
+   "150 g (1 cup) frozen peas",
+   "1 teaspoon dried thyme",
+   "280 g (2 1/4 cups) self-raising flour",
+   "70 g (5 tablespoons) cold butter, cubed",
+   "170 ml (3/4 cup) buttermilk",
+   "Fine salt and black pepper, to taste"
+  ],
+  "instructions": [
+   "Heat the oven to 200°C (400°F). Melt the butter in a large ovenproof skillet over medium heat, add the onion, carrots and celery, and cook for about 7 minutes, stirring now and then, until softened but not browned.",
+   "Stir in the garlic for 30 seconds, then sprinkle over the plain flour and cook for 1 minute, stirring constantly, so the flour loses its raw taste.",
+   "Pour in the stock a little at a time, whisking after each addition to keep the sauce smooth, then stir in the cream. Simmer for 3 to 4 minutes until the sauce thickens enough to coat a spoon.",
+   "Fold in the cooked chicken, peas and thyme, season well with salt and pepper, and let the filling come back to a gentle bubble. Keep it hot while you make the biscuits; hot filling helps the biscuit bases cook through.",
+   "Rub the cold butter into the self-raising flour with your fingertips until it looks like coarse crumbs, then stir in the buttermilk just until a soft dough forms. Pat it out thickly on a floured surface and cut out 8 biscuits.",
+   "Arrange the biscuits over the hot filling with small gaps between them, then bake for 20 to 24 minutes until the biscuits are golden and cooked through and the filling bubbles at the edges.",
+   "Rest for 5 minutes before serving straight from the dish, spooning a biscuit and plenty of filling into each bowl."
+  ],
+  "tips": [
+   "Keep the biscuit butter cold and handle the dough as little as possible for a tender crumb.",
+   "Cut the biscuits straight down without twisting the cutter so they rise evenly.",
+   "Season the filling boldly before the biscuits go on, as the topping is mild."
+  ],
+  "commonMistakes": [
+   "Putting biscuits on cold filling, which leaves their undersides doughy.",
+   "Overworking the biscuit dough until it turns tough.",
+   "Making the sauce too thin, so the biscuits sink instead of sitting on top."
+  ],
+  "substitutions": [
+   "Use leftover roast chicken or rotisserie chicken in place of the cooked chicken.",
+   "Swap cream for whole milk and simmer a minute longer to thicken.",
+   "Add diced potato or sweetcorn with the peas for a heartier filling."
+  ],
+  "storage": [
+   "Refrigerate leftovers in a covered container for up to 3 days.",
+   "Reheat, covered, at 180°C (350°F) until the filling is bubbling hot throughout.",
+   "Freeze the filling on its own for up to 2 months and make fresh biscuits when serving."
+  ],
+  "nutrition": {
+   "calories": 620,
+   "protein": "38 g",
+   "carbohydrates": "48 g",
+   "fat": "32 g",
+   "fiber": "5 g",
+   "sugar": "7 g",
+   "sodium": "780 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "creamy-chicken-pot-pie-soup",
+  "slug": "creamy-chicken-pot-pie-soup",
+  "title": "Creamy Chicken Pot Pie Soup",
+  "status": "draft",
+  "category": "Soup",
+  "tags": [
+   "Chicken",
+   "Soup",
+   "Comfort Food",
+   "One Pot",
+   "creamy chicken pot pie soup",
+   "chicken pot pie soup recipe",
+   "pot pie soup with pastry",
+   "creamy chicken soup potatoes",
+   "chicken soup with puff pastry",
+   "easy chicken pot pie soup",
+   "one pot chicken soup",
+   "comforting chicken soup recipe",
+   "creamy soup dinner",
+   "homemade chicken pot pie soup"
+  ],
+  "image": "assets/images/recipes/creamy-chicken-pot-pie-soup-generated.svg",
+  "description": "All the flavours of a chicken pot pie in a creamy, spoonable soup, finished with a crisp puff pastry disc for dunking.",
+  "prepTime": "PT15M",
+  "cookTime": "PT38M",
+  "totalTime": "PT53M",
+  "servings": 6,
+  "calories": 480,
+  "cuisine": "American",
+  "course": "Soup",
+  "difficulty": "Easy",
+  "ingredients": [
+   "600 g (1 1/4 lb) boneless chicken thigh, cut into chunks",
+   "1 tablespoon olive oil",
+   "1 onion, diced",
+   "3 carrots, diced",
+   "3 celery stalks, diced",
+   "400 g (14 oz) potatoes, cubed",
+   "4 garlic cloves, minced",
+   "1.2 litres (5 cups) chicken stock",
+   "250 ml (1 cup) cream",
+   "150 g (1 cup) frozen peas",
+   "1 teaspoon dried thyme",
+   "2 tablespoons cornstarch",
+   "1 sheet puff pastry, cut into rounds",
+   "Fine salt and black pepper, to taste",
+   "Fresh parsley, chopped, to serve"
+  ],
+  "instructions": [
+   "Heat the oven to 200°C (400°F). Place the puff pastry rounds on a lined baking tray and bake for 12 to 15 minutes until puffed and deep golden, then set aside for serving.",
+   "Heat the olive oil in a large pot over medium-high heat and brown the chicken chunks for about 5 minutes. Lift them out onto a plate; they will finish cooking in the soup.",
+   "Add the onion, carrots and celery to the same pot and cook for 6 minutes until softened, scraping up the browned bits from the base. Stir in the garlic for 30 seconds.",
+   "Pour in the stock, add the potatoes, thyme and the chicken with any juices, and simmer for 16 to 18 minutes until the potatoes are tender and the chicken reaches 74°C (165°F) in the thickest piece.",
+   "Whisk the cornstarch into the cream until smooth, pour it into the pot and simmer for 3 minutes, stirring, until the soup turns silky and lightly thick.",
+   "Stir in the peas, season well with salt and pepper, and warm through for 2 minutes without letting it boil hard.",
+   "Ladle into warm bowls, float a pastry disc on each one and scatter with parsley before serving."
+  ],
+  "tips": [
+   "Cut the potatoes into even cubes so they finish cooking at the same time.",
+   "Whisk the cornstarch into cold cream to avoid lumps in the soup.",
+   "Bake the pastry discs until properly golden; pale pastry goes soft on the soup."
+  ],
+  "commonMistakes": [
+   "Boiling the soup hard after adding cream, which can make it split.",
+   "Adding the peas too early so they lose their colour and sweetness.",
+   "Skipping the browning step and losing the savoury base flavour."
+  ],
+  "substitutions": [
+   "Use chicken breast instead of thigh and simmer just until it reaches 74°C (165°F).",
+   "Swap puff pastry discs for warm biscuits or crusty bread.",
+   "Use milk instead of cream for a lighter soup and add a little extra cornstarch."
+  ],
+  "storage": [
+   "Refrigerate the soup without the pastry for up to 3 days.",
+   "Reheat gently on the stove until steaming hot, without boiling.",
+   "Freeze the soup for up to 2 months and bake fresh pastry discs to serve."
+  ],
+  "nutrition": {
+   "calories": 480,
+   "protein": "32 g",
+   "carbohydrates": "34 g",
+   "fat": "26 g",
+   "fiber": "5 g",
+   "sugar": "6 g",
+   "sodium": "720 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "general-tsos-chicken",
+  "slug": "general-tsos-chicken",
+  "title": "General Tso's Chicken",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Asian",
+   "Stir Fry",
+   "Takeout Style",
+   "general tsos chicken",
+   "general tso chicken recipe",
+   "crispy general tso chicken",
+   "sweet spicy chinese chicken",
+   "homemade general tso",
+   "easy general tsos chicken",
+   "chinese takeout chicken at home",
+   "crispy fried chicken sauce",
+   "general tso chicken with rice",
+   "sticky chinese chicken recipe"
+  ],
+  "image": "assets/images/recipes/general-tsos-chicken-generated.svg",
+  "description": "Crisp fried chicken pieces tossed in a glossy sweet and spicy sauce with dried chillies, served over steamed rice.",
+  "prepTime": "PT18M",
+  "cookTime": "PT20M",
+  "totalTime": "PT38M",
+  "servings": 4,
+  "calories": 640,
+  "cuisine": "Chinese-American",
+  "course": "Main Course",
+  "difficulty": "Medium",
+  "ingredients": [
+   "700 g (1 1/2 lb) boneless chicken thigh, cut into chunks",
+   "70 g (1/2 cup) cornstarch",
+   "1 teaspoon fine salt",
+   "1/2 teaspoon black pepper",
+   "Neutral oil, for frying",
+   "8 dried red chillies",
+   "3 garlic cloves, minced",
+   "1 tablespoon grated fresh ginger",
+   "80 ml (1/3 cup) soy sauce",
+   "60 ml (1/4 cup) rice vinegar",
+   "3 tablespoons brown sugar",
+   "120 ml (1/2 cup) chicken stock",
+   "2 spring onions, sliced",
+   "Sesame seeds, to serve",
+   "Steamed rice, to serve"
+  ],
+  "instructions": [
+   "Toss the chicken chunks with the cornstarch, salt and pepper until every piece is evenly coated, then leave them to rest for 10 minutes so the coating clings instead of falling off in the oil.",
+   "Heat oil in a wok or deep pan to 175°C (350°F). Fry the chicken in batches for 5 to 6 minutes, without crowding the pan, until crisp, golden and cooked through to 74°C (165°F). Drain on a rack or kitchen paper.",
+   "Whisk the soy sauce, rice vinegar, brown sugar and stock together in a jug so the sauce is ready before the pan gets hot.",
+   "Wipe out the wok, add a spoonful of oil over medium heat and fry the dried chillies, garlic and ginger for about 30 seconds until fragrant but not browned.",
+   "Pour in the sauce and simmer for 2 to 3 minutes, stirring, until it turns glossy and thickens slightly enough to coat the chicken.",
+   "Return all the chicken to the wok and toss for about 1 minute until every piece shines with sauce.",
+   "Scatter over the spring onions and sesame seeds and serve at once over steamed rice."
+  ],
+  "tips": [
+   "Resting the coated chicken helps the crust stay crisp in the sauce.",
+   "Fry in small batches so the oil temperature stays high and the coating crisps.",
+   "Toss the chicken in the sauce at the last moment and serve straight away."
+  ],
+  "commonMistakes": [
+   "Crowding the pan, which drops the oil temperature and makes the coating soggy.",
+   "Letting the garlic brown, which turns the sauce bitter.",
+   "Saucing the chicken too early so the crisp coating softens."
+  ],
+  "substitutions": [
+   "Use chicken breast chunks and fry just until they reach 74°C (165°F).",
+   "Reduce the dried chillies or remove their seeds for a milder sauce.",
+   "Swap brown sugar for honey and simmer a little less."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 3 days, keeping rice separate.",
+   "Reheat the chicken in a hot oven or air fryer at 200°C (400°F) to bring back some crispness.",
+   "The sauce can be mixed a day ahead and kept covered in the fridge."
+  ],
+  "nutrition": {
+   "calories": 640,
+   "protein": "36 g",
+   "carbohydrates": "52 g",
+   "fat": "28 g",
+   "fiber": "2 g",
+   "sugar": "24 g",
+   "sodium": "1180 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "mediterranean-lemon-olive-chicken",
+  "slug": "mediterranean-lemon-olive-chicken",
+  "title": "Mediterranean Lemon-Olive Chicken",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Mediterranean",
+   "One Pan",
+   "Roast",
+   "mediterranean lemon olive chicken",
+   "lemon olive chicken thighs",
+   "roast chicken olives tomatoes",
+   "mediterranean chicken couscous",
+   "greek style chicken thighs",
+   "easy mediterranean chicken recipe",
+   "one pan chicken couscous",
+   "lemon chicken thighs oven",
+   "healthy chicken dinner",
+   "roasted chicken with olives"
+  ],
+  "image": "assets/images/recipes/mediterranean-lemon-olive-chicken-generated.svg",
+  "description": "Golden chicken thighs roasted with olives, cherry tomatoes and lemon, served over couscous that catches the pan juices.",
+  "prepTime": "PT15M",
+  "cookTime": "PT38M",
+  "totalTime": "PT53M",
+  "servings": 4,
+  "calories": 680,
+  "cuisine": "Mediterranean",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "8 bone-in, skin-on chicken thighs",
+   "2 tablespoons olive oil",
+   "1 teaspoon smoked paprika",
+   "1 teaspoon dried oregano",
+   "1 1/2 teaspoons fine salt",
+   "1/2 teaspoon black pepper",
+   "250 g (9 oz) cherry tomatoes",
+   "100 g (3 1/2 oz) green olives",
+   "1 red onion, cut into wedges",
+   "1 lemon, sliced",
+   "4 garlic cloves, smashed",
+   "250 g (1 1/3 cups) couscous",
+   "300 ml (1 1/4 cups) hot chicken stock",
+   "Fresh parsley, chopped, to serve"
+  ],
+  "instructions": [
+   "Heat the oven to 215°C (420°F). Pat the chicken thighs dry, then rub them all over with the olive oil, smoked paprika, oregano, salt and pepper, working some seasoning under the skin.",
+   "Arrange the thighs skin-side up in a roasting pan with a little space between them, and tuck the tomatoes, olives, onion wedges, lemon slices and garlic around them.",
+   "Roast for 34 to 38 minutes until the skin is crisp and deep golden, the tomatoes have burst, and the thickest part of the chicken reaches 74°C (165°F) without touching the bone.",
+   "While the chicken rests in the pan for 5 minutes, put the couscous in a heatproof bowl, pour over the hot stock, cover and leave for 5 minutes.",
+   "Fluff the couscous with a fork to separate the grains, then spoon it onto a warm platter in an even layer.",
+   "Lay the chicken and roasted vegetables over the couscous, pour every drop of the lemony pan juices over the top, scatter with parsley and serve."
+  ],
+  "tips": [
+   "Dry skin and a hot oven are what make the chicken skin crisp.",
+   "Keep the thighs skin-side up for the whole roast so the skin browns.",
+   "Fluff couscous with a fork, never a spoon, to keep the grains separate."
+  ],
+  "commonMistakes": [
+   "Crowding the pan so the chicken steams instead of roasting.",
+   "Stirring the couscous while it hydrates, which makes it gummy.",
+   "Throwing away the pan juices instead of spooning them over the couscous."
+  ],
+  "substitutions": [
+   "Use kalamata olives instead of green for a deeper, saltier flavour.",
+   "Swap couscous for rice, bulgur or crusty bread to catch the juices.",
+   "Boneless thighs work too; start checking them 8 minutes earlier."
+  ],
+  "storage": [
+   "Refrigerate chicken and couscous separately for up to 3 days.",
+   "Reheat the chicken at 190°C (375°F) until it reaches 74°C (165°F) again.",
+   "Splash a little stock over leftover couscous before reheating to loosen it."
+  ],
+  "nutrition": {
+   "calories": 680,
+   "protein": "42 g",
+   "carbohydrates": "46 g",
+   "fat": "36 g",
+   "fiber": "4 g",
+   "sugar": "6 g",
+   "sodium": "920 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "mississippi-style-ranch-chicken",
+  "slug": "mississippi-style-ranch-chicken",
+  "title": "Mississippi-Style Ranch Chicken",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Slow Cooker",
+   "Comfort Food",
+   "Family Dinner",
+   "mississippi ranch chicken",
+   "slow cooker mississippi chicken",
+   "crockpot ranch chicken pepperoncini",
+   "creamy ranch shredded chicken",
+   "mississippi chicken recipe",
+   "easy crockpot chicken recipe",
+   "slow cooker chicken dinner",
+   "ranch chicken mashed potatoes",
+   "dump and go chicken",
+   "creamy slow cooker chicken"
+  ],
+  "image": "assets/images/recipes/mississippi-style-ranch-chicken-generated.svg",
+  "description": "Tangy, buttery slow-cooker chicken with pepperoncini peppers, shredded into a creamy ranch sauce for serving over mashed potatoes.",
+  "prepTime": "PT10M",
+  "cookTime": "PT4H30M",
+  "totalTime": "PT4H40M",
+  "servings": 6,
+  "calories": 520,
+  "cuisine": "American",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "900 g (2 lb) boneless chicken breast or thigh",
+   "40 g (1 1/2 oz) ranch seasoning mix",
+   "1 teaspoon garlic powder",
+   "1/2 teaspoon black pepper",
+   "60 g (4 tablespoons) butter, sliced",
+   "8 pepperoncini peppers",
+   "80 ml (1/3 cup) pepperoncini brine",
+   "150 g (5 oz) cream cheese, cubed",
+   "120 ml (1/2 cup) chicken stock",
+   "Fresh parsley, chopped, to serve",
+   "Mashed potatoes, to serve"
+  ],
+  "instructions": [
+   "Place the chicken in the slow cooker in a single layer as far as possible and sprinkle over the ranch seasoning, garlic powder and black pepper.",
+   "Dot the butter and cream cheese over the top, then add the pepperoncini peppers, their brine and the stock around the chicken rather than over it, so the seasoning stays put.",
+   "Cover and cook on low for about 4 1/2 hours, or on high for about 2 1/2 hours, until the chicken is tender enough to shred easily and reaches at least 74°C (165°F).",
+   "Shred the chicken directly in the pot with two forks, then stir everything together until the cream cheese melts into a smooth, creamy sauce.",
+   "Leave it to stand for 5 minutes with the lid off; the sauce thickens slightly as it sits.",
+   "Scatter with parsley and serve over mashed potatoes with extra pepperoncini on top."
+  ],
+  "tips": [
+   "Chicken thighs stay juicier than breast over the long cooking time.",
+   "Keep the lid on while it cooks so the heat and moisture stay in.",
+   "Shred the chicken in the pot so it soaks up the sauce."
+  ],
+  "commonMistakes": [
+   "Lifting the lid repeatedly, which slows the cooking right down.",
+   "Adding extra salt before tasting; ranch mix and brine are already salty.",
+   "Cooking breast far beyond shredding point until it turns dry and stringy."
+  ],
+  "substitutions": [
+   "Serve over rice, noodles or in soft rolls instead of mashed potatoes.",
+   "Use mild banana peppers if pepperoncini are hard to find.",
+   "Swap cream cheese for sour cream stirred in at the end."
+  ],
+  "storage": [
+   "Refrigerate leftovers in their sauce for up to 3 days.",
+   "Reheat gently until steaming hot throughout, adding a splash of stock if needed.",
+   "Freeze portions in sauce for up to 2 months and thaw overnight in the fridge."
+  ],
+  "nutrition": {
+   "calories": 520,
+   "protein": "44 g",
+   "carbohydrates": "12 g",
+   "fat": "34 g",
+   "fiber": "1 g",
+   "sugar": "3 g",
+   "sodium": "1240 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "lemon-oregano-chicken-and-potatoes",
+  "slug": "lemon-oregano-chicken-and-potatoes",
+  "title": "Lemon-Oregano Chicken and Potatoes",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Greek",
+   "One Pan",
+   "Roast",
+   "lemon oregano chicken potatoes",
+   "greek lemon chicken potatoes",
+   "roast chicken potato wedges lemon",
+   "one pan greek chicken",
+   "lemon chicken tray bake",
+   "easy greek chicken recipe",
+   "sheet pan chicken potatoes",
+   "mediterranean chicken dinner",
+   "roasted lemon chicken thighs",
+   "family chicken tray bake"
+  ],
+  "image": "assets/images/recipes/lemon-oregano-chicken-and-potatoes-generated.svg",
+  "description": "Greek-style chicken roasted with lemony potato wedges that crisp at the edges and turn silky where they catch the juices.",
+  "prepTime": "PT15M",
+  "cookTime": "PT50M",
+  "totalTime": "PT1H5M",
+  "servings": 4,
+  "calories": 720,
+  "cuisine": "Greek",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "8 bone-in, skin-on chicken thighs",
+   "800 g (1 3/4 lb) potatoes, cut into wedges",
+   "80 ml (1/3 cup) olive oil",
+   "80 ml (1/3 cup) lemon juice",
+   "6 garlic cloves, minced",
+   "2 teaspoons dried oregano",
+   "1 1/2 teaspoons fine salt",
+   "1/2 teaspoon black pepper",
+   "200 ml (3/4 cup) chicken stock",
+   "1 lemon, sliced",
+   "Fresh parsley, chopped, to serve"
+  ],
+  "instructions": [
+   "Heat the oven to 210°C (410°F). Whisk the olive oil, lemon juice, garlic, oregano, salt and pepper together in a large bowl.",
+   "Toss the potato wedges in half of the mixture, spread them in a large roasting pan in one layer and pour the stock around them.",
+   "Coat the chicken thighs in the remaining mixture, then nestle them skin-side up among the potatoes with the lemon slices tucked in between.",
+   "Roast for 42 to 48 minutes, turning the potatoes once halfway, until the chicken skin is crisp and golden, the potatoes are tender, and the chicken reaches 74°C (165°F) in the thickest part.",
+   "Rest the pan for 5 minutes, then spoon the lemony pan juices over the chicken and potatoes.",
+   "Scatter with parsley and serve with a tomato and cucumber salad if you like."
+  ],
+  "tips": [
+   "A single layer of potatoes is what lets their edges crisp.",
+   "Turn the potatoes once, but leave the chicken skin-side up throughout.",
+   "Fresh lemon juice makes a real difference to the pan sauce."
+  ],
+  "commonMistakes": [
+   "Piling the potatoes up so they steam and stay pale.",
+   "Using a pan that is too small for everything to roast properly.",
+   "Skipping the rest, so the juices run out instead of settling."
+  ],
+  "substitutions": [
+   "Use chicken drumsticks or a mix of thighs and drumsticks.",
+   "Add wedges of red onion or whole garlic cloves to the pan.",
+   "Swap half the lemon juice for orange juice for a softer citrus flavour."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 3 days.",
+   "Reheat at 190°C (375°F) until the chicken reaches 74°C (165°F) and potatoes crisp again.",
+   "Leftover chicken is good shredded into salads or wraps."
+  ],
+  "nutrition": {
+   "calories": 720,
+   "protein": "44 g",
+   "carbohydrates": "52 g",
+   "fat": "38 g",
+   "fiber": "6 g",
+   "sugar": "4 g",
+   "sodium": "860 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "garlic-herb-grilled-chicken-breast",
+  "slug": "garlic-herb-grilled-chicken-breast",
+  "title": "Garlic-Herb Grilled Chicken Breast",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Grilling",
+   "Healthy",
+   "Meal Prep",
+   "garlic herb grilled chicken breast",
+   "grilled chicken marinade garlic herbs",
+   "juicy grilled chicken breast",
+   "lemon garlic grilled chicken",
+   "herb marinated chicken breast",
+   "easy grilled chicken recipe",
+   "healthy chicken breast dinner",
+   "meal prep grilled chicken",
+   "chicken marinade recipe",
+   "grilled chicken for salads"
+  ],
+  "image": "assets/images/recipes/garlic-herb-grilled-chicken-breast-generated.svg",
+  "description": "Chicken breast in a garlic, herb and lemon marinade, grilled until charred at the edges and juicy in the middle.",
+  "prepTime": "PT42M",
+  "cookTime": "PT16M",
+  "totalTime": "PT58M",
+  "servings": 4,
+  "calories": 340,
+  "cuisine": "American",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "4 chicken breasts, about 700 g (1 1/2 lb) in total",
+   "3 tablespoons olive oil",
+   "2 tablespoons lemon juice",
+   "4 garlic cloves, grated",
+   "1 tablespoon chopped fresh rosemary",
+   "1 tablespoon fresh thyme leaves",
+   "1 teaspoon smoked paprika",
+   "1 teaspoon fine salt",
+   "1/2 teaspoon black pepper",
+   "Lemon wedges, to serve",
+   "Grilled vegetables, to serve"
+  ],
+  "instructions": [
+   "Mix the olive oil, lemon juice, garlic, rosemary, thyme, smoked paprika, salt and pepper in a shallow dish or zip bag.",
+   "Add the chicken breasts and turn them until coated on all sides. Cover and marinate in the fridge for 30 minutes to 4 hours.",
+   "Heat a grill or grill pan to medium-high heat. Lift the chicken out of the marinade and shake off the excess so it chars instead of steaming; discard the leftover marinade.",
+   "Grill the chicken for 6 to 7 minutes on the first side without moving it, so proper grill marks form.",
+   "Turn and grill for a further 6 to 7 minutes until the thickest part reaches 74°C (165°F).",
+   "Rest for 5 minutes, then slice against the grain and serve with lemon wedges and grilled vegetables."
+  ],
+  "tips": [
+   "Pound thicker breasts to an even thickness so they cook at the same rate.",
+   "Shake off excess marinade before grilling for better charring.",
+   "Resting before slicing keeps the juices in the meat."
+  ],
+  "commonMistakes": [
+   "Grilling straight from the fridge, which cooks the outside before the centre.",
+   "Moving the chicken too soon and tearing the surface.",
+   "Slicing immediately so the juices run onto the board."
+  ],
+  "substitutions": [
+   "Use chicken thighs and grill a few minutes longer until they reach 74°C (165°F).",
+   "Swap rosemary and thyme for oregano or Italian seasoning.",
+   "Use lime juice instead of lemon for a different citrus note."
+  ],
+  "storage": [
+   "Refrigerate cooked chicken for up to 3 days.",
+   "Serve leftovers cold in salads and wraps, or reheat gently until hot.",
+   "Freeze marinated raw chicken for up to 2 months and thaw in the fridge."
+  ],
+  "nutrition": {
+   "calories": 340,
+   "protein": "52 g",
+   "carbohydrates": "3 g",
+   "fat": "18 g",
+   "fiber": "1 g",
+   "sugar": "1 g",
+   "sodium": "640 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "ground-chicken-lettuce-cups",
+  "slug": "ground-chicken-lettuce-cups",
+  "title": "Ground Chicken Lettuce Cups",
+  "status": "draft",
+  "category": "Appetizer",
+  "tags": [
+   "Chicken",
+   "Asian",
+   "Appetizer",
+   "Quick & Easy",
+   "ground chicken lettuce cups",
+   "chicken lettuce wraps recipe",
+   "asian chicken lettuce cups",
+   "pf changs style lettuce wraps",
+   "ground chicken stir fry lettuce",
+   "easy chicken lettuce wraps",
+   "healthy chicken appetizer",
+   "quick ground chicken dinner",
+   "asian lettuce cups recipe",
+   "low carb chicken wraps"
+  ],
+  "image": "assets/images/recipes/ground-chicken-lettuce-cups-generated.svg",
+  "description": "Savoury ground chicken with water chestnuts, ginger and carrot, spooned into crisp lettuce cups with sesame and spring onions.",
+  "prepTime": "PT15M",
+  "cookTime": "PT14M",
+  "totalTime": "PT29M",
+  "servings": 4,
+  "calories": 360,
+  "cuisine": "Asian",
+  "course": "Appetizer",
+  "difficulty": "Easy",
+  "ingredients": [
+   "600 g (1 1/4 lb) ground chicken",
+   "1 tablespoon neutral oil",
+   "3 garlic cloves, minced",
+   "1 tablespoon grated fresh ginger",
+   "1 carrot, finely diced",
+   "100 g (3 1/2 oz) canned water chestnuts, drained and diced",
+   "3 tablespoons soy sauce",
+   "1 tablespoon hoisin-style sauce",
+   "1 tablespoon rice vinegar",
+   "1 teaspoon sesame oil",
+   "1 teaspoon chilli sauce",
+   "12 crisp lettuce leaves",
+   "3 spring onions, sliced",
+   "Sesame seeds, to serve"
+  ],
+  "instructions": [
+   "Heat the oil in a wok or large frying pan over high heat. Add the ground chicken in an even layer and leave it undisturbed for 3 minutes so it browns properly.",
+   "Break the chicken into small crumbles and cook for about 5 minutes more, stirring, until no pink remains and it reaches 74°C (165°F).",
+   "Add the garlic, ginger and carrot and stir-fry for 2 minutes until the carrot softens slightly and everything smells fragrant.",
+   "Stir in the water chestnuts, soy sauce, hoisin-style sauce, rice vinegar, sesame oil and chilli sauce. Cook for 2 minutes, tossing, until the mixture looks glossy and the sauce clings to the chicken.",
+   "Taste and adjust with a little more soy for salt, vinegar for tang or chilli sauce for heat.",
+   "Spoon the warm filling into the lettuce leaves, top with spring onions and sesame seeds, and serve straight away to eat with your hands."
+  ],
+  "tips": [
+   "Let the chicken sit before stirring so it browns instead of steaming.",
+   "Keep the lettuce leaves cold and dry so they stay crisp.",
+   "Dice the water chestnuts small so every cup gets some crunch."
+  ],
+  "commonMistakes": [
+   "Stirring constantly from the start so the chicken releases water and boils.",
+   "Overfilling the lettuce leaves until they tear.",
+   "Adding the sauce before the chicken has browned."
+  ],
+  "substitutions": [
+   "Use ground turkey or pork instead of chicken.",
+   "Swap water chestnuts for finely diced celery or bamboo shoots.",
+   "Serve the filling over rice if lettuce cups feel too fiddly."
+  ],
+  "storage": [
+   "Refrigerate the filling, without lettuce, for up to 3 days.",
+   "Reheat the filling in a hot pan until steaming and spoon into fresh leaves.",
+   "Freeze the cooked filling for up to 2 months."
+  ],
+  "nutrition": {
+   "calories": 360,
+   "protein": "34 g",
+   "carbohydrates": "18 g",
+   "fat": "18 g",
+   "fiber": "3 g",
+   "sugar": "8 g",
+   "sodium": "980 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "rotisserie-chicken-salad",
+  "slug": "rotisserie-chicken-salad",
+  "title": "Rotisserie Chicken Salad",
+  "status": "draft",
+  "category": "Salad",
+  "tags": [
+   "Chicken",
+   "Salad",
+   "No Cook",
+   "Lunch",
+   "rotisserie chicken salad",
+   "chicken salad grapes pecans",
+   "creamy chicken salad recipe",
+   "leftover rotisserie chicken salad",
+   "chicken salad sandwich filling",
+   "easy chicken salad recipe",
+   "healthy chicken salad yogurt",
+   "chicken salad for sandwiches",
+   "meal prep chicken salad",
+   "best homemade chicken salad"
+  ],
+  "image": "assets/images/recipes/rotisserie-chicken-salad-generated.svg",
+  "description": "Shredded rotisserie chicken folded into a creamy dressing with grapes, celery and toasted pecans, for sandwiches or over greens.",
+  "prepTime": "PT45M",
+  "cookTime": "PT10M",
+  "totalTime": "PT55M",
+  "servings": 4,
+  "calories": 520,
+  "cuisine": "American",
+  "course": "Salad",
+  "difficulty": "Easy",
+  "ingredients": [
+   "600 g (1 1/4 lb) rotisserie chicken, shredded",
+   "150 g (2/3 cup) mayonnaise",
+   "80 g (1/3 cup) plain Greek yogurt",
+   "1 tablespoon Dijon mustard",
+   "1 tablespoon lemon juice",
+   "2 celery stalks, finely diced",
+   "1/2 red onion, finely diced",
+   "150 g (1 cup) red grapes, halved",
+   "60 g (1/2 cup) toasted pecans, chopped",
+   "1 teaspoon celery seeds",
+   "Fine salt and black pepper, to taste",
+   "Lettuce leaves and crackers, to serve"
+  ],
+  "instructions": [
+   "Toast the pecans in a dry pan over medium heat for 3 to 4 minutes, shaking often, until fragrant. Tip them out to cool so they stay crisp.",
+   "Whisk the mayonnaise, Greek yogurt, Dijon mustard, lemon juice, celery seeds, salt and pepper in a large bowl until smooth.",
+   "Fold in the shredded chicken, celery and red onion until everything is evenly coated in dressing.",
+   "Gently stir through the grapes and most of the pecans, keeping a few pecans back for the top.",
+   "Cover and chill for at least 30 minutes so the flavours come together and the salad firms up.",
+   "Taste and adjust the lemon or salt, scatter over the reserved pecans, and serve over lettuce with crackers or piled into soft rolls."
+  ],
+  "tips": [
+   "Shred the chicken while it is still slightly warm for the easiest pulling.",
+   "Chilling time matters; the salad tastes flatter served straight away.",
+   "Halve the grapes so they do not roll out of sandwiches."
+  ],
+  "commonMistakes": [
+   "Adding warm pecans, which soften in the dressing.",
+   "Over-salting before chilling, as the flavours concentrate as it sits.",
+   "Stirring too hard and breaking the grapes."
+  ],
+  "substitutions": [
+   "Use walnuts or almonds instead of pecans.",
+   "Swap grapes for diced apple or dried cranberries.",
+   "Use all Greek yogurt instead of mayonnaise for a tangier salad."
+  ],
+  "storage": [
+   "Refrigerate in a sealed container for up to 3 days.",
+   "Stir well before serving and add fresh pecans for crunch.",
+   "Do not freeze; the dressing and grapes lose their texture."
+  ],
+  "nutrition": {
+   "calories": 520,
+   "protein": "38 g",
+   "carbohydrates": "22 g",
+   "fat": "38 g",
+   "fiber": "3 g",
+   "sugar": "16 g",
+   "sodium": "680 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "sheet-pan-chicken-fajitas",
+  "slug": "sheet-pan-chicken-fajitas",
+  "title": "Sheet Pan Chicken Fajitas",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Tex-Mex",
+   "Sheet Pan",
+   "Family Dinner",
+   "sheet pan chicken fajitas",
+   "oven chicken fajitas recipe",
+   "one pan chicken fajitas",
+   "chicken peppers onion fajitas",
+   "easy fajitas tray bake",
+   "easy sheet pan dinner",
+   "weeknight chicken fajitas",
+   "healthy chicken fajita recipe",
+   "one tray chicken dinner",
+   "homemade fajitas recipe"
+  ],
+  "image": "assets/images/recipes/sheet-pan-chicken-fajitas-generated.svg",
+  "description": "Smoky chicken strips roasted with sweet peppers and onion on one tray, ready to wrap in warm tortillas with lime and coriander.",
+  "prepTime": "PT15M",
+  "cookTime": "PT24M",
+  "totalTime": "PT39M",
+  "servings": 4,
+  "calories": 540,
+  "cuisine": "Tex-Mex",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "700 g (1 1/2 lb) boneless chicken breast, cut into strips",
+   "3 bell peppers, sliced",
+   "1 red onion, sliced",
+   "3 tablespoons olive oil",
+   "2 teaspoons smoked paprika",
+   "1 teaspoon ground cumin",
+   "1 teaspoon chilli powder",
+   "1 teaspoon garlic powder",
+   "1 teaspoon fine salt",
+   "1/2 teaspoon black pepper",
+   "8 small tortillas",
+   "Lime wedges, to serve",
+   "Fresh coriander, chopped, to serve",
+   "Sour cream and avocado, to serve"
+  ],
+  "instructions": [
+   "Heat the oven to 220°C (425°F). Put the chicken strips, peppers and onion on a large baking tray.",
+   "Drizzle over the olive oil, sprinkle over the smoked paprika, cumin, chilli powder, garlic powder, salt and pepper, and toss with your hands until everything is coated.",
+   "Spread the mixture out in one layer with space between the pieces so it roasts and chars at the edges instead of steaming.",
+   "Roast for 20 to 24 minutes, tossing once halfway, until the chicken reaches 74°C (165°F) and the pepper edges have caught a little colour.",
+   "Rest the tray for 3 minutes and squeeze lime juice over everything while it is still hot.",
+   "Warm the tortillas until soft and pliable, then fill them with the fajita mixture, coriander, sour cream and avocado."
+  ],
+  "tips": [
+   "Use the largest tray you have; space is what gives the charred edges.",
+   "Slice the chicken into even strips so it all cooks at the same time.",
+   "Warm tortillas wrapped in foil in the oven for the last few minutes."
+  ],
+  "commonMistakes": [
+   "Crowding the tray so the chicken and peppers steam in their juices.",
+   "Cutting chicken strips too thick to cook through in time.",
+   "Skipping the lime, which lifts the smoky spices."
+  ],
+  "substitutions": [
+   "Use chicken thighs for juicier strips and roast a few minutes longer.",
+   "Swap sour cream for Greek yogurt.",
+   "Serve over rice instead of tortillas for fajita bowls."
+  ],
+  "storage": [
+   "Refrigerate the cooked filling for up to 3 days.",
+   "Reheat in a hot oven at 200°C (400°F) until steaming to revive the edges.",
+   "Freeze the filling for up to 2 months and thaw overnight."
+  ],
+  "nutrition": {
+   "calories": 540,
+   "protein": "46 g",
+   "carbohydrates": "42 g",
+   "fat": "20 g",
+   "fiber": "7 g",
+   "sugar": "6 g",
+   "sodium": "760 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "thin-sliced-chicken-piccata",
+  "slug": "thin-sliced-chicken-piccata",
+  "title": "Thin-Sliced Chicken Piccata",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Italian",
+   "Quick & Easy",
+   "One Pan",
+   "thin sliced chicken piccata",
+   "chicken piccata lemon caper",
+   "easy chicken piccata recipe",
+   "lemon butter chicken cutlets",
+   "chicken piccata pasta",
+   "weeknight chicken piccata",
+   "italian chicken dinner",
+   "lemon caper chicken recipe",
+   "one pan chicken cutlets",
+   "restaurant style piccata at home"
+  ],
+  "image": "assets/images/recipes/thin-sliced-chicken-piccata-generated.svg",
+  "description": "Thin chicken cutlets in a bright lemon, caper and butter sauce, served over angel hair pasta.",
+  "prepTime": "PT14M",
+  "cookTime": "PT16M",
+  "totalTime": "PT30M",
+  "servings": 4,
+  "calories": 460,
+  "cuisine": "Italian-American",
+  "course": "Main Course",
+  "difficulty": "Medium",
+  "ingredients": [
+   "4 chicken breasts, halved horizontally into cutlets",
+   "60 g (1/2 cup) plain flour",
+   "1 teaspoon fine salt",
+   "1/2 teaspoon black pepper",
+   "2 tablespoons olive oil",
+   "40 g (3 tablespoons) butter",
+   "3 garlic cloves, minced",
+   "200 ml (3/4 cup) chicken stock",
+   "60 ml (1/4 cup) lemon juice",
+   "2 tablespoons capers, drained",
+   "1 lemon, sliced",
+   "Fresh parsley, chopped, to serve",
+   "Angel hair pasta, to serve"
+  ],
+  "instructions": [
+   "Stir the salt and pepper into the flour on a plate. Coat each thin chicken cutlet lightly on both sides, shaking off the excess so the coating stays delicate.",
+   "Heat the olive oil in a large frying pan over medium-high heat. Sear the cutlets in batches for 3 to 4 minutes per side until golden and cooked through to 74°C (165°F), then set aside on a warm plate.",
+   "Lower the heat, melt the butter in the same pan and add the garlic for 30 seconds, just until fragrant.",
+   "Pour in the stock and lemon juice, add the capers, and simmer for 3 to 4 minutes, scraping up the browned bits, until the sauce turns slightly syrupy. Add the lemon slices for the last minute.",
+   "Return the chicken and any juices to the pan, turn the cutlets in the sauce and warm through for 1 minute.",
+   "Scatter with parsley and serve over angel hair pasta with plenty of sauce spooned over."
+  ],
+  "tips": [
+   "Even, thin cutlets are the key to tender, fast-cooking piccata.",
+   "Shake off excess flour or the sauce turns pasty.",
+   "Add lemon slices late so they stay bright rather than bitter."
+  ],
+  "commonMistakes": [
+   "Crowding the pan so the cutlets steam instead of turning golden.",
+   "Boiling the sauce down too far until it tastes harsh and salty.",
+   "Overcooking thin cutlets, which dry out quickly."
+  ],
+  "substitutions": [
+   "Use turkey cutlets instead of chicken.",
+   "Swap capers for chopped green olives.",
+   "Serve over rice, mashed potatoes or crusty bread instead of pasta."
+  ],
+  "storage": [
+   "Refrigerate chicken and sauce together for up to 3 days.",
+   "Reheat gently in a covered pan until the chicken is hot throughout.",
+   "Cook fresh pasta when serving leftovers rather than storing it in sauce."
+  ],
+  "nutrition": {
+   "calories": 460,
+   "protein": "44 g",
+   "carbohydrates": "28 g",
+   "fat": "20 g",
+   "fiber": "2 g",
+   "sugar": "2 g",
+   "sodium": "820 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "air-fryer-honey-garlic-drumsticks",
+  "slug": "air-fryer-honey-garlic-drumsticks",
+  "title": "Air Fryer Honey-Garlic Drumsticks",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Air Fryer",
+   "Asian",
+   "Family Dinner",
+   "air fryer honey garlic drumsticks",
+   "honey garlic chicken drumsticks",
+   "sticky air fryer drumsticks",
+   "crispy honey soy drumsticks",
+   "air fryer chicken legs glaze",
+   "easy air fryer chicken recipe",
+   "sticky chicken drumsticks dinner",
+   "honey garlic chicken legs",
+   "weeknight air fryer dinner",
+   "crispy drumsticks recipe"
+  ],
+  "image": "assets/images/recipes/air-fryer-honey-garlic-drumsticks-generated.svg",
+  "description": "Crisp air-fried chicken drumsticks tossed in a sticky honey, garlic and soy glaze with sesame seeds and spring onions.",
+  "prepTime": "PT10M",
+  "cookTime": "PT26M",
+  "totalTime": "PT36M",
+  "servings": 4,
+  "calories": 480,
+  "cuisine": "Asian",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "8 chicken drumsticks, about 1 kg (2 1/4 lb)",
+   "1 tablespoon olive oil",
+   "1 teaspoon smoked paprika",
+   "1 teaspoon garlic powder",
+   "1 teaspoon fine salt",
+   "1/2 teaspoon black pepper",
+   "80 ml (1/3 cup) honey",
+   "3 tablespoons soy sauce",
+   "3 garlic cloves, grated",
+   "1 tablespoon rice vinegar",
+   "Sesame seeds, to serve",
+   "Spring onions, sliced, to serve"
+  ],
+  "instructions": [
+   "Pat the drumsticks very dry with kitchen paper, then rub them with the olive oil, smoked paprika, garlic powder, salt and pepper until evenly coated.",
+   "Preheat the air fryer to 200°C (400°F). Arrange the drumsticks in one layer with space around each piece; cook in two batches if your basket is small.",
+   "Air fry for 12 minutes, then flip each drumstick and cook for 10 to 12 minutes more until the skin is crisp and the thickest part reaches 74°C (165°F).",
+   "While the chicken cooks, put the honey, soy sauce, grated garlic and rice vinegar in a small pan and simmer for 2 to 3 minutes until glossy and slightly thickened.",
+   "Tip the hot drumsticks into a large bowl, pour over the glaze and toss until every piece looks lacquered.",
+   "Scatter with sesame seeds and spring onions and serve with rice and steamed greens."
+  ],
+  "tips": [
+   "Dry skin is essential for crisp air-fried drumsticks.",
+   "Glaze after cooking so the honey does not burn in the air fryer.",
+   "Leave space between pieces so the hot air can circulate."
+  ],
+  "commonMistakes": [
+   "Stacking drumsticks in the basket so they steam instead of crisping.",
+   "Brushing honey glaze on at the start, where it scorches.",
+   "Judging doneness by colour alone instead of temperature."
+  ],
+  "substitutions": [
+   "Use chicken thighs and add a few minutes until they reach 74°C (165°F).",
+   "Swap honey for maple syrup for a deeper sweetness.",
+   "Add chilli flakes to the glaze for heat."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 3 days.",
+   "Reheat in the air fryer at 190°C (375°F) for 5 to 7 minutes until hot and sticky again.",
+   "Freeze cooked drumsticks for up to 2 months and reheat from thawed."
+  ],
+  "nutrition": {
+   "calories": 480,
+   "protein": "36 g",
+   "carbohydrates": "30 g",
+   "fat": "26 g",
+   "fiber": "1 g",
+   "sugar": "26 g",
+   "sodium": "980 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "air-fryer-lemon-pepper-chicken-legs",
+  "slug": "air-fryer-lemon-pepper-chicken-legs",
+  "title": "Air Fryer Lemon-Pepper Chicken Legs",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Air Fryer",
+   "Quick & Easy",
+   "Family Dinner",
+   "air fryer lemon pepper chicken legs",
+   "lemon pepper drumsticks air fryer",
+   "crispy lemon pepper chicken",
+   "air fryer chicken legs recipe",
+   "lemon pepper chicken drumsticks",
+   "easy air fryer chicken legs",
+   "crispy chicken drumsticks recipe",
+   "weeknight air fryer dinner",
+   "lemon pepper chicken dinner",
+   "healthy air fryer chicken"
+  ],
+  "image": "assets/images/recipes/air-fryer-lemon-pepper-chicken-legs-generated.svg",
+  "description": "Chicken legs with crackling skin, bright lemon zest and plenty of black pepper, cooked in the air fryer with very little oil.",
+  "prepTime": "PT10M",
+  "cookTime": "PT26M",
+  "totalTime": "PT36M",
+  "servings": 4,
+  "calories": 440,
+  "cuisine": "American",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "8 chicken drumsticks, about 1 kg (2 1/4 lb)",
+   "1 tablespoon olive oil",
+   "1 tablespoon lemon zest",
+   "2 teaspoons cracked black pepper",
+   "1 teaspoon garlic powder",
+   "1 teaspoon onion powder",
+   "1 1/2 teaspoons fine salt",
+   "1/2 teaspoon smoked paprika",
+   "Cooking spray",
+   "Lemon wedges, to serve",
+   "Fresh thyme, to serve"
+  ],
+  "instructions": [
+   "Pat the drumsticks very dry on all sides; this is the step that decides how crisp the skin gets.",
+   "Rub the legs with the olive oil, then coat them in the lemon zest, cracked pepper, garlic powder, onion powder, salt and smoked paprika, pressing the seasoning onto the skin.",
+   "Preheat the air fryer to 200°C (400°F) and lightly spray the basket so the skin does not stick.",
+   "Arrange the legs in one layer with space around each piece and air fry for 12 minutes.",
+   "Flip the legs, spray lightly again, and cook for 10 to 12 minutes more until the skin is crackling and the thickest part reaches 74°C (165°F).",
+   "Rest for 5 minutes so the skin stays crisp, then serve with lemon wedges and thyme."
+  ],
+  "tips": [
+   "Cracked pepper gives a better bite than fine ground pepper here.",
+   "Zest the lemon before cutting it into wedges for serving.",
+   "Resting skin-side up keeps the crisp surface from steaming."
+  ],
+  "commonMistakes": [
+   "Skipping the pat-dry step and ending up with rubbery skin.",
+   "Overcrowding the basket so the legs cook unevenly.",
+   "Adding lemon juice before cooking, which wets the skin."
+  ],
+  "substitutions": [
+   "Use chicken thighs and cook until they reach 74°C (165°F).",
+   "Swap thyme for parsley or rosemary.",
+   "Add a pinch of chilli flakes for gentle heat."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 3 days.",
+   "Reheat in the air fryer at 190°C (375°F) for 5 to 7 minutes to crisp the skin.",
+   "Freeze cooked legs for up to 2 months."
+  ],
+  "nutrition": {
+   "calories": 440,
+   "protein": "38 g",
+   "carbohydrates": "4 g",
+   "fat": "30 g",
+   "fiber": "1 g",
+   "sugar": "0 g",
+   "sodium": "720 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "baked-chicken-tenderloins",
+  "slug": "baked-chicken-tenderloins",
+  "title": "Baked Chicken Tenderloins",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Baking",
+   "Family Dinner",
+   "Kid Friendly",
+   "baked chicken tenderloins",
+   "crispy baked chicken tenders",
+   "panko chicken tenderloins oven",
+   "herb crumb chicken tenders",
+   "honey mustard chicken tenders",
+   "easy baked chicken tenders",
+   "kid friendly chicken dinner",
+   "crispy chicken without frying",
+   "oven chicken strips recipe",
+   "family chicken tenders"
+  ],
+  "image": "assets/images/recipes/baked-chicken-tenderloins-generated.svg",
+  "description": "Juicy chicken tenderloins in a golden herb and panko crumb, baked on a rack and served with honey mustard for dipping.",
+  "prepTime": "PT14M",
+  "cookTime": "PT18M",
+  "totalTime": "PT32M",
+  "servings": 4,
+  "calories": 520,
+  "cuisine": "American",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "600 g (1 1/4 lb) chicken tenderloins",
+   "60 g (1/2 cup) plain flour",
+   "2 eggs, beaten",
+   "140 g (2 1/2 cups) panko breadcrumbs",
+   "1 teaspoon dried mixed herbs",
+   "1 teaspoon garlic powder",
+   "1 teaspoon smoked paprika",
+   "1 teaspoon fine salt",
+   "1/2 teaspoon black pepper",
+   "Cooking spray",
+   "80 g (1/3 cup) mayonnaise",
+   "2 tablespoons honey",
+   "1 tablespoon Dijon mustard"
+  ],
+  "instructions": [
+   "Heat the oven to 220°C (425°F). Set a wire rack over a baking tray and spray it lightly so the crumb crisps underneath as well as on top.",
+   "Put the flour in one shallow dish, the beaten eggs in a second, and the panko mixed with the herbs, garlic powder, smoked paprika, salt and pepper in a third.",
+   "Coat each tenderloin in flour, dip it in egg letting the excess drip off, then press it firmly into the seasoned panko on all sides.",
+   "Arrange the crumbed tenderloins on the rack with space between them and spray the tops lightly with oil.",
+   "Bake for 15 to 18 minutes, turning once halfway, until the crumb is golden and the chicken reaches 74°C (165°F) in the thickest part.",
+   "Whisk the mayonnaise, honey and Dijon mustard into a dipping sauce while the chicken bakes, then rest the tenderloins for 3 minutes and serve hot with the sauce."
+  ],
+  "tips": [
+   "Press the panko on firmly so it does not shed in the oven.",
+   "The rack lets hot air reach the underside for an all-over crisp crumb.",
+   "A light oil spray helps the panko turn properly golden."
+  ],
+  "commonMistakes": [
+   "Skipping the flour stage, so the egg and crumb slide off.",
+   "Baking on a flat tray where the undersides go soggy.",
+   "Overbaking small tenderloins until they dry out."
+  ],
+  "substitutions": [
+   "Use chicken breast cut into strips of even thickness.",
+   "Swap panko for crushed cornflakes for extra crunch.",
+   "Use Greek yogurt instead of mayonnaise in the dip."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 3 days, with the dip separate.",
+   "Reheat at 200°C (400°F) for 6 to 8 minutes until crisp and hot.",
+   "Freeze crumbed uncooked tenderloins and bake from frozen, adding a few minutes."
+  ],
+  "nutrition": {
+   "calories": 520,
+   "protein": "42 g",
+   "carbohydrates": "34 g",
+   "fat": "22 g",
+   "fiber": "2 g",
+   "sugar": "14 g",
+   "sodium": "780 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "bone-in-chicken-breast-with-garlic-butter",
+  "slug": "bone-in-chicken-breast-with-garlic-butter",
+  "title": "Bone-In Chicken Breast with Garlic Butter",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Roast",
+   "Comfort Food",
+   "Family Dinner",
+   "bone in chicken breast garlic butter",
+   "roasted split chicken breast",
+   "garlic butter chicken breast oven",
+   "herb butter roasted chicken breast",
+   "juicy bone in chicken breast",
+   "easy roasted chicken breast recipe",
+   "sunday roast chicken dinner",
+   "garlic herb chicken breast",
+   "crispy skin chicken breast",
+   "family roast chicken recipe"
+  ],
+  "image": "assets/images/recipes/bone-in-chicken-breast-with-garlic-butter-generated.svg",
+  "description": "Bone-in chicken breasts roasted with garlic and herb butter tucked under the skin, so the meat stays juicy and the skin turns deep gold.",
+  "prepTime": "PT12M",
+  "cookTime": "PT42M",
+  "totalTime": "PT54M",
+  "servings": 4,
+  "calories": 560,
+  "cuisine": "American",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "4 bone-in, skin-on chicken breasts",
+   "60 g (4 tablespoons) softened butter",
+   "4 garlic cloves, grated",
+   "1 tablespoon chopped fresh rosemary",
+   "1 teaspoon lemon zest",
+   "1 1/2 teaspoons fine salt",
+   "1/2 teaspoon black pepper",
+   "1 tablespoon olive oil",
+   "1 lemon, sliced",
+   "Fresh thyme, to serve"
+  ],
+  "instructions": [
+   "Heat the oven to 210°C (410°F). Mash the softened butter with the garlic, rosemary, lemon zest, salt and pepper until evenly mixed.",
+   "Pat the chicken breasts dry. Gently loosen the skin with your fingers, keeping it attached at the edges, and spread most of the garlic butter underneath it, pressing on top to spread it out.",
+   "Rub the remaining butter over the skin along with the olive oil, making sure every breast is coated.",
+   "Place the chicken skin-side up in a roasting pan with the lemon slices around them, leaving a little space between the pieces.",
+   "Roast for 36 to 42 minutes until the skin is deep golden and the thickest part of the meat, away from the bone, reaches 74°C (165°F).",
+   "Rest for 8 minutes, spooning the pan butter over the top, then serve with roasted potatoes and green beans."
+  ],
+  "tips": [
+   "Butter under the skin bastes the meat as it roasts.",
+   "Dry skin plus a hot oven gives the deepest golden colour.",
+   "Use a thermometer; bone-in breasts vary a lot in size."
+  ],
+  "commonMistakes": [
+   "Tearing the skin while loosening it, so the butter escapes.",
+   "Roasting at too low a temperature and getting pale, soft skin.",
+   "Cutting into the chicken before it has rested."
+  ],
+  "substitutions": [
+   "Use bone-in chicken thighs and roast until they reach 74°C (165°F).",
+   "Swap rosemary for thyme or sage in the butter.",
+   "Add halved garlic heads to the pan to roast alongside."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 3 days.",
+   "Reheat, covered, at 180°C (350°F) until the meat reaches 74°C (165°F).",
+   "Slice leftover chicken for sandwiches, salads or pasta."
+  ],
+  "nutrition": {
+   "calories": 560,
+   "protein": "48 g",
+   "carbohydrates": "2 g",
+   "fat": "40 g",
+   "fiber": "0 g",
+   "sugar": "1 g",
+   "sodium": "720 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "smoky-glazed-chicken-thighs",
+  "slug": "smoky-glazed-chicken-thighs",
+  "title": "Smoky Glazed Chicken Thighs",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Quick & Easy",
+   "One Pan",
+   "Family Dinner",
+   "smoky glazed chicken thighs",
+   "honey chipotle chicken thighs",
+   "sticky glazed chicken thighs",
+   "smoky honey soy chicken",
+   "pan seared chicken thighs glaze",
+   "easy chicken thigh recipe",
+   "weeknight chicken dinner",
+   "sticky chicken thighs rice bowl",
+   "smoky chicken recipe",
+   "one pan chicken thighs"
+  ],
+  "image": "assets/images/recipes/smoky-glazed-chicken-thighs-generated.svg",
+  "description": "Boneless chicken thighs seared until deeply browned, then finished in a smoky honey, soy and chipotle glaze.",
+  "prepTime": "PT12M",
+  "cookTime": "PT20M",
+  "totalTime": "PT32M",
+  "servings": 4,
+  "calories": 500,
+  "cuisine": "American",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "800 g (1 3/4 lb) boneless, skinless chicken thighs",
+   "2 teaspoons smoked paprika",
+   "1 teaspoon garlic powder",
+   "1 teaspoon fine salt",
+   "1/2 teaspoon black pepper",
+   "1 tablespoon olive oil",
+   "3 tablespoons honey",
+   "2 tablespoons soy sauce",
+   "1 tablespoon lime juice",
+   "1 teaspoon chipotle paste",
+   "Lime wedges, to serve",
+   "Fresh coriander, chopped, to serve"
+  ],
+  "instructions": [
+   "Pat the thighs dry and season them all over with the smoked paprika, garlic powder, salt and pepper.",
+   "Heat the olive oil in a large frying pan over medium-high heat. Sear the thighs for 6 to 7 minutes on the first side without moving them, until deeply browned.",
+   "Turn and cook for 6 to 7 minutes more until the thickest part reaches 74°C (165°F).",
+   "Whisk the honey, soy sauce, lime juice and chipotle paste together, then pour the glaze into the pan around the chicken.",
+   "Cook for 1 to 2 minutes, turning the thighs, until the glaze bubbles, turns sticky and coats the chicken in a shiny layer.",
+   "Rest for 5 minutes, slice thickly, scatter with coriander and serve with lime wedges over rice or salad."
+  ],
+  "tips": [
+   "Dry thighs and an undisturbed sear build the browned crust.",
+   "Add the honey glaze only at the end so it does not burn.",
+   "Slice after resting so the juices stay in the meat."
+  ],
+  "commonMistakes": [
+   "Moving the thighs too early and losing the crust.",
+   "Adding the glaze to a ripping-hot pan where the honey scorches.",
+   "Crowding the pan so the chicken steams instead of searing."
+  ],
+  "substitutions": [
+   "Use chicken breast and sear until it reaches 74°C (165°F).",
+   "Swap chipotle paste for smoked paprika plus chilli flakes.",
+   "Use maple syrup instead of honey."
+  ],
+  "storage": [
+   "Refrigerate leftovers in the glaze for up to 3 days.",
+   "Reheat gently in a covered pan until steaming hot.",
+   "Slice cold leftovers over salads or into wraps."
+  ],
+  "nutrition": {
+   "calories": 500,
+   "protein": "42 g",
+   "carbohydrates": "18 g",
+   "fat": "24 g",
+   "fiber": "1 g",
+   "sugar": "16 g",
+   "sodium": "860 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "buffalo-chicken-wraps",
+  "slug": "buffalo-chicken-wraps",
+  "title": "Buffalo Chicken Wraps",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Quick & Easy",
+   "Family Dinner",
+   "Spicy",
+   "buffalo chicken wraps",
+   "buffalo ranch chicken wrap",
+   "spicy chicken tortilla wraps",
+   "crispy buffalo chicken wrap",
+   "homemade buffalo wraps",
+   "easy chicken wrap recipe",
+   "weeknight buffalo chicken dinner",
+   "ranch chicken wraps",
+   "spicy chicken lunch idea",
+   "family wrap night recipe"
+  ],
+  "image": "assets/images/recipes/buffalo-chicken-wraps-generated.svg",
+  "description": "Crisp pan-fried chicken strips tossed in buffalo butter sauce, wrapped with lettuce, tomato and cool ranch dressing.",
+  "prepTime": "PT15M",
+  "cookTime": "PT16M",
+  "totalTime": "PT31M",
+  "servings": 4,
+  "calories": 580,
+  "cuisine": "American",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "600 g (1 1/4 lb) chicken breast, cut into strips",
+   "60 g (1/2 cup) plain flour",
+   "1 teaspoon smoked paprika",
+   "1 teaspoon garlic powder",
+   "1 teaspoon fine salt",
+   "2 tablespoons neutral oil",
+   "100 ml (1/3 cup plus 1 tablespoon) buffalo hot sauce",
+   "30 g (2 tablespoons) butter, melted",
+   "4 large flour tortillas",
+   "200 g (7 oz) shredded lettuce",
+   "2 tomatoes, diced",
+   "80 g (1/3 cup) ranch dressing",
+   "Celery sticks, to serve"
+  ],
+  "instructions": [
+   "Mix the flour, smoked paprika, garlic powder and salt in a bowl and toss the chicken strips through it until lightly coated on all sides.",
+   "Heat the oil in a large frying pan over medium-high heat and pan-fry the chicken for 6 to 8 minutes, turning now and then, until crisp at the edges and cooked through to 74°C (165°F).",
+   "Stir the buffalo hot sauce and melted butter together in a large bowl, add the hot chicken and toss until every strip is coated.",
+   "Warm the tortillas in a dry pan or the microwave until soft and pliable so they roll without cracking.",
+   "Spread each tortilla with ranch dressing, then layer lettuce, tomato and buffalo chicken down the centre.",
+   "Roll the wraps up tightly, tucking in the ends, cut each in half and serve with celery sticks."
+  ],
+  "tips": [
+   "Warm tortillas roll without splitting.",
+   "Toss the chicken in sauce while it is hot so it clings.",
+   "Keep some ranch back for dipping the celery."
+  ],
+  "commonMistakes": [
+   "Overloading the wraps so they burst when rolled.",
+   "Saucing the chicken and leaving it to sit until the coating softens.",
+   "Using cold tortillas that crack at the fold."
+  ],
+  "substitutions": [
+   "Use leftover cooked or rotisserie chicken warmed in the sauce.",
+   "Swap ranch for blue cheese dressing.",
+   "Use wholemeal tortillas or lettuce leaves instead of wraps."
+  ],
+  "storage": [
+   "Refrigerate the sauced chicken separately for up to 3 days.",
+   "Assemble wraps fresh so the lettuce stays crisp.",
+   "Reheat chicken in a hot pan until steaming before wrapping."
+  ],
+  "nutrition": {
+   "calories": 580,
+   "protein": "44 g",
+   "carbohydrates": "40 g",
+   "fat": "24 g",
+   "fiber": "4 g",
+   "sugar": "6 g",
+   "sodium": "1320 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "slow-cooker-chicken-and-dressing",
+  "slug": "slow-cooker-chicken-and-dressing",
+  "title": "Slow Cooker Chicken and Dressing",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Slow Cooker",
+   "Southern",
+   "Comfort Food",
+   "slow cooker chicken and dressing",
+   "crockpot chicken cornbread dressing",
+   "southern chicken dressing recipe",
+   "chicken and dressing casserole",
+   "slow cooker cornbread dressing",
+   "easy crockpot comfort food",
+   "southern chicken dinner recipe",
+   "holiday chicken dressing",
+   "dump and go slow cooker meal",
+   "family slow cooker dinner"
+  ],
+  "image": "assets/images/recipes/slow-cooker-chicken-and-dressing-generated.svg",
+  "description": "Southern-style chicken thighs slow-cooked over herbed cornbread dressing that soaks up the savoury cooking juices.",
+  "prepTime": "PT15M",
+  "cookTime": "PT4H30M",
+  "totalTime": "PT4H45M",
+  "servings": 6,
+  "calories": 620,
+  "cuisine": "Southern American",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "800 g (1 3/4 lb) boneless chicken thighs",
+   "400 g (14 oz) cornbread, cubed and dried",
+   "1 onion, diced",
+   "2 celery stalks, diced",
+   "3 garlic cloves, minced",
+   "2 teaspoons dried sage",
+   "1 teaspoon dried thyme",
+   "600 ml (2 1/2 cups) chicken stock",
+   "2 eggs, beaten",
+   "60 g (4 tablespoons) butter, melted",
+   "1 teaspoon fine salt",
+   "1/2 teaspoon black pepper",
+   "Fresh parsley, chopped, to serve"
+  ],
+  "instructions": [
+   "Put the dried cornbread cubes in the slow cooker with the onion, celery, garlic, sage, thyme, salt and pepper, and toss everything together.",
+   "Whisk the stock, beaten eggs and melted butter in a jug, pour it over the cornbread and stir gently until evenly moistened but not mashed.",
+   "Lay the chicken thighs on top of the dressing in one layer and season them lightly with a little extra salt and pepper.",
+   "Cover and cook on low for about 4 1/2 hours, until the chicken is tender, reaches at least 74°C (165°F), and the dressing has set around the edges.",
+   "Take the lid off and rest for 10 minutes so the top of the dressing firms up slightly.",
+   "Scatter with parsley and serve with gravy and green beans."
+  ],
+  "tips": [
+   "Day-old, dried cornbread holds its shape instead of turning to mush.",
+   "Stir the dressing gently to keep some texture in the cubes.",
+   "Resting with the lid off helps the top set."
+  ],
+  "commonMistakes": [
+   "Using fresh, soft cornbread that collapses into paste.",
+   "Lifting the lid during cooking and losing heat.",
+   "Adding so much stock that the dressing stays soupy."
+  ],
+  "substitutions": [
+   "Use a mix of cornbread and white bread cubes.",
+   "Swap sage for poultry seasoning.",
+   "Use chicken breast and check it earlier so it does not dry out."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 3 days.",
+   "Reheat, covered, at 180°C (350°F) until steaming hot throughout.",
+   "Freeze portions for up to 2 months and thaw overnight."
+  ],
+  "nutrition": {
+   "calories": 620,
+   "protein": "40 g",
+   "carbohydrates": "48 g",
+   "fat": "28 g",
+   "fiber": "4 g",
+   "sugar": "6 g",
+   "sodium": "980 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "chicken-and-sweet-potato-skillet",
+  "slug": "chicken-and-sweet-potato-skillet",
+  "title": "Chicken and Sweet Potato Skillet",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "One Pan",
+   "Healthy",
+   "Family Dinner",
+   "chicken sweet potato skillet",
+   "one pan chicken sweet potato",
+   "roasted chicken sweet potato spinach",
+   "smoky chicken sweet potato dinner",
+   "skillet chicken sweet potatoes",
+   "easy one pan chicken dinner",
+   "healthy chicken sweet potato recipe",
+   "weeknight skillet dinner",
+   "meal prep chicken sweet potato",
+   "family sheet pan style dinner"
+  ],
+  "image": "assets/images/recipes/chicken-and-sweet-potato-skillet-generated.svg",
+  "description": "Golden chicken and caramelised sweet potato roasted in one skillet with warm spices, spinach, lime and coriander.",
+  "prepTime": "PT14M",
+  "cookTime": "PT28M",
+  "totalTime": "PT42M",
+  "servings": 4,
+  "calories": 540,
+  "cuisine": "American",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "700 g (1 1/2 lb) boneless chicken thigh, cut into chunks",
+   "600 g (1 1/4 lb) sweet potatoes, cut into cubes",
+   "1 red onion, cut into wedges",
+   "3 tablespoons olive oil",
+   "2 teaspoons smoked paprika",
+   "1 teaspoon ground cumin",
+   "1 teaspoon garlic powder",
+   "1 teaspoon fine salt",
+   "1/2 teaspoon black pepper",
+   "100 g (3 1/2 oz) baby spinach",
+   "1 tablespoon lime juice",
+   "Fresh coriander, chopped, to serve"
+  ],
+  "instructions": [
+   "Heat the oven to 220°C (425°F). Toss the sweet potato cubes and onion wedges in a large ovenproof skillet with half the olive oil and half the smoked paprika, cumin, garlic powder, salt and pepper.",
+   "Spread them in one layer and roast for 12 minutes to give the sweet potato a head start.",
+   "Meanwhile toss the chicken chunks with the remaining oil and spices until evenly coated.",
+   "Nestle the chicken among the vegetables and roast for 16 to 18 minutes more, until the chicken reaches 74°C (165°F) and the sweet potato edges have caramelised.",
+   "Fold in the baby spinach a handful at a time, letting the heat of the pan wilt it for about 1 minute.",
+   "Finish with the lime juice and coriander and serve straight from the skillet."
+  ],
+  "tips": [
+   "Cut sweet potato cubes to a similar size so they cook evenly.",
+   "Give the sweet potato a head start; it needs longer than the chicken.",
+   "Add spinach off the heat so it wilts without turning dull."
+  ],
+  "commonMistakes": [
+   "Adding chicken and sweet potato together so one overcooks.",
+   "Crowding the skillet so everything steams instead of caramelising.",
+   "Cooking the spinach until it collapses into the sauce."
+  ],
+  "substitutions": [
+   "Use chicken breast chunks and check them a few minutes earlier.",
+   "Swap spinach for kale and give it 2 extra minutes to wilt.",
+   "Use regular potatoes and roast them 5 minutes longer at the start."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 3 days.",
+   "Reheat at 200°C (400°F) until the chicken is hot throughout.",
+   "Leftovers work well packed for lunch with a squeeze of lime."
+  ],
+  "nutrition": {
+   "calories": 540,
+   "protein": "42 g",
+   "carbohydrates": "44 g",
+   "fat": "22 g",
+   "fiber": "8 g",
+   "sugar": "14 g",
+   "sodium": "680 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "braised-chicken-feet",
+  "slug": "braised-chicken-feet",
+  "title": "Braised Chicken Feet",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Dim Sum",
+   "Asian",
+   "Braised",
+   "braised chicken feet",
+   "dim sum chicken feet recipe",
+   "black bean chicken feet",
+   "cantonese chicken feet braise",
+   "phoenix claws recipe",
+   "homemade dim sum recipe",
+   "chinese chicken feet at home",
+   "braised chicken feet sauce",
+   "authentic dim sum dish",
+   "gelatinous chicken feet recipe"
+  ],
+  "image": "assets/images/recipes/braised-chicken-feet-generated.svg",
+  "description": "Dim-sum style chicken feet braised in a glossy black bean sauce until tender and gelatinous, finished with chillies and spring onions.",
+  "prepTime": "PT20M",
+  "cookTime": "PT1H10M",
+  "totalTime": "PT1H30M",
+  "servings": 4,
+  "calories": 380,
+  "cuisine": "Cantonese",
+  "course": "Appetizer",
+  "difficulty": "Medium",
+  "ingredients": [
+   "800 g (1 3/4 lb) chicken feet, cleaned and trimmed",
+   "2 tablespoons neutral oil",
+   "4 garlic cloves, minced",
+   "1 tablespoon grated fresh ginger",
+   "2 tablespoons fermented black beans, rinsed",
+   "3 tablespoons soy sauce",
+   "2 tablespoons oyster-style sauce",
+   "2 tablespoons brown sugar",
+   "1 tablespoon rice vinegar",
+   "500 ml (2 cups) chicken stock",
+   "2 red chillies, sliced",
+   "Spring onions, sliced, to serve"
+  ],
+  "instructions": [
+   "Bring a pan of water to the boil, blanch the chicken feet for 3 minutes to clean them, then drain, rinse and pat them very dry so they fry safely.",
+   "Heat the oil in a wok or deep pan over medium-high heat and fry the feet carefully for 4 to 5 minutes until lightly golden. They may splatter, so use a lid or splatter screen and stand back.",
+   "Lower the heat, add the garlic, ginger and fermented black beans, and cook for 1 minute, stirring, until fragrant.",
+   "Stir in the soy sauce, oyster-style sauce, brown sugar, rice vinegar and stock, and bring everything to a gentle simmer.",
+   "Cover and braise on the lowest heat for 55 to 65 minutes, turning the feet now and then, until they are very tender and the sauce has turned glossy and coats them.",
+   "Scatter over the sliced chillies and spring onions and serve hot with steamed rice."
+  ],
+  "tips": [
+   "Dry the feet thoroughly after blanching to reduce splattering.",
+   "Keep the braise at a gentle simmer so the skin stays intact.",
+   "Rinse the black beans to take the edge off their saltiness."
+  ],
+  "commonMistakes": [
+   "Frying wet chicken feet, which makes the oil spit dangerously.",
+   "Boiling the braise hard so the feet break apart.",
+   "Rushing the braise before the feet turn tender and gelatinous."
+  ],
+  "substitutions": [
+   "Use dark soy sauce for part of the soy for a deeper colour.",
+   "Add star anise or a cinnamon stick to the braising liquid.",
+   "Reduce the chillies for a milder sauce."
+  ],
+  "storage": [
+   "Refrigerate leftovers in their sauce for up to 3 days.",
+   "Reheat gently, covered, until steaming hot throughout.",
+   "Freeze in sauce for up to 2 months and thaw overnight."
+  ],
+  "nutrition": {
+   "calories": 380,
+   "protein": "28 g",
+   "carbohydrates": "20 g",
+   "fat": "22 g",
+   "fiber": "1 g",
+   "sugar": "14 g",
+   "sodium": "1240 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ }
+]
