@@ -1,0 +1,1637 @@
+[
+ {
+  "id": "savory-chicken-gizzards",
+  "slug": "savory-chicken-gizzards",
+  "title": "Savory Chicken Gizzards",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Dinner",
+   "chicken gizzards recipe",
+   "braised chicken gizzards",
+   "stewed chicken gizzards",
+   "how to cook chicken gizzards",
+   "tender chicken gizzards",
+   "savory chicken gizzards",
+   "chicken gizzards with onions and peppers",
+   "easy gizzard stew",
+   "chicken offal recipe",
+   "gizzards in tomato sauce"
+  ],
+  "image": "assets/images/recipes/savory-chicken-gizzards-generated.svg",
+  "description": "Chicken gizzards braised low and slow with onions, red pepper and tomatoes until tender, in a rich savoury sauce made for crusty bread.",
+  "prepTime": "PT15M",
+  "cookTime": "PT55M",
+  "totalTime": "PT1H10M",
+  "servings": 4,
+  "calories": 340,
+  "cuisine": "International",
+  "course": "Main Course",
+  "difficulty": "Medium",
+  "ingredients": [
+   "700 g (1 1/2 lb) chicken gizzards, cleaned and halved",
+   "2 tablespoons olive oil",
+   "2 onions, sliced",
+   "1 red bell pepper, sliced",
+   "4 garlic cloves, minced",
+   "1 teaspoon smoked paprika",
+   "1/2 teaspoon dried thyme",
+   "400 g (14 oz) canned chopped tomatoes",
+   "300 ml (1 1/4 cups) chicken stock",
+   "1 tablespoon red wine vinegar",
+   "1 teaspoon fine salt, plus more to taste",
+   "1/2 teaspoon black pepper",
+   "2 tablespoons chopped fresh parsley",
+   "Crusty bread, to serve"
+  ],
+  "instructions": [
+   "Trim any tough yellow lining or fat from the gizzards and halve the larger pieces so they cook at the same rate, then pat them dry with paper towels. Dry gizzards brown properly instead of steaming in their own juices.",
+   "Heat the olive oil in a wide, heavy pan over medium-high heat and brown the gizzards in batches for 4 to 5 minutes, turning once, until they take on a deep colour. Lift them out onto a plate and keep every bit of the browned residue in the pan.",
+   "Lower the heat to medium, add the sliced onions and red pepper to the same pan, and cook for about 8 minutes, stirring now and then, until soft, sweet and lightly golden at the edges.",
+   "Stir in the garlic, smoked paprika and thyme and cook for 30 seconds, just until fragrant, then return the gizzards and any juices to the pan.",
+   "Pour in the chopped tomatoes and chicken stock, season with the salt and pepper, and bring everything to a gentle simmer, scraping the bottom of the pan as it heats.",
+   "Cover and simmer very gently for 45 to 50 minutes, stirring occasionally, until the gizzards are tender when pierced with a knife and the sauce has thickened enough to coat them. The gizzards should be well past 74°C (165°F) by this stage; tenderness, not temperature, is what you are waiting for.",
+   "Stir in the red wine vinegar, taste, and adjust the salt and pepper. The vinegar should lift the sauce without making it taste sharp.",
+   "Scatter over the parsley and serve straight from the pan with plenty of crusty bread for mopping up the sauce."
+  ],
+  "tips": [
+   "Halve large gizzards so every piece turns tender at the same time.",
+   "Keep the simmer gentle; a hard boil toughens gizzards and breaks up the sauce.",
+   "Add the vinegar at the end so its brightness survives the long braise."
+  ],
+  "commonMistakes": [
+   "Crowding the pan for browning, which steams the gizzards grey instead of colouring them.",
+   "Rushing the braise and serving chewy gizzards before the connective tissue softens.",
+   "Seasoning only at the start and never tasting again after the sauce reduces."
+  ],
+  "substitutions": [
+   "Swap the red pepper for green pepper or a mix of both.",
+   "Use chicken hearts alongside the gizzards, adding them for the last 20 minutes.",
+   "Replace the red wine vinegar with lemon juice or apple cider vinegar."
+  ],
+  "storage": [
+   "Refrigerate leftovers in a sealed container for up to 3 days.",
+   "Reheat gently in a covered pan with a splash of water until bubbling hot throughout.",
+   "Freeze in portions for up to 3 months and thaw overnight in the fridge."
+  ],
+  "nutrition": {
+   "calories": 340,
+   "protein": "38 g",
+   "carbohydrates": "12 g",
+   "fat": "15 g",
+   "fiber": "3 g",
+   "sugar": "6 g",
+   "sodium": "720 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "chicken-liver-pate",
+  "slug": "chicken-liver-pate",
+  "title": "Chicken Liver Pate",
+  "status": "draft",
+  "category": "Appetizer",
+  "tags": [
+   "Chicken",
+   "Appetizer",
+   "chicken liver pate recipe",
+   "easy chicken liver pate",
+   "homemade pate recipe",
+   "chicken liver spread",
+   "pate with brandy",
+   "silky chicken liver pate",
+   "chicken liver pate with butter seal",
+   "make ahead appetizer",
+   "pate for toast points",
+   "creamy liver pate"
+  ],
+  "image": "assets/images/recipes/chicken-liver-pate-generated.svg",
+  "description": "Silky, rich chicken liver pate under a melted butter seal, made for toast points and cornichons and far easier than it tastes.",
+  "prepTime": "PT15M",
+  "cookTime": "PT14M",
+  "totalTime": "PT4H49M",
+  "servings": 6,
+  "calories": 310,
+  "cuisine": "French-inspired",
+  "course": "Appetizer",
+  "difficulty": "Medium",
+  "ingredients": [
+   "500 g (1 lb 2 oz) chicken livers, trimmed",
+   "300 ml (1 1/4 cups) milk, for soaking",
+   "80 g (6 tablespoons) butter, plus extra melted butter for sealing",
+   "1 onion, finely diced",
+   "3 garlic cloves, minced",
+   "1 teaspoon fresh thyme leaves",
+   "80 ml (1/3 cup) brandy or chicken stock",
+   "80 ml (1/3 cup) double cream (heavy cream)",
+   "1 teaspoon fine salt",
+   "1/2 teaspoon black pepper",
+   "1/4 teaspoon ground nutmeg",
+   "Toasted baguette slices and cornichons, to serve"
+  ],
+  "instructions": [
+   "Trim any sinew, fat or greenish spots from the livers, then soak them in the milk for 20 minutes. Drain well and pat very dry with paper towels so they sear instead of stewing.",
+   "Melt the butter in a large frying pan over medium heat and cook the onion for about 6 minutes, stirring often, until soft and translucent but not browned. Stir in the garlic and thyme for the last 30 seconds.",
+   "Raise the heat to medium-high, add the livers in a single layer, and cook for 3 to 4 minutes, turning once, until browned outside and just cooked through, reaching 74°C (165°F) in the thickest piece. Do not keep cooking past that point or the pate turns grainy.",
+   "Pour in the brandy or stock, stand back in case it flares, and simmer for 1 minute while scraping up the browned bits from the pan.",
+   "Tip the livers and all the pan juices into a blender or food processor with the cream, salt, pepper and nutmeg, and blend until completely smooth, stopping to scrape down the sides once or twice. For an extra-silky finish, push the mixture through a fine sieve.",
+   "Pack the pate into small ramekins, smooth the tops, and pour a thin layer of melted butter over each one to seal the surface.",
+   "Chill for at least 4 hours, ideally overnight, until firm. Let the ramekins stand at room temperature for 15 minutes before serving with toasted baguette and cornichons."
+  ],
+  "tips": [
+   "Pat the livers completely dry after soaking or they will spit and steam in the pan.",
+   "Blend longer than you think you need to; a full minute gives the silkiest texture.",
+   "The butter seal keeps the surface from darkening and adds richness to every bite."
+  ],
+  "commonMistakes": [
+   "Overcooking the livers, which makes the pate grainy and bitter.",
+   "Skipping the milk soak and ending up with a stronger, harsher liver flavour.",
+   "Serving it fridge-cold, when the flavour is muted and the texture is hard."
+  ],
+  "substitutions": [
+   "Use cognac or sherry instead of brandy, or chicken stock for an alcohol-free version.",
+   "Swap the onion for shallots for a milder, sweeter base.",
+   "Replace the cream with an equal amount of softened butter for a firmer pate."
+  ],
+  "storage": [
+   "Keep sealed ramekins in the fridge for up to 5 days.",
+   "Once opened, cover the surface and eat within 3 days.",
+   "Freeze well-wrapped portions for up to 1 month and thaw in the fridge."
+  ],
+  "nutrition": {
+   "calories": 310,
+   "protein": "19 g",
+   "carbohydrates": "5 g",
+   "fat": "24 g",
+   "fiber": "0 g",
+   "sugar": "3 g",
+   "sodium": "540 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "trending-hot-honey-fried-chicken",
+  "slug": "trending-hot-honey-fried-chicken",
+  "title": "Trending Hot Honey Fried Chicken",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Dinner",
+   "USA",
+   "hot honey fried chicken",
+   "crispy fried chicken recipe",
+   "buttermilk fried chicken",
+   "hot honey chicken",
+   "fried chicken with honey",
+   "trending hot honey fried chicken",
+   "crispy hot honey chicken",
+   "spicy honey fried chicken",
+   "southern fried chicken recipe",
+   "chilli honey chicken"
+  ],
+  "image": "assets/images/recipes/trending-hot-honey-fried-chicken-generated.svg",
+  "description": "Crispy buttermilk fried chicken with a shattering spiced crust, juicy meat and a glossy drizzle of chilli honey, served with pickles.",
+  "prepTime": "PT20M",
+  "cookTime": "PT22M",
+  "totalTime": "PT2H42M",
+  "servings": 4,
+  "calories": 720,
+  "cuisine": "American",
+  "course": "Main Course",
+  "difficulty": "Medium",
+  "ingredients": [
+   "8 bone-in chicken pieces, about 1.4 kg (3 lb)",
+   "300 ml (1 1/4 cups) buttermilk",
+   "1 tablespoon hot sauce",
+   "160 g (1 1/4 cups) plain flour (all-purpose flour)",
+   "60 g (1/2 cup) cornstarch",
+   "2 teaspoons smoked paprika",
+   "1 teaspoon garlic powder",
+   "1 1/2 teaspoons fine salt",
+   "Neutral oil, for frying",
+   "120 ml (1/2 cup) honey",
+   "1 to 2 teaspoons chilli flakes",
+   "1 tablespoon apple cider vinegar",
+   "Pickles, to serve"
+  ],
+  "instructions": [
+   "Whisk the buttermilk and hot sauce in a large bowl, add the chicken pieces and turn them until every piece is coated. Cover and marinate in the fridge for at least 2 hours, ideally overnight.",
+   "Stir the flour, cornstarch, smoked paprika, garlic powder and salt together in a wide shallow dish. Lift each piece of chicken from the marinade, let the excess drip off, and dredge firmly in the flour mixture, pressing the coating into every crevice.",
+   "Rest the coated chicken on a rack for 10 minutes so the coating hydrates and clings. Meanwhile pour about 5 cm (2 inches) of oil into a deep, heavy pan and heat it to 170°C (340°F).",
+   "Fry the chicken in batches without crowding, turning occasionally, for 12 to 15 minutes depending on the size of the pieces, until deeply crisp and golden and the thickest part reads 74°C (165°F) on a thermometer, away from the bone.",
+   "Drain the chicken on a clean rack, not paper towels, so the crust stays crisp while you fry the remaining batches, letting the oil return to 170°C (340°F) between batches.",
+   "Warm the honey, chilli flakes and vinegar in a small pan over low heat until runny and fragrant, about 2 minutes. Do not let it boil hard or the honey will darken and turn bitter.",
+   "Drizzle the hot honey generously over the fried chicken just before serving and bring it to the table with pickles to cut through the richness."
+  ],
+  "tips": [
+   "Press the coating on firmly and rest it; that pause is what stops it sliding off in the oil.",
+   "Keep the oil at 170°C (340°F); cooler oil makes greasy chicken, hotter oil burns the crust first.",
+   "Drizzle the honey at the table so the crust stays shatteringly crisp."
+  ],
+  "commonMistakes": [
+   "Frying straight from the fridge without the coating rest, so the crust falls away.",
+   "Crowding the pan and dropping the oil temperature with every batch.",
+   "Judging doneness by colour alone instead of checking 74°C (165°F) at the bone."
+  ],
+  "substitutions": [
+   "Use boneless thighs and cut the frying time to 6 to 8 minutes.",
+   "Swap the chilli flakes for a spoonful of hot sauce stirred into the honey.",
+   "Replace the buttermilk with plain yogurt thinned with a splash of milk."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 3 days, keeping the honey separate.",
+   "Re-crisp in a 200°C (400°F) oven for 10 to 12 minutes until hot throughout.",
+   "Freeze cooked pieces for up to 2 months and reheat from thawed in the oven."
+  ],
+  "nutrition": {
+   "calories": 720,
+   "protein": "42 g",
+   "carbohydrates": "38 g",
+   "fat": "44 g",
+   "fiber": "2 g",
+   "sugar": "18 g",
+   "sodium": "980 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "classic-chicken-salad-sandwiches",
+  "slug": "classic-chicken-salad-sandwiches",
+  "title": "Classic Chicken Salad Sandwiches",
+  "status": "draft",
+  "category": "Salad",
+  "tags": [
+   "Chicken",
+   "Salad",
+   "Lunch",
+   "USA",
+   "chicken salad sandwich recipe",
+   "classic chicken salad",
+   "chicken salad croissant",
+   "deli chicken salad",
+   "creamy chicken salad recipe",
+   "classic chicken salad sandwiches",
+   "chicken salad on croissants",
+   "easy chicken salad lunch",
+   "homemade chicken salad",
+   "chicken salad with celery and dill"
+  ],
+  "image": "assets/images/recipes/classic-chicken-salad-sandwiches-generated.svg",
+  "description": "Deli-style chicken salad, creamy with a little celery crunch, piled into lightly toasted croissants with lettuce, tomato and dill.",
+  "prepTime": "PT15M",
+  "cookTime": "PT10M",
+  "totalTime": "PT55M",
+  "servings": 4,
+  "calories": 640,
+  "cuisine": "American",
+  "course": "Lunch",
+  "difficulty": "Easy",
+  "ingredients": [
+   "600 g (1 lb 5 oz) cooked chicken, finely chopped and cooled",
+   "180 g (3/4 cup) mayonnaise",
+   "1 tablespoon Dijon mustard",
+   "1 tablespoon lemon juice",
+   "2 celery stalks, finely diced",
+   "3 spring onions (scallions), sliced",
+   "1 teaspoon celery seeds",
+   "1/2 teaspoon garlic powder",
+   "3/4 teaspoon fine salt",
+   "1/2 teaspoon black pepper",
+   "4 croissants",
+   "4 lettuce leaves",
+   "2 tomatoes, sliced",
+   "Fresh dill, to finish"
+  ],
+  "instructions": [
+   "Make sure the cooked chicken is fully cooled before you start; warm chicken melts the dressing and turns the salad loose. If you are cooking chicken for this, poach or roast it until it reaches 74°C (165°F), then cool and chop it finely.",
+   "Whisk the mayonnaise, Dijon mustard, lemon juice, celery seeds, garlic powder, salt and pepper in a large bowl until smooth and evenly seasoned.",
+   "Fold in the chopped chicken, celery and spring onions until every piece is coated but the mixture still holds its shape. Taste and adjust the salt and lemon.",
+   "Cover and chill the salad for 30 minutes so it firms up and the flavours blend. This short rest makes a real difference to the texture.",
+   "Split the croissants and toast them lightly until just crisp at the edges, which stops the filling soaking straight through.",
+   "Layer a lettuce leaf and tomato slices on each croissant base, then pile on generous scoops of chicken salad.",
+   "Top with fresh dill, close the croissants and serve at once while the pastry is still crisp."
+  ],
+  "tips": [
+   "Chop the chicken finely for a deli-style salad that piles neatly and eats cleanly.",
+   "Toast the croissants; that crisp layer is your defence against a soggy sandwich.",
+   "Chill the salad before assembling so it holds a generous scoop shape."
+  ],
+  "commonMistakes": [
+   "Mixing warm chicken into mayonnaise, which thins the dressing.",
+   "Dicing the celery too large, so every bite crunches unevenly.",
+   "Assembling the sandwiches hours ahead and losing the croissant's crispness."
+  ],
+  "substitutions": [
+   "Use sourdough, brioche rolls or soft sandwich bread instead of croissants.",
+   "Swap half the mayonnaise for Greek yogurt for a lighter, tangier salad.",
+   "Add halved grapes or chopped apple for a sweeter deli-style twist."
+  ],
+  "storage": [
+   "Keep the chicken salad in a sealed container in the fridge for up to 3 days.",
+   "Assemble sandwiches just before serving; do not store them filled.",
+   "Do not freeze the salad; the mayonnaise dressing separates on thawing."
+  ],
+  "nutrition": {
+   "calories": 640,
+   "protein": "38 g",
+   "carbohydrates": "34 g",
+   "fat": "40 g",
+   "fiber": "3 g",
+   "sugar": "7 g",
+   "sodium": "860 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "chicken-vindaloo",
+  "slug": "chicken-vindaloo",
+  "title": "Chicken Vindaloo",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Dinner",
+   "chicken vindaloo recipe",
+   "Goan chicken vindaloo",
+   "spicy chicken curry",
+   "vindaloo curry recipe",
+   "Indian chicken curry",
+   "authentic chicken vindaloo",
+   "hot and tangy vindaloo",
+   "chicken vindaloo with potatoes",
+   "Goan curry recipe",
+   "vinegar chicken curry"
+  ],
+  "image": "assets/images/recipes/chicken-vindaloo-generated.svg",
+  "description": "Fiery, tangy Goan chicken vindaloo with vinegar, garlic and warm spices, balanced at the table with basmati rice and a cool cucumber salad.",
+  "prepTime": "PT20M",
+  "cookTime": "PT38M",
+  "totalTime": "PT1H58M",
+  "servings": 4,
+  "calories": 560,
+  "cuisine": "Indian",
+  "course": "Main Course",
+  "difficulty": "Medium",
+  "ingredients": [
+   "800 g (1 lb 12 oz) boneless chicken thigh, cut into chunks",
+   "4 tablespoons red wine vinegar",
+   "6 garlic cloves, grated",
+   "1 tablespoon grated fresh ginger",
+   "2 teaspoons chilli powder",
+   "2 teaspoons smoked paprika",
+   "1 teaspoon ground cumin",
+   "1 teaspoon ground coriander",
+   "1/2 teaspoon ground turmeric",
+   "1/2 teaspoon ground cinnamon",
+   "2 tablespoons neutral oil",
+   "2 onions, finely diced",
+   "400 g (14 oz) canned chopped tomatoes",
+   "300 g (10 oz) potatoes, cubed",
+   "1 teaspoon fine salt",
+   "200 ml (3/4 cup plus 1 tablespoon) water",
+   "Fresh coriander (cilantro) and cooked basmati rice, to serve"
+  ],
+  "instructions": [
+   "Mix the vinegar, garlic, ginger, chilli powder, paprika, cumin, coriander, turmeric and cinnamon into a thick paste in a large bowl. Add the chicken chunks and turn them until every piece is coated, then cover and marinate in the fridge for at least 1 hour.",
+   "Heat the oil in a heavy pan over medium heat and cook the onions for about 10 minutes, stirring often, until deep golden. This slow browning builds the sweetness that balances the vinegar and heat.",
+   "Add the chicken with all of its marinade and cook for 8 minutes, stirring regularly, until the sauce darkens, the chicken firms up and the raw spice smell cooks away.",
+   "Stir in the tomatoes, potatoes, salt and water, bring to a simmer, then cover and cook gently for 20 to 25 minutes, stirring occasionally, until the chicken is tender, the potatoes are soft and the chicken reads at least 74°C (165°F).",
+   "Uncover for the last few minutes if the sauce needs thickening; it should cling to the chicken rather than pool in the pan.",
+   "Taste carefully: vindaloo should be hot, tangy and rich all at once. Adjust the salt, or add a small splash more vinegar if the tang has faded.",
+   "Scatter over fresh coriander and serve over basmati rice, with a cool cucumber salad alongside if you like."
+  ],
+  "tips": [
+   "Marinate for the full hour; the vinegar paste needs time to season the chicken deeply.",
+   "Brown the onions properly before anything else goes in; pale onions make a flat curry.",
+   "Keep the chilli powder honest but adjustable: start with less if your powder is very hot."
+  ],
+  "commonMistakes": [
+   "Adding the chicken to pale, undercooked onions and losing the curry's base flavour.",
+   "Boiling hard instead of simmering, which toughens the chicken and splits the sauce.",
+   "Forgetting to taste at the end, when the balance of heat, salt and vinegar is decided."
+  ],
+  "substitutions": [
+   "Use malt vinegar or apple cider vinegar in place of red wine vinegar.",
+   "Swap the potatoes for sweet potato, added for the last 15 minutes only.",
+   "Use bone-in chicken pieces and add 10 minutes to the simmering time."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 4 days; the flavour deepens overnight.",
+   "Reheat gently until bubbling and piping hot throughout.",
+   "Freeze portions for up to 3 months and thaw overnight in the fridge."
+  ],
+  "nutrition": {
+   "calories": 560,
+   "protein": "44 g",
+   "carbohydrates": "30 g",
+   "fat": "27 g",
+   "fiber": "5 g",
+   "sugar": "8 g",
+   "sodium": "780 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "easy-chicken-noodle-casserole",
+  "slug": "easy-chicken-noodle-casserole",
+  "title": "Easy Chicken Noodle Casserole",
+  "status": "draft",
+  "category": "Pasta",
+  "tags": [
+   "Chicken",
+   "Pasta",
+   "Dinner",
+   "USA",
+   "chicken noodle casserole",
+   "creamy chicken casserole",
+   "chicken noodle bake",
+   "egg noodle casserole recipe",
+   "cheesy chicken casserole",
+   "easy chicken noodle casserole",
+   "chicken noodle casserole with peas",
+   "potluck chicken casserole",
+   "creamy cheddar noodle bake",
+   "leftover chicken casserole"
+  ],
+  "image": "assets/images/recipes/easy-chicken-noodle-casserole-generated.svg",
+  "description": "Egg noodles, chicken and peas folded through a creamy cheddar sauce under a buttery crumb, baked until bubbling and golden.",
+  "prepTime": "PT16M",
+  "cookTime": "PT34M",
+  "totalTime": "PT50M",
+  "servings": 6,
+  "calories": 610,
+  "cuisine": "American",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "300 g (10 oz) egg noodles",
+   "600 g (1 lb 5 oz) cooked chicken, cubed",
+   "150 g (1 cup) frozen peas",
+   "40 g (3 tablespoons) butter, plus extra for the dish",
+   "1 onion, diced",
+   "3 garlic cloves, minced",
+   "40 g (1/3 cup) plain flour (all-purpose flour)",
+   "600 ml (2 1/2 cups) chicken stock",
+   "200 ml (3/4 cup plus 1 tablespoon) double cream (heavy cream)",
+   "150 g (1 1/2 cups) grated cheddar",
+   "1 teaspoon dried mixed herbs",
+   "1 teaspoon fine salt",
+   "1/2 teaspoon black pepper",
+   "80 g (1 cup) breadcrumbs",
+   "30 g (2 tablespoons) butter, melted",
+   "Fresh parsley, chopped, to finish"
+  ],
+  "instructions": [
+   "Heat the oven to 190°C (375°F) and butter a large casserole dish. Cook the egg noodles in well-salted boiling water for 2 minutes less than the packet time, then drain. They will finish cooking in the sauce, so they should still have a firm bite.",
+   "Melt the 40 g (3 tablespoons) butter in a large pan over medium heat and cook the onion for 5 minutes until soft. Add the garlic for 30 seconds, then stir in the flour and cook for 1 minute, stirring constantly.",
+   "Gradually whisk in the chicken stock, a little at a time at first, then stir in the cream. Simmer for 3 to 4 minutes, whisking often, until the sauce thickens enough to coat the back of a spoon.",
+   "Take the pan off the heat and stir in the cheddar, dried herbs, salt and pepper until the cheese melts into a smooth sauce. Taste before adding more salt; the cheese and stock already bring plenty.",
+   "Fold in the drained noodles, cubed chicken and frozen peas until everything is evenly coated, then spoon the mixture into the prepared dish and level the top.",
+   "Mix the breadcrumbs with the melted butter and scatter them evenly over the casserole.",
+   "Bake for 20 to 24 minutes until the edges are bubbling, the crumb is golden and the centre is piping hot, at least 74°C (165°F).",
+   "Scatter over the parsley, rest for 5 minutes so the sauce settles, and serve straight from the dish."
+  ],
+  "tips": [
+   "Undercook the noodles on purpose; they drink up sauce in the oven and stay tender, not mushy.",
+   "Add the stock gradually and whisk constantly for a lump-free sauce.",
+   "A shallow, wide dish gives you more golden crumb in every serving."
+  ],
+  "commonMistakes": [
+   "Cooking the noodles fully before baking, so they collapse in the casserole.",
+   "Boiling the cheese sauce hard, which can make it grainy and oily.",
+   "Skipping the rest, so the first scoop floods the plate with loose sauce."
+  ],
+  "substitutions": [
+   "Use rotisserie chicken or leftover roast chicken in place of freshly cooked chicken.",
+   "Swap cheddar for Monterey Jack, Gruyere or a mix of cheeses.",
+   "Replace the peas with sweetcorn or a peas-and-carrots mix."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 3 days in a sealed container.",
+   "Reheat covered at 180°C (350°F) until bubbling and hot in the centre.",
+   "Assemble a day ahead, refrigerate, and add 10 minutes to the baking time."
+  ],
+  "nutrition": {
+   "calories": 610,
+   "protein": "40 g",
+   "carbohydrates": "52 g",
+   "fat": "26 g",
+   "fiber": "4 g",
+   "sugar": "6 g",
+   "sodium": "920 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "buffalo-chicken-dip-with-blue-cheese",
+  "slug": "buffalo-chicken-dip-with-blue-cheese",
+  "title": "Buffalo Chicken Dip with Blue Cheese",
+  "status": "draft",
+  "category": "Appetizer",
+  "tags": [
+   "Chicken",
+   "Appetizer",
+   "USA",
+   "buffalo chicken dip recipe",
+   "buffalo chicken dip blue cheese",
+   "hot chicken dip",
+   "party dip recipe",
+   "baked buffalo dip",
+   "buffalo chicken dip with blue cheese",
+   "creamy buffalo chicken dip",
+   "game day chicken dip",
+   "spicy cheese dip",
+   "buffalo dip for chips"
+  ],
+  "image": "assets/images/recipes/buffalo-chicken-dip-with-blue-cheese-generated.svg",
+  "description": "The classic party buffalo chicken dip with a blue cheese twist: hot, tangy and creamy, baked until bubbling for celery, carrots and chips.",
+  "prepTime": "PT12M",
+  "cookTime": "PT22M",
+  "totalTime": "PT34M",
+  "servings": 8,
+  "calories": 390,
+  "cuisine": "American",
+  "course": "Appetizer",
+  "difficulty": "Easy",
+  "ingredients": [
+   "500 g (1 lb 2 oz) cooked chicken, shredded",
+   "225 g (8 oz) cream cheese, softened",
+   "120 g (1/2 cup) sour cream",
+   "120 ml (1/2 cup) buffalo hot sauce",
+   "100 g (1 cup) grated cheddar",
+   "80 g (1/2 cup) crumbled blue cheese",
+   "1 teaspoon garlic powder",
+   "1/2 teaspoon onion powder",
+   "2 spring onions (scallions), sliced",
+   "Celery sticks, carrot sticks and tortilla chips, to serve"
+  ],
+  "instructions": [
+   "Heat the oven to 190°C (375°F). Beat the softened cream cheese and sour cream together in a large bowl until completely smooth, with no lumps left.",
+   "Stir in the buffalo hot sauce, garlic powder and onion powder until the mixture is an even, glossy orange.",
+   "Fold in the shredded chicken, grated cheddar and half the crumbled blue cheese, mixing until the chicken is thoroughly coated.",
+   "Spread the dip in a small ovenproof skillet or baking dish, level the surface, and scatter the remaining blue cheese over the top.",
+   "Bake for 18 to 22 minutes until the edges are bubbling, the top is golden in spots and the centre is piping hot, at least 74°C (165°F).",
+   "Rest for 5 minutes so the dip thickens slightly, scatter over the spring onions, and serve hot with celery sticks, carrot sticks and tortilla chips for scooping."
+  ],
+  "tips": [
+   "Soften the cream cheese properly or the dip will never mix smooth.",
+   "Shred the chicken finely so every scoop carries chicken, not just sauce.",
+   "Rest the dip briefly; it scoops far better once it settles."
+  ],
+  "commonMistakes": [
+   "Using fridge-cold cream cheese and fighting lumps through the whole bake.",
+   "Baking in a deep dish so the centre stays lukewarm while the top browns.",
+   "Serving it straight from the oven before it has thickened."
+  ],
+  "substitutions": [
+   "Swap the blue cheese for extra cheddar and a ranch dressing drizzle if blue cheese is not for your crowd.",
+   "Use Greek yogurt instead of sour cream for a tangier dip.",
+   "Stir in a handful of sweetcorn or diced celery for extra texture."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 3 days in a sealed container.",
+   "Reheat at 180°C (350°F) until bubbling hot throughout, stirring once.",
+   "Assemble a day ahead, cover and bake fresh before guests arrive."
+  ],
+  "nutrition": {
+   "calories": 390,
+   "protein": "26 g",
+   "carbohydrates": "6 g",
+   "fat": "29 g",
+   "fiber": "1 g",
+   "sugar": "3 g",
+   "sodium": "1080 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "french-onion-chicken",
+  "slug": "french-onion-chicken",
+  "title": "French Onion Chicken",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Dinner",
+   "french onion chicken recipe",
+   "caramelised onion chicken",
+   "gruyere chicken recipe",
+   "french onion soup chicken",
+   "cheesy onion chicken",
+   "easy french onion chicken",
+   "chicken with caramelised onions and gruyere",
+   "one pan french onion chicken",
+   "french onion chicken breasts",
+   "bistro style chicken dinner"
+  ],
+  "image": "assets/images/recipes/french-onion-chicken-generated.svg",
+  "description": "Golden chicken breasts under sweet caramelised onions and bubbling Gruyere, like French onion soup turned into a main course.",
+  "prepTime": "PT14M",
+  "cookTime": "PT42M",
+  "totalTime": "PT56M",
+  "servings": 4,
+  "calories": 580,
+  "cuisine": "French-inspired",
+  "course": "Main Course",
+  "difficulty": "Medium",
+  "ingredients": [
+   "4 chicken breasts, about 700 g (1 lb 9 oz) total",
+   "3 tablespoons butter",
+   "4 large onions, thinly sliced",
+   "1 teaspoon sugar",
+   "3 garlic cloves, minced",
+   "1 teaspoon fresh thyme leaves",
+   "200 ml (3/4 cup plus 1 tablespoon) beef or chicken stock",
+   "1 tablespoon balsamic vinegar",
+   "150 g (1 1/2 cups) grated Gruyere",
+   "1 teaspoon fine salt, plus more for the onions",
+   "1/2 teaspoon black pepper",
+   "Fresh parsley, chopped",
+   "Crusty bread, to serve"
+  ],
+  "instructions": [
+   "Melt the butter in a large, heavy pan over medium-low heat, add the sliced onions with the sugar and a pinch of salt, and cook for 22 to 25 minutes, stirring often, until deep golden, soft and sweet. Do not rush this stage; the onions are the sauce.",
+   "Stir in the garlic and thyme for 30 seconds, then pour in the stock and balsamic vinegar. Simmer for about 3 minutes, scraping the pan, until the liquid reduces to a glossy, syrupy coating on the onions.",
+   "While the onions finish, season the chicken breasts with the salt and pepper. Heat a separate ovenproof skillet over medium-high heat with a drizzle of oil and sear the chicken for 5 to 6 minutes per side until golden and cooked through to 74°C (165°F) in the thickest part.",
+   "Heat the oven grill (broiler) to 220°C (425°F). Spoon the caramelised onions generously over the chicken in the skillet, covering each breast completely.",
+   "Scatter the grated Gruyere over the onions and grill for 3 to 4 minutes, watching closely, until the cheese is melted, bubbling and golden in spots.",
+   "Scatter over the parsley and serve at once with crusty bread for the onion juices."
+  ],
+  "tips": [
+   "Slice the onions evenly so they caramelise at the same rate.",
+   "Keep the heat medium-low and stir often; scorched onions turn bitter fast.",
+   "Grate the Gruyere yourself for the smoothest, bubbliest melt."
+  ],
+  "commonMistakes": [
+   "Rushing the onions over high heat and ending up with pale, sharp strands.",
+   "Grilling the cheese unattended; it goes from golden to burnt in under a minute.",
+   "Overcooking the chicken while waiting for the onions; time the sear to finish together."
+  ],
+  "substitutions": [
+   "Use Swiss cheese, Emmental or mozzarella instead of Gruyere.",
+   "Swap chicken breasts for boneless thighs and add a few minutes to the sear.",
+   "Replace the balsamic vinegar with a splash of dry white wine."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 3 days in a sealed container.",
+   "Reheat covered at 180°C (350°F) until the chicken is hot throughout, then grill briefly to refresh the cheese.",
+   "Caramelise the onions a day ahead and refrigerate; the rest of the dish comes together quickly."
+  ],
+  "nutrition": {
+   "calories": 580,
+   "protein": "52 g",
+   "carbohydrates": "18 g",
+   "fat": "32 g",
+   "fiber": "3 g",
+   "sugar": "11 g",
+   "sodium": "840 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "garlic-butter-chicken",
+  "slug": "garlic-butter-chicken",
+  "title": "Garlic Butter Chicken",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Dinner",
+   "Quick & Easy",
+   "garlic butter chicken recipe",
+   "garlic butter chicken bites",
+   "easy skillet chicken",
+   "lemon garlic chicken",
+   "chicken thigh skillet recipe",
+   "easy garlic butter chicken",
+   "garlic butter chicken thighs",
+   "one pan garlic chicken",
+   "weeknight chicken dinner",
+   "garlic butter chicken with lemon"
+  ],
+  "image": "assets/images/recipes/garlic-butter-chicken-generated.svg",
+  "description": "Bite-size chicken thigh pieces seared until golden, then tossed in foaming garlic butter with lemon and parsley for an easy skillet dinner.",
+  "prepTime": "PT12M",
+  "cookTime": "PT18M",
+  "totalTime": "PT30M",
+  "servings": 4,
+  "calories": 520,
+  "cuisine": "American",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "700 g (1 lb 9 oz) boneless chicken thigh, cut into bite-size chunks",
+   "1 teaspoon smoked paprika",
+   "1 teaspoon fine salt",
+   "1/2 teaspoon black pepper",
+   "2 tablespoons olive oil",
+   "60 g (4 tablespoons) butter",
+   "6 garlic cloves, minced",
+   "1 tablespoon lemon juice",
+   "1 teaspoon lemon zest",
+   "3 tablespoons chopped fresh parsley",
+   "Cooked rice or pasta, to serve"
+  ],
+  "instructions": [
+   "Pat the chicken chunks dry with paper towels, then season them all over with the smoked paprika, salt and pepper. Dry, seasoned chicken sears; wet chicken steams.",
+   "Heat the olive oil in a large skillet over medium-high heat until shimmering. Add the chicken in a single layer, working in two batches if your pan is small, and cook for 6 to 7 minutes, turning occasionally, until golden on several sides and cooked through to 74°C (165°F).",
+   "Reduce the heat to medium-low and add the butter. Let it melt and foam, swirling the pan so it picks up the browned bits from the chicken.",
+   "Stir in the minced garlic and cook for 30 seconds, just until fragrant. Garlic burns quickly, so keep it moving and do not let it colour.",
+   "Add the lemon juice and zest and toss the chicken through the garlic butter for about 1 minute, until every piece is glossy and coated.",
+   "Rest the chicken in the pan off the heat for 2 minutes so the sauce clings, scatter over the parsley, and serve over rice or pasta with every drop of the butter spooned over."
+  ],
+  "tips": [
+   "Cook in a single layer, in batches if needed; crowding is the enemy of a golden sear.",
+   "Add the garlic after the heat drops so it perfumes the butter instead of burning.",
+   "Finish with lemon at the end to keep its brightness fresh."
+  ],
+  "commonMistakes": [
+   "Stirring the chicken constantly so it never sits long enough to brown.",
+   "Adding garlic to a fiercely hot pan and turning it bitter in seconds.",
+   "Leaving the browned bits in the pan instead of swirling them into the butter."
+  ],
+  "substitutions": [
+   "Use chicken breast chunks and shorten the cooking time by a minute or two.",
+   "Swap parsley for chives, coriander (cilantro) or fresh thyme.",
+   "Add a pinch of chilli flakes with the garlic for gentle heat."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 3 days in a sealed container.",
+   "Reheat gently in a covered pan with a splash of water until hot throughout.",
+   "Freeze portions for up to 2 months and thaw overnight in the fridge."
+  ],
+  "nutrition": {
+   "calories": 520,
+   "protein": "42 g",
+   "carbohydrates": "4 g",
+   "fat": "37 g",
+   "fiber": "1 g",
+   "sugar": "1 g",
+   "sodium": "760 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "ground-chicken-meatballs",
+  "slug": "ground-chicken-meatballs",
+  "title": "Ground Chicken Meatballs",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Pasta",
+   "Dinner",
+   "ground chicken meatballs recipe",
+   "chicken meatballs in tomato sauce",
+   "italian chicken meatballs",
+   "chicken meatballs spaghetti",
+   "easy meatballs recipe",
+   "tender ground chicken meatballs",
+   "chicken meatballs with parmesan",
+   "meatballs in rich tomato sauce",
+   "family meatball dinner",
+   "chicken meatball subs"
+  ],
+  "image": "assets/images/recipes/ground-chicken-meatballs-generated.svg",
+  "description": "Tender ground chicken meatballs with Parmesan and herbs, browned then simmered in a rich tomato sauce for spaghetti or sub rolls.",
+  "prepTime": "PT18M",
+  "cookTime": "PT28M",
+  "totalTime": "PT46M",
+  "servings": 4,
+  "calories": 590,
+  "cuisine": "Italian-inspired",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "700 g (1 lb 9 oz) ground chicken (chicken mince)",
+   "60 g (2/3 cup) fine dry breadcrumbs",
+   "50 g (1/2 cup) finely grated Parmesan, plus extra to serve",
+   "1 egg",
+   "3 garlic cloves, grated",
+   "1 teaspoon dried Italian herbs",
+   "1 teaspoon fine salt",
+   "1/2 teaspoon black pepper",
+   "2 tablespoons olive oil",
+   "700 g (24 oz) tomato passata",
+   "1 onion, finely diced",
+   "1 teaspoon sugar",
+   "Fresh basil leaves",
+   "Spaghetti, to serve"
+  ],
+  "instructions": [
+   "Combine the ground chicken, breadcrumbs, Parmesan, egg, garlic, Italian herbs, salt and pepper in a large bowl and mix with a fork or your hand until just combined. Overmixing makes meatballs dense, so stop as soon as the mixture holds together.",
+   "Roll the mixture into about 20 evenly sized meatballs with damp hands, which stops the mixture sticking to your palms.",
+   "Heat the olive oil in a large, deep pan over medium-high heat and brown the meatballs for 6 to 8 minutes, turning gently with a spoon, until golden on most sides. They do not need to be cooked through yet. Lift them onto a plate.",
+   "Cook the diced onion in the same pan for 5 minutes until soft, scraping up the browned bits, then pour in the passata and stir in the sugar. Simmer the sauce for 5 minutes until it thickens slightly.",
+   "Return the meatballs and any juices to the sauce, cover, and simmer gently for 12 to 14 minutes until the meatballs are cooked through to 74°C (165°F) in the centre and the sauce is rich and glossy.",
+   "Taste the sauce and adjust the salt, tear the basil over the top, and serve over spaghetti with extra Parmesan, or pile into warm sub rolls with mozzarella."
+  ],
+  "tips": [
+   "Damp hands make rolling sticky chicken mixture much easier.",
+   "Brown the meatballs before simmering; the crust adds flavour the sauce picks up.",
+   "Keep the simmer gentle so the meatballs stay tender and hold their shape."
+  ],
+  "commonMistakes": [
+   "Overmixing the meat, which gives tight, bouncy meatballs.",
+   "Turning the meatballs roughly while browning and breaking them apart.",
+   "Boiling the sauce hard instead of simmering it around the meatballs."
+  ],
+  "substitutions": [
+   "Use ground turkey in place of ground chicken with no other changes.",
+   "Swap the breadcrumbs for panko or crushed crackers.",
+   "Add a pinch of chilli flakes to the sauce for a gentle kick."
+  ],
+  "storage": [
+   "Refrigerate meatballs in their sauce for up to 4 days.",
+   "Reheat gently in a covered pan until bubbling and hot in the centre.",
+   "Freeze in the sauce for up to 3 months and thaw overnight in the fridge."
+  ],
+  "nutrition": {
+   "calories": 590,
+   "protein": "46 g",
+   "carbohydrates": "34 g",
+   "fat": "27 g",
+   "fiber": "4 g",
+   "sugar": "9 g",
+   "sodium": "940 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "poppy-seed-chicken-casserole",
+  "slug": "poppy-seed-chicken-casserole",
+  "title": "Poppy Seed Chicken Casserole",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Dinner",
+   "USA",
+   "poppy seed chicken casserole",
+   "creamy chicken casserole recipe",
+   "ritz cracker chicken casserole",
+   "southern chicken casserole",
+   "easy chicken bake",
+   "classic poppy seed chicken casserole",
+   "buttery cracker chicken casserole",
+   "retro chicken casserole",
+   "poppy seed chicken bake",
+   "family chicken casserole dinner"
+  ],
+  "image": "assets/images/recipes/poppy-seed-chicken-casserole-generated.svg",
+  "description": "Creamy chicken in a sour cream sauce under a buttery poppy-seed cracker crumb, baked until bubbling at the edges and golden on top.",
+  "prepTime": "PT14M",
+  "cookTime": "PT34M",
+  "totalTime": "PT48M",
+  "servings": 6,
+  "calories": 640,
+  "cuisine": "American",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "800 g (1 lb 12 oz) cooked chicken, cubed",
+   "300 g (1 1/4 cups) sour cream",
+   "400 g (14 oz) canned condensed chicken soup",
+   "1 tablespoon lemon juice",
+   "1 teaspoon garlic powder",
+   "1/2 teaspoon black pepper",
+   "180 g (about 1 sleeve) crushed buttery crackers",
+   "70 g (5 tablespoons) butter, melted",
+   "2 tablespoons poppy seeds",
+   "Fresh parsley, chopped",
+   "Cooked rice and steamed greens, to serve"
+  ],
+  "instructions": [
+   "Heat the oven to 190°C (375°F) and lightly grease a casserole dish. Whisk the sour cream, condensed chicken soup, lemon juice, garlic powder and black pepper in a large bowl until smooth.",
+   "Fold in the cubed cooked chicken until every piece is coated in the creamy sauce, then spread the mixture evenly in the prepared dish.",
+   "Stir the crushed crackers, melted butter and poppy seeds together until the crumbs look evenly damp, like wet sand.",
+   "Scatter the crumb mixture over the chicken in an even layer, right to the edges, so every serving gets some of the crisp topping.",
+   "Bake for 26 to 30 minutes until the sauce is bubbling at the edges, the crumb is golden and the centre is piping hot, at least 74°C (165°F).",
+   "Rest for 5 minutes so the casserole sets slightly, scatter over the parsley, and serve over rice with steamed greens alongside."
+  ],
+  "tips": [
+   "Crush the crackers coarsely; a mix of crumbs and small pieces gives the best crunch.",
+   "Spread the topping edge to edge so the sauce does not bubble up and soften it.",
+   "Rest the casserole before scooping so servings hold together."
+  ],
+  "commonMistakes": [
+   "Using finely ground cracker dust, which turns pasty instead of crisp.",
+   "Skimping on the butter in the crumb, leaving dry, pale patches.",
+   "Serving straight from the oven while the sauce is still loose and runny."
+  ],
+  "substitutions": [
+   "Use cream of mushroom or cream of celery soup instead of chicken soup.",
+   "Swap half the sour cream for Greek yogurt for a lighter sauce.",
+   "Add a handful of frozen peas or sweetcorn to the chicken layer."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 3 days in a sealed container.",
+   "Reheat covered at 180°C (350°F) until bubbling, then uncover briefly to re-crisp the top.",
+   "Assemble without the topping a day ahead; add the crumb just before baking."
+  ],
+  "nutrition": {
+   "calories": 640,
+   "protein": "42 g",
+   "carbohydrates": "30 g",
+   "fat": "39 g",
+   "fiber": "2 g",
+   "sugar": "5 g",
+   "sodium": "1020 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "slow-cooker-creamy-ranch-chicken",
+  "slug": "slow-cooker-creamy-ranch-chicken",
+  "title": "Slow Cooker Creamy Ranch Chicken",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Dinner",
+   "USA",
+   "slow cooker ranch chicken",
+   "creamy ranch chicken recipe",
+   "crack chicken slow cooker",
+   "chicken bacon ranch recipe",
+   "crockpot chicken recipe",
+   "slow cooker creamy ranch chicken",
+   "ranch chicken with bacon and cheddar",
+   "easy crockpot chicken dinner",
+   "shredded ranch chicken",
+   "creamy slow cooker chicken"
+  ],
+  "image": "assets/images/recipes/slow-cooker-creamy-ranch-chicken-generated.svg",
+  "description": "Slow cooker ranch chicken with cream cheese, bacon and cheddar, shredded straight in the pot for rice, potatoes or warm rolls.",
+  "prepTime": "PT10M",
+  "cookTime": "PT4H30M",
+  "totalTime": "PT4H40M",
+  "servings": 6,
+  "calories": 580,
+  "cuisine": "American",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "900 g (2 lb) boneless chicken breast or thigh",
+   "40 g (about 1 1/2 packets) ranch seasoning mix",
+   "225 g (8 oz) cream cheese, cubed",
+   "120 ml (1/2 cup) chicken stock",
+   "150 g (1 1/2 cups) grated cheddar",
+   "100 g (3/4 cup) cooked bacon, crumbled",
+   "3 spring onions (scallions), sliced",
+   "1/2 teaspoon black pepper",
+   "Cooked rice, mashed potatoes or warm rolls, to serve"
+  ],
+  "instructions": [
+   "Place the chicken in the slow cooker in a single layer and sprinkle the ranch seasoning and black pepper evenly over the top.",
+   "Pour the chicken stock around the chicken, not over it, so the seasoning stays put, then dot the cream cheese cubes over the top.",
+   "Cover and cook on low for 4 1/2 hours or on high for 2 1/2 hours, until the chicken shreds easily with a fork and reads at least 74°C (165°F) in the thickest part.",
+   "Shred the chicken directly in the pot with two forks, then stir well until the cream cheese melts completely into a smooth, creamy sauce coating every strand.",
+   "Stir in the grated cheddar and half the crumbled bacon, cover again, and leave for 5 minutes until the cheese has melted through.",
+   "Serve spooned over rice, mashed potatoes or into warm rolls, topped with the remaining bacon and the sliced spring onions."
+  ],
+  "tips": [
+   "Pour the stock around the chicken so the ranch seasoning stays on the meat.",
+   "Shred in the pot; the chicken drinks the sauce back up as you stir.",
+   "Add the cheddar at the end so it melts smoothly instead of turning oily."
+  ],
+  "commonMistakes": [
+   "Lifting the lid repeatedly, which lets heat escape and stretches the cooking time.",
+   "Cooking breast meat far beyond shredding point, which dries it out.",
+   "Stirring the cheese in too early, so it separates during the long cook."
+  ],
+  "substitutions": [
+   "Use chicken thigh for a richer result that forgives extra cooking time.",
+   "Swap cheddar for Monterey Jack or a Mexican cheese blend.",
+   "Replace the ranch mix with homemade ranch seasoning if you keep it on hand."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 4 days in a sealed container.",
+   "Reheat gently in a covered pan with a splash of stock until hot throughout.",
+   "Freeze portions for up to 3 months and thaw overnight in the fridge."
+  ],
+  "nutrition": {
+   "calories": 580,
+   "protein": "48 g",
+   "carbohydrates": "7 g",
+   "fat": "39 g",
+   "fiber": "0 g",
+   "sugar": "3 g",
+   "sodium": "1180 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "mexican-shredded-chicken",
+  "slug": "mexican-shredded-chicken",
+  "title": "Mexican Shredded Chicken",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Dinner",
+   "mexican shredded chicken recipe",
+   "chipotle shredded chicken",
+   "chicken tinga recipe",
+   "shredded chicken for tacos",
+   "mexican chicken recipe",
+   "easy mexican shredded chicken",
+   "smoky chipotle chicken",
+   "shredded chicken tacos filling",
+   "chicken for burritos and bowls",
+   "tomato chipotle chicken"
+  ],
+  "image": "assets/images/recipes/mexican-shredded-chicken-generated.svg",
+  "description": "Chicken thighs simmered in a smoky tomato and chipotle sauce until they fall into strands, ready for tacos, burritos and rice bowls.",
+  "prepTime": "PT12M",
+  "cookTime": "PT32M",
+  "totalTime": "PT44M",
+  "servings": 6,
+  "calories": 420,
+  "cuisine": "Mexican",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "900 g (2 lb) boneless chicken thigh",
+   "1 tablespoon olive oil",
+   "1 onion, diced",
+   "4 garlic cloves, minced",
+   "400 g (14 oz) canned chopped tomatoes",
+   "2 chipotle peppers in adobo, minced",
+   "1 tablespoon adobo sauce from the can",
+   "2 teaspoons smoked paprika",
+   "1 teaspoon ground cumin",
+   "1 teaspoon dried oregano",
+   "1 teaspoon fine salt",
+   "200 ml (3/4 cup plus 1 tablespoon) chicken stock",
+   "1 tablespoon lime juice",
+   "Fresh coriander (cilantro), chopped",
+   "Warm tortillas and avocado, to serve"
+  ],
+  "instructions": [
+   "Heat the olive oil in a large, deep pan over medium heat and soften the diced onion for about 6 minutes until translucent and sweet at the edges.",
+   "Add the garlic, smoked paprika, cumin and oregano and cook for 30 seconds, stirring constantly, until the spices smell warm and fragrant.",
+   "Stir in the chopped tomatoes, minced chipotle peppers, adobo sauce, chicken stock and salt, and bring the sauce to a simmer.",
+   "Nestle the chicken thighs into the sauce in a single layer, cover, and simmer gently for 22 to 25 minutes, turning once, until the chicken is very tender and reads at least 74°C (165°F).",
+   "Shred the chicken directly in the sauce with two forks, pulling it into strands that soak up the smoky tomato liquid.",
+   "Simmer uncovered for about 5 minutes until the sauce thickens and clings to the shredded chicken, then stir in the lime juice and taste for salt.",
+   "Scatter over the coriander and serve in warm tortillas with avocado, or spoon over rice for burrito bowls."
+  ],
+  "tips": [
+   "Thighs stay juicy through the simmer and shred into the best strands.",
+   "Start with two chipotles; you can stir in more adobo at the end for heat.",
+   "Reduce the sauce after shredding so it clings instead of pooling in the tortilla."
+  ],
+  "commonMistakes": [
+   "Boiling the chicken hard, which makes the strands tough and stringy.",
+   "Shredding the chicken on a board and losing the sauce it should soak up.",
+   "Skipping the lime, which is what brightens the smoky sauce at the end."
+  ],
+  "substitutions": [
+   "Use chicken breast and check it a few minutes earlier so it does not dry out.",
+   "Swap chipotles in adobo for chipotle paste or smoked paprika plus chilli powder.",
+   "Replace the lime juice with a splash of apple cider vinegar."
+  ],
+  "storage": [
+   "Refrigerate leftovers in their sauce for up to 4 days.",
+   "Reheat gently in a covered pan until bubbling and hot throughout.",
+   "Freeze portions for up to 3 months; it is ideal for meal prep."
+  ],
+  "nutrition": {
+   "calories": 420,
+   "protein": "44 g",
+   "carbohydrates": "12 g",
+   "fat": "20 g",
+   "fiber": "3 g",
+   "sugar": "7 g",
+   "sodium": "820 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "sous-vide-chicken-breast",
+  "slug": "sous-vide-chicken-breast",
+  "title": "Sous Vide Chicken Breast",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Dinner",
+   "Healthy",
+   "sous vide chicken breast recipe",
+   "sous vide chicken temperature",
+   "juicy chicken breast recipe",
+   "how to sous vide chicken",
+   "sous vide chicken time",
+   "perfect sous vide chicken breast",
+   "sous vide chicken 65c",
+   "tender chicken breast recipe",
+   "sous vide chicken with lemon and thyme",
+   "meal prep chicken breast"
+  ],
+  "image": "assets/images/recipes/sous-vide-chicken-breast-generated.svg",
+  "description": "Chicken breasts cooked gently in a 65°C (150°F) water bath with garlic, thyme and lemon, then finished with a quick golden butter sear.",
+  "prepTime": "PT10M",
+  "cookTime": "PT1H30M",
+  "totalTime": "PT1H40M",
+  "servings": 4,
+  "calories": 340,
+  "cuisine": "American",
+  "course": "Main Course",
+  "difficulty": "Medium",
+  "ingredients": [
+   "4 chicken breasts, about 700 g (1 lb 9 oz) total",
+   "2 tablespoons olive oil",
+   "4 garlic cloves, smashed",
+   "4 sprigs fresh thyme",
+   "1 lemon, sliced",
+   "1 1/2 teaspoons fine salt",
+   "1/2 teaspoon black pepper",
+   "30 g (2 tablespoons) butter",
+   "Fresh parsley, chopped",
+   "Steamed asparagus and lemon wedges, to serve"
+  ],
+  "instructions": [
+   "Season the chicken breasts all over with the salt and pepper. Place them in sous vide bags in a single layer with the olive oil, smashed garlic, thyme sprigs and lemon slices, then seal the bags removing as much air as possible, using a vacuum sealer or the water displacement method.",
+   "Heat a water bath with a sous vide circulator to 65°C (150°F). Once it reaches temperature, submerge the bags fully, making sure the chicken stays below the surface and the bags do not block the circulator.",
+   "Cook for 1 1/2 hours. Holding the chicken at 65°C (150°F) for the full time pasteurises it while keeping it juicy; do not shorten the bath. For a firmer, more traditional texture, cook at 68°C (155°F) instead.",
+   "Lift the chicken from the bags, discard the bag juices and aromatics, and pat the breasts very dry with paper towels. A dry surface is what browns in the pan.",
+   "Heat a skillet over high heat, add the butter, and when it foams sear the chicken for about 1 minute per side until golden. You are only colouring the outside now; the inside is already cooked.",
+   "Rest the chicken for 5 minutes, slice thickly against the grain, scatter over the parsley, and serve with asparagus and lemon wedges."
+  ],
+  "tips": [
+   "Keep the breasts in a single layer in the bag so they cook evenly edge to edge.",
+   "Pat the chicken completely dry before searing or it will steam instead of browning.",
+   "Use the full 1 1/2 hours at 65°C (150°F); the holding time is part of the safety of this method."
+  ],
+  "commonMistakes": [
+   "Shortening the water bath, which leaves the centre undercooked for this temperature.",
+   "Searing wet chicken straight from the bag and getting a pale, steamed surface.",
+   "Crowding several breasts into one bag so they overlap and cook unevenly."
+  ],
+  "substitutions": [
+   "Swap thyme for rosemary or tarragon, and lemon for orange slices.",
+   "Use chicken thighs and cook for 2 hours at the same temperature.",
+   "Replace the butter sear with a drizzle of olive oil and a hot grill pan."
+  ],
+  "storage": [
+   "Refrigerate cooked chicken for up to 3 days in a sealed container.",
+   "Chill unopened cooked bags quickly in iced water and refrigerate for up to 5 days; reheat in a 60°C (140°F) bath.",
+   "Slice leftovers cold for salads and sandwiches straight from the fridge."
+  ],
+  "nutrition": {
+   "calories": 340,
+   "protein": "52 g",
+   "carbohydrates": "2 g",
+   "fat": "14 g",
+   "fiber": "0 g",
+   "sugar": "1 g",
+   "sodium": "680 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "air-fryer-crispy-chicken-drumsticks",
+  "slug": "air-fryer-crispy-chicken-drumsticks",
+  "title": "Air Fryer Crispy Chicken Drumsticks",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Dinner",
+   "USA",
+   "air fryer chicken drumsticks",
+   "crispy air fryer drumsticks",
+   "buttermilk drumsticks air fryer",
+   "air fryer fried chicken",
+   "crispy chicken drumsticks recipe",
+   "air fryer crispy chicken drumsticks",
+   "crunchy drumsticks in air fryer",
+   "spiced air fryer chicken",
+   "easy drumstick dinner",
+   "air fryer chicken with ranch"
+  ],
+  "image": "assets/images/recipes/air-fryer-crispy-chicken-drumsticks-generated.svg",
+  "description": "Buttermilk-marinated chicken drumsticks in a crunchy spiced coating, crisped in the air fryer and served with ranch dressing and celery.",
+  "prepTime": "PT16M",
+  "cookTime": "PT26M",
+  "totalTime": "PT1H42M",
+  "servings": 4,
+  "calories": 560,
+  "cuisine": "American",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "8 chicken drumsticks, about 1 kg (2 lb 4 oz)",
+   "250 ml (1 cup) buttermilk",
+   "1 tablespoon hot sauce",
+   "140 g (1 cup plus 2 tablespoons) plain flour (all-purpose flour)",
+   "50 g (1/3 cup plus 1 tablespoon) cornstarch",
+   "2 teaspoons smoked paprika",
+   "1 teaspoon garlic powder",
+   "1 teaspoon onion powder",
+   "1 1/2 teaspoons fine salt",
+   "1/2 teaspoon black pepper",
+   "Cooking oil spray",
+   "Ranch dressing and celery sticks, to serve"
+  ],
+  "instructions": [
+   "Whisk the buttermilk and hot sauce in a large bowl, add the drumsticks and turn them until coated. Cover and marinate in the fridge for at least 1 hour.",
+   "Stir the flour, cornstarch, smoked paprika, garlic powder, onion powder, salt and pepper together in a wide shallow dish.",
+   "Lift each drumstick from the marinade, let the excess drip off, and dredge firmly in the flour mixture, pressing the coating on all over.",
+   "Rest the coated drumsticks on a rack for 10 minutes while you preheat the air fryer to 200°C (400°F). The rest helps the coating set so it stays crisp.",
+   "Spray the air fryer basket and the drumsticks generously with oil, then arrange them in a single layer with space between each piece. Cook in two batches if they do not fit comfortably.",
+   "Air fry for 13 minutes, flip each drumstick, spray again, and cook for 11 to 13 minutes more until the coating is deep golden and crisp and the thickest part reads 74°C (165°F), away from the bone.",
+   "Rest for 5 minutes and serve with ranch dressing and celery sticks."
+  ],
+  "tips": [
+   "Spray generously and check for dry flour patches halfway; spray those spots again.",
+   "Leave space between drumsticks so hot air can crisp every side.",
+   "Rest the coated chicken before cooking so the crust sets and stays on."
+  ],
+  "commonMistakes": [
+   "Crowding the basket, which steams the coating soft instead of crisping it.",
+   "Skipping the oil spray and ending up with pale, floury patches.",
+   "Judging doneness by the coating colour instead of checking 74°C (165°F)."
+  ],
+  "substitutions": [
+   "Use chicken thighs and add 2 to 3 minutes to the cooking time.",
+   "Swap the ranch dressing for blue cheese dressing or honey mustard.",
+   "Replace buttermilk with plain yogurt thinned with a splash of milk."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 3 days in a sealed container.",
+   "Re-crisp in the air fryer at 190°C (375°F) for 5 to 6 minutes until hot throughout.",
+   "Freeze cooked drumsticks for up to 2 months and reheat from thawed."
+  ],
+  "nutrition": {
+   "calories": 560,
+   "protein": "40 g",
+   "carbohydrates": "28 g",
+   "fat": "31 g",
+   "fiber": "2 g",
+   "sugar": "3 g",
+   "sodium": "920 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "baked-parmesan-chicken-tenders",
+  "slug": "baked-parmesan-chicken-tenders",
+  "title": "Baked Parmesan Chicken Tenders",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Dinner",
+   "Quick & Easy",
+   "baked parmesan chicken tenders",
+   "parmesan chicken tenders recipe",
+   "crispy baked chicken tenders",
+   "panko chicken tenders",
+   "oven baked chicken strips",
+   "easy baked parmesan chicken tenders",
+   "crispy parmesan tenders",
+   "chicken tenders with marinara",
+   "kid friendly chicken dinner",
+   "oven crispy chicken tenders"
+  ],
+  "image": "assets/images/recipes/baked-parmesan-chicken-tenders-generated.svg",
+  "description": "Chicken tenderloins in a crisp Parmesan and panko crust, baked on a rack until deep golden and served with a warm garlic marinara dip.",
+  "prepTime": "PT15M",
+  "cookTime": "PT18M",
+  "totalTime": "PT33M",
+  "servings": 4,
+  "calories": 480,
+  "cuisine": "Italian-inspired",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "600 g (1 lb 5 oz) chicken tenderloins",
+   "60 g (1/2 cup) plain flour (all-purpose flour)",
+   "2 eggs, beaten",
+   "130 g (2 cups) panko breadcrumbs",
+   "70 g (3/4 cup) finely grated Parmesan",
+   "1 teaspoon dried Italian herbs",
+   "1 teaspoon garlic powder",
+   "1 teaspoon fine salt",
+   "1/2 teaspoon black pepper",
+   "Cooking oil spray",
+   "250 g (1 cup) tomato passata",
+   "2 garlic cloves, minced",
+   "Fresh parsley, chopped",
+   "A pinch of salt, for the dip"
+  ],
+  "instructions": [
+   "Heat the oven to 220°C (425°F). Set a wire rack over a baking tray and spray it lightly with oil; baking on a rack keeps the underside of the tenders crisp.",
+   "Set up three shallow dishes: the flour in the first, the beaten eggs in the second, and the panko mixed with the Parmesan, Italian herbs, garlic powder, salt and pepper in the third.",
+   "Coat each tenderloin in flour and shake off the excess, dip it in egg, then press it firmly into the panko mixture on all sides so the crust is thick and even.",
+   "Arrange the tenders on the rack with a little space between them and spray the tops well with oil. The spray is what turns the panko golden in the oven.",
+   "Bake for 15 to 18 minutes, turning once halfway, until the crust is deep golden and the thickest tender reads 74°C (165°F).",
+   "Meanwhile, simmer the passata with the minced garlic and a pinch of salt in a small pan for about 8 minutes, until it thickens slightly into a marinara dip.",
+   "Scatter parsley over the tenders and serve hot with the warm marinara for dipping."
+  ],
+  "tips": [
+   "Press the panko on firmly; a thick, even crust is the whole point of these tenders.",
+   "Bake on a rack so air circulates underneath and both sides crisp.",
+   "Spray the tops generously with oil or the panko stays pale."
+  ],
+  "commonMistakes": [
+   "Skipping the flour stage, so the egg and crumbs slide off the chicken.",
+   "Crowding the tray so the tenders steam against each other.",
+   "Baking past 74°C (165°F) while chasing colour and drying the chicken out."
+  ],
+  "substitutions": [
+   "Cut chicken breast into strips if tenderloins are unavailable.",
+   "Swap Parmesan for Pecorino for a sharper crust.",
+   "Serve with honey mustard or ranch instead of marinara."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 3 days in a sealed container.",
+   "Re-crisp at 200°C (400°F) for 6 to 8 minutes until hot throughout.",
+   "Freeze cooked tenders for up to 2 months and reheat from frozen, adding a few minutes."
+  ],
+  "nutrition": {
+   "calories": 480,
+   "protein": "46 g",
+   "carbohydrates": "30 g",
+   "fat": "18 g",
+   "fiber": "3 g",
+   "sugar": "5 g",
+   "sodium": "860 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "bang-bang-chicken",
+  "slug": "bang-bang-chicken",
+  "title": "Bang Bang Chicken",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Dinner",
+   "bang bang chicken recipe",
+   "crispy bang bang chicken",
+   "bang bang sauce chicken",
+   "sweet chili chicken recipe",
+   "fried chicken bites sauce",
+   "easy bang bang chicken",
+   "crispy chicken in bang bang sauce",
+   "creamy spicy chicken bites",
+   "bang bang chicken with rice",
+   "restaurant style bang bang chicken"
+  ],
+  "image": "assets/images/recipes/bang-bang-chicken-generated.svg",
+  "description": "Crispy fried chicken pieces tossed at the last moment in a creamy, sweet and spicy bang bang sauce, served over lettuce with rice.",
+  "prepTime": "PT16M",
+  "cookTime": "PT18M",
+  "totalTime": "PT34M",
+  "servings": 4,
+  "calories": 620,
+  "cuisine": "Asian-inspired",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "700 g (1 lb 9 oz) boneless chicken thigh, cut into chunks",
+   "70 g (1/2 cup plus 1 tablespoon) cornstarch",
+   "1 teaspoon fine salt",
+   "1/2 teaspoon black pepper",
+   "Neutral oil, for frying",
+   "120 g (1/2 cup) mayonnaise",
+   "3 tablespoons sweet chilli sauce",
+   "1 to 2 tablespoons hot sauce",
+   "1 tablespoon honey",
+   "1 tablespoon lime juice",
+   "2 spring onions (scallions), sliced",
+   "1 teaspoon sesame seeds",
+   "Shredded lettuce and cooked rice, to serve"
+  ],
+  "instructions": [
+   "Toss the chicken chunks with the cornstarch, salt and pepper until every piece is evenly coated, then rest them for 10 minutes so the coating hydrates and clings.",
+   "Pour about 2.5 cm (1 inch) of oil into a deep, heavy pan and heat it to 175°C (350°F).",
+   "Fry the chicken in batches without crowding for 5 to 6 minutes, turning once, until crisp and golden and cooked through to 74°C (165°F). Drain on a rack while you fry the rest, letting the oil return to temperature between batches.",
+   "Whisk the mayonnaise, sweet chilli sauce, hot sauce, honey and lime juice in a large bowl until smooth and glossy. Taste and adjust the heat and lime to your liking.",
+   "Add the hot fried chicken to the sauce and toss quickly, just before serving, so every piece is coated but the crust stays crisp.",
+   "Pile the chicken over shredded lettuce with rice alongside, scatter over the spring onions and sesame seeds, and serve at once."
+  ],
+  "tips": [
+   "Toss the chicken in sauce at the very last moment to protect the crisp crust.",
+   "Keep the oil at 175°C (350°F) and fry in batches for an even golden coating.",
+   "Balance the sauce before the chicken goes in: sweet, spicy, creamy and sharp."
+  ],
+  "commonMistakes": [
+   "Saucing the chicken early and letting the crust go soft while it waits.",
+   "Crowding the pan so the coating steams and sheds into the oil.",
+   "Skipping the coating rest, which helps the cornstarch stay on the chicken."
+  ],
+  "substitutions": [
+   "Use chicken breast chunks and fry for a minute less.",
+   "Swap the mayonnaise for Greek yogurt for a lighter sauce with more tang.",
+   "Air fry the coated chicken at 200°C (400°F) for 12 to 14 minutes, spraying with oil."
+  ],
+  "storage": [
+   "Store leftover chicken and sauce separately in the fridge for up to 3 days.",
+   "Re-crisp the chicken at 200°C (400°F) for 8 minutes, then toss in fresh sauce.",
+   "Do not freeze the sauced chicken; the coating loses its crispness."
+  ],
+  "nutrition": {
+   "calories": 620,
+   "protein": "40 g",
+   "carbohydrates": "32 g",
+   "fat": "38 g",
+   "fiber": "2 g",
+   "sugar": "16 g",
+   "sodium": "940 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "garlic-herb-cheese-chicken",
+  "slug": "garlic-herb-cheese-chicken",
+  "title": "Garlic-Herb Cheese Chicken",
+  "status": "draft",
+  "category": "Chicken",
+  "tags": [
+   "Chicken",
+   "Dinner",
+   "Quick & Easy",
+   "garlic herb cheese chicken",
+   "boursin chicken recipe",
+   "creamy cheese chicken skillet",
+   "chicken in cheese sauce",
+   "one pan creamy chicken",
+   "easy garlic herb cheese chicken",
+   "chicken in garlic herb cheese sauce",
+   "creamy skillet chicken with spinach",
+   "one pan cheese chicken dinner",
+   "chicken with tomatoes and spinach"
+  ],
+  "image": "assets/images/recipes/garlic-herb-cheese-chicken-generated.svg",
+  "description": "Golden chicken breasts simmered in a silky garlic and herb soft cheese sauce with cherry tomatoes and spinach, all in one pan.",
+  "prepTime": "PT12M",
+  "cookTime": "PT24M",
+  "totalTime": "PT36M",
+  "servings": 4,
+  "calories": 560,
+  "cuisine": "French-inspired",
+  "course": "Main Course",
+  "difficulty": "Easy",
+  "ingredients": [
+   "4 chicken breasts, about 700 g (1 lb 9 oz) total",
+   "2 tablespoons olive oil",
+   "1 teaspoon smoked paprika",
+   "1 teaspoon fine salt",
+   "1/2 teaspoon black pepper",
+   "1 onion, diced",
+   "4 garlic cloves, minced",
+   "200 ml (3/4 cup plus 1 tablespoon) chicken stock",
+   "150 g (5 oz) garlic and herb soft cheese",
+   "100 ml (1/3 cup plus 1 tablespoon) double cream (heavy cream)",
+   "200 g (1 1/3 cups) cherry tomatoes, halved",
+   "100 g (3 cups) baby spinach",
+   "Fresh basil leaves",
+   "Crusty bread, to serve"
+  ],
+  "instructions": [
+   "Season the chicken breasts with the smoked paprika, salt and pepper. Heat the olive oil in a large skillet over medium-high heat and sear the chicken for about 6 minutes per side until golden and cooked through to 74°C (165°F) in the thickest part. Lift onto a plate.",
+   "Cook the diced onion in the same pan over medium heat for 4 minutes until soft, scraping up the browned bits, then add the garlic for 30 seconds until fragrant.",
+   "Pour in the chicken stock, then stir in the garlic and herb soft cheese and the cream. Simmer gently for about 3 minutes, stirring, until the cheese melts into a smooth, silky sauce.",
+   "Add the halved cherry tomatoes and baby spinach and cook for 2 to 3 minutes, stirring, until the tomatoes soften and start to slump and the spinach wilts into the sauce.",
+   "Return the chicken and any juices to the pan, spoon the sauce over each breast, and warm through for 2 minutes. Taste the sauce and adjust the salt if needed.",
+   "Scatter over fresh basil and serve straight from the pan with crusty bread for the sauce."
+  ],
+  "tips": [
+   "Sear the chicken first and build the sauce in the same pan; the browned bits flavour everything.",
+   "Add the spinach last so it wilts bright green instead of turning dull.",
+   "Let the soft cheese melt gently; boiling the sauce can make it split."
+  ],
+  "commonMistakes": [
+   "Boiling the cheese sauce hard until it turns grainy and oily.",
+   "Adding the spinach too early, so it overcooks while the sauce reduces.",
+   "Slicing into the chicken to check it instead of using a thermometer at 74°C (165°F)."
+  ],
+  "substitutions": [
+   "Use boneless chicken thighs and add a few minutes to the sear.",
+   "Swap spinach for kale, adding it a few minutes earlier to soften.",
+   "Replace the cream with extra stock for a lighter sauce."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 3 days in a sealed container.",
+   "Reheat gently in a covered pan until the chicken is hot throughout; do not boil the sauce.",
+   "Freeze portions for up to 2 months; stir well after thawing to bring the sauce back together."
+  ],
+  "nutrition": {
+   "calories": 560,
+   "protein": "52 g",
+   "carbohydrates": "10 g",
+   "fat": "35 g",
+   "fiber": "2 g",
+   "sugar": "6 g",
+   "sodium": "880 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "easy-slow-cooker-buffalo-chicken-dip",
+  "slug": "easy-slow-cooker-buffalo-chicken-dip",
+  "title": "Easy Slow Cooker Buffalo Chicken Dip",
+  "status": "draft",
+  "category": "Appetizer",
+  "tags": [
+   "Chicken",
+   "Appetizer",
+   "USA",
+   "slow cooker buffalo chicken dip",
+   "crockpot buffalo chicken dip",
+   "buffalo chicken dip recipe",
+   "easy party dip",
+   "hot buffalo dip",
+   "easy slow cooker buffalo chicken dip",
+   "crockpot buffalo dip for parties",
+   "creamy buffalo chicken dip",
+   "game day slow cooker dip",
+   "buffalo dip with ranch and cheddar"
+  ],
+  "image": "assets/images/recipes/easy-slow-cooker-buffalo-chicken-dip-generated.svg",
+  "description": "Everything goes into the slow cooker and two hours later this buffalo chicken dip is hot, creamy and ready to scoop with chips and vegetables.",
+  "prepTime": "PT10M",
+  "cookTime": "PT2H15M",
+  "totalTime": "PT2H25M",
+  "servings": 10,
+  "calories": 360,
+  "cuisine": "American",
+  "course": "Appetizer",
+  "difficulty": "Easy",
+  "ingredients": [
+   "700 g (1 lb 9 oz) boneless chicken breast",
+   "225 g (8 oz) cream cheese, cubed",
+   "150 ml (2/3 cup) buffalo hot sauce",
+   "120 g (1/2 cup) ranch dressing",
+   "150 g (1 1/2 cups) grated cheddar",
+   "80 g (3/4 cup) grated mozzarella",
+   "1 teaspoon garlic powder",
+   "3 spring onions (scallions), sliced",
+   "Tortilla chips, carrot sticks and celery sticks, to serve"
+  ],
+  "instructions": [
+   "Place the chicken breasts in the slow cooker in a single layer. Dot the cream cheese cubes over the top, then pour in the buffalo hot sauce and ranch dressing.",
+   "Cover and cook on low for 2 hours, until the chicken shreds easily with a fork and reads at least 74°C (165°F) in the thickest part.",
+   "Shred the chicken directly in the pot with two forks, then stir well until the cream cheese melts completely into the sauce and every strand is coated.",
+   "Stir in the grated cheddar, mozzarella and garlic powder, cover again, and cook for 15 minutes more until the cheese has melted through.",
+   "Switch the slow cooker to warm for serving and give the dip one final stir so it is glossy and even.",
+   "Scatter over the spring onions and serve straight from the pot with tortilla chips, carrot sticks and celery sticks."
+  ],
+  "tips": [
+   "Shred the chicken in the pot so it soaks the sauce back up as you stir.",
+   "Keep the cooker on warm for serving; the dip stays scoopable for hours.",
+   "Cube the cream cheese so it melts evenly without lumps."
+  ],
+  "commonMistakes": [
+   "Cooking on high for the full time, which can toughen the chicken and split the sauce.",
+   "Adding the grated cheese at the start, so it turns oily during the long cook.",
+   "Lifting the lid often and stretching the cooking time with lost heat."
+  ],
+  "substitutions": [
+   "Use chicken thighs for a richer dip that shreds just as easily.",
+   "Swap ranch dressing for blue cheese dressing for a sharper tang.",
+   "Stir in crumbled blue cheese at the end for a buffalo-wing finish."
+  ],
+  "storage": [
+   "Refrigerate leftovers for up to 3 days in a sealed container.",
+   "Reheat in the slow cooker on low or in a covered pan until bubbling hot.",
+   "Freeze portions for up to 2 months and thaw overnight before reheating."
+  ],
+  "nutrition": {
+   "calories": 360,
+   "protein": "28 g",
+   "carbohydrates": "5 g",
+   "fat": "25 g",
+   "fiber": "1 g",
+   "sugar": "3 g",
+   "sodium": "1020 mg"
+  },
+  "datePublished": "2026-12-18",
+  "author": "Thejan Mahakumbura"
+ }
+]
