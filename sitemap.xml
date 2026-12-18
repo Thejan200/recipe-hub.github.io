@@ -130,6 +130,25 @@
   <url><loc>https://bitesparks.com/stories/slow-cooker-chicken-and-dressing/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://bitesparks.com/stories/chicken-and-sweet-potato-skillet/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://bitesparks.com/stories/braised-chicken-feet/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/savory-chicken-gizzards/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/chicken-liver-pate/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/trending-hot-honey-fried-chicken/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/classic-chicken-salad-sandwiches/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/chicken-vindaloo/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/easy-chicken-noodle-casserole/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/buffalo-chicken-dip-with-blue-cheese/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/french-onion-chicken/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/garlic-butter-chicken/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/ground-chicken-meatballs/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/poppy-seed-chicken-casserole/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/slow-cooker-creamy-ranch-chicken/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/mexican-shredded-chicken/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/sous-vide-chicken-breast/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/air-fryer-crispy-chicken-drumsticks/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/baked-parmesan-chicken-tenders/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/bang-bang-chicken/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/garlic-herb-cheese-chicken/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://bitesparks.com/stories/easy-slow-cooker-buffalo-chicken-dip/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://bitesparks.com/categories/breakfast/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://bitesparks.com/categories/lunch/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://bitesparks.com/categories/dinner/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -508,4 +527,23 @@
   <url><loc>https://bitesparks.com/recipes/slow-cooker-chicken-and-dressing/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bitesparks.com/recipes/chicken-and-sweet-potato-skillet/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://bitesparks.com/recipes/braised-chicken-feet/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/savory-chicken-gizzards/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/chicken-liver-pate/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/trending-hot-honey-fried-chicken/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/classic-chicken-salad-sandwiches/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/chicken-vindaloo/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/easy-chicken-noodle-casserole/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/buffalo-chicken-dip-with-blue-cheese/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/french-onion-chicken/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/garlic-butter-chicken/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/ground-chicken-meatballs/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/poppy-seed-chicken-casserole/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/slow-cooker-creamy-ranch-chicken/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/mexican-shredded-chicken/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/sous-vide-chicken-breast/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/air-fryer-crispy-chicken-drumsticks/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/baked-parmesan-chicken-tenders/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/bang-bang-chicken/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/garlic-herb-cheese-chicken/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://bitesparks.com/recipes/easy-slow-cooker-buffalo-chicken-dip/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
