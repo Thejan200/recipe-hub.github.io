@@ -1,0 +1,1740 @@
+[
+ {
+  "id": "peppermint-bark",
+  "slug": "peppermint-bark",
+  "title": "How to Make Peppermint Bark",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "USA",
+   "Vegetarian",
+   "Quick & Easy",
+   "peppermint bark recipe",
+   "how to make peppermint bark",
+   "easy peppermint bark",
+   "Christmas peppermint bark",
+   "homemade peppermint bark",
+   "dark white chocolate bark",
+   "candy cane bark",
+   "no bake Christmas candy",
+   "peppermint chocolate bark",
+   "Christmas gift candy",
+   "holiday chocolate bark",
+   "easy Christmas treat"
+  ],
+  "image": "assets/images/recipes/peppermint-bark-generated.svg",
+  "description": "Snappy layers of dark and white chocolate with cool peppermint and a shower of crushed candy cane, made for gifting and nibbling straight from the tin.",
+  "prepTime": "PT25M",
+  "cookTime": "PT0M",
+  "totalTime": "PT25M",
+  "servings": 24,
+  "calories": 185,
+  "cuisine": "American",
+  "course": "Dessert",
+  "difficulty": "Easy",
+  "ingredients": [
+   "340 g (12 oz) dark chocolate (60-70%), finely chopped",
+   "340 g (12 oz) white chocolate, finely chopped",
+   "1 teaspoon peppermint extract, divided",
+   "1/4 teaspoon fine salt",
+   "90 g (about 6) candy canes, crushed into small pieces",
+   "1 teaspoon neutral coconut oil, optional for shine"
+  ],
+  "instructions": [
+   "Line a 23 x 33 cm (9 x 13 inch) tray with parchment, leaving an overhang on the long sides so the finished slab lifts out cleanly. Crush the candy canes in a sealed bag with a rolling pin, aiming for pea-sized bits and some dust, not powder alone.",
+   "Melt the dark chocolate in a heatproof bowl over barely simmering water, stirring often and keeping the bowl dry. Take it off the heat when most of it has melted and stir until smooth; it should feel warm, around 45\u00b0C (113\u00b0F), never hot.",
+   "Stir half the peppermint extract and the salt into the dark chocolate, pour it onto the tray and spread it into an even layer about 5 mm (1/4 inch) thick. Chill for 12 to 15 minutes, until the surface looks matte and feels firm but a fingertip still leaves the faintest mark.",
+   "Melt the white chocolate the same gentle way, stirring constantly because it scorches more easily. Off the heat, stir in the remaining peppermint extract and the coconut oil if using.",
+   "Pour the white chocolate over the dark layer in ribbons, then spread quickly with an offset spatula without dragging up the layer beneath. Scatter the crushed candy cane over the top at once and press very lightly so it sticks.",
+   "Chill for at least 45 minutes, until completely hard, then lift the slab out and break it into rustic shards with your hands or cut it with a warm, dry knife. Leave the pieces at room temperature for 10 minutes before serving so the chocolate tastes creamy, not fridge-hard."
+  ],
+  "tips": [
+   "Chop both chocolates finely so they melt evenly without overheating.",
+   "Add the white layer while the dark layer is just set, so the two bond instead of separating.",
+   "A mix of candy dust and chunks gives flavour in every bite and a pretty finish."
+  ],
+  "commonMistakes": [
+   "Letting the dark layer freeze solid before adding white chocolate, which makes the layers split.",
+   "Overheating white chocolate until it turns thick and grainy.",
+   "Getting even a drop of water into melted chocolate, which makes it seize."
+  ],
+  "substitutions": [
+   "Use milk chocolate instead of dark for a sweeter bark.",
+   "Swap candy canes for crushed peppermint starlight mints.",
+   "Add a handful of chopped toasted almonds between the layers."
+  ],
+  "storage": [
+   "Store in an airtight tin in a cool place for up to 2 weeks, with parchment between layers.",
+   "Refrigerate in warm weather for up to 3 weeks and bring to room temperature before serving.",
+   "Freeze well wrapped for up to 2 months; thaw sealed so condensation stays off the chocolate."
+  ],
+  "nutrition": {
+   "calories": 185,
+   "protein": "2 g",
+   "carbohydrates": "20 g",
+   "fat": "11 g",
+   "fiber": "1 g",
+   "sugar": "18 g",
+   "sodium": "35 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "gingerbread-men-cookies",
+  "slug": "gingerbread-men-cookies",
+  "title": "How to Make Gingerbread Men Cookies",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "UK",
+   "Vegetarian",
+   "gingerbread men cookies",
+   "how to make gingerbread men",
+   "gingerbread man recipe",
+   "Christmas gingerbread men",
+   "easy gingerbread men cookies",
+   "iced gingerbread men",
+   "molasses gingerbread men",
+   "gingerbread cut out cookies",
+   "holiday gingerbread cookies",
+   "gingerbread men decorating",
+   "classic gingerbread men",
+   "spiced Christmas cookies"
+  ],
+  "image": "assets/images/recipes/gingerbread-men-cookies-generated.svg",
+  "description": "Warmly spiced, sturdy gingerbread men with crisp edges and a gentle chew in the middle, ready for simple white icing faces and buttons.",
+  "prepTime": "PT2H30M",
+  "cookTime": "PT10M",
+  "totalTime": "PT2H40M",
+  "servings": 24,
+  "calories": 165,
+  "cuisine": "British",
+  "course": "Dessert",
+  "difficulty": "Medium",
+  "ingredients": [
+   "375 g (3 cups) plain flour, plus extra for rolling",
+   "1 teaspoon bicarbonate of soda",
+   "2 teaspoons ground ginger",
+   "1 1/2 teaspoons ground cinnamon",
+   "1/4 teaspoon ground cloves",
+   "1/2 teaspoon fine salt",
+   "115 g (1/2 cup) unsalted butter, softened",
+   "150 g (3/4 cup packed) dark brown sugar",
+   "120 ml (1/2 cup) unsulphured molasses",
+   "1 large egg, at room temperature",
+   "1 teaspoon vanilla extract",
+   "200 g (1 2/3 cups) icing sugar, for decorating",
+   "1 egg white or 2 tablespoons milk, for icing"
+  ],
+  "instructions": [
+   "Whisk the flour, bicarbonate of soda, ginger, cinnamon, cloves and salt in a large bowl until the spices look evenly speckled through the flour.",
+   "Beat the butter and brown sugar for 2 minutes until paler and fluffy, then beat in the molasses, egg and vanilla. The mixture may look a little curdled; that smooths out once the flour goes in.",
+   "Add the dry ingredients in two additions on low speed, mixing only until no dry flour remains. Press the dough into a flat disc, wrap it well and chill for at least 2 hours, or overnight, so the shapes hold their arms and legs in the oven.",
+   "Heat the oven to 175\u00b0C (350\u00b0F) and line two baking trays with parchment. Roll the dough on a lightly floured surface to 6 mm (1/4 inch) thick, turning it once so it does not stick.",
+   "Cut out gingerbread men with a floured cutter, pressing straight down without twisting, and lift them onto the trays with a palette knife, leaving 2.5 cm (1 inch) between them. Chill the filled trays for 10 minutes while you re-roll the scraps once.",
+   "Bake for 9 to 11 minutes, until the edges feel firm and the centres still look slightly soft. Cool on the tray for 5 minutes, then move to a rack and cool completely before icing.",
+   "Whisk the icing sugar with the egg white or milk to a thick piping consistency that holds a ribbon for a few seconds. Pipe faces, buttons and cuffs, then leave the icing to set for at least 1 hour before stacking."
+  ],
+  "tips": [
+   "Chill the cut shapes before baking for the sharpest outlines.",
+   "Roll to an even thickness so thin arms do not burn before the bodies bake.",
+   "Test the icing on parchment first; it should flow slowly, not run."
+  ],
+  "commonMistakes": [
+   "Rolling warm dough, which stretches the men out of shape.",
+   "Overbaking until the cookies are hard all the way through.",
+   "Icing warm cookies, which melts the detail into blobs."
+  ],
+  "substitutions": [
+   "Use golden syrup instead of molasses for a milder, lighter biscuit.",
+   "Swap cloves for mixed spice or allspice.",
+   "Decorate with melted chocolate instead of icing."
+  ],
+  "storage": [
+   "Store iced cookies in an airtight tin at room temperature for up to 10 days, layered with parchment.",
+   "Freeze un-iced cookies for up to 3 months and ice after thawing.",
+   "Keep the raw dough wrapped in the fridge for up to 3 days."
+  ],
+  "nutrition": {
+   "calories": 165,
+   "protein": "2 g",
+   "carbohydrates": "28 g",
+   "fat": "5 g",
+   "fiber": "1 g",
+   "sugar": "15 g",
+   "sodium": "110 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "linzer-cookies",
+  "slug": "linzer-cookies",
+  "title": "How to Make Linzer Cookies",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "Vegetarian",
+   "linzer cookies recipe",
+   "how to make linzer cookies",
+   "raspberry linzer cookies",
+   "Austrian linzer cookies",
+   "almond linzer cookies",
+   "jam sandwich cookies",
+   "Christmas linzer cookies",
+   "linzer tart cookies",
+   "powdered sugar jam cookies",
+   "holiday sandwich cookies",
+   "linzer eyes cookies",
+   "easy linzer cookies"
+  ],
+  "image": "assets/images/recipes/linzer-cookies-generated.svg",
+  "description": "Buttery almond sandwich cookies with a snowy dusting of icing sugar and a bright raspberry jam window in every top.",
+  "prepTime": "PT2H",
+  "cookTime": "PT12M",
+  "totalTime": "PT2H12M",
+  "servings": 20,
+  "calories": 190,
+  "cuisine": "Austrian",
+  "course": "Dessert",
+  "difficulty": "Medium",
+  "ingredients": [
+   "250 g (2 cups) plain flour",
+   "100 g (1 cup) ground almonds",
+   "1 teaspoon ground cinnamon",
+   "1/4 teaspoon fine salt",
+   "200 g (7/8 cup) unsalted butter, softened",
+   "100 g (1/2 cup) caster sugar",
+   "1 large egg yolk",
+   "1 teaspoon vanilla extract",
+   "Finely grated zest of 1 lemon",
+   "180 g (about 1/2 cup) seedless raspberry jam",
+   "40 g (1/3 cup) icing sugar, for dusting"
+  ],
+  "instructions": [
+   "Stir the flour, ground almonds, cinnamon and salt together in a bowl, breaking up any almond lumps with your fingers.",
+   "Beat the butter and caster sugar for about 2 minutes until pale and creamy, then beat in the egg yolk, vanilla and lemon zest.",
+   "Fold in the dry ingredients with a spatula until a soft dough forms, then press it together with your hands without kneading it smooth. Divide it into two discs, wrap and chill for at least 1 hour.",
+   "Heat the oven to 170\u00b0C (340\u00b0F) and line two trays with parchment. Roll one disc between sheets of parchment to 4 mm (about 3/16 inch) thick.",
+   "Cut out rounds or scalloped circles about 6 cm (2 1/2 inches) wide. Cut a small heart or circle from the centre of half of them to make the windows, keeping the counts equal.",
+   "Bake for 10 to 12 minutes, until the edges are just turning pale gold. Cool completely on a rack; warm linzer cookies are fragile and will break if handled.",
+   "Dust only the window tops generously with icing sugar. Spread about 1 teaspoon of jam on each solid base, stopping short of the edge, then sandwich the sugared top on gently and press just until the jam peeks through."
+  ],
+  "tips": [
+   "Roll between parchment so you need almost no extra flour.",
+   "Warm the jam for 10 seconds in the microwave if it is too stiff to spread.",
+   "Dust the tops before sandwiching so the jam window stays glossy and clean."
+  ],
+  "commonMistakes": [
+   "Overworking the dough, which makes the cookies tough instead of tender.",
+   "Baking until brown, which dries out the almond crumb.",
+   "Using runny jam that soaks through and makes the cookies soggy."
+  ],
+  "substitutions": [
+   "Use hazelnut meal instead of ground almonds for a deeper flavour.",
+   "Fill with apricot, blackcurrant or cranberry jam instead of raspberry.",
+   "Add a pinch of ground cloves with the cinnamon for extra warmth."
+  ],
+  "storage": [
+   "Store in an airtight tin at room temperature for up to 5 days; the cookies soften pleasantly as the jam settles.",
+   "Freeze unfilled cookies for up to 2 months and fill after thawing.",
+   "Keep filled cookies in a single layer if transporting, so the sugar tops stay neat."
+  ],
+  "nutrition": {
+   "calories": 190,
+   "protein": "3 g",
+   "carbohydrates": "22 g",
+   "fat": "10 g",
+   "fiber": "1 g",
+   "sugar": "11 g",
+   "sodium": "45 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "jam-thumbprint-cookies",
+  "slug": "jam-thumbprint-cookies",
+  "title": "How to Make Jam Thumbprint Cookies",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "USA",
+   "Vegetarian",
+   "jam thumbprint cookies",
+   "how to make thumbprint cookies",
+   "thumbprint cookies recipe",
+   "raspberry thumbprint cookies",
+   "Christmas thumbprint cookies",
+   "butter jam cookies",
+   "easy thumbprint cookies",
+   "jam filled cookies",
+   "holiday thumbprint cookies",
+   "sugar thumbprint cookies",
+   "vanilla thumbprint cookies",
+   "cookie exchange cookies"
+  ],
+  "image": "assets/images/recipes/jam-thumbprint-cookies-generated.svg",
+  "description": "Tender vanilla butter cookies with a sparkling sugar edge and a glossy spoonful of jam baked into the middle.",
+  "prepTime": "PT45M",
+  "cookTime": "PT13M",
+  "totalTime": "PT58M",
+  "servings": 24,
+  "calories": 150,
+  "cuisine": "American",
+  "course": "Dessert",
+  "difficulty": "Easy",
+  "ingredients": [
+   "225 g (1 cup) unsalted butter, softened",
+   "100 g (1/2 cup) granulated sugar, plus 50 g (1/4 cup) for rolling",
+   "1 large egg yolk",
+   "1 teaspoon vanilla extract",
+   "1/4 teaspoon almond extract, optional",
+   "280 g (2 1/4 cups) plain flour",
+   "2 teaspoons cornflour",
+   "1/2 teaspoon fine salt",
+   "160 g (about 1/2 cup) thick raspberry or apricot jam"
+  ],
+  "instructions": [
+   "Beat the butter with 100 g sugar for 2 minutes until light and fluffy, scraping the bowl once so no dense butter hides at the bottom.",
+   "Beat in the egg yolk, vanilla and almond extract if using, then mix in the flour, cornflour and salt on low speed until a soft dough just comes together.",
+   "Roll tablespoon-sized pieces of dough into smooth balls with no cracks, roll each ball in the extra sugar and set them on a parchment-lined plate.",
+   "Press the centre of each ball with your thumb or the rounded end of a wooden spoon handle to make a deep well. If the edges crack, pinch them gently back together.",
+   "Chill the shaped cookies for 30 minutes. This short rest keeps the wells open and stops the cookies spreading into puddles.",
+   "Heat the oven to 180\u00b0C (350\u00b0F), transfer the cookies to lined trays and spoon about 1/2 teaspoon of jam into each well, filling it level rather than heaped.",
+   "Bake for 12 to 14 minutes, until the edges are pale gold and the jam looks set and shiny. Cool on the tray for 10 minutes, because the jam stays molten-hot long after the cookies feel cool."
+  ],
+  "tips": [
+   "Smooth, crack-free balls make the neatest thumbprints.",
+   "Thick jam or preserves hold their shape; jelly tends to run.",
+   "A light sugar coating gives a delicate crunch against the soft centre."
+  ],
+  "commonMistakes": [
+   "Skipping the chill, which lets the wells close up as the butter melts.",
+   "Overfilling the wells so jam bubbles over and glues cookies to the tray.",
+   "Baking until deeply brown, which makes the butter cookie dry."
+  ],
+  "substitutions": [
+   "Use lemon curd, Nutella-style spread or dulce de leche instead of jam.",
+   "Roll the balls in finely chopped nuts instead of sugar.",
+   "Add orange zest to the dough and fill with marmalade."
+  ],
+  "storage": [
+   "Store in an airtight container at room temperature for up to 5 days, layered with parchment.",
+   "Freeze baked cookies for up to 2 months and thaw at room temperature.",
+   "Freeze shaped, unfilled dough balls for up to 3 months; fill and bake from frozen with 1 extra minute."
+  ],
+  "nutrition": {
+   "calories": 150,
+   "protein": "2 g",
+   "carbohydrates": "20 g",
+   "fat": "7 g",
+   "fiber": "0 g",
+   "sugar": "10 g",
+   "sodium": "55 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "snowball-cookies",
+  "slug": "snowball-cookies",
+  "title": "How to Make Snowball Cookies",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "USA",
+   "Vegetarian",
+   "snowball cookies recipe",
+   "how to make snowball cookies",
+   "pecan snowball cookies",
+   "Christmas snowball cookies",
+   "powdered sugar cookies",
+   "Russian tea cakes",
+   "Mexican wedding cookies",
+   "butter snowball cookies",
+   "easy snowball cookies",
+   "holiday snowball cookies",
+   "pecan sandies snowballs",
+   "melt in mouth cookies"
+  ],
+  "image": "assets/images/recipes/snowball-cookies-generated.svg",
+  "description": "Melt-in-the-mouth pecan butter balls rolled twice in icing sugar so they look like little snowballs on the cookie plate.",
+  "prepTime": "PT55M",
+  "cookTime": "PT15M",
+  "totalTime": "PT1H10M",
+  "servings": 30,
+  "calories": 145,
+  "cuisine": "American",
+  "course": "Dessert",
+  "difficulty": "Easy",
+  "ingredients": [
+   "225 g (1 cup) unsalted butter, softened",
+   "60 g (1/2 cup) icing sugar, plus 150 g (1 1/4 cups) for coating",
+   "2 teaspoons vanilla extract",
+   "280 g (2 1/4 cups) plain flour",
+   "1/4 teaspoon fine salt",
+   "100 g (3/4 cup) pecans, finely chopped and lightly toasted"
+  ],
+  "instructions": [
+   "Beat the butter for 1 minute until completely smooth, then beat in 60 g icing sugar and the vanilla until creamy.",
+   "Mix in the flour and salt on low speed. The dough will look dry and crumbly at first; keep mixing and it will gather into a soft mass.",
+   "Fold in the pecans, cover the dough and chill for 30 minutes so the balls roll cleanly and keep their round shape.",
+   "Heat the oven to 175\u00b0C (350\u00b0F) and line two trays with parchment. Roll tablespoon-sized pieces of dough into balls and set them 2.5 cm (1 inch) apart.",
+   "Bake for 14 to 16 minutes, until the bottoms are lightly golden and the tops still look pale. They should feel set but not browned.",
+   "Cool on the tray for 5 minutes, then roll the warm cookies gently in the coating icing sugar. Cool completely on a rack and roll them a second time for a thick snowy coat."
+  ],
+  "tips": [
+   "Toast the pecans first; five minutes in a dry pan makes a real flavour difference.",
+   "Roll once while warm so the sugar sticks, and again when cool for the white finish.",
+   "Chop the nuts finely so the balls do not crack apart around big pieces."
+  ],
+  "commonMistakes": [
+   "Baking until the tops brown, which makes them dry and crumbly.",
+   "Rolling piping-hot cookies, which melts the sugar into a paste.",
+   "Using melted butter, which makes the balls slump flat."
+  ],
+  "substitutions": [
+   "Swap pecans for walnuts, almonds or hazelnuts.",
+   "Leave the nuts out and add extra vanilla for a plain butter version.",
+   "Add 1/2 teaspoon cinnamon to the coating sugar for a spiced snowball."
+  ],
+  "storage": [
+   "Store in an airtight tin at room temperature for up to 1 week.",
+   "Freeze coated cookies for up to 3 months; re-roll in icing sugar after thawing if needed.",
+   "Keep them away from strongly flavoured cookies, as the butter picks up odours."
+  ],
+  "nutrition": {
+   "calories": 145,
+   "protein": "1 g",
+   "carbohydrates": "14 g",
+   "fat": "9 g",
+   "fiber": "1 g",
+   "sugar": "6 g",
+   "sodium": "30 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "snickerdoodle-cookies",
+  "slug": "snickerdoodle-cookies",
+  "title": "How to Make Snickerdoodle Cookies",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "USA",
+   "Vegetarian",
+   "Quick & Easy",
+   "snickerdoodle cookies recipe",
+   "how to make snickerdoodles",
+   "classic snickerdoodle cookies",
+   "cinnamon sugar cookies",
+   "soft snickerdoodles",
+   "chewy snickerdoodle cookies",
+   "Christmas snickerdoodles",
+   "easy snickerdoodle recipe",
+   "cream of tartar cookies",
+   "holiday cinnamon cookies",
+   "old fashioned snickerdoodles",
+   "snickerdoodle cookie recipe"
+  ],
+  "image": "assets/images/recipes/snickerdoodle-cookies-generated.svg",
+  "description": "Soft, puffy sugar cookies rolled in cinnamon sugar, with crackled tops and that gentle tang that makes a snickerdoodle a snickerdoodle.",
+  "prepTime": "PT30M",
+  "cookTime": "PT11M",
+  "totalTime": "PT41M",
+  "servings": 24,
+  "calories": 175,
+  "cuisine": "American",
+  "course": "Dessert",
+  "difficulty": "Easy",
+  "ingredients": [
+   "225 g (1 cup) unsalted butter, softened",
+   "300 g (1 1/2 cups) granulated sugar",
+   "1 large egg plus 1 egg yolk, at room temperature",
+   "1 teaspoon vanilla extract",
+   "375 g (3 cups) plain flour",
+   "1 1/2 teaspoons cream of tartar",
+   "1 teaspoon bicarbonate of soda",
+   "1/2 teaspoon fine salt",
+   "50 g (1/4 cup) granulated sugar, for rolling",
+   "2 teaspoons ground cinnamon, for rolling"
+  ],
+  "instructions": [
+   "Heat the oven to 175\u00b0C (350\u00b0F) and line two trays with parchment. Stir the rolling sugar and cinnamon together in a shallow bowl.",
+   "Beat the butter and 300 g sugar for 2 to 3 minutes until pale and fluffy, then beat in the egg, yolk and vanilla until glossy.",
+   "Whisk the flour, cream of tartar, bicarbonate of soda and salt, then mix them into the butter mixture on low speed until no flour streaks remain. The dough should be soft but scoopable.",
+   "Scoop 2-tablespoon portions, roll them into balls and coat each one thoroughly in the cinnamon sugar, pressing the coating on lightly so it sticks.",
+   "Set the balls 5 cm (2 inches) apart on the trays and bake for 10 to 12 minutes, until the cookies have puffed, crackled and set at the edges while the centres still look soft.",
+   "Cool on the tray for 5 minutes; they will settle into soft, chewy rounds. Move to a rack and try to leave a few for the cookie tin."
+  ],
+  "tips": [
+   "Cream of tartar is not optional for the classic tang and crackle.",
+   "Pull the cookies while the centres look slightly underdone; they finish on the hot tray.",
+   "Coat generously, because the cinnamon sugar is the whole personality of the cookie."
+  ],
+  "commonMistakes": [
+   "Overbaking until crisp all through, which loses the soft centre.",
+   "Using cold eggs that make the butter mixture split and bake unevenly.",
+   "Flattening the balls before baking, which prevents the puffed crackle."
+  ],
+  "substitutions": [
+   "Replace cream of tartar with 2 teaspoons lemon juice in a pinch, though the tang will be milder.",
+   "Add a pinch of nutmeg to the rolling sugar.",
+   "Roll in cocoa-cinnamon sugar for a chocolate-kissed version."
+  ],
+  "storage": [
+   "Store in an airtight container at room temperature for up to 5 days.",
+   "Freeze baked cookies for up to 3 months.",
+   "Freeze coated dough balls and bake from frozen with 1 to 2 extra minutes."
+  ],
+  "nutrition": {
+   "calories": 175,
+   "protein": "2 g",
+   "carbohydrates": "27 g",
+   "fat": "7 g",
+   "fiber": "1 g",
+   "sugar": "16 g",
+   "sodium": "95 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "molasses-crinkle-cookies",
+  "slug": "molasses-crinkle-cookies",
+  "title": "How to Make Molasses Crinkle Cookies",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "USA",
+   "Vegetarian",
+   "molasses crinkle cookies",
+   "how to make molasses cookies",
+   "soft molasses cookies",
+   "chewy molasses crinkles",
+   "Christmas molasses cookies",
+   "ginger molasses cookies",
+   "old fashioned molasses cookies",
+   "sugar crinkle cookies",
+   "holiday molasses cookies",
+   "spiced molasses cookies",
+   "easy molasses cookie recipe",
+   "molasses crackle cookies"
+  ],
+  "image": "assets/images/recipes/molasses-crinkle-cookies-generated.svg",
+  "description": "Dark, chewy molasses cookies with warm ginger and cloves, rolled in sugar so the tops split into a sparkly crinkle as they bake.",
+  "prepTime": "PT1H15M",
+  "cookTime": "PT12M",
+  "totalTime": "PT1H27M",
+  "servings": 24,
+  "calories": 170,
+  "cuisine": "American",
+  "course": "Dessert",
+  "difficulty": "Easy",
+  "ingredients": [
+   "315 g (2 1/2 cups) plain flour",
+   "1 1/4 teaspoons bicarbonate of soda",
+   "1 1/2 teaspoons ground ginger",
+   "1 teaspoon ground cinnamon",
+   "1/2 teaspoon ground cloves",
+   "1/2 teaspoon fine salt",
+   "170 g (3/4 cup) unsalted butter, softened",
+   "165 g (3/4 cup packed) dark brown sugar",
+   "50 g (1/4 cup) granulated sugar, plus 65 g (1/3 cup) for rolling",
+   "1 large egg, at room temperature",
+   "80 ml (1/3 cup) unsulphured molasses",
+   "1 teaspoon vanilla extract"
+  ],
+  "instructions": [
+   "Whisk the flour, bicarbonate of soda, ginger, cinnamon, cloves and salt in a medium bowl.",
+   "Beat the butter with the brown sugar and 50 g granulated sugar for 2 minutes until fluffy, then beat in the egg, molasses and vanilla until the mixture turns a deep caramel colour.",
+   "Mix in the dry ingredients on low speed until a soft, sticky dough forms. Cover and chill for at least 1 hour; cold dough is what gives thick cookies with defined crinkles.",
+   "Heat the oven to 175\u00b0C (350\u00b0F) and line two trays with parchment. Put the rolling sugar in a shallow bowl.",
+   "Roll 1 1/2-tablespoon portions of dough into balls, coat them heavily in sugar and set them 5 cm (2 inches) apart. Do not flatten them.",
+   "Bake for 11 to 13 minutes, until the cookies have spread, puffed and crackled and the centres look just set. Cool on the tray for 10 minutes before moving them, as they are delicate while warm."
+  ],
+  "tips": [
+   "Chill the dough properly; warm molasses dough spreads into thin crisps.",
+   "Use unsulphured molasses, not blackstrap, which tastes bitter and harsh.",
+   "A heavy sugar coat makes the crinkles sparkle and adds a crisp shell."
+  ],
+  "commonMistakes": [
+   "Overbaking, which turns a chewy cookie into a hard snap.",
+   "Measuring molasses in a dry cup so half of it stays behind; oil the cup first.",
+   "Skipping the chill and then blaming the recipe for flat cookies."
+  ],
+  "substitutions": [
+   "Swap half the molasses for honey for a lighter flavour.",
+   "Add finely chopped crystallised ginger for extra heat.",
+   "Roll in demerara sugar for a crunchier crust."
+  ],
+  "storage": [
+   "Store in an airtight container at room temperature for up to 5 days, with a slice of bread to keep them soft.",
+   "Freeze baked cookies for up to 3 months.",
+   "Chilled dough keeps for up to 3 days before baking."
+  ],
+  "nutrition": {
+   "calories": 170,
+   "protein": "2 g",
+   "carbohydrates": "27 g",
+   "fat": "6 g",
+   "fiber": "1 g",
+   "sugar": "15 g",
+   "sodium": "120 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "christmas-shortbread-cookies",
+  "slug": "christmas-shortbread-cookies",
+  "title": "How to Make Christmas Shortbread Cookies",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "UK",
+   "Vegetarian",
+   "Christmas shortbread cookies",
+   "how to make shortbread cookies",
+   "butter shortbread recipe",
+   "Scottish shortbread cookies",
+   "shortbread stars",
+   "easy shortbread cookies",
+   "Christmas butter cookies",
+   "melt in mouth shortbread",
+   "holiday shortbread",
+   "classic shortbread biscuits",
+   "shortbread cookie recipe",
+   "buttery Christmas biscuits"
+  ],
+  "image": "assets/images/recipes/christmas-shortbread-cookies-generated.svg",
+  "description": "Pale, buttery shortbread stars and rounds that snap cleanly, then melt away, with just enough salt to keep them interesting.",
+  "prepTime": "PT1H30M",
+  "cookTime": "PT18M",
+  "totalTime": "PT1H48M",
+  "servings": 30,
+  "calories": 150,
+  "cuisine": "British",
+  "course": "Dessert",
+  "difficulty": "Easy",
+  "ingredients": [
+   "225 g (1 cup) unsalted butter, softened but cool",
+   "100 g (1/2 cup) caster sugar, plus extra for sprinkling",
+   "1 teaspoon vanilla extract",
+   "300 g (2 1/3 cups) plain flour",
+   "50 g (1/3 cup) cornflour",
+   "1/2 teaspoon fine salt"
+  ],
+  "instructions": [
+   "Beat the butter and sugar for about 2 minutes until smooth and pale but not whipped full of air; shortbread should be dense and tender, not cakey. Beat in the vanilla.",
+   "Sift the flour, cornflour and salt over the butter and mix on low speed until the mixture looks like damp crumbs, then press it together with your hands into a smooth dough.",
+   "Roll the dough between two sheets of parchment to 8 mm (1/3 inch) thick and chill the whole sheet for 30 minutes. Rolling before chilling saves wrestling with a hard block later.",
+   "Heat the oven to 160\u00b0C (325\u00b0F) and line two trays with parchment. Cut out stars, trees or rounds, re-rolling the scraps once, and set the shapes on the trays.",
+   "Prick each cookie a few times with a fork, sprinkle lightly with caster sugar and chill the trays for 10 minutes so the points of the stars stay sharp.",
+   "Bake for 16 to 20 minutes, until the cookies feel firm and are only just colouring at the edges. Shortbread should stay pale. Cool completely on the tray before lifting."
+  ],
+  "tips": [
+   "Cornflour is the secret to that tender, melting crumb.",
+   "Keep the oven low and the colour pale for true shortbread flavour.",
+   "Chill the cut shapes so stars keep their points."
+  ],
+  "commonMistakes": [
+   "Overbeating the butter, which makes the cookies spread and lose their snap.",
+   "Baking until golden brown, which tastes toasted instead of buttery.",
+   "Handling warm shortbread, which crumbles before it sets."
+  ],
+  "substitutions": [
+   "Add lemon or orange zest to the dough for a citrus shortbread.",
+   "Dip half of each cooled cookie in melted dark chocolate.",
+   "Replace 50 g flour with ground almonds for a richer biscuit."
+  ],
+  "storage": [
+   "Store in an airtight tin at room temperature for up to 2 weeks.",
+   "Freeze baked shortbread for up to 3 months.",
+   "Freeze the rolled dough sheet and cut shapes straight from frozen, adding 2 minutes to the bake."
+  ],
+  "nutrition": {
+   "calories": 150,
+   "protein": "1 g",
+   "carbohydrates": "16 g",
+   "fat": "9 g",
+   "fiber": "0 g",
+   "sugar": "5 g",
+   "sodium": "40 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "cranberry-orange-cookies",
+  "slug": "cranberry-orange-cookies",
+  "title": "How to Make Cranberry Orange Cookies",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "USA",
+   "Vegetarian",
+   "cranberry orange cookies",
+   "how to make cranberry orange cookies",
+   "orange cranberry cookies recipe",
+   "Christmas cranberry cookies",
+   "dried cranberry cookies",
+   "orange zest cookies",
+   "holiday cranberry cookies",
+   "easy cranberry cookies",
+   "cranberry Christmas cookies",
+   "chewy cranberry cookies",
+   "festive orange cookies",
+   "cranberry cookie recipe"
+  ],
+  "image": "assets/images/recipes/cranberry-orange-cookies-generated.svg",
+  "description": "Chewy butter cookies bright with orange zest and studded with tart dried cranberries, like a little burst of Christmas citrus.",
+  "prepTime": "PT40M",
+  "cookTime": "PT12M",
+  "totalTime": "PT52M",
+  "servings": 24,
+  "calories": 175,
+  "cuisine": "American",
+  "course": "Dessert",
+  "difficulty": "Easy",
+  "ingredients": [
+   "225 g (1 cup) unsalted butter, softened",
+   "150 g (3/4 cup) granulated sugar",
+   "110 g (1/2 cup packed) light brown sugar",
+   "Finely grated zest of 2 oranges",
+   "1 large egg, at room temperature",
+   "2 tablespoons fresh orange juice",
+   "1 teaspoon vanilla extract",
+   "315 g (2 1/2 cups) plain flour",
+   "1 teaspoon bicarbonate of soda",
+   "1/2 teaspoon fine salt",
+   "150 g (1 1/4 cups) dried cranberries, roughly chopped"
+  ],
+  "instructions": [
+   "Rub the orange zest into the two sugars with your fingertips until the sugar smells intensely of orange and looks slightly damp. This releases the zest oils far better than just stirring.",
+   "Beat the butter with the orange sugar for 2 to 3 minutes until pale, then beat in the egg, orange juice and vanilla.",
+   "Whisk the flour, bicarbonate of soda and salt, mix them in on low speed, then fold in the cranberries until they are evenly scattered. Chill the dough for 20 minutes.",
+   "Heat the oven to 175\u00b0C (350\u00b0F) and line two trays with parchment. Scoop 2-tablespoon balls of dough and set them 5 cm (2 inches) apart.",
+   "Bake for 11 to 13 minutes, until the edges are golden and the centres still look soft. Cool on the tray for 5 minutes, then move to a rack."
+  ],
+  "tips": [
+   "Rubbing zest into sugar is a small step with a big flavour payoff.",
+   "Chop the cranberries so every cookie gets some, instead of a few getting all of them.",
+   "A short chill keeps the cookies thick and chewy."
+  ],
+  "commonMistakes": [
+   "Using bottled orange juice and no zest, which tastes flat.",
+   "Overbaking until the cranberries turn hard and bitter.",
+   "Adding fresh cranberries, which burst and make the dough wet."
+  ],
+  "substitutions": [
+   "Swap dried cranberries for dried cherries or chopped apricots.",
+   "Add 75 g chopped pecans or pistachios for crunch.",
+   "Drizzle cooled cookies with a simple orange icing."
+  ],
+  "storage": [
+   "Store in an airtight container at room temperature for up to 5 days.",
+   "Freeze baked cookies for up to 3 months.",
+   "Freeze dough balls and bake from frozen with 1 to 2 extra minutes."
+  ],
+  "nutrition": {
+   "calories": 175,
+   "protein": "2 g",
+   "carbohydrates": "27 g",
+   "fat": "7 g",
+   "fiber": "1 g",
+   "sugar": "17 g",
+   "sodium": "95 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "white-chocolate-cranberry-cookies",
+  "slug": "white-chocolate-cranberry-cookies",
+  "title": "How to Make White Chocolate Cranberry Cookies",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "USA",
+   "Vegetarian",
+   "white chocolate cranberry cookies",
+   "how to make white chocolate cranberry cookies",
+   "cranberry white chocolate cookies",
+   "Christmas cranberry cookies",
+   "white chocolate chip cookies",
+   "holiday white chocolate cookies",
+   "easy cranberry cookies",
+   "festive cookie recipe",
+   "chewy white chocolate cookies",
+   "cranberry Christmas baking",
+   "cookie exchange cookies",
+   "white chocolate cookie recipe"
+  ],
+  "image": "assets/images/recipes/white-chocolate-cranberry-cookies-generated.svg",
+  "description": "Soft golden cookies with creamy white chocolate chips and tart cranberries in every bite, a Christmas colour combination that never fails.",
+  "prepTime": "PT40M",
+  "cookTime": "PT12M",
+  "totalTime": "PT52M",
+  "servings": 24,
+  "calories": 195,
+  "cuisine": "American",
+  "course": "Dessert",
+  "difficulty": "Easy",
+  "ingredients": [
+   "225 g (1 cup) unsalted butter, softened",
+   "150 g (3/4 cup) granulated sugar",
+   "110 g (1/2 cup packed) light brown sugar",
+   "1 large egg plus 1 egg yolk, at room temperature",
+   "2 teaspoons vanilla extract",
+   "315 g (2 1/2 cups) plain flour",
+   "1 teaspoon bicarbonate of soda",
+   "1/2 teaspoon fine salt",
+   "170 g (1 cup) white chocolate chips",
+   "120 g (1 cup) dried cranberries"
+  ],
+  "instructions": [
+   "Beat the butter and both sugars for 2 to 3 minutes until light and fluffy, then beat in the egg, yolk and vanilla until smooth and glossy.",
+   "Whisk the flour, bicarbonate of soda and salt and mix them in on low speed until just combined. Fold in the white chocolate chips and cranberries with a spatula.",
+   "Cover and chill the dough for 30 minutes. Cold dough bakes into thick cookies with soft centres instead of spreading thin.",
+   "Heat the oven to 175\u00b0C (350\u00b0F) and line two trays with parchment. Scoop 2-tablespoon balls, set them 5 cm (2 inches) apart and press a few extra chips and cranberries on top of each if you like them to look bakery-made.",
+   "Bake for 11 to 13 minutes, until the edges are set and lightly golden and the centres look slightly underdone. Cool on the tray for 10 minutes; the white chocolate needs that time to firm up."
+  ],
+  "tips": [
+   "Pressing extra chips on top makes the cookies look as good as they taste.",
+   "Chill the dough so the white chocolate stays in pockets instead of melting away.",
+   "Pull them early; white chocolate cookies dry out fast if overbaked."
+  ],
+  "commonMistakes": [
+   "Baking until fully firm in the oven, which means hard cookies later.",
+   "Using white chocolate that is mostly vegetable fat, which melts greasily.",
+   "Skipping the chill on a warm day and getting flat, lacy edges."
+  ],
+  "substitutions": [
+   "Swap cranberries for dried cherries or raspberries.",
+   "Add orange zest for a cranberry-orange twist.",
+   "Use chopped white chocolate bars instead of chips for bigger pools."
+  ],
+  "storage": [
+   "Store in an airtight container at room temperature for up to 5 days.",
+   "Freeze baked cookies for up to 3 months.",
+   "Freeze dough balls for up to 3 months and bake from frozen with 2 extra minutes."
+  ],
+  "nutrition": {
+   "calories": 195,
+   "protein": "2 g",
+   "carbohydrates": "28 g",
+   "fat": "8 g",
+   "fiber": "1 g",
+   "sugar": "19 g",
+   "sodium": "100 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "chocolate-peppermint-cookies",
+  "slug": "chocolate-peppermint-cookies",
+  "title": "How to Make Chocolate Peppermint Cookies",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "USA",
+   "Vegetarian",
+   "chocolate peppermint cookies",
+   "how to make chocolate peppermint cookies",
+   "peppermint chocolate cookies",
+   "Christmas chocolate cookies",
+   "candy cane cookies chocolate",
+   "double chocolate peppermint cookies",
+   "holiday peppermint cookies",
+   "easy chocolate cookies",
+   "mint chocolate cookies",
+   "festive chocolate baking",
+   "peppermint cookie recipe",
+   "chocolate Christmas cookies"
+  ],
+  "image": "assets/images/recipes/chocolate-peppermint-cookies-generated.svg",
+  "description": "Dark cocoa cookies with cool peppermint running through them and crushed candy cane pressed on top while they are still warm.",
+  "prepTime": "PT45M",
+  "cookTime": "PT11M",
+  "totalTime": "PT56M",
+  "servings": 24,
+  "calories": 180,
+  "cuisine": "American",
+  "course": "Dessert",
+  "difficulty": "Easy",
+  "ingredients": [
+   "210 g (1 2/3 cups) plain flour",
+   "50 g (1/2 cup) cocoa powder",
+   "1 teaspoon bicarbonate of soda",
+   "1/2 teaspoon fine salt",
+   "225 g (1 cup) unsalted butter, softened",
+   "200 g (1 cup) granulated sugar",
+   "110 g (1/2 cup packed) brown sugar",
+   "1 large egg, at room temperature",
+   "1 teaspoon vanilla extract",
+   "1/2 teaspoon peppermint extract",
+   "170 g (1 cup) dark chocolate chips",
+   "60 g (about 4) candy canes, crushed"
+  ],
+  "instructions": [
+   "Whisk the flour, cocoa, bicarbonate of soda and salt in a bowl, pressing out any cocoa lumps with the whisk.",
+   "Beat the butter and both sugars for 2 to 3 minutes until fluffy, then beat in the egg, vanilla and peppermint extract. Go gently with the peppermint; you can add more next time, but you cannot take it out.",
+   "Mix in the dry ingredients on low speed, then fold in the chocolate chips. Chill the dough for 30 minutes so the cookies bake thick.",
+   "Heat the oven to 175\u00b0C (350\u00b0F) and line two trays with parchment. Scoop 2-tablespoon balls and set them 5 cm (2 inches) apart.",
+   "Bake for 10 to 12 minutes, until the edges are set and the tops look matte with fine cracks. The centres should still feel soft.",
+   "Immediately sprinkle the crushed candy cane over the hot cookies and press it in very lightly. Cool on the tray for 10 minutes so the candy sets onto the surface."
+  ],
+  "tips": [
+   "Add the candy cane after baking so it stays bright red and crunchy.",
+   "Peppermint extract is powerful; half a teaspoon is plenty for a batch.",
+   "Chilling keeps these dark cookies thick and fudgy in the middle."
+  ],
+  "commonMistakes": [
+   "Baking the candy cane on top, which melts it into sticky pink puddles.",
+   "Overdoing the peppermint until the cookies taste like toothpaste.",
+   "Overbaking dark cookies because you cannot see them browning; watch the matte tops instead."
+  ],
+  "substitutions": [
+   "Swap dark chips for white chocolate chips for contrast.",
+   "Use peppermint baking chips instead of crushed candy cane.",
+   "Add a pinch of espresso powder to deepen the chocolate flavour."
+  ],
+  "storage": [
+   "Store in an airtight container at room temperature for up to 4 days; the candy softens after that.",
+   "Freeze cookies without the candy topping for up to 3 months and add fresh candy after thawing.",
+   "Keep layers separated with parchment so the candy does not stick."
+  ],
+  "nutrition": {
+   "calories": 180,
+   "protein": "2 g",
+   "carbohydrates": "27 g",
+   "fat": "8 g",
+   "fiber": "2 g",
+   "sugar": "18 g",
+   "sodium": "110 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "candy-cane-cookies",
+  "slug": "candy-cane-cookies",
+  "title": "How to Make Candy Cane Cookies",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "USA",
+   "Vegetarian",
+   "candy cane cookies recipe",
+   "how to make candy cane cookies",
+   "twisted candy cane cookies",
+   "Christmas cane cookies",
+   "peppermint twist cookies",
+   "red white Christmas cookies",
+   "holiday candy cane cookies",
+   "butter twist cookies",
+   "festive shaped cookies",
+   "easy Christmas cookies",
+   "candy cane shaped cookies",
+   "peppermint butter cookies"
+  ],
+  "image": "assets/images/recipes/candy-cane-cookies-generated.svg",
+  "description": "Red and white ropes of peppermint butter dough twisted together and curved into little canes, as pretty as they are buttery.",
+  "prepTime": "PT1H30M",
+  "cookTime": "PT10M",
+  "totalTime": "PT1H40M",
+  "servings": 24,
+  "calories": 140,
+  "cuisine": "American",
+  "course": "Dessert",
+  "difficulty": "Medium",
+  "ingredients": [
+   "225 g (1 cup) unsalted butter, softened",
+   "130 g (1 cup) icing sugar",
+   "1 large egg yolk",
+   "1 teaspoon vanilla extract",
+   "1/4 teaspoon peppermint extract",
+   "315 g (2 1/2 cups) plain flour",
+   "1/2 teaspoon fine salt",
+   "Red gel food colouring",
+   "2 tablespoons granulated sugar, for sprinkling, optional"
+  ],
+  "instructions": [
+   "Beat the butter and icing sugar for 2 minutes until pale and smooth, then beat in the egg yolk, vanilla and peppermint extract.",
+   "Mix in the flour and salt on low speed until a soft dough forms. Divide it in half and knead red gel colouring into one half until it is an even, deep pink-red.",
+   "Wrap both doughs and chill for at least 1 hour. Cold dough rolls into ropes without smearing the colours together.",
+   "Heat the oven to 175\u00b0C (350\u00b0F) and line two trays with parchment. For each cookie, roll a teaspoon of red dough and a teaspoon of white dough into ropes about 12 cm (5 inches) long.",
+   "Lay the ropes side by side, twist them together gently like a rope, then curve the top over to form a cane hook. Set the canes on the trays and chill for 10 minutes.",
+   "Bake for 9 to 11 minutes, until the white dough is just set and barely colouring at the edges. Cool completely on the tray; warm canes snap easily at the hook."
+  ],
+  "tips": [
+   "Gel colouring gives a strong red without making the dough sticky.",
+   "Keep the dough you are not rolling in the fridge so the twists stay clean.",
+   "Roll ropes on a cool surface with light palms, not fingertips."
+  ],
+  "commonMistakes": [
+   "Working with warm dough, which smears red into white and loses the stripes.",
+   "Twisting too tightly, which tears the ropes.",
+   "Baking until golden, which dulls the red and white contrast."
+  ],
+  "substitutions": [
+   "Leave out the peppermint and use almond extract for a classic bakery version.",
+   "Make green and white twists for a different Christmas look.",
+   "Sprinkle with crushed candy cane instead of sugar before baking."
+  ],
+  "storage": [
+   "Store in an airtight tin at room temperature for up to 1 week, layered with parchment.",
+   "Freeze baked canes for up to 2 months; thaw in the sealed container.",
+   "Chilled dough keeps for up to 3 days before shaping."
+  ],
+  "nutrition": {
+   "calories": 140,
+   "protein": "1 g",
+   "carbohydrates": "18 g",
+   "fat": "7 g",
+   "fiber": "0 g",
+   "sugar": "7 g",
+   "sodium": "50 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "stained-glass-cookies",
+  "slug": "stained-glass-cookies",
+  "title": "How to Make Stained Glass Cookies",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "USA",
+   "Vegetarian",
+   "stained glass cookies recipe",
+   "how to make stained glass cookies",
+   "windowpane cookies",
+   "Christmas stained glass cookies",
+   "candy window cookies",
+   "hard candy cookies",
+   "holiday window cookies",
+   "easy stained glass biscuits",
+   "Christmas tree cookies",
+   "jewel cookies recipe",
+   "festive sugar cookies",
+   "stained glass biscuits"
+  ],
+  "image": "assets/images/recipes/stained-glass-cookies-generated.svg",
+  "description": "Buttery vanilla biscuits with jewel-bright candy windows that glow when you hold them up to the Christmas tree lights.",
+  "prepTime": "PT2H",
+  "cookTime": "PT12M",
+  "totalTime": "PT2H12M",
+  "servings": 24,
+  "calories": 155,
+  "cuisine": "American",
+  "course": "Dessert",
+  "difficulty": "Medium",
+  "ingredients": [
+   "225 g (1 cup) unsalted butter, softened",
+   "130 g (1 cup) icing sugar",
+   "1 teaspoon vanilla extract",
+   "1 large egg yolk",
+   "300 g (2 1/3 cups) plain flour",
+   "40 g (1/4 cup) cornflour",
+   "1/2 teaspoon fine salt",
+   "24 clear hard candies in red, green and amber, crushed by colour"
+  ],
+  "instructions": [
+   "Beat the butter, icing sugar and vanilla for 2 minutes until smooth, then beat in the egg yolk.",
+   "Mix in the flour, cornflour and salt until a soft dough forms, press it into a disc, wrap and chill for at least 1 hour.",
+   "Crush the hard candies by colour in separate sealed bags with a rolling pin, aiming for coarse crumbs rather than dust. Keep the colours apart or the windows turn muddy.",
+   "Heat the oven to 170\u00b0C (340\u00b0F) and line trays with parchment or silicone mats; the melted candy will stick to bare metal and to some papers, so a mat is safest.",
+   "Roll the dough to 6 mm (1/4 inch), cut out large rounds or stars, then cut a smaller shape from the centre of each. Set them on the trays and spoon crushed candy into each hole in a level layer.",
+   "Bake for 10 to 13 minutes, until the biscuit edges are pale gold and the candy has melted into a smooth, glassy pool. Cool completely on the tray before peeling them off, or the windows will stretch and crack."
+  ],
+  "tips": [
+   "Silicone mats release the candy windows far more cleanly than parchment.",
+   "Fill the holes level; heaped candy bubbles over the biscuit edge.",
+   "Crush candy coarsely, as fine dust melts cloudy instead of clear."
+  ],
+  "commonMistakes": [
+   "Moving the cookies while the candy is still liquid.",
+   "Using opaque or filled candies that do not melt into clear glass.",
+   "Overbaking, which browns the biscuit and dulls the candy colours."
+  ],
+  "substitutions": [
+   "Use a single colour per cookie for a cleaner jewel effect.",
+   "Add a ribbon hole before baking to hang them on the tree, away from heat.",
+   "Flavour the dough with lemon zest for a brighter biscuit."
+  ],
+  "storage": [
+   "Store in an airtight tin at room temperature for up to 1 week, layered with parchment.",
+   "Keep away from humidity, which makes the candy windows sticky.",
+   "Do not freeze; the candy turns cloudy and cracks on thawing."
+  ],
+  "nutrition": {
+   "calories": 155,
+   "protein": "1 g",
+   "carbohydrates": "22 g",
+   "fat": "7 g",
+   "fiber": "0 g",
+   "sugar": "12 g",
+   "sodium": "50 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "pfeffernusse-cookies",
+  "slug": "pfeffernusse-cookies",
+  "title": "How to Make Pfeffernusse Cookies",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "Germany",
+   "Vegetarian",
+   "pfeffernusse cookies recipe",
+   "how to make pfeffernusse",
+   "German peppernut cookies",
+   "pfeffernusse Christmas cookies",
+   "German spice cookies",
+   "glazed pfeffernusse",
+   "holiday German cookies",
+   "peppernut recipe",
+   "traditional pfeffernusse",
+   "Christmas spice biscuits",
+   "easy pfeffernusse",
+   "German Christmas baking"
+  ],
+  "image": "assets/images/recipes/pfeffernusse-cookies-generated.svg",
+  "description": "Small German spice cookies with a whisper of black pepper under the cinnamon and cloves, finished with a thin white glaze.",
+  "prepTime": "PT2H30M",
+  "cookTime": "PT14M",
+  "totalTime": "PT2H44M",
+  "servings": 36,
+  "calories": 120,
+  "cuisine": "German",
+  "course": "Dessert",
+  "difficulty": "Medium",
+  "ingredients": [
+   "375 g (3 cups) plain flour",
+   "1 teaspoon bicarbonate of soda",
+   "2 teaspoons ground cinnamon",
+   "1 teaspoon ground ginger",
+   "1/2 teaspoon ground cloves",
+   "1/2 teaspoon finely ground black pepper",
+   "1/4 teaspoon ground cardamom",
+   "1/2 teaspoon fine salt",
+   "115 g (1/2 cup) unsalted butter, softened",
+   "165 g (3/4 cup packed) dark brown sugar",
+   "80 ml (1/3 cup) honey",
+   "60 ml (1/4 cup) unsulphured molasses",
+   "1 large egg, at room temperature",
+   "200 g (1 2/3 cups) icing sugar, for glaze",
+   "3 to 4 tablespoons milk or lemon juice, for glaze"
+  ],
+  "instructions": [
+   "Whisk the flour, bicarbonate of soda, cinnamon, ginger, cloves, pepper, cardamom and salt in a large bowl. The pepper should be finely ground so it warms rather than bites.",
+   "Beat the butter and brown sugar for 2 minutes, then beat in the honey, molasses and egg until smooth and dark.",
+   "Mix in the dry ingredients on low speed until a stiff dough forms. Cover and chill for at least 2 hours, or overnight; the rest lets the spices bloom and the dough firm up.",
+   "Heat the oven to 175\u00b0C (350\u00b0F) and line two trays with parchment. Roll tablespoon-sized pieces into balls and set them 2.5 cm (1 inch) apart.",
+   "Bake for 12 to 15 minutes, until the cookies are puffed, cracked on top and firm at the edges. Cool completely on a rack.",
+   "Whisk the icing sugar with enough milk or lemon juice to make a glaze that coats the back of a spoon. Dip the top of each cookie, let the excess drip off and leave to set for at least 1 hour."
+  ],
+  "tips": [
+   "Resting the dough overnight deepens the spice flavour noticeably.",
+   "Black pepper is traditional; it should glow in the background, not dominate.",
+   "Dip only the tops so the glaze sets into a neat white cap."
+  ],
+  "commonMistakes": [
+   "Skipping the chill, which gives flat cookies with no crackle.",
+   "Using coarse pepper that creates hot spots.",
+   "Glazing warm cookies, which melts the icing into a transparent film."
+  ],
+  "substitutions": [
+   "Roll the baked cookies in icing sugar instead of glazing them.",
+   "Add finely chopped candied orange peel to the dough.",
+   "Swap honey for golden syrup for a milder cookie."
+  ],
+  "storage": [
+   "Store in an airtight tin at room temperature for up to 2 weeks; they improve after a day or two.",
+   "Freeze glazed cookies for up to 3 months, layered with parchment.",
+   "Keep a slice of apple in the tin if they start to harden, and replace it every few days."
+  ],
+  "nutrition": {
+   "calories": 120,
+   "protein": "1 g",
+   "carbohydrates": "21 g",
+   "fat": "3 g",
+   "fiber": "1 g",
+   "sugar": "13 g",
+   "sodium": "70 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "lebkuchen",
+  "slug": "lebkuchen",
+  "title": "How to Make Lebkuchen",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "Germany",
+   "Vegetarian",
+   "lebkuchen recipe",
+   "how to make lebkuchen",
+   "German lebkuchen cookies",
+   "chocolate lebkuchen",
+   "Christmas market lebkuchen",
+   "honey gingerbread cookies",
+   "German Christmas cookies",
+   "soft lebkuchen",
+   "traditional lebkuchen",
+   "holiday honey cookies",
+   "easy lebkuchen recipe",
+   "Nuremberg lebkuchen style"
+  ],
+  "image": "assets/images/recipes/lebkuchen-generated.svg",
+  "description": "Soft, honey-rich German gingerbread rounds with warm spices and a dark chocolate coat, the kind sold at every Christmas market stall.",
+  "prepTime": "PT3H",
+  "cookTime": "PT15M",
+  "totalTime": "PT3H15M",
+  "servings": 24,
+  "calories": 190,
+  "cuisine": "German",
+  "course": "Dessert",
+  "difficulty": "Medium",
+  "ingredients": [
+   "250 g (3/4 cup) honey",
+   "100 g (1/2 cup packed) brown sugar",
+   "60 g (1/4 cup) unsalted butter",
+   "1 large egg, at room temperature",
+   "375 g (3 cups) plain flour",
+   "100 g (1 cup) ground almonds",
+   "2 teaspoons ground cinnamon",
+   "1 teaspoon ground ginger",
+   "1/2 teaspoon ground cloves",
+   "1/4 teaspoon ground cardamom",
+   "1/2 teaspoon fine salt",
+   "1 teaspoon bicarbonate of soda",
+   "50 g (1/3 cup) finely chopped candied orange peel",
+   "200 g (7 oz) dark chocolate, chopped, for coating",
+   "24 blanched almond halves, optional"
+  ],
+  "instructions": [
+   "Warm the honey, brown sugar and butter in a pan over low heat, stirring until the sugar dissolves. Take it off the heat and cool for 10 minutes so it does not scramble the egg.",
+   "Whisk in the egg, then stir in the flour, ground almonds, spices, salt, bicarbonate of soda and candied peel until a thick, sticky dough forms.",
+   "Cover and rest the dough at room temperature for at least 2 hours, or overnight in the fridge. Lebkuchen dough needs this rest for the honey to hydrate the flour.",
+   "Heat the oven to 175\u00b0C (350\u00b0F) and line two trays with parchment. With damp hands, roll 2-tablespoon pieces into balls, set them 5 cm (2 inches) apart and flatten each slightly into a thick round.",
+   "Bake for 13 to 16 minutes, until the rounds are puffed, set at the edges and still soft in the centre. Cool completely; they firm up as they stand.",
+   "Melt the dark chocolate gently, dip the top of each round or spread chocolate over it, and press an almond half into the centre if you like. Leave until the chocolate is fully set."
+  ],
+  "tips": [
+   "Damp hands stop the honey dough sticking while you shape it.",
+   "Do not skip the rest; it is what makes lebkuchen soft instead of cakey-hard.",
+   "A thin chocolate coat keeps the crumb moist for days."
+  ],
+  "commonMistakes": [
+   "Baking until firm all through, which dries the honey crumb.",
+   "Adding the egg to hot honey mixture and scrambling it.",
+   "Skipping the ground almonds, which keep the texture tender."
+  ],
+  "substitutions": [
+   "Glaze with lemon icing instead of chocolate for a paler market-style round.",
+   "Add chopped hazelnuts along with the almonds.",
+   "Swap candied orange peel for candied lemon peel."
+  ],
+  "storage": [
+   "Store in an airtight tin at room temperature for up to 3 weeks; lebkuchen keeps beautifully.",
+   "Freeze coated rounds for up to 3 months, layered with parchment.",
+   "If they firm up, add a slice of apple to the tin for a day to soften them."
+  ],
+  "nutrition": {
+   "calories": 190,
+   "protein": "3 g",
+   "carbohydrates": "29 g",
+   "fat": "7 g",
+   "fiber": "2 g",
+   "sugar": "18 g",
+   "sodium": "80 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "italian-ricotta-cookies",
+  "slug": "italian-ricotta-cookies",
+  "title": "How to Make Italian Ricotta Cookies",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "Italy",
+   "Vegetarian",
+   "Italian ricotta cookies recipe",
+   "how to make ricotta cookies",
+   "soft ricotta cookies",
+   "Christmas ricotta cookies",
+   "lemon ricotta cookies",
+   "glazed ricotta cookies",
+   "Italian Christmas cookies",
+   "easy ricotta cookie recipe",
+   "ricotta sprinkle cookies",
+   "holiday Italian cookies",
+   "pillowy ricotta cookies",
+   "ricotta cookies with glaze"
+  ],
+  "image": "assets/images/recipes/italian-ricotta-cookies-generated.svg",
+  "description": "Pillow-soft ricotta cookies with a hint of lemon, dipped in a simple glaze and showered with Christmas sprinkles.",
+  "prepTime": "PT1H",
+  "cookTime": "PT13M",
+  "totalTime": "PT1H13M",
+  "servings": 36,
+  "calories": 150,
+  "cuisine": "Italian",
+  "course": "Dessert",
+  "difficulty": "Easy",
+  "ingredients": [
+   "425 g (15 oz) whole-milk ricotta, drained 30 minutes",
+   "225 g (1 cup) unsalted butter, softened",
+   "300 g (1 1/2 cups) granulated sugar",
+   "Finely grated zest of 1 lemon",
+   "2 large eggs, at room temperature",
+   "2 teaspoons vanilla extract",
+   "450 g (3 1/2 cups) plain flour",
+   "2 teaspoons baking powder",
+   "1/2 teaspoon bicarbonate of soda",
+   "1/2 teaspoon fine salt",
+   "200 g (1 2/3 cups) icing sugar, for glaze",
+   "3 to 4 tablespoons milk or lemon juice, for glaze",
+   "Christmas sprinkles, to decorate"
+  ],
+  "instructions": [
+   "Drain the ricotta in a sieve for 30 minutes. You want it moist but not wet; excess whey makes the cookies spread and turn soggy.",
+   "Beat the butter, sugar and lemon zest for 2 to 3 minutes until pale, then beat in the eggs one at a time, followed by the ricotta and vanilla, mixing only until combined.",
+   "Whisk the flour, baking powder, bicarbonate of soda and salt and fold them in until no dry flour remains. The dough will be soft and sticky; that is exactly right.",
+   "Cover and chill for at least 30 minutes. Heat the oven to 175\u00b0C (350\u00b0F) and line two trays with parchment.",
+   "Scoop 1 1/2-tablespoon mounds of dough onto the trays, 5 cm (2 inches) apart, smoothing any tall peaks with a damp fingertip.",
+   "Bake for 12 to 15 minutes, until the cookies are puffed, set and only just golden underneath. They should stay pale on top. Cool completely on a rack.",
+   "Whisk the icing sugar with milk or lemon juice to a thick, pourable glaze. Dip the top of each cookie, let the excess drip off, add sprinkles at once and leave to set for 1 hour."
+  ],
+  "tips": [
+   "Draining the ricotta is the difference between pillowy and soggy.",
+   "Keep the tops pale; browning dries out the soft crumb.",
+   "Glaze only completely cool cookies or the icing slides off."
+  ],
+  "commonMistakes": [
+   "Using low-fat ricotta, which bakes up rubbery.",
+   "Adding extra flour to fix sticky dough, which makes the cookies dense.",
+   "Overbaking until golden on top."
+  ],
+  "substitutions": [
+   "Flavour the glaze with almond or anise extract instead of lemon.",
+   "Add orange zest instead of lemon for a warmer citrus note.",
+   "Skip sprinkles and dust with icing sugar for a simpler finish."
+  ],
+  "storage": [
+   "Store in an airtight container at room temperature for up to 4 days, layered with parchment.",
+   "Refrigerate for up to 1 week in warm weather because of the ricotta.",
+   "Freeze unglazed cookies for up to 2 months and glaze after thawing."
+  ],
+  "nutrition": {
+   "calories": 150,
+   "protein": "3 g",
+   "carbohydrates": "22 g",
+   "fat": "6 g",
+   "fiber": "0 g",
+   "sugar": "13 g",
+   "sodium": "75 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "pizzelle-cookies",
+  "slug": "pizzelle-cookies",
+  "title": "How to Make Pizzelle Cookies",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "Italy",
+   "Vegetarian",
+   "Quick & Easy",
+   "pizzelle cookies recipe",
+   "how to make pizzelle",
+   "Italian pizzelle cookies",
+   "anise pizzelle",
+   "Christmas pizzelle",
+   "crisp waffle cookies",
+   "easy pizzelle recipe",
+   "vanilla pizzelle",
+   "holiday Italian cookies",
+   "pizzelle iron cookies",
+   "traditional pizzelle",
+   "lacy Italian cookies"
+  ],
+  "image": "assets/images/recipes/pizzelle-cookies-generated.svg",
+  "description": "Crisp, lacy Italian waffle cookies scented with anise and vanilla, pressed thin in a pizzelle iron and dusted with icing sugar.",
+  "prepTime": "PT30M",
+  "cookTime": "PT2M",
+  "totalTime": "PT32M",
+  "servings": 24,
+  "calories": 95,
+  "cuisine": "Italian",
+  "course": "Dessert",
+  "difficulty": "Medium",
+  "ingredients": [
+   "3 large eggs, at room temperature",
+   "150 g (3/4 cup) granulated sugar",
+   "115 g (1/2 cup) unsalted butter, melted and cooled",
+   "1 teaspoon vanilla extract",
+   "1 teaspoon anise extract",
+   "220 g (1 3/4 cups) plain flour",
+   "2 teaspoons baking powder",
+   "1/4 teaspoon fine salt",
+   "Icing sugar, for dusting"
+  ],
+  "instructions": [
+   "Beat the eggs and sugar for 2 to 3 minutes until pale, thick and ribbon-like. This whipped base is what makes pizzelle light instead of dense.",
+   "Beat in the cooled melted butter, vanilla and anise extract. The butter must be cool or it will cook the eggs into streaks.",
+   "Whisk the flour, baking powder and salt and fold them in until you have a thick, smooth batter that drops slowly from a spoon. Rest it for 10 minutes while the iron heats.",
+   "Heat the pizzelle iron according to its instructions, roughly 190\u00b0C (375\u00b0F) if yours has a dial, and brush the plates very lightly with oil for the first cookie only.",
+   "Place a heaped tablespoon of batter just behind the centre of each pattern, close the lid firmly and cook for 45 to 75 seconds, until deep golden and crisp at the edges.",
+   "Lift the pizzelle off with a fork and lay them flat on a rack. They crisp as they cool within a minute. Dust with icing sugar once cool and repeat with the remaining batter."
+  ],
+  "tips": [
+   "The first pizzelle is the test cookie; adjust batter amount and timing from there.",
+   "Slightly less batter makes thinner, crisper cookies.",
+   "Cool them flat in a single layer so they stay crisp and unwarped."
+  ],
+  "commonMistakes": [
+   "Opening the iron too early, which tears the delicate pattern.",
+   "Stacking warm pizzelle, which traps steam and softens them.",
+   "Using hot melted butter that scrambles the eggs."
+  ],
+  "substitutions": [
+   "Replace anise with lemon zest and lemon extract for a citrus version.",
+   "Dip half of each cooled pizzelle in melted chocolate.",
+   "Roll warm pizzelle around a dowel to make crisp cannoli-style shells."
+  ],
+  "storage": [
+   "Store in an airtight tin at room temperature for up to 2 weeks.",
+   "If they soften, refresh in a 150\u00b0C (300\u00b0F) oven for 3 minutes and cool again.",
+   "Freeze for up to 2 months in a rigid container so they do not shatter."
+  ],
+  "nutrition": {
+   "calories": 95,
+   "protein": "2 g",
+   "carbohydrates": "13 g",
+   "fat": "4 g",
+   "fiber": "0 g",
+   "sugar": "7 g",
+   "sodium": "55 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "cranberry-pistachio-biscotti",
+  "slug": "cranberry-pistachio-biscotti",
+  "title": "How to Make Cranberry Pistachio Biscotti",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "Italy",
+   "Vegetarian",
+   "cranberry pistachio biscotti recipe",
+   "how to make biscotti",
+   "Christmas biscotti",
+   "pistachio cranberry biscotti",
+   "Italian biscotti recipe",
+   "holiday biscotti",
+   "easy biscotti recipe",
+   "twice baked cookies",
+   "cranberry biscotti",
+   "festive biscotti",
+   "coffee dunking cookies",
+   "biscotti for gifting"
+  ],
+  "image": "assets/images/recipes/cranberry-pistachio-biscotti-generated.svg",
+  "description": "Twice-baked Italian biscotti in Christmas colours, crisp enough for dunking in coffee and sturdy enough for posting to friends.",
+  "prepTime": "PT35M",
+  "cookTime": "PT45M",
+  "totalTime": "PT1H20M",
+  "servings": 24,
+  "calories": 140,
+  "cuisine": "Italian",
+  "course": "Dessert",
+  "difficulty": "Medium",
+  "ingredients": [
+   "280 g (2 1/4 cups) plain flour",
+   "1 1/2 teaspoons baking powder",
+   "1/2 teaspoon fine salt",
+   "200 g (1 cup) granulated sugar",
+   "2 large eggs, at room temperature",
+   "1 teaspoon vanilla extract",
+   "1/2 teaspoon almond extract",
+   "Finely grated zest of 1 orange",
+   "120 g (1 cup) dried cranberries",
+   "120 g (1 cup) shelled pistachios, roughly chopped"
+  ],
+  "instructions": [
+   "Heat the oven to 175\u00b0C (350\u00b0F) and line a large tray with parchment. Whisk the flour, baking powder and salt in a bowl.",
+   "Beat the sugar and eggs for 2 minutes until pale and slightly thick, then beat in the vanilla, almond extract and orange zest.",
+   "Mix in the dry ingredients until a sticky dough forms, then fold in the cranberries and pistachios. The dough should be stiff and tacky, not pourable.",
+   "With damp or floured hands, shape the dough into two logs about 25 cm (10 inches) long and 6 cm (2 1/2 inches) wide on the tray, smoothing the tops.",
+   "Bake for 25 to 30 minutes, until the logs are golden and firm to the touch. Cool on the tray for 15 minutes; slicing too soon crumbles them, slicing too late makes them hard to cut.",
+   "Lower the oven to 150\u00b0C (300\u00b0F). Slice the logs diagonally into 1.5 cm (5/8 inch) pieces with a serrated knife, lay them cut-side down and bake for 8 minutes, turn them over and bake 8 minutes more until dry and crisp.",
+   "Cool completely on a rack. Biscotti crisp further as they cool, so judge the final crunch only once cold."
+  ],
+  "tips": [
+   "A serrated knife and a gentle sawing motion give clean slices.",
+   "Damp hands make shaping the sticky logs much easier.",
+   "Orange zest lifts the cranberry and pistachio flavours without extra sugar."
+  ],
+  "commonMistakes": [
+   "Slicing the logs piping hot so they crumble apart.",
+   "Underbaking the second bake, leaving soft centres that stale quickly.",
+   "Cutting slices too thick, which stay hard in the middle."
+  ],
+  "substitutions": [
+   "Swap pistachios for almonds or hazelnuts.",
+   "Dip one end of each cooled biscotti in white chocolate.",
+   "Replace cranberries with dried cherries or chopped apricots."
+  ],
+  "storage": [
+   "Store in an airtight tin at room temperature for up to 3 weeks.",
+   "Freeze for up to 3 months; thaw sealed at room temperature.",
+   "Keep them dry and away from soft cookies, which they will draw moisture from."
+  ],
+  "nutrition": {
+   "calories": 140,
+   "protein": "3 g",
+   "carbohydrates": "24 g",
+   "fat": "4 g",
+   "fiber": "1 g",
+   "sugar": "13 g",
+   "sodium": "60 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "fruitcake-cookies",
+  "slug": "fruitcake-cookies",
+  "title": "How to Make Fruitcake Cookies",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "USA",
+   "Vegetarian",
+   "fruitcake cookies recipe",
+   "how to make fruitcake cookies",
+   "Christmas fruitcake cookies",
+   "candied fruit cookies",
+   "old fashioned fruitcake cookies",
+   "holiday fruit cookies",
+   "easy fruitcake cookies",
+   "pecan fruitcake cookies",
+   "festive fruit cookies",
+   "chewy fruitcake cookies",
+   "Christmas cookie exchange",
+   "fruit and nut cookies"
+  ],
+  "image": "assets/images/recipes/fruitcake-cookies-generated.svg",
+  "description": "All the candied fruit, dates and pecans of a Christmas fruitcake, baked into chunky, chewy cookies that need no maturing time.",
+  "prepTime": "PT45M",
+  "cookTime": "PT14M",
+  "totalTime": "PT59M",
+  "servings": 30,
+  "calories": 210,
+  "cuisine": "American",
+  "course": "Dessert",
+  "difficulty": "Easy",
+  "ingredients": [
+   "225 g (1 cup) unsalted butter, softened",
+   "165 g (3/4 cup packed) dark brown sugar",
+   "1 large egg, at room temperature",
+   "1 tablespoon vanilla extract",
+   "Finely grated zest of 1 orange",
+   "250 g (2 cups) plain flour",
+   "1 teaspoon ground cinnamon",
+   "1/2 teaspoon bicarbonate of soda",
+   "1/2 teaspoon fine salt",
+   "200 g (1 1/3 cups) chopped pitted dates",
+   "150 g (1 cup) candied cherries, halved",
+   "100 g (2/3 cup) candied pineapple, chopped",
+   "100 g (2/3 cup) raisins or sultanas",
+   "150 g (1 1/2 cups) pecans, roughly chopped"
+  ],
+  "instructions": [
+   "Toss the dates, cherries, pineapple, raisins and pecans with 2 tablespoons of the flour in a large bowl. Coating the fruit stops it clumping and sinking.",
+   "Beat the butter and brown sugar for 2 minutes until fluffy, then beat in the egg, vanilla and orange zest.",
+   "Whisk the remaining flour with the cinnamon, bicarbonate of soda and salt and mix it in on low speed until just combined.",
+   "Fold the fruit and nut mixture through the dough with a sturdy spatula. It will look like more fruit than dough, which is exactly the point. Chill for 30 minutes.",
+   "Heat the oven to 175\u00b0C (350\u00b0F) and line two trays with parchment. Scoop heaped 2-tablespoon mounds, pressing each one together firmly, and set them 5 cm (2 inches) apart.",
+   "Bake for 13 to 16 minutes, until the edges are golden and the centres look set but still moist. Cool on the tray for 10 minutes; the fruit sugars need time to firm up."
+  ],
+  "tips": [
+   "Coating the fruit in flour keeps every cookie evenly loaded.",
+   "Press each mound together firmly so the chunky cookies hold their shape.",
+   "Orange zest brightens all that rich candied fruit."
+  ],
+  "commonMistakes": [
+   "Using huge uncut cherries that burst and make wet spots.",
+   "Overbaking until the fruit sugars scorch and turn bitter.",
+   "Skipping the chill, which lets the butter melt out from between the fruit."
+  ],
+  "substitutions": [
+   "Swap pecans for walnuts or a mix of both.",
+   "Soak the raisins in 2 tablespoons of orange juice or rum for 30 minutes before mixing.",
+   "Replace candied pineapple with candied mixed peel."
+  ],
+  "storage": [
+   "Store in an airtight container at room temperature for up to 1 week; the flavour deepens after a day.",
+   "Freeze baked cookies for up to 3 months, layered with parchment.",
+   "Keep them separate from crisp cookies, as they will soften them."
+  ],
+  "nutrition": {
+   "calories": 210,
+   "protein": "2 g",
+   "carbohydrates": "30 g",
+   "fat": "9 g",
+   "fiber": "2 g",
+   "sugar": "20 g",
+   "sodium": "70 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ },
+ {
+  "id": "gingerbread-crinkle-cookies",
+  "slug": "gingerbread-crinkle-cookies",
+  "title": "How to Make Gingerbread Crinkle Cookies",
+  "status": "draft",
+  "category": "Dessert",
+  "tags": [
+   "Christmas",
+   "Dessert",
+   "USA",
+   "Vegetarian",
+   "gingerbread crinkle cookies recipe",
+   "how to make gingerbread crinkle cookies",
+   "ginger crinkle cookies",
+   "Christmas crinkle cookies",
+   "molasses crinkle gingerbread",
+   "powdered sugar ginger cookies",
+   "holiday crinkle cookies",
+   "soft gingerbread cookies",
+   "easy crinkle cookies",
+   "spiced crinkle cookies",
+   "gingerbread cookie recipe",
+   "festive crinkle cookies"
+  ],
+  "image": "assets/images/recipes/gingerbread-crinkle-cookies-generated.svg",
+  "description": "Soft gingerbread-spiced cookies rolled in icing sugar, so the tops crack into snowy white fissures as they bake.",
+  "prepTime": "PT1H30M",
+  "cookTime": "PT11M",
+  "totalTime": "PT1H41M",
+  "servings": 24,
+  "calories": 165,
+  "cuisine": "American",
+  "course": "Dessert",
+  "difficulty": "Easy",
+  "ingredients": [
+   "280 g (2 1/4 cups) plain flour",
+   "2 teaspoons ground ginger",
+   "1 1/2 teaspoons ground cinnamon",
+   "1/2 teaspoon ground cloves",
+   "1/4 teaspoon ground nutmeg",
+   "1 teaspoon bicarbonate of soda",
+   "1/2 teaspoon fine salt",
+   "170 g (3/4 cup) unsalted butter, softened",
+   "200 g (1 cup packed) dark brown sugar",
+   "1 large egg, at room temperature",
+   "60 ml (1/4 cup) unsulphured molasses",
+   "1 teaspoon vanilla extract",
+   "65 g (1/2 cup) icing sugar, for rolling",
+   "50 g (1/4 cup) granulated sugar, for rolling"
+  ],
+  "instructions": [
+   "Whisk the flour, ginger, cinnamon, cloves, nutmeg, bicarbonate of soda and salt in a medium bowl.",
+   "Beat the butter and brown sugar for 2 to 3 minutes until fluffy, then beat in the egg, molasses and vanilla until smooth and dark.",
+   "Mix in the dry ingredients on low speed until a soft dough forms. Cover and chill for at least 1 hour; cold dough is essential for thick cookies and bold cracks.",
+   "Heat the oven to 175\u00b0C (350\u00b0F) and line two trays with parchment. Put the granulated sugar and icing sugar in two shallow bowls.",
+   "Roll 1 1/2-tablespoon portions into balls, coat each first in granulated sugar, then generously in icing sugar. The double coat keeps the white layer visible instead of melting away.",
+   "Set the balls 5 cm (2 inches) apart and bake for 10 to 12 minutes, until they have puffed, spread and cracked and the centres look just set. Cool on the tray for 10 minutes."
+  ],
+  "tips": [
+   "The granulated-sugar-first trick is what makes the crinkles stay white.",
+   "Coat heavily in icing sugar; a thin coat disappears in the oven.",
+   "Chill the dough well so the cookies crack instead of spreading flat."
+  ],
+  "commonMistakes": [
+   "Rolling warm dough, which melts the sugar coating before baking.",
+   "Overbaking until the soft centres are lost.",
+   "Using blackstrap molasses, which overpowers the spices with bitterness."
+  ],
+  "substitutions": [
+   "Add finely chopped crystallised ginger for extra warmth.",
+   "Roll in spiced icing sugar with 1/2 teaspoon cinnamon mixed in.",
+   "Swap molasses for honey for a lighter, golden crinkle."
+  ],
+  "storage": [
+   "Store in an airtight container at room temperature for up to 5 days.",
+   "Freeze baked cookies for up to 3 months; the sugar coat may need a fresh dusting after thawing.",
+   "Freeze uncoated dough balls and roll in sugars just before baking."
+  ],
+  "nutrition": {
+   "calories": 165,
+   "protein": "2 g",
+   "carbohydrates": "27 g",
+   "fat": "6 g",
+   "fiber": "1 g",
+   "sugar": "16 g",
+   "sodium": "115 mg"
+  },
+  "datePublished": "2026-12-19",
+  "author": "Thejan Mahakumbura"
+ }
+]
