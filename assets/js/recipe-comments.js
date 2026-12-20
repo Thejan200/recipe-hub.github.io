@@ -45,10 +45,29 @@ if (root) {
   let turnstileWidgetId = null;
   let turnstileLoad;
   let verificationStarted = false;
+  let sessionReady = false;
 
-  const setStatus = (message, isError = false) => {
+  // UX fix: the security check is visible above the submit button from
+  // page load, and submit stays disabled (with a clear label) until the
+  // check passes or an existing session is found. One click then submits;
+  // the visitor never has to click Submit, wait for Cloudflare, and
+  // click Submit again.
+  const setSubmitState = () => {
+    const ready = sessionReady || Boolean(captchaToken);
+    submitButton.disabled = !ready;
+    submitButton.textContent = ready ? 'Submit comment' : 'Complete the security check above';
+  };
+
+  const setStatus = (message, isError = false, isSuccess = false) => {
     status.textContent = message;
     status.classList.toggle('is-error', isError);
+    status.classList.toggle('is-success', isSuccess);
+    if (isSuccess) {
+      status.style.cssText = 'display:block;padding:14px 16px;border:2px solid #1a7f37;border-radius:12px;background:rgba(26,127,55,.12);font-weight:700;font-size:1.05rem;';
+      status.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    } else {
+      status.style.cssText = '';
+    }
   };
 
   const updateChars = () => {
@@ -141,10 +160,13 @@ if (root) {
     try {
       const { data: { session } } = await client.auth.getSession();
       if (session) {
+        sessionReady = true;
         verifyPanel.hidden = true;
+        setSubmitState();
         return;
       }
       verifyPanel.hidden = false;
+      setSubmitState();
       const turnstile = await waitForTurnstile();
       if (turnstileWidgetId !== null) {
         captchaToken = '';
@@ -155,13 +177,15 @@ if (root) {
         sitekey: TURNSTILE_SITE_KEY,
         theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light',
         size: 'flexible',
-        callback: (token) => { captchaToken = token; },
+        callback: (token) => { captchaToken = token; setSubmitState(); setStatus('Security check complete. You can submit your comment now.'); },
         'expired-callback': () => {
           captchaToken = '';
+          setSubmitState();
           setStatus('The security check expired. Please complete it again.', true);
         },
         'error-callback': () => {
           captchaToken = '';
+          setSubmitState();
           setStatus('The security check could not be completed. Please refresh and try again.', true);
         }
       });
@@ -202,6 +226,7 @@ if (root) {
     }
 
     submitButton.disabled = true;
+    let sent = false;
     setStatus('Sending your comment…');
 
     try {
@@ -223,23 +248,28 @@ if (root) {
       });
       if (error) throw error;
 
+      nameInput.value = '';
       bodyInput.value = '';
       updateChars();
+      sessionReady = true;
       verifyPanel.hidden = true;
-      setStatus('Thank you. Your comment has been received and will appear after approval.');
+      setStatus('✅ Thank you! Your comment was sent and will appear after approval.', false, true);
+      sent = true;
+      submitButton.disabled = true;
+      submitButton.textContent = '✓ Comment sent';
+      window.setTimeout(setSubmitState, 5000);
     } catch (error) {
       setStatus(error?.message || 'Your comment could not be saved. Please try again.', true);
     } finally {
-      submitButton.disabled = false;
+      if (!sent) setSubmitState();
     }
   };
 
-  [nameInput, bodyInput].forEach((input) => {
-    input.addEventListener('focus', prepareVerification);
-    input.addEventListener('input', prepareVerification);
-  });
   bodyInput.addEventListener('input', updateChars);
   form.addEventListener('submit', submitComment);
+  verifyPanel.hidden = false;
+  setSubmitState();
+  prepareVerification();
   updateChars();
   loadComments();
 }
