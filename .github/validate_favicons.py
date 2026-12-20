@@ -104,6 +104,13 @@ def main() -> None:
         if not (ROOT / src).is_file():
             fail(f"Manifest icon reference is broken: {src}")
 
+    stories_index = ROOT / "stories" / "index.html"
+    stories_builder = ROOT / "tools" / "build-web-stories.js"
+    expected = '<link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">'
+    for path in (stories_index, stories_builder):
+        if expected not in path.read_text(encoding="utf-8"):
+            fail(f"Stories favicon link missing in {path.relative_to(ROOT)}")
+
     print("BiteSparks favicon validation passed.")
 
 
