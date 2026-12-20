@@ -141,7 +141,7 @@ function breadcrumbNav(items) {
 }
 function documentShell({ title, description, canonical, prefix, schema, body, image = '', imageAlt = '', breadcrumbs = [], ratingAssets = false, collectionSearchAssets = false, christmasAssets = false }) {
   const ratingHead = ratingAssets ? `<link rel="stylesheet" href="${prefix}assets/css/recipe-ratings.css?v=1"><link rel="stylesheet" href="${prefix}assets/css/recipe-comments.css?v=1">` : '';
-  const ratingScript = ratingAssets ? `<script type="module" src="${prefix}assets/js/recipe-ratings.js?v=1"></script><script type="module" src="${prefix}assets/js/recipe-comments.js?v=1"></script>` : '';
+  const ratingScript = ratingAssets ? `<script type="module" src="${prefix}assets/js/recipe-ratings.js?v=1"></script><script type="module" src="${prefix}assets/js/recipe-comments.js?v=2"></script>` : '';
   const cardRatingHead = `<link rel="stylesheet" href="${prefix}assets/css/recipe-card-ratings.css?v=1">`;
   const cardRatingScript = `<script defer src="${prefix}assets/js/recipe-card-ratings.js?v=1"></script>`;
   const collectionSearchHead = collectionSearchAssets ? `<link rel="stylesheet" href="${prefix}assets/css/collection-search.css?v=2">` : '';

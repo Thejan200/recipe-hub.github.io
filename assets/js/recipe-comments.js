@@ -25,7 +25,7 @@ const containsLink = (text) => LINK_PATTERN.test(text);
 const root = document.querySelector('[data-recipe-comments]');
 
 if (root) {
-  const recipeSlug = root.dataset.articleComments;
+  const recipeSlug = root.dataset.recipeComments;
   const list = root.querySelector('[data-comments-list]');
   const countLine = root.querySelector('[data-comments-count]');
   const form = root.querySelector('[data-comments-form]');
