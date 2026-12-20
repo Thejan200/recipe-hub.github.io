@@ -228,7 +228,7 @@
   cardRatings.defer=true;
   document.head.appendChild(cardRatings);
   const core=document.createElement('script');
-  core.src='assets/js/site-core.js?v=15';
+  core.src='assets/js/site-core.js?v=16';
   core.onload=function(){
     setupSearchClearButtons();
     addRecipePublishedDate();
