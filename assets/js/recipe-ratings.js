@@ -24,10 +24,29 @@ if (root) {
   let captchaToken = '';
   let turnstileWidgetId = null;
   let turnstileLoad;
+  let sessionReady = false;
 
-  const setStatus = (message, isError = false) => {
+  // UX fix: security check visible above submit from page load; submit
+  // disabled with a clear label until a rating is chosen AND the check
+  // passes (or an existing session is found). One click then submits.
+  const setSubmitState = () => {
+    const verified = sessionReady || Boolean(captchaToken);
+    submitButton.disabled = !(selectedRating && verified);
+    if (!selectedRating) submitButton.textContent = 'Choose a rating above';
+    else if (!verified) submitButton.textContent = 'Complete the security check above';
+    else submitButton.textContent = sessionReady && submitButton.dataset.saved ? 'Update rating' : 'Submit rating';
+  };
+
+  const setStatus = (message, isError = false, isSuccess = false) => {
     status.textContent = message;
     status.classList.toggle('is-error', isError);
+    status.classList.toggle('is-success', isSuccess);
+    if (isSuccess) {
+      status.style.cssText = 'display:block;padding:14px 16px;border:2px solid #1a7f37;border-radius:12px;background:rgba(26,127,55,.12);font-weight:700;font-size:1.05rem;';
+      status.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    } else {
+      status.style.cssText = '';
+    }
   };
 
   const renderSummary = (row) => {
@@ -87,15 +106,14 @@ if (root) {
   const prepareVerification = async () => {
     const { data: { session } } = await client.auth.getSession();
     if (session) {
+      sessionReady = true;
       verifyPanel.hidden = true;
-      submitButton.disabled = false;
-      setStatus('Your rating is ready to submit.');
+      setSubmitState();
       return;
     }
 
     verifyPanel.hidden = false;
-    submitButton.disabled = true;
-    setStatus('Complete the security check, then submit your rating.');
+    setSubmitState();
 
     const turnstile = await waitForTurnstile();
     if (turnstileWidgetId !== null) {
@@ -110,17 +128,17 @@ if (root) {
       size: 'flexible',
       callback: (token) => {
         captchaToken = token;
-        submitButton.disabled = false;
+        setSubmitState();
         setStatus('Security check complete. Submit your rating when ready.');
       },
       'expired-callback': () => {
         captchaToken = '';
-        submitButton.disabled = true;
+        setSubmitState();
         setStatus('The security check expired. Please complete it again.', true);
       },
       'error-callback': () => {
         captchaToken = '';
-        submitButton.disabled = true;
+        setSubmitState();
         setStatus('The security check could not be completed. Please refresh and try again.', true);
       }
     });
@@ -153,14 +171,17 @@ if (root) {
 
       renderSummary(data?.[0]);
       publishAggregateRating(data?.[0]);
+      sessionReady = true;
+      submitButton.dataset.saved = '1';
       verifyPanel.hidden = true;
-      submitButton.textContent = 'Update rating';
-      setStatus('Thank you — your rating has been saved. You can update it later from this browser.');
+      setSubmitState();
+      setStatus('✅ Thank you! Your rating has been saved. You can update it later from this browser.', false, true);
     } catch (error) {
       const message = error?.message || 'Your rating could not be saved. Please try again.';
       setStatus(message, true);
       const { data: { session } } = await client.auth.getSession();
-      submitButton.disabled = !session;
+      sessionReady = Boolean(session);
+      setSubmitState();
     }
   };
 
@@ -192,9 +213,10 @@ if (root) {
 
       selectedRating = savedRating;
       selectStars();
+      sessionReady = true;
+      submitButton.dataset.saved = '1';
       verifyPanel.hidden = true;
-      submitButton.disabled = false;
-      submitButton.textContent = 'Update rating';
+      setSubmitState();
       setStatus(`Your saved rating is ${savedRating} out of 5. You can update it anytime from this browser.`);
     } catch {
       // Aggregate ratings still work if a saved browser rating cannot be restored.
@@ -202,18 +224,20 @@ if (root) {
   };
 
   starButtons.forEach((button) => {
-    button.addEventListener('click', async () => {
+    button.addEventListener('click', () => {
       selectedRating = Number(button.dataset.ratingValue);
       selectStars();
-      try {
-        await prepareVerification();
-      } catch (error) {
-        setStatus(error?.message || 'The security check could not load. Please refresh and try again.', true);
-      }
+      setSubmitState();
+      if (!sessionReady && !captchaToken) setStatus('Complete the security check above, then submit your rating.');
     });
   });
 
   submitButton.addEventListener('click', submitRating);
+  verifyPanel.hidden = false;
+  setSubmitState();
+  prepareVerification().catch((error) => {
+    setStatus(error?.message || 'The security check could not load. Please refresh and try again.', true);
+  });
   loadSummary();
   loadOwnRating();
 }
