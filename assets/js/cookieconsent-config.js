@@ -1,4 +1,4 @@
-import 'https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.2.1/dist/cookieconsent.umd.js';
+import '../vendor/cookieconsent.umd.js?v=1';
 
 const adsterraSlotId = 'container-efbe94065ccd9bff712d56fa411179af';
 
