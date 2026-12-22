@@ -211,6 +211,54 @@ function editorialBlock(recipe) {
   const section = (title, items, icon) => `<section class="editorial-card"><h3>${icon} ${title}</h3><ul>${(Array.isArray(items) ? items : []).map(item => `<li>${esc(item)}</li>`).join('')}</ul></section>`;
   return `<section class="recipe-editorial"><div class="section-head"><div><p class="eyebrow">HELPFUL NOTES</p><h2>Tips, Substitutions & Storage</h2><p class="editorial-lead">Extra guidance to help you get a reliable result, avoid common problems, and know what to do with leftovers.</p></div></div><div class="editorial-grid">${section('Recipe Tips', recipe.tips, '✓')}${section('Common Mistakes', recipe.commonMistakes, '!')}${section('Substitutions', recipe.substitutions, '↔')}${section('Storage & Reheating', recipe.storage, '⌂')}</div></section>`;
 }
+
+// Golden Rule 14: link the matching BiteSparks Blog article when one exists.
+const blogArticleByRecipe = {
+  'bacon-wrapped-dates': 'bacon-wrapped-dates',
+  'baked-brie-with-honey': 'baked-brie-with-honey',
+  'beef-wellington': 'beef-wellington',
+  'breakfast-casserole': 'breakfast-casserole',
+  'caesar-salad': 'caesar-salad',
+  'candy-cane-cookies': 'candy-cane-cookies',
+  'chicken-noodle-soup': 'chicken-noodle-soup',
+  'chocolate-fondue': 'chocolate-fondue',
+  'chocolate-fudge': 'chocolate-fudge',
+  'chocolate-peanut-butter-balls': 'chocolate-peanut-butter-balls',
+  'christmas-pudding': 'christmas-pudding',
+  'christmas-spritz-cookies': 'christmas-spritz-cookies',
+  'christmas-sugar-cookies-royal-icing': 'christmas-sugar-cookies-royal-icing',
+  'cinnamon-rolls': 'cinnamon-rolls',
+  'cocktail-meatballs': 'cocktail-meatballs',
+  'gingerbread-cookies': 'gingerbread-cookies',
+  'glazed-christmas-ham': 'glazed-christmas-ham',
+  'homemade-eggnog': 'homemade-eggnog',
+  'make-ahead-green-bean-casserole': 'make-ahead-green-bean-casserole',
+  'maple-glazed-ham': 'maple-glazed-ham',
+  'mince-pies': 'mince-pies',
+  'mummy-pizza': 'mummy-pizza',
+  'new-york-cheesecake': 'new-york-cheesecake',
+  'pavlova': 'pavlova',
+  'peanut-butter-blossom-cookies': 'peanut-butter-blossom-cookies',
+  'pecan-pie': 'pecan-pie',
+  'perfect-roast-chicken': 'perfect-roast-chicken',
+  'philly-cheesesteak': 'philly-cheesesteak',
+  'shrimp-cocktail': 'shrimp-cocktail',
+  'soft-gingerbread-cookies': 'soft-gingerbread-cookies',
+  'spaghetti-carbonara': 'spaghetti-carbonara',
+  'sparkling-party-punch': 'sparkling-party-punch',
+  'spinach-artichoke-dip': 'spinach-artichoke-dip',
+  'sticky-toffee-pudding': 'sticky-toffee-pudding',
+  'tiramisu': 'tiramisu',
+  'yorkshire-pudding': 'yorkshire-pudding',
+  'sauerbraten': 'german-sauerbraten',
+  'berry-parfait': 'greek-yogurt-berry-parfait'
+};
+function blogArticleBlock(recipe) {
+  const slug = blogArticleByRecipe[recipe.id];
+  if (!slug) return '';
+  const title = recipe.title.replace(/^How to Make /, '');
+  return `<section class="recipe-editorial blog-article-link"><div class="section-head"><div><p class="eyebrow">FROM OUR BLOG</p><h2>Read the full story behind ${esc(title)}</h2><p class="editorial-lead">Explore the history, occasions, tips and storage advice for this dish in our in-depth BiteSparks Blog article.</p><p><a class="btn btn-primary" href="https://bitesparksblog.com/articles/${slug}/" target="_blank" rel="noopener">Read the article on BiteSparks Blog</a></p></div></div></section>`;
+}
 function recipeFocus(recipe) {
   const tip = Array.isArray(recipe.tips) ? recipe.tips[0] : '';
   const mistake = Array.isArray(recipe.commonMistakes) ? recipe.commonMistakes[0] : '';
@@ -238,7 +286,7 @@ function recipePage(recipe, recipes) {
   const related = relatedFor(recipe, recipes);
   const rating = `<section class="recipe-rating" data-recipe-rating="${esc(recipe.id)}" aria-labelledby="recipe-rating-title"><p class="eyebrow">READER RATING</p><h2 id="recipe-rating-title">Rate this recipe</h2><p class="recipe-rating-summary" data-rating-summary aria-live="polite">Loading reader ratings…</p><div class="rating-stars" role="radiogroup" aria-label="Choose a rating from 1 to 5 stars">${[1, 2, 3, 4, 5].map(value => `<button type="button" class="rating-star" data-rating-value="${value}" role="radio" aria-checked="false" aria-label="${value} out of 5 stars">★</button>`).join('')}</div><p class="rating-status" data-rating-status aria-live="polite">Choose a rating to begin.</p><div class="rating-verification" data-rating-verify><p>A quick security check helps keep reader ratings genuine.</p><div data-turnstile-container></div></div><button class="btn btn-dark rating-submit" type="button" data-rating-submit disabled>Choose a rating above</button><p class="rating-disclosure">Ratings are submitted voluntarily. One current rating is saved per browser for each recipe.</p></section>`;
   const comments = `<section class="recipe-comments" data-recipe-comments="${esc(recipe.id)}" aria-labelledby="recipe-comments-title"><p class="eyebrow">READER COMMENTS</p><h2 id="recipe-comments-title">Comments</h2><p class="comments-count" data-comments-count aria-live="polite"></p><div data-comments-list><p class="comments-empty">Loading comments…</p></div><form class="comments-form" data-comments-form><label>Your name<input type="text" data-comment-name maxlength="40" autocomplete="name" required placeholder="e.g. Sarah"></label><label>Your comment<textarea data-comment-body maxlength="1000" required placeholder="Share your thoughts, a tip, or a question about this recipe…"></textarea><span class="comment-chars" data-comment-chars>0 / 1000</span></label><span class="comment-honeypot" aria-hidden="true"><label>Website<input type="text" data-comment-website tabindex="-1" autocomplete="off"></label></span><div class="comments-verification" data-comments-verify><p>A quick security check helps keep comments genuine.</p><div data-comments-turnstile></div></div><p class="comments-status" data-comments-status aria-live="polite">Comments are checked before they appear, so yours may take a little while to show.</p><button class="btn btn-dark comments-submit" type="submit" data-comments-submit disabled>Complete the security check above</button><p class="comments-disclosure">No account or email is needed. Your name and comment are saved so they can be checked and, once approved, shown publicly with the date. Please do not include personal information. Links are not allowed in comments, and comments containing links, bad words or adult content are blocked and never saved or published. Spam and abusive comments are not published.</p></form></section>`;
-  const body = `<div class="breadcrumbs-wrap">${breadcrumbNav(breadcrumbs)}</div><section class="recipe-hero"><div><p class="eyebrow">${esc(recipe.category)} · ${esc(recipe.difficulty || 'Easy')}</p><h1>${esc(recipe.title)}</h1><p class="lead">${esc(recipe.description)}</p>${recipeFocus(recipe)}<p class="recipe-published-date">Published <time datetime="${esc(recipe.datePublished)}">${esc(recipe.datePublished)}</time></p><div class="recipe-meta"><span>⏱ ${displayDuration(recipe.total)}</span><span>🍽 ${esc(recipe.servings)} servings</span><span>🔥 ${esc(recipe.calories)} cal</span></div><div class="recipe-taxonomy-chips" aria-label="Recipe categories">${categories.map(category => `<a class="recipe-taxonomy-chip" href="${prefix}categories/${slugify(category)}/">${esc(category)}</a>`).join('')}</div><div class="recipe-actions"><a class="btn btn-primary" href="#recipe-card">↓ Jump to recipe</a><button class="btn btn-outline" type="button" data-save-recipe="${esc(recipe.id)}">♡ Save recipe</button><button class="btn btn-outline" type="button" onclick="window.print()">Print</button></div></div><img class="detail-image" src="${esc(assetUrl(recipe.image, prefix))}" alt="${esc(recipe.title)}" width="900" height="675"></section>${video}<article id="recipe-card" class="recipe-layout"><div><h2>Ingredients</h2><ul class="ingredients">${recipe.ingredients.map(item => `<li>${esc(item)}</li>`).join('')}</ul><h2>Instructions</h2><p class="instruction-intro">Follow each step in order. The directions below are written so a beginner can understand what to do, what to look for, and when to move on to the next step.</p><ol class="instructions">${recipe.instructions.map((item, index) => `<li id="step-${index + 1}"><strong>Step ${index + 1}.</strong><span>${esc(item)}</span></li>`).join('')}</ol></div><aside class="recipe-box"><p class="eyebrow">RECIPE CARD</p><h2>${esc(recipe.title)}</h2><div class="stats"><span><b>Prep</b>${displayDuration(recipe.prep)}</span><span><b>Cook</b>${displayDuration(recipe.cook)}</span><span><b>Total</b>${displayDuration(recipe.total)}</span><span><b>Servings</b>${esc(recipe.servings)}</span></div><h3>Nutrition</h3><p>${esc(recipe.calories)} calories · Nutrition values are estimates and may vary by ingredients and portions.</p><p class="recipe-author">Author: Thejan Mahakumbura</p><button class="btn btn-dark" type="button" onclick="window.print()">Print recipe</button></aside></article>${rating}${comments}${editorialBlock(recipe)}<section class="section related"><div class="section-head"><h2>You might also like</h2></div><div class="recipe-grid">${related.map(item => recipeCard(item, prefix)).join('')}</div></section>`;
+  const body = `<div class="breadcrumbs-wrap">${breadcrumbNav(breadcrumbs)}</div><section class="recipe-hero"><div><p class="eyebrow">${esc(recipe.category)} · ${esc(recipe.difficulty || 'Easy')}</p><h1>${esc(recipe.title)}</h1><p class="lead">${esc(recipe.description)}</p>${recipeFocus(recipe)}<p class="recipe-published-date">Published <time datetime="${esc(recipe.datePublished)}">${esc(recipe.datePublished)}</time></p><div class="recipe-meta"><span>⏱ ${displayDuration(recipe.total)}</span><span>🍽 ${esc(recipe.servings)} servings</span><span>🔥 ${esc(recipe.calories)} cal</span></div><div class="recipe-taxonomy-chips" aria-label="Recipe categories">${categories.map(category => `<a class="recipe-taxonomy-chip" href="${prefix}categories/${slugify(category)}/">${esc(category)}</a>`).join('')}</div><div class="recipe-actions"><a class="btn btn-primary" href="#recipe-card">↓ Jump to recipe</a><button class="btn btn-outline" type="button" data-save-recipe="${esc(recipe.id)}">♡ Save recipe</button><button class="btn btn-outline" type="button" onclick="window.print()">Print</button></div></div><img class="detail-image" src="${esc(assetUrl(recipe.image, prefix))}" alt="${esc(recipe.title)}" width="900" height="675"></section>${video}<article id="recipe-card" class="recipe-layout"><div><h2>Ingredients</h2><ul class="ingredients">${recipe.ingredients.map(item => `<li>${esc(item)}</li>`).join('')}</ul><h2>Instructions</h2><p class="instruction-intro">Follow each step in order. The directions below are written so a beginner can understand what to do, what to look for, and when to move on to the next step.</p><ol class="instructions">${recipe.instructions.map((item, index) => `<li id="step-${index + 1}"><strong>Step ${index + 1}.</strong><span>${esc(item)}</span></li>`).join('')}</ol></div><aside class="recipe-box"><p class="eyebrow">RECIPE CARD</p><h2>${esc(recipe.title)}</h2><div class="stats"><span><b>Prep</b>${displayDuration(recipe.prep)}</span><span><b>Cook</b>${displayDuration(recipe.cook)}</span><span><b>Total</b>${displayDuration(recipe.total)}</span><span><b>Servings</b>${esc(recipe.servings)}</span></div><h3>Nutrition</h3><p>${esc(recipe.calories)} calories · Nutrition values are estimates and may vary by ingredients and portions.</p><p class="recipe-author">Author: Thejan Mahakumbura</p><button class="btn btn-dark" type="button" onclick="window.print()">Print recipe</button></aside></article>${rating}${comments}${editorialBlock(recipe)}${blogArticleBlock(recipe)}<section class="section related"><div class="section-head"><h2>You might also like</h2></div><div class="recipe-grid">${related.map(item => recipeCard(item, prefix)).join('')}</div></section>`;
   return documentShell({ title: `${recipe.title} Recipe | BiteSparks`, description: recipe.description, canonical, prefix, schema: recipeSchema(recipe, canonical), body, image: recipeImage, imageAlt: recipe.title, breadcrumbs, ratingAssets: true });
 }
 function categoryPage(category, definition, recipes) {
