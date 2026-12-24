@@ -122,7 +122,7 @@ function nav(prefix) {
   return `<header class="site-header"><div class="container nav-wrap"><a class="brand" href="${prefix}"><span class="brand-mark">BS</span><span>Bite<span>Sparks</span></span></a><button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button><nav class="main-nav" aria-label="Primary navigation"><a href="${prefix}">Home</a><a href="${prefix}stories/">Stories</a><a href="${prefix}recipes/">All Recipes</a><a href="${prefix}categories.html">Categories</a><a href="${prefix}categories/quick-and-easy/">Quick &amp; Easy</a><a href="${prefix}books.html">Books</a><a href="https://bitesparksblog.com/" target="_blank" rel="noopener">Our Blog</a><details class="nav-dropdown"><summary>Legal &amp; Privacy <span aria-hidden="true">⌄</span></summary><div class="nav-dropdown-menu"><a href="${prefix}about.html">About</a><a href="${prefix}contact.html">Contact</a><a href="${prefix}privacy.html">Privacy Policy</a><a href="${prefix}terms.html">Terms &amp; Conditions</a><a href="${prefix}disclaimer.html">Disclaimer</a><a href="${prefix}cookie-policy.html">Cookie Policy</a><a href="${prefix}editorial-standards.html">Editorial Standards</a></div></details></nav><a class="saved-link" href="${prefix}favorites.html">♡ Saved</a></div></header>`;
 }
 function footer(prefix) {
-  return `<footer class="site-footer"><div class="container footer-grid"><div><a class="brand footer-brand" href="${prefix}"><span class="brand-mark">BS</span><span>Bite<span>Sparks</span></span></a><p>Simple recipes. Big flavor. Better everyday cooking.</p></div><div><h3>Explore</h3><a href="${prefix}recipes/">All Recipes</a><a href="${prefix}categories.html">Categories</a><a href="${prefix}categories/healthy/">Healthy</a><a href="${prefix}categories/quick-and-easy/">Quick &amp; Easy</a><a href="${prefix}books.html">Books</a><a href="https://bitesparksblog.com/" target="_blank" rel="noopener">Our Blog</a></div><div><h3>Legal &amp; Privacy</h3><a href="${prefix}about.html">About</a><a href="${prefix}contact.html">Contact</a><a href="${prefix}privacy.html">Privacy Policy</a><a href="${prefix}terms.html">Terms &amp; Conditions</a><a href="${prefix}disclaimer.html">Disclaimer</a><a href="${prefix}cookie-policy.html">Cookie Policy</a><a href="${prefix}editorial-standards.html">Editorial Standards</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> BiteSparks. All rights reserved.</span><span>Made for cooks everywhere.</span></div></footer>`;
+  return `<footer class="site-footer"><div class="container footer-grid"><div><a class="brand footer-brand" href="${prefix}"><span class="brand-mark">BS</span><span>Bite<span>Sparks</span></span></a><p>Simple recipes. Big flavor. Better everyday cooking.</p></div><div><h3>Explore</h3><a href="${prefix}recipes/">All Recipes</a><a href="${prefix}categories.html">Categories</a><a href="${prefix}categories/healthy/">Healthy</a><a href="${prefix}categories/quick-and-easy/">Quick &amp; Easy</a><a href="${prefix}books.html">Books</a><a href="https://bitesparksblog.com/" target="_blank" rel="noopener">Our Blog</a></div><div><h3>Legal &amp; Privacy</h3><a href="${prefix}about.html">About</a><a href="${prefix}contact.html">Contact</a><a href="${prefix}privacy.html">Privacy Policy</a><a href="${prefix}terms.html">Terms &amp; Conditions</a><a href="${prefix}disclaimer.html">Disclaimer</a><a href="${prefix}cookie-policy.html">Cookie Policy</a><a href="${prefix}editorial-standards.html">Editorial Standards</a></div></div><div class="container footer-bottom"><span>© <span id="year">2026</span> BiteSparks by Thejan Mahakumbura All rights reserved.</span><span>Made for cooks everywhere.</span></div></footer>`;
 }
 function breadcrumbSchema(items) {
   return {
@@ -356,6 +356,24 @@ function storyUrls() {
   return ['stories/', ...stories.map(story => `stories/${encodeURIComponent(story.id)}/`)];
 }
 
+function updateHomepage(recipes) {
+  const indexPath = path.join(root, 'index.html');
+  let html = fs.readFileSync(indexPath, 'utf8');
+  const featured = recipes.slice(0, 6);
+  const latest = recipes.map((recipe, index) => ({ recipe, index }))
+    .sort((a, b) => String(b.recipe.datePublished || '').localeCompare(String(a.recipe.datePublished || '')) || b.index - a.index)
+    .map(item => item.recipe).slice(0, 6);
+  const fill = (id, cards) => {
+    const pattern = new RegExp(`(<div id="${id}" class="recipe-grid">)[\\s\\S]*?(</div></div></section>)`);
+    if (!pattern.test(html)) throw new Error(`Homepage #${id} section not found for static cards.`);
+    html = html.replace(pattern, `$1${cards}$2`);
+  };
+  fill('featured', featured.map(recipe => recipeCard(recipe, '')).join(''));
+  fill('latest', latest.map(recipe => recipeCard(recipe, '')).join(''));
+  fs.writeFileSync(indexPath, html);
+  console.log(`HOMEPAGE OK: static featured ${featured.length} + latest ${latest.length} cards.`);
+}
+
 (async () => {
   const recipes = await catalogFromRuntimeLoader();
   const ids = new Set(recipes.map(recipe => recipe.id));
@@ -363,6 +381,7 @@ function storyUrls() {
   for (const recipe of recipes) {
     if (!recipe.title || !recipe.description || !recipe.ingredients.length || !recipe.instructions.length || (!videoOptional(recipe) && !recipe.video?.youtubeId)) throw new Error(`Recipe ${recipe.id} is incomplete for static publishing.`);
   }
+  updateHomepage(recipes);
   const taxonomy = readJson('data/category-taxonomy.json');
   prepareOutput('recipes');
   prepareOutput('categories');
