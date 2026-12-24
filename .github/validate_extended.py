@@ -138,7 +138,7 @@ for seasonal_name in seasonal_expected:
 for name in ("index.html", "recipes.html", "categories.html", "favorites.html"):
     text = (root / name).read_text(encoding="utf-8")
     assert 'assets/js/site.js?v=19' in text, f"Stale site.js cache version on {name}"
-    assert 'assets/js/app.js?v=16' in text, f"Stale app.js cache version on {name}"
+    assert 'assets/js/app.js?v=17' in text, f"Stale app.js cache version on {name}"
 
 # BiteSparks is the public brand. The legacy repository URL remains valid until a separate URL migration.
 brand_files = (
@@ -164,7 +164,12 @@ assert "CookieConsent.showPreferences()" in cookie_consent, "Cookie settings con
 assert "bs-cookie-choice" not in app and "bs-cookie-choice" not in site, "Obsolete duplicate cookie-choice runtime must not return"
 assert "bs-theme" in app and "bs-theme" in site, "BiteSparks theme storage key is missing"
 assert "__bsAuditPatched" in site and "bsMenuBound" in site, "BiteSparks runtime marker names are missing"
-assert "newest.slice(0,3)" in app and "b.index-a.index" in app, "Home latest recipes must be date-sorted with newest catalog entries winning date ties"
+assert "newest.slice(0,6)" in app and "b.index-a.index" in app, "Home latest recipes must be date-sorted with newest catalog entries winning date ties"
+home = (root / "index.html").read_text(encoding="utf-8")
+assert home.count('class="recipe-card"') >= 12, "Homepage must carry static featured/latest recipe cards for crawlers"
+assert 'id="featured" class="recipe-grid"><a class="recipe-card"' in home, "Homepage featured section must be pre-filled statically"
+assert 'id="latest" class="recipe-grid"><a class="recipe-card"' in home, "Homepage latest section must be pre-filled statically"
+assert "BiteSparks by Thejan Mahakumbura All rights reserved." in home, "Homepage footer must name the author"
 assert "Category not found" in app and "noindex,follow" in app, "Unknown category pages must not be indexable"
 assert "new URL(r.image,SITE_URL).href" in app, "Recipe social/schema images must use absolute URLs"
 assert "thumbnailUrl" in app and "uploadDate" in app, "Recipe VideoObject schema must include required metadata"
