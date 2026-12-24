@@ -2,7 +2,7 @@
  {
   "id": "classic-roast-turkey",
   "slug": "classic-roast-turkey",
-  "title": "How to Make Classic Roast Turkey",
+  "title": "How to Make Classic Roast Turkey (3 Hours 30 Minutes)",
   "status": "draft",
   "category": "Dinner",
   "tags": [
@@ -23,7 +23,7 @@
    "christmas dinner recipes"
   ],
   "image": "assets/images/recipes/classic-roast-turkey-generated.svg",
-  "description": "A whole Christmas turkey roasted with lemon and herb butter under the skin, so the breast stays juicy while the skin turns deep golden and crisp.",
+  "description": "Classic roast turkey with lemon herb butter under the skin for juicy breast meat and crisp skin. Ready in 3 hours 30 minutes, this holiday bird serves 10.",
   "prepTime": "PT30M",
   "cookTime": "PT3H",
   "totalTime": "PT3H30M",
@@ -52,7 +52,7 @@
    "Season the cavity with the remaining salt and pepper, then tuck in the lemon halves, onion and thyme. These aromatics perfume the meat from inside; they are not a stuffing to eat. Tie the legs loosely with kitchen string and tuck the wing tips under the bird.",
    "Rub the remaining herb butter and the olive oil over the skin. Set the turkey breast-side up on a rack in a large roasting pan and pour the stock into the pan, not over the bird.",
    "Roast for about 2 hours 45 minutes to 3 hours, basting with pan juices every 45 minutes. If the breast browns too fast, lay a loose sheet of foil over it for the middle stretch and remove it for the last 30 minutes.",
-   "Start checking early: the turkey is done when a thermometer in the thickest part of the thigh, away from bone, and in the centre of the breast both read 74°C (165°F), and the juices run clear. Time alone is never the test for a bird this size.",
+   "Start checking early: the turkey is done when a thermometer in the thickest part of the thigh, away from bone, and in the center of the breast both read 74°C (165°F), and the juices run clear. Time alone is never the test for a bird this size.",
    "Move the turkey to a warm platter, tent loosely with foil and rest at least 30 minutes before carving. The juices settle back into the meat, and carving too soon sends them all over the board.",
    "Carve the breast in thick slices against the grain and separate the legs and thighs at the joint. Spoon a little warm pan juice over the sliced meat and serve straight away."
   ],
@@ -62,7 +62,7 @@
    "Carve only what you need and keep the rest on the bone so it stays moist."
   ],
   "commonMistakes": [
-   "Roasting straight from the fridge, which cooks the outside long before the centre.",
+   "Roasting straight from the fridge, which cooks the outside long before the center.",
    "Trusting the clock instead of a thermometer in thigh and breast.",
    "Skipping the rest and losing the juices at carving."
   ],
@@ -73,7 +73,7 @@
   ],
   "storage": [
    "Refrigerate carved meat in a sealed container within 2 hours and use within 3 to 4 days.",
-   "Reheat slices covered with a splash of stock until piping hot, 74°C (165°F) in the centre.",
+   "Reheat slices covered with a splash of stock until piping hot, 74°C (165°F) in the center.",
    "Freeze portions in gravy or stock for up to 3 months; thaw overnight in the fridge."
   ],
   "nutrition": {
@@ -86,7 +86,41 @@
    "sodium": "640 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Lemon zest, garlic, parsley and sage are mashed into softened butter, and most of that butter is smoothed under the breast skin where it can season the meat directly. The cavity holds lemon halves, onion and thyme as aromatics rather than stuffing, while the legs are tied loosely and wing tips tucked under. Remaining herb butter and olive oil coat the skin, and stock goes into the pan, not over the bird. Basting every 45 minutes and a loose foil shield if the breast browns early keep the roast on track. Temperature, not the clock, decides when it is done.",
+  "whyTitle": "Why butter belongs under the skin",
+  "whyText": "Butter spread on top of skin mostly runs off, but butter under the skin stays against the breast meat as it melts. Patting the bird completely dry first helps the skin brown instead of steam. A long rest after roasting lets juices settle back into the meat before carving. Checking both thigh and breast with a thermometer avoids relying on roasting time alone for a bird of this size.",
+  "faqs": [
+   {
+    "q": "Why put herb butter under the skin?",
+    "a": "It seasons and bastes the breast meat directly as it melts, while butter on top of the skin would largely run off."
+   },
+   {
+    "q": "How do I know the turkey is done?",
+    "a": "A thermometer in the thickest part of the thigh, away from bone, and in the center of the breast should both read 165°F."
+   },
+   {
+    "q": "How long should the turkey rest?",
+    "a": "Rest it tented loosely with foil for at least 30 minutes before carving so the juices settle."
+   },
+   {
+    "q": "What if the breast browns too fast?",
+    "a": "Lay a loose sheet of foil over it for the middle stretch and remove it for the last 30 minutes."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "Refrigerate carved meat within 2 hours and use within 3 to 4 days, or freeze portions in gravy or stock for up to 3 months."
+   }
+  ],
+  "imageAlt": "Classic roast turkey with deep golden crisp skin on a platter ready for carving",
+  "relatedIds": [
+   "roast-turkey-breast",
+   "turkey-pot-pie",
+   "roast-goose-with-apples",
+   "leftover-turkey-curry",
+   "herb-butter-turkey-crown",
+   "crispy-roast-duck"
+  ]
  },
  {
   "id": "herb-butter-turkey-crown",
@@ -266,7 +300,7 @@
  {
   "id": "roast-goose-with-apples",
   "slug": "roast-goose-with-apples",
-  "title": "How to Make Roast Goose with Apples",
+  "title": "How to Make Roast Goose with Apples (3 Hours 30 Minutes)",
   "status": "draft",
   "category": "Dinner",
   "tags": [
@@ -287,7 +321,7 @@
    "christmas dinner recipes"
   ],
   "image": "assets/images/recipes/roast-goose-with-apples-generated.svg",
-  "description": "Rich, dark goose roasted slowly so the fat renders away and the skin crisps, with apples and onion in the cavity and roasted apple wedges around it.",
+  "description": "Roast goose with apples, thyme and sage, crisp skin and rich pan juices for a festive table. Ready in 3 hours 30 minutes, this holiday roast serves 6.",
   "prepTime": "PT30M",
   "cookTime": "PT3H",
   "totalTime": "PT3H30M",
@@ -330,7 +364,7 @@
   ],
   "substitutions": [
    "Use pears instead of apples for a softer, sweeter pairing.",
-   "Add prunes to the cavity apples for a classic sweet-savoury note.",
+   "Add prunes to the cavity apples for a classic sweet-savory note.",
    "A smaller 3.5 kg (8 lb) goose serves 4 to 5 and needs about 30 minutes less."
   ],
   "storage": [
@@ -348,12 +382,46 @@
    "sodium": "560 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Goose needs time more than fuss, because the layer of fat under the skin has to render slowly before the skin can crisp. Pricking the skin gives that fat escape routes, while apple wedges, onion, thyme, bay and sage perfume the cavity. The bird roasts on a rack over stock, and the rendered fat is drained into a jar as it collects. More apple wedges roast around the goose near the end, then a honey and cider vinegar brush helps the skin finish deep golden at higher heat. A long rest comes before carving.",
+  "whyTitle": "Why draining the fat changes the result",
+  "whyText": "If rendered fat stays in the pan, the goose sits in it and the skin stays greasy instead of crisping. Draining every 45 minutes and basting with pan juices keeps the roasting even. Pricking rather than slashing opens the skin without cutting into the meat and losing juices. Saving the strained fat is part of the recipe's value, since it can be kept for roast potatoes.",
+  "faqs": [
+   {
+    "q": "Why prick the goose skin?",
+    "a": "Pricking pierces skin and fat, but not meat, creating escape routes so the fat can render away as the goose roasts."
+   },
+   {
+    "q": "How often should the fat be drained?",
+    "a": "Drain it after the first hour, then every 45 minutes, saving it in a heatproof jar for roast potatoes."
+   },
+   {
+    "q": "How do I know the goose is done?",
+    "a": "The thickest part of the thigh should read at least 165°F; the leg meat is most tender closer to 175°F."
+   },
+   {
+    "q": "What fruit can replace the apples?",
+    "a": "Pears can be used instead, or prunes can be added to the cavity apples for a sweet-savory note."
+   },
+   {
+    "q": "How should leftovers be kept?",
+    "a": "Refrigerate the meat within 2 hours and use within 3 to 4 days. Freeze meat and strained fat separately for up to 3 months."
+   }
+  ],
+  "imageAlt": "Roast goose with crisp golden skin served with roasted apple wedges and pan juices",
+  "relatedIds": [
+   "turkey-pot-pie",
+   "roast-turkey-breast",
+   "leftover-turkey-curry",
+   "crispy-roast-duck",
+   "classic-roast-turkey",
+   "herb-butter-turkey-crown"
+  ]
  },
  {
   "id": "crispy-roast-duck",
   "slug": "crispy-roast-duck",
-  "title": "How to Make Crispy Roast Duck",
+  "title": "How to Make Crispy Roast Duck (2 Hours 40 Minutes)",
   "status": "draft",
   "category": "Dinner",
   "tags": [
@@ -374,7 +442,7 @@
    "christmas dinner recipes"
   ],
   "image": "assets/images/recipes/crispy-roast-duck-generated.svg",
-  "description": "A whole duck roasted low then hot so the thick layer of fat melts away and leaves crackling skin over tender, rich meat, finished with orange.",
+  "description": "Crispy roast duck with orange, garlic and thyme, roasted low then hot in 2 hours 40 minutes. Crackling skin and rich meat serve 4 people. Serve it right away.",
   "prepTime": "PT25M",
   "cookTime": "PT2H15M",
   "totalTime": "PT2H40M",
@@ -433,12 +501,46 @@
    "sodium": "590 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Crispy roast duck depends on giving the thick layer of fat time to melt away before the skin browns. The bird is trimmed, pricked all over without piercing the meat, seasoned, and filled with orange slices, garlic and thyme. It roasts breast-side up over stock at a lower temperature first, with rendered fat drained during cooking. An orange, honey and soy glaze goes on before a final hot roast turns the skin crisp and mahogany. Rest it uncovered, carve promptly and serve with skimmed pan juices; it serves four.",
+  "whyTitle": "Why low-then-hot roasting works",
+  "whyText": "Pricking the skin creates paths for fat to escape, while draining the pan keeps the duck from sitting in rendered fat. Starting at 325°F gives that fat time to leave before the glaze and 425°F finish crisp the skin. Resting uncovered avoids trapped steam, which would soften the crackling. Serving right away matters because duck skin loses crispness as it sits.",
+  "faqs": [
+   {
+    "q": "Why prick the skin?",
+    "a": "Pricking helps fat render out; avoid piercing the meat, which lets juices leak."
+   },
+   {
+    "q": "What temperature should the thigh reach?",
+    "a": "At least 165°F."
+   },
+   {
+    "q": "Should the duck rest covered?",
+    "a": "No. Rest uncovered for 15 minutes so the skin stays crisp."
+   },
+   {
+    "q": "Can I change the glaze?",
+    "a": "Maple syrup can replace honey, or lemon and rosemary can replace orange and thyme."
+   },
+   {
+    "q": "How long does leftover duck keep?",
+    "a": "Refrigerate meat within 2 hours and use within 3 days, or freeze up to 3 months."
+   }
+  ],
+  "imageAlt": "Crispy roast duck with mahogany skin, orange and thyme",
+  "relatedIds": [
+   "roast-goose-with-apples",
+   "classic-roast-turkey",
+   "canadian-tourtiere",
+   "turkey-pot-pie",
+   "roast-turkey-breast",
+   "leftover-turkey-curry"
+  ]
  },
  {
   "id": "pineapple-glazed-baked-ham",
   "slug": "pineapple-glazed-baked-ham",
-  "title": "How to Make Pineapple Glazed Baked Ham",
+  "title": "How to Make Pineapple Glazed Baked Ham (2 Hours 20 Minutes)",
   "status": "draft",
   "category": "Pork",
   "tags": [
@@ -459,7 +561,7 @@
    "christmas dinner ham"
   ],
   "image": "assets/images/recipes/pineapple-glazed-baked-ham-generated.svg",
-  "description": "A fully cooked ham baked under pineapple rings and cherries with a brown sugar and pineapple glaze that turns glossy and caramelised at the edges.",
+  "description": "Pineapple glazed baked ham with cherries, cloves and a brown sugar glaze, baked until glossy and caramelized. 2 hours 20 minutes, serves 12.",
   "prepTime": "PT20M",
   "cookTime": "PT2H",
   "totalTime": "PT2H20M",
@@ -482,11 +584,11 @@
   ],
   "instructions": [
    "Heat the oven to 160°C (325°F). Let the ham stand at room temperature for 30 minutes, then set it cut-side down in a roasting pan and score the fat in a shallow diamond pattern.",
-   "Pin the pineapple rings over the surface with toothpicks, put a cherry in the centre of each ring and press cloves into some of the diamond crossings. It looks old-fashioned because it is, and it works.",
+   "Pin the pineapple rings over the surface with toothpicks, put a cherry in the center of each ring and press cloves into some of the diamond crossings. It looks old-fashioned because it is, and it works.",
    "Pour the water into the pan, cover the ham loosely with foil and bake for 1 hour 15 minutes. A fully cooked ham only needs reheating, gently, so it stays juicy.",
    "While the ham reheats under foil, check it once and spoon pan water over any exposed edges so the surface stays moist. Keep the foil loose rather than sealed tight, so the fruit does not steam and slip.",
    "Meanwhile simmer the brown sugar, pineapple juice, honey, mustard and cinnamon for 5 minutes until syrupy. It should coat a spoon, not run off it.",
-   "Remove the foil and brush half the glaze over the ham and fruit. Bake 20 minutes, brush with the rest and bake 20 to 25 minutes more, until glossy and the centre reads 60°C (140°F), the safe reheating temperature for packaged fully cooked ham.",
+   "Remove the foil and brush half the glaze over the ham and fruit. Bake 20 minutes, brush with the rest and bake 20 to 25 minutes more, until glossy and the center reads 60°C (140°F), the safe reheating temperature for packaged fully cooked ham.",
    "Rest the ham for 15 minutes, remove toothpicks and cloves, then slice thickly from the bone. Spoon warm pan glaze over each serving."
   ],
   "tips": [
@@ -496,7 +598,7 @@
   ],
   "commonMistakes": [
    "Baking uncovered the whole time and drying out the surface.",
-   "Putting sugary glaze on too early so it scorches before the centre is hot.",
+   "Putting sugary glaze on too early so it scorches before the center is hot.",
    "Forgetting to remove toothpicks and cloves before serving."
   ],
   "substitutions": [
@@ -519,7 +621,41 @@
    "sodium": "1480 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "A pineapple glazed baked ham is the old-fashioned holiday centerpiece that still works because sweet fruit, salty ham and a sticky brown sugar glaze belong together. This recipe starts with a fully cooked bone-in ham of about 9 pounds, scored in a shallow diamond pattern and decorated with pineapple rings, maraschino cherries and whole cloves. It reheats gently under foil first, so the meat stays juicy, then takes two coats of glaze made with reserved pineapple juice, honey, Dijon mustard and cinnamon. In about 2 hours 20 minutes you have a glossy, caramel-edged ham that serves twelve.",
+  "whyTitle": "Why two coats of glaze work",
+  "whyText": "Sugar burns fast, so timing the glaze is what separates a lacquered ham from a scorched one. The ham reheats covered with foil for the first stretch, protected from drying out, while the pineapple and cherries stay in place. Only then does the brown sugar glaze go on, in two brushed coats with baking time between them. Each layer sets and deepens in color, building that shiny, caramelized finish without blackening, and the center reaches 140°F, the safe reheating temperature for fully cooked ham.",
+  "faqs": [
+   {
+    "q": "What temperature should a fully cooked ham reach?",
+    "a": "Reheat packaged fully cooked ham until the center reads 60°C (140°F). If your ham is uncooked instead, it must reach 63°C (145°F) plus a rest, so always check the label first."
+   },
+   {
+    "q": "Why is the ham covered with foil at first?",
+    "a": "The foil keeps the surface from drying out while the ham reheats for 1 hour 15 minutes. Baking uncovered the whole time is a common mistake that leaves the outside dry."
+   },
+   {
+    "q": "When should the glaze go on?",
+    "a": "After the covered reheating stage. Brush on half the glaze, bake 20 minutes, brush on the rest, then bake 20 to 25 minutes more. Glazing too early lets the sugar scorch before the center is hot."
+   },
+   {
+    "q": "Can I use a boneless ham instead?",
+    "a": "Yes. A boneless ham of the same weight reheats about 20 minutes faster than the bone-in ham in this recipe. Fresh pineapple rings and juice can also replace the canned ones."
+   },
+   {
+    "q": "How long do ham leftovers keep?",
+    "a": "Refrigerate sliced ham within 2 hours and use it within 4 to 5 days. Slices can also be frozen in glaze for up to 2 months, and reheated covered with a splash of juice."
+   }
+  ],
+  "imageAlt": "Baked ham topped with pineapple rings and cherries under a glossy brown sugar glaze",
+  "relatedIds": [
+   "slow-cooker-christmas-ham",
+   "ham-and-potato-bake",
+   "honey-mustard-roast-ham",
+   "crown-roast-of-pork",
+   "apple-stuffed-pork-loin",
+   "christmas-tamales"
+  ]
  },
  {
   "id": "slow-cooker-christmas-ham",
@@ -643,7 +779,7 @@
  {
   "id": "christmas-beef-tenderloin",
   "slug": "christmas-beef-tenderloin",
-  "title": "How to Make Christmas Beef Tenderloin",
+  "title": "How to Make Christmas Beef Tenderloin (1 Hour 5 Minutes)",
   "status": "draft",
   "category": "Beef",
   "tags": [
@@ -664,7 +800,7 @@
    "beef fillet roast"
   ],
   "image": "assets/images/recipes/christmas-beef-tenderloin-generated.svg",
-  "description": "A whole tenderloin seared hard, roasted to a rosy centre and finished with garlic herb butter: the easiest showpiece roast on the Christmas table.",
+  "description": "Christmas beef tenderloin seared, roasted and finished with garlic herb butter for slicing. Ready in 1 hour 5 minutes, this showpiece roast serves 8 people.",
   "prepTime": "PT20M",
   "cookTime": "PT45M",
   "totalTime": "PT1H5M",
@@ -674,7 +810,7 @@
   "course": "Main Course",
   "difficulty": "Medium",
   "ingredients": [
-   "1 centre-cut beef tenderloin, about 1.4 kg (3 lb), trimmed and tied",
+   "1 center-cut beef tenderloin, about 1.4 kg (3 lb), trimmed and tied",
    "2 tablespoons olive oil",
    "2 teaspoons coarse salt",
    "1 1/2 teaspoons cracked black pepper",
@@ -687,21 +823,21 @@
   "instructions": [
    "Bring the tenderloin out of the fridge 45 minutes ahead and pat it very dry. Heat the oven to 220°C (425°F). Tie the roast at intervals if it is not already tied, so it cooks as an even cylinder.",
    "Rub the meat with oil, salt and pepper on all sides. Mash the butter with garlic, parsley and thyme and set aside.",
-   "If the roast is much thicker at one end, fold the thin tail under and tie it so the whole piece is one even thickness. An even cylinder is what lets the centre and ends finish together.",
-   "Sear the tenderloin in a heavy ovenproof pan over high heat for about 2 minutes per side, turning until deeply browned all over, including the ends. Colour here is flavour later.",
-   "Transfer the pan to the oven and roast for 20 to 28 minutes. For medium-rare pull at 52°C (125°F) in the centre; for a food-safe 63°C (145°F) after resting, pull at about 57°C (135°F).",
+   "If the roast is much thicker at one end, fold the thin tail under and tie it so the whole piece is one even thickness. An even cylinder is what lets the center and ends finish together.",
+   "Sear the tenderloin in a heavy ovenproof pan over high heat for about 2 minutes per side, turning until deeply browned all over, including the ends. Color here is flavor later.",
+   "Transfer the pan to the oven and roast for 20 to 28 minutes. For medium-rare pull at 52°C (125°F) in the center; for a food-safe 63°C (145°F) after resting, pull at about 57°C (135°F).",
    "Spread half the herb butter over the hot roast, tent loosely with foil and rest 15 minutes. The temperature will climb several degrees as it sits.",
    "Remove the string, slice into thick medallions and top each with a little of the remaining herb butter and flaky salt. Serve immediately while the butter melts into the meat."
   ],
   "tips": [
-   "Tying the roast keeps the thin tail from overcooking before the centre.",
+   "Tying the roast keeps the thin tail from overcooking before the center.",
    "A hard sear before roasting builds the crust tenderloin cannot make alone.",
    "Rest with butter on top so it melts into every slice."
   ],
   "commonMistakes": [
    "Roasting without searing and serving pale, steamed-looking beef.",
-   "Cooking by minutes per kilo instead of centre temperature.",
-   "Slicing thin, which cools the meat and loses the juicy centre."
+   "Cooking by minutes per kilo instead of center temperature.",
+   "Slicing thin, which cools the meat and loses the juicy center."
   ],
   "substitutions": [
    "Swap herb butter for a red wine and shallot sauce.",
@@ -723,12 +859,46 @@
    "sodium": "540 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "A whole tenderloin is lean and evenly shaped, so the method focuses on crust, temperature and rest. The roast comes out of the refrigerator 45 minutes ahead, gets patted dry, and is tied into an even cylinder if the tail is thinner than the center. Oil, coarse salt and cracked pepper go over every side before a hard sear in a heavy ovenproof pan. It then roasts briefly, with the pull temperature chosen for the doneness you want after resting. Garlic herb butter melts over the hot meat during the rest and again over thick slices at serving.",
+  "whyTitle": "Why tying and resting protect the center",
+  "whyText": "An even thickness means the thin end does not race ahead of the thick center. Searing builds the browned crust that a short roast alone would not create. Pulling the beef before its final temperature matters because the center keeps climbing while it rests under foil. Thick medallions hold their heat and juices better than thin slices, and the remaining herb butter melts into each one at the table.",
+  "faqs": [
+   {
+    "q": "Why tie the tenderloin?",
+    "a": "Tying, and folding a thin tail under if needed, makes an even cylinder so the center and ends finish together."
+   },
+   {
+    "q": "What temperature gives medium-rare?",
+    "a": "Pull the roast at 125°F in the center for medium-rare. For 145°F after resting, pull at about 135°F."
+   },
+   {
+    "q": "How long should it rest?",
+    "a": "Rest it tented loosely with foil for 15 minutes, with half the herb butter spread over the hot roast."
+   },
+   {
+    "q": "What can replace the herb butter?",
+    "a": "A red wine and shallot sauce can be served instead, or rosemary can replace the thyme in the butter."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate slices within 2 hours and use within 3 to 4 days, reheated very gently or served cold in sandwiches."
+   }
+  ],
+  "imageAlt": "Sliced Christmas beef tenderloin medallions topped with melting garlic herb butter",
+  "relatedIds": [
+   "christmas-prime-rib-roast",
+   "turkey-pot-pie",
+   "slow-cooker-christmas-ham",
+   "ham-and-potato-bake",
+   "christmas-seafood-paella",
+   "christmas-eve-cioppino"
+  ]
  },
  {
   "id": "crown-roast-of-pork",
   "slug": "crown-roast-of-pork",
-  "title": "How to Make Crown Roast of Pork",
+  "title": "How to Make Crown Roast of Pork (2 Hours 40 Minutes)",
   "status": "draft",
   "category": "Pork",
   "tags": [
@@ -749,7 +919,7 @@
    "showpiece pork roast"
   ],
   "image": "assets/images/recipes/crown-roast-of-pork-generated.svg",
-  "description": "Two racks of pork tied into a crown with frenched bones standing tall, herb-rubbed and roasted around a savoury apple and breadcrumb stuffing.",
+  "description": "Crown roast of pork with herb rub and apple breadcrumb stuffing in the center. Ready in 2 hours 40 minutes, this frenched holiday roast serves 10 people.",
   "prepTime": "PT40M",
   "cookTime": "PT2H",
   "totalTime": "PT2H40M",
@@ -778,10 +948,10 @@
    "Ask the butcher to french and tie the crown; that shaping is their craft. Bring the roast out of the fridge 45 minutes ahead and heat the oven to 180°C (350°F). Wrap the bone tips in foil so they do not scorch.",
    "Rub the meat all over with oil, garlic, rosemary, sage, salt and pepper, working the rub into every fold.",
    "For the stuffing, melt the butter and soften the onion and celery for 6 minutes. Add the apples for 3 minutes, then stir in breadcrumbs, stock and parsley. The mixture should be moist but not wet.",
-   "Set the crown in a roasting pan, bones up, and mound the stuffing loosely into the centre. Do not pack it tight or it steams instead of toasting on top.",
+   "Set the crown in a roasting pan, bones up, and mound the stuffing loosely into the center. Do not pack it tight or it steams instead of toasting on top.",
    "Roast for about 1 hour 45 minutes to 2 hours, until the thickest part of the loin, away from bone, reads 63°C (145°F). Tent with foil if the stuffing browns too fast.",
    "Rest the crown for 20 minutes; the temperature will rise a few degrees and the juices settle. Remove the foil from the bones.",
-   "Carve by slicing down between the bones into chops and serve each with a spoonful of the apple stuffing from the centre."
+   "Carve by slicing down between the bones into chops and serve each with a spoonful of the apple stuffing from the center."
   ],
   "tips": [
    "Order the crown ahead; most butchers need notice to shape one.",
@@ -800,7 +970,7 @@
   ],
   "storage": [
    "Refrigerate chops and stuffing within 2 hours; use within 3 to 4 days.",
-   "Reheat covered until 74°C (165°F) in the centre.",
+   "Reheat covered until 74°C (165°F) in the center.",
    "Freeze chops without stuffing for up to 3 months."
   ],
   "nutrition": {
@@ -813,12 +983,46 @@
    "sodium": "680 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "A crown roast arrives from the butcher already frenched and tied, with the bones standing tall around a hollow center. That center holds a loose stuffing of butter-softened onion and celery, diced apples, fresh breadcrumbs, chicken stock and parsley. The meat itself is rubbed with olive oil, garlic, rosemary, sage, salt and pepper, worked into every fold, and the bone tips are wrapped in foil so they do not scorch. Roasting takes about two hours, with foil over the stuffing if it browns too fast. After resting, the crown is carved between the bones into chops.",
+  "whyTitle": "Why the stuffing stays loose",
+  "whyText": "Packing the stuffing tightly traps steam, while a loose mound lets the top toast as the pork roasts. Moist but not wet is the target before it goes into the center, since the breadcrumbs will absorb stock and pan juices. Resting the crown lets the temperature rise a few degrees and the juices settle before carving. Slicing down between the bones gives each serving a chop with its own spoonful of apple stuffing.",
+  "faqs": [
+   {
+    "q": "Who shapes the crown roast?",
+    "a": "Ask the butcher to french and tie the crown. Wrap the bone tips in foil before roasting so they do not scorch."
+   },
+   {
+    "q": "How long does it roast?",
+    "a": "About 1 hour 45 minutes to 2 hours at 350°F, until the thickest part of the loin, away from bone, reads 145°F."
+   },
+   {
+    "q": "Why not pack the stuffing tightly?",
+    "a": "Tight stuffing steams instead of toasting on top. Mound it loosely into the center of the crown."
+   },
+   {
+    "q": "What stuffing variations work?",
+    "a": "Wild rice and mushroom stuffing can replace the apple stuffing, and thyme can replace the sage in the rub."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate chops and stuffing within 2 hours and use within 3 to 4 days. Freeze chops without stuffing for up to 3 months."
+   }
+  ],
+  "imageAlt": "Crown roast of pork with frenched bones and apple stuffing mounded in the center",
+  "relatedIds": [
+   "slow-cooker-christmas-ham",
+   "pineapple-glazed-baked-ham",
+   "honey-mustard-roast-ham",
+   "ham-and-potato-bake",
+   "apple-stuffed-pork-loin",
+   "christmas-tamales"
+  ]
  },
  {
   "id": "apple-stuffed-pork-loin",
   "slug": "apple-stuffed-pork-loin",
-  "title": "How to Make Apple Stuffed Pork Loin",
+  "title": "How to Make Apple Stuffed Pork Loin (1 Hour 50 Minutes)",
   "status": "draft",
   "category": "Pork",
   "tags": [
@@ -839,7 +1043,7 @@
    "spiral pork loin"
   ],
   "image": "assets/images/recipes/apple-stuffed-pork-loin-generated.svg",
-  "description": "A butterflied pork loin rolled around apples, onion, sage and breadcrumbs, tied and roasted so every slice shows a sweet-savoury spiral.",
+  "description": "Roast apple stuffed pork loin rolled with onion, sage, breadcrumbs, and raisins for a sweet-savory spiral. It takes 1 hour 50 minutes and serves 8 people.",
   "prepTime": "PT35M",
   "cookTime": "PT1H15M",
   "totalTime": "PT1H50M",
@@ -863,12 +1067,12 @@
    "250 ml (1 cup) chicken stock or apple juice"
   ],
   "instructions": [
-   "Heat the oven to 190°C (375°F). Butterfly the loin: cut horizontally through the centre, stopping before the far edge, open it like a book, then cover with cling film and pound to an even thickness of about 2 cm (3/4 inch).",
+   "Heat the oven to 190°C (375°F). Butterfly the loin: cut horizontally through the center, stopping before the far edge, open it like a book, then cover with cling film and pound to an even thickness of about 2 cm (3/4 inch).",
    "Warm half the oil and soften the onion for 5 minutes. Add apples and garlic for 3 minutes until just tender, then stir in sage, breadcrumbs, raisins and half the salt. Let the filling cool slightly.",
    "Season the inside of the pork with the remaining salt and pepper, spread the filling over it leaving a border, and roll up tightly from a long side. Tie with kitchen string every few centimetres.",
    "Rub the outside with mustard and the remaining oil and set the roll seam-side down in a roasting pan. Pour the stock around it.",
    "If the roll browns too fast, tent it loosely with foil for the middle of roasting and remove the foil for the last 15 minutes. Baste with the pan stock so the surface stays glossy rather than dry.",
-   "Roast for 1 hour to 1 hour 15 minutes, basting once, until the centre reads 63°C (145°F). The filling should be steaming hot throughout.",
+   "Roast for 1 hour to 1 hour 15 minutes, basting once, until the center reads 63°C (145°F). The filling should be steaming hot throughout.",
    "Rest for 15 minutes, then remove the string and slice thickly so the spiral holds. Spoon pan juices over the slices and serve."
   ],
   "tips": [
@@ -901,12 +1105,46 @@
    "sodium": "620 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Apple stuffed pork loin butterflies a boneless loin, pounds it to an even thickness, and rolls it around tart apples, onion, garlic, sage, fresh breadcrumbs, and raisins. Tied and roasted with Dijon mustard, olive oil, and stock or apple juice, it slices into a sweet-savory spiral. The recipe takes 1 hour 50 minutes and serves 8, making it suitable for a holiday table or Sunday roast. Cooling the filling slightly before rolling and leaving a border helps the roll seal without bursting in the oven. Spoon the pan juices over each slice so the lean meat stays moist at serving.",
+  "whyTitle": "Even thickness for an even roast",
+  "whyText": "Pounding the loin to about 3/4 inch helps the roll cook at the same rate from end to end, which matters for lean pork. Apples and raisins bring sweetness, sage and mustard keep the filling savory, and breadcrumbs absorb juices inside the spiral. Basting with pan stock keeps the surface glossy, and foil can be used if browning happens too fast. Resting for 15 minutes before removing the string and slicing thickly helps each spiral hold together.",
+  "faqs": [
+   {
+    "q": "What temperature should pork loin reach?",
+    "a": "Roast until the center reads 145°F and the filling is steaming hot, then rest for 15 minutes."
+   },
+   {
+    "q": "Can I use dried cranberries instead of raisins?",
+    "a": "Yes. Dried cranberries give the filling a festive twist, and chopped walnuts can add crunch."
+   },
+   {
+    "q": "Can I make a smaller roll?",
+    "a": "Use pork tenderloin for a smaller roll and check the temperature 20 minutes earlier."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "Refrigerate slices within 2 hours and use within 3 to 4 days. Freeze slices for up to 3 months."
+   },
+   {
+    "q": "How should leftover pork loin be reheated?",
+    "a": "Reheat covered with a splash of stock until it reaches 165°F."
+   }
+  ],
+  "imageAlt": "Sliced apple stuffed pork loin showing a spiral of apple, sage, and breadcrumb filling",
+  "relatedIds": [
+   "ham-and-potato-bake",
+   "slow-cooker-christmas-ham",
+   "crown-roast-of-pork",
+   "pineapple-glazed-baked-ham",
+   "honey-mustard-roast-ham",
+   "christmas-tamales"
+  ]
  },
  {
   "id": "salmon-en-croute",
   "slug": "salmon-en-croute",
-  "title": "How to Make Salmon en Croute",
+  "title": "How to Make Salmon en Croute (1 Hour 10 Minutes)",
   "status": "draft",
   "category": "Seafood",
   "tags": [
@@ -928,7 +1166,7 @@
    "christmas fish recipe"
   ],
   "image": "assets/images/recipes/salmon-en-croute-generated.svg",
-  "description": "A skinless side of salmon topped with softened leeks and garlic-herb cheese, wrapped in golden puff pastry for an easy Christmas centrepiece that slices beautifully.",
+  "description": "Salmon en croute with leeks and garlic-herb cheese wrapped in golden puff pastry, ready in 1 hour 10 minutes. This centerpiece serves 4. Slice and serve warm.",
   "prepTime": "PT25M",
   "cookTime": "PT35M",
   "totalTime": "PT1H10M",
@@ -950,12 +1188,12 @@
    "Lemon wedges and fresh dill, to serve (optional)"
   ],
   "instructions": [
-   "Heat the oven to 200°C (400°F), or 180°C (350°F) fan, and line a large baking tray with parchment. Pat the salmon very dry with kitchen paper and check for pin bones, pulling out any you find; dry fish keeps the pastry crisp.",
-   "Melt the butter with the olive oil in a frying pan over low heat. Add the leek with a pinch of the salt and cook gently for 8 to 10 minutes, stirring often, until completely soft and sweet with no colour. Browning the leek would turn the filling bitter.",
+   "Heat the oven to 200°C (400°F), or 180°C (350°F) fan, and line a large baking sheet with parchment. Pat the salmon very dry with paper towels and check for pin bones, pulling out any you find; dry fish keeps the pastry crisp.",
+   "Melt the butter with the olive oil in a frying pan over low heat. Add the leek with a pinch of the salt and cook gently for 8 to 10 minutes, stirring often, until completely soft and sweet with no color. Browning the leek would turn the filling bitter.",
    "Take the pan off the heat and stir in the garlic and herb cheese until it melts into the leeks. Spread the mixture on a plate and leave it to cool completely, about 10 minutes; warm filling melts the pastry and makes the base soggy.",
-   "Unroll the puff pastry on its parchment onto the tray. Place the salmon in the centre of one half of the pastry, leaving a clear 3 cm (1 1/4 inch) border on three sides, and season the fish with the remaining salt and the pepper.",
+   "Unroll the puff pastry on its parchment onto the baking sheet. Place the salmon in the center of one half of the pastry, leaving a clear 3 cm (1 1/4 inch) border on three sides, and season the fish with the remaining salt and the pepper.",
    "Spoon the cooled leek mixture over the top of the salmon in an even layer, keeping it off the pastry border. Brush the exposed pastry edges with beaten egg, fold the other half of the pastry over the salmon, and press firmly around the edges to seal.",
-   "Crimp the sealed edge with a fork, trim any ragged excess, and cut two small steam holes in the top. Brush the whole parcel with egg wash. If the pastry feels soft, chill the parcel on the tray for 10 minutes so it puffs in layers instead of slumping.",
+   "Crimp the sealed edge with a fork, trim any ragged excess, and cut two small steam holes in the top. Brush the whole parcel with egg wash. If the pastry feels soft, chill the parcel on the baking sheet for 10 minutes so it puffs in layers instead of slumping.",
    "Bake for 30 to 35 minutes, until the pastry is deep golden and crisp and the thickest part of the salmon reads 63°C (145°F) and flakes easily. If the top browns too fast, cover it loosely with foil for the last 10 minutes.",
    "Rest for 10 minutes before slicing with a serrated knife into thick portions, so the filling stays in place. Serve with lemon wedges and dill, plus buttered potatoes and green vegetables for a full Christmas plate."
   ],
@@ -989,12 +1227,46 @@
    "sodium": "720 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Salmon en croute looks like a celebration dish, but the method is mostly careful assembly. A skinless side of salmon is patted dry and checked for pin bones, then topped with leeks softened gently in butter and olive oil and mixed with garlic-herb cheese. Once that filling cools completely, it goes over the fish inside a sheet of chilled puff pastry. Egg wash seals and colors the parcel, steam holes let vapor escape, and baking produces crisp pastry around flaky salmon. Rest before slicing and serve with lemon and dill; it serves four.",
+  "whyTitle": "Why the pastry stays crisp",
+  "whyText": "Dry salmon and a completely cooled leek filling protect the pastry from steam and melted butter. Keeping the pastry chilled until baking helps it puff in layers instead of slumping. A clear border gives the egg wash room to seal, while steam holes reduce the chance of splitting. Resting for ten minutes after baking lets the filling settle so thick slices hold together.",
+  "faqs": [
+   {
+    "q": "Can I assemble it ahead?",
+    "a": "Yes, up to 4 hours ahead. Refrigerate, then egg-wash and bake from cold, adding 5 minutes."
+   },
+   {
+    "q": "What temperature should salmon reach?",
+    "a": "The thickest part should read 145°F and flake easily."
+   },
+   {
+    "q": "What can replace leek?",
+    "a": "Use baby spinach wilted and squeezed very dry, mixed with the cheese."
+   },
+   {
+    "q": "How do I reheat leftovers?",
+    "a": "Bake slices at 350°F for 12 to 15 minutes; avoid the microwave, which softens pastry."
+   },
+   {
+    "q": "Can it be frozen unbaked?",
+    "a": "Yes, well wrapped for up to 1 month; bake from frozen at 375°F for 45 to 50 minutes."
+   }
+  ],
+  "imageAlt": "Golden salmon en croute in puff pastry, sliced to show salmon and leek filling",
+  "relatedIds": [
+   "christmas-seafood-paella",
+   "christmas-eve-cioppino",
+   "turkey-pot-pie",
+   "ham-and-potato-bake",
+   "christmas-beef-tenderloin",
+   "apple-stuffed-pork-loin"
+  ]
  },
  {
   "id": "christmas-eve-cioppino",
   "slug": "christmas-eve-cioppino",
-  "title": "How to Make Christmas Eve Cioppino",
+  "title": "How to Make Christmas Eve Cioppino (1 Hour 10 Minutes)",
   "status": "draft",
   "category": "Seafood",
   "tags": [
@@ -1015,7 +1287,7 @@
    "san francisco cioppino"
   ],
   "image": "assets/images/recipes/christmas-eve-cioppino-generated.svg",
-  "description": "The Italian-American Christmas Eve seafood stew: cod, shrimp, mussels and clams simmered in a fennel, tomato and white wine broth, with grilled bread for the juices.",
+  "description": "Simmer cod, shrimp, mussels, and clams in a fennel, tomato, and white wine broth for Christmas Eve cioppino. Ready in 1 hour 10 minutes, it serves 6.",
   "prepTime": "PT25M",
   "cookTime": "PT45M",
   "totalTime": "PT1H10M",
@@ -1029,7 +1301,7 @@
    "1 fennel bulb, thinly sliced, fronds reserved",
    "1 onion, finely chopped",
    "4 garlic cloves, minced",
-   "1/2 teaspoon chilli flakes",
+   "1/2 teaspoon chili flakes",
    "2 tablespoons tomato paste",
    "400 g (14 oz) canned chopped tomatoes",
    "750 ml (3 cups) fish or chicken stock",
@@ -1045,13 +1317,13 @@
    "Grilled sourdough, to serve"
   ],
   "instructions": [
-   "Warm the oil in a large heavy pot over medium heat and soften the fennel and onion for 8 to 10 minutes until sweet and translucent. Add garlic and chilli flakes for 1 minute.",
-   "Stir in the tomato paste and cook 2 minutes until it darkens, then add tomatoes, stock, wine, bay, salt and pepper. Simmer uncovered for 20 minutes so the broth tastes like a sauce, not flavoured water.",
-   "Taste the broth now and adjust salt, chilli and a squeeze of lemon if you like; once the seafood goes in there is no time to fix seasoning. The broth should taste slightly over-seasoned on its own, because the seafood will dilute it.",
+   "Warm the oil in a large heavy pot over medium heat and soften the fennel and onion for 8 to 10 minutes until sweet and translucent. Add garlic and chili flakes for 1 minute.",
+   "Stir in the tomato paste and cook 2 minutes until it darkens, then add tomatoes, stock, wine, bay, salt and pepper. Simmer uncovered for 20 minutes so the broth tastes like a sauce, not flavored water.",
+   "Taste the broth now and adjust salt, chili and a squeeze of lemon if you like; once the seafood goes in there is no time to fix seasoning. The broth should taste slightly over-seasoned on its own, because the seafood will dilute it.",
    "Discard any mussels or clams with cracked shells or that stay open when tapped. Season the cod and shrimp lightly.",
    "Warm the serving bowls if you can; a tomato broth cools fast and warm bowls keep the seafood at its best for the last spoonfuls.",
    "Add the clams and mussels to the simmering broth, cover and cook 4 minutes. Then nestle in the cod and shrimp, cover again and cook 4 to 6 minutes more, until the fish flakes, shrimp are pink and opaque, shellfish have opened and the seafood reads 63°C (145°F). Discard any shellfish that stay shut.",
-   "Stir in parsley and fennel fronds, taste for salt and chilli, and bring the whole pot to the table. Serve in wide bowls with grilled sourdough for mopping up the broth."
+   "Stir in parsley and fennel fronds, taste for salt and chili, and bring the whole pot to the table. Serve in wide bowls with grilled sourdough for mopping up the broth."
   ],
   "tips": [
    "Build the broth properly before seafood goes in; it is the dish.",
@@ -1083,12 +1355,46 @@
    "sodium": "980 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Christmas Eve cioppino is an Italian-American seafood stew built for sharing, with cod, shrimp, mussels, and clams in a fennel, tomato, and white wine broth. The broth simmers first with onion, garlic, chili flakes, tomato paste, stock, and a bay leaf until it tastes like a sauce rather than flavored water. Shellfish go in before the delicate cod and shrimp so everything finishes at the same time. Bring the pot to the table and serve in wide bowls with grilled sourdough for mopping up the juices, plus parsley and fennel fronds on top.",
+  "whyTitle": "Why the broth and timing matter",
+  "whyText": "Building the broth before any seafood goes in gives the fennel, tomato, and wine time to become a rich base, and seasoning it slightly boldly allows for the juices the seafood will release. Adding clams and mussels first, then cod and shrimp, protects the delicate fish from overcooking while the shellfish open. Gentle simmering, rather than hard boiling, keeps shrimp tender and cod in large flakes. Discard any shellfish that stay shut after cooking.",
+  "faqs": [
+   {
+    "q": "What fish can replace cod in cioppino?",
+    "a": "Halibut or sea bass can replace the cod. Scallops can also be added with the shrimp for a richer bowl."
+   },
+   {
+    "q": "Can I make cioppino without wine?",
+    "a": "Yes. Swap the white wine for extra fish or chicken stock and add a squeeze of lemon to brighten the broth."
+   },
+   {
+    "q": "How do I check mussels and clams before cooking?",
+    "a": "Discard any with cracked shells or that stay open when tapped. After cooking, discard any shellfish that remain shut."
+   },
+   {
+    "q": "What temperature should the seafood reach?",
+    "a": "Cook until the fish flakes, the shrimp are pink and opaque, the shellfish have opened, and the seafood reads 145 degrees F."
+   },
+   {
+    "q": "How should leftover cioppino be stored?",
+    "a": "Refrigerate leftovers within 2 hours and eat them within 1 to 2 days. The broth alone can be frozen for up to 3 months, with fresh seafood added when serving."
+   }
+  ],
+  "imageAlt": "Large pot of Christmas Eve cioppino with cod, shrimp, mussels, and clams in tomato broth beside grilled sourdough",
+  "relatedIds": [
+   "christmas-seafood-paella",
+   "salmon-en-croute",
+   "turkey-pot-pie",
+   "slow-cooker-christmas-ham",
+   "ham-and-potato-bake",
+   "apple-stuffed-pork-loin"
+  ]
  },
  {
   "id": "turkey-pot-pie",
   "slug": "turkey-pot-pie",
-  "title": "How to Make Turkey Pot Pie",
+  "title": "How to Make Turkey Pot Pie (1 Hour 15 Minutes)",
   "status": "draft",
   "category": "Dinner",
   "tags": [
@@ -1109,7 +1415,7 @@
    "christmas dinner recipes"
   ],
   "image": "assets/images/recipes/turkey-pot-pie-generated.svg",
-  "description": "Leftover Christmas turkey folded into a creamy thyme sauce with carrots, celery and peas under a golden double crust: the best reason to roast a big bird.",
+  "description": "Make turkey pot pie with leftover turkey, carrots, celery, peas, and thyme under a golden double crust. It takes 1 hour 15 minutes and serves 6 people.",
   "prepTime": "PT30M",
   "cookTime": "PT45M",
   "totalTime": "PT1H15M",
@@ -1141,7 +1447,7 @@
    "Whisk in the stock a little at a time, then the milk, and simmer 4 to 5 minutes until thick enough to coat a spoon. Stir in thyme, salt and pepper.",
    "Fold in the turkey and peas and simmer 2 minutes. The filling should be generously saucy; it thickens further in the oven. Taste and adjust seasoning now, not after baking.",
    "Spoon the filling into the lined dish, lay the second crust over, trim and crimp the edges, and cut a few steam vents. Brush with beaten egg.",
-   "Bake for 40 to 45 minutes until the crust is deep golden and the filling bubbles through the vents and reads 74°C (165°F) in the centre. Cover the edges with foil if they brown too fast.",
+   "Bake for 40 to 45 minutes until the crust is deep golden and the filling bubbles through the vents and reads 74°C (165°F) in the center. Cover the edges with foil if they brown too fast.",
    "Rest the pie for 15 minutes before slicing, or the filling will flood the plate. Serve in generous wedges."
   ],
   "tips": [
@@ -1174,12 +1480,46 @@
    "sodium": "860 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Turkey pot pie turns leftover cooked turkey into a generous main dish with carrots, celery, peas, thyme, and a creamy sauce enclosed in a double crust. It is especially useful after a holiday roast, but leftover chicken works any time of year. The recipe takes 1 hour 15 minutes and serves 6. Softening the vegetables first and cooking the flour before adding stock and milk creates a sauce thick enough to coat a spoon. Egg wash and steam vents help the top crust bake glossy and crisp, while resting makes slicing cleaner. Cover the crust edges with foil if they brown faster than the center.",
+  "whyTitle": "A double crust worth resting",
+  "whyText": "The bottom crust turns the filling into proper wedges, and the golden top provides contrast to the creamy turkey and vegetables. Keeping the second crust chilled helps it puff and brown, while a generously saucy filling prevents the pie from drying in the oven. Thyme, garlic, onion, carrot, and celery build a savory base without masking the turkey. Rest the pie for 15 minutes so the filling sets slightly instead of flooding the plate when cut.",
+  "faqs": [
+   {
+    "q": "Can I use chicken instead of turkey?",
+    "a": "Yes. Leftover chicken can replace the turkey any time of year."
+   },
+   {
+    "q": "How do I know turkey pot pie is done?",
+    "a": "The crust should be deep golden, filling should bubble through the vents, and the center should read 165°F."
+   },
+   {
+    "q": "Can turkey pot pie be frozen?",
+    "a": "Yes. Freeze the baked pie, well wrapped, for up to 3 months."
+   },
+   {
+    "q": "How should leftovers be stored and reheated?",
+    "a": "Refrigerate within 2 hours and eat within 3 to 4 days. Reheat slices in the oven until 165°F and the crust crisps again."
+   },
+   {
+    "q": "Can I make a quicker crust?",
+    "a": "Use a puff pastry top with no bottom crust for a quicker version."
+   }
+  ],
+  "imageAlt": "Golden turkey pot pie with a flaky double crust and creamy vegetable filling",
+  "relatedIds": [
+   "roast-turkey-breast",
+   "classic-roast-turkey",
+   "leftover-turkey-curry",
+   "herb-butter-turkey-crown",
+   "roast-goose-with-apples",
+   "crispy-roast-duck"
+  ]
  },
  {
   "id": "leftover-turkey-curry",
   "slug": "leftover-turkey-curry",
-  "title": "How to Make Leftover Turkey Curry",
+  "title": "How to Make Leftover Turkey Curry (45 Minutes)",
   "status": "draft",
   "category": "Dinner",
   "tags": [
@@ -1200,7 +1540,7 @@
    "christmas dinner recipes"
   ],
   "image": "assets/images/recipes/leftover-turkey-curry-generated.svg",
-  "description": "Christmas turkey simmered briefly in a tomato, coconut and warm-spice curry with peppers and spinach, served over basmati for a Boxing Day reset.",
+  "description": "Turn leftover turkey into a tomato-coconut curry for 4 in 45 minutes, with peppers, spinach, warm spices, lemon, and basmati rice to serve for an easy reset dinner.",
   "prepTime": "PT15M",
   "cookTime": "PT30M",
   "totalTime": "PT45M",
@@ -1224,17 +1564,17 @@
    "100 g (3 cups) baby spinach",
    "3/4 teaspoon fine salt",
    "Juice of 1/2 lemon",
-   "Fresh coriander leaves, to serve",
+   "Fresh cilantro leaves, to serve",
    "Cooked basmati rice, to serve"
   ],
   "instructions": [
    "Warm the oil in a wide pan over medium heat and soften the onion and pepper for 7 to 8 minutes until sweet at the edges.",
    "If you have leftover roast potatoes or carrots, cut them into chunks and set them aside to add with the turkey. They soak up the sauce beautifully and make the curry stretch further.",
-   "Add garlic and ginger for 1 minute, then the curry powder, turmeric and cumin. Stir for 30 seconds until the spices smell toasted, not raw; this blooming step is where the flavour is built.",
+   "Add garlic and ginger for 1 minute, then the curry powder, turmeric and cumin. Stir for 30 seconds until the spices smell toasted, not raw; this blooming step is where the flavor is built.",
    "Pour in the tomatoes and coconut milk, season with salt and simmer for 12 to 15 minutes until the sauce thickens enough to coat the back of a spoon.",
    "If the sauce is thicker than you like, loosen it with a splash of stock or water; if it is thin, simmer it two minutes more before adding the spinach.",
    "Fold in the turkey and simmer gently for 6 to 8 minutes, just until the meat is piping hot and reads 74°C (165°F). Leftover turkey is already cooked; long simmering only dries it.",
-   "Stir in the spinach until it wilts, then the lemon juice. Taste for salt and heat, scatter coriander and serve over basmati rice."
+   "Stir in the spinach until it wilts, then the lemon juice. Taste for salt and heat, scatter cilantro and serve over basmati rice."
   ],
   "tips": [
    "Build and reduce the sauce before the turkey goes in.",
@@ -1266,12 +1606,46 @@
    "sodium": "780 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "After a holiday roast, leftover turkey needs a sauce with enough flavor to make it feel like a new dinner. This curry starts with onion and red pepper, then garlic, ginger, curry powder, turmeric, and cumin are briefly cooked in oil before tomatoes and coconut milk are added. The sauce simmers and thickens before the already-cooked turkey goes in, so the meat only needs to heat through. Spinach wilts at the end, lemon juice brightens the coconut, and cilantro finishes the bowls over basmati rice. Leftover roast potatoes or carrots can also stretch the sauce further.",
+  "whyTitle": "Build the Sauce First",
+  "whyText": "Reducing the tomato and coconut sauce before adding turkey keeps the curry from tasting thin or raw. Blooming the spices in oil for 30 seconds also builds flavor before liquid is added. Because the turkey is already cooked, 6 to 8 minutes of gentle simmering is enough to reach 165°F without making it stringy. Adding spinach and lemon at the end keeps the greens tender and the finish bright.",
+  "faqs": [
+   {
+    "q": "How long does leftover turkey curry take?",
+    "a": "It takes 45 minutes total and serves 4."
+   },
+   {
+    "q": "How long should the turkey simmer?",
+    "a": "Simmer it gently for 6 to 8 minutes, just until it is piping hot and reaches 165°F."
+   },
+   {
+    "q": "Can I add leftover roast vegetables?",
+    "a": "Yes. Chunks of leftover roast potatoes or carrots can be added with the turkey."
+   },
+   {
+    "q": "What can replace the coconut milk?",
+    "a": "Greek yogurt can be stirred in off the heat instead of using coconut milk."
+   },
+   {
+    "q": "How long can I keep the curry?",
+    "a": "Refrigerate it within 2 hours and eat it within 3 days. Reheat it only once, until bubbling and 165°F throughout."
+   }
+  ],
+  "imageAlt": "Bowl of leftover turkey curry with spinach served over basmati rice",
+  "relatedIds": [
+   "turkey-pot-pie",
+   "roast-turkey-breast",
+   "herb-butter-turkey-crown",
+   "classic-roast-turkey",
+   "roast-goose-with-apples",
+   "crispy-roast-duck"
+  ]
  },
  {
   "id": "ham-and-potato-bake",
   "slug": "ham-and-potato-bake",
-  "title": "How to Make Ham and Potato Bake",
+  "title": "How to Make Ham and Potato Bake (1 Hour 25 Minutes)",
   "status": "draft",
   "category": "Pork",
   "tags": [
@@ -1292,7 +1666,7 @@
    "festive leftover bake"
   ],
   "image": "assets/images/recipes/ham-and-potato-bake-generated.svg",
-  "description": "Layers of sliced potato and Christmas ham baked in a garlic cream sauce under bubbling cheddar: simple, rich and exactly what leftovers are for.",
+  "description": "Turn leftover ham into a creamy ham and potato bake with garlic, Dijon mustard, and cheddar. This comforting dinner takes 1 hour 25 minutes and serves 6.",
   "prepTime": "PT25M",
   "cookTime": "PT1H",
   "totalTime": "PT1H25M",
@@ -1321,7 +1695,7 @@
    "Whisk in the milk and cream a little at a time and simmer 4 minutes until the sauce thickens. Stir in mustard, pepper and half the cheddar. Go easy on salt; ham and cheese bring plenty.",
    "Taste the sauce before layering: it should be well seasoned but not salty, because the ham will season the potatoes as it bakes. Add black pepper or a pinch of nutmeg if it tastes flat.",
    "Layer half the potatoes in the dish, scatter half the ham and pour over half the sauce. Repeat with the rest, pressing the layers down so the sauce reaches everywhere.",
-   "Cover with foil and bake for 35 minutes. Uncover, scatter the remaining cheddar and bake 20 to 25 minutes more, until golden, bubbling and a knife slides through the potatoes easily, with the centre at 74°C (165°F).",
+   "Cover with foil and bake for 35 minutes. Uncover, scatter the remaining cheddar and bake 20 to 25 minutes more, until golden, bubbling and a knife slides through the potatoes easily, with the center at 74°C (165°F).",
    "Rest for 10 minutes so the layers set, scatter parsley and serve in big squares."
   ],
   "tips": [
@@ -1354,12 +1728,46 @@
    "sodium": "1120 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Ham and potato bake turns cooked ham into a complete, bubbling casserole with thin potato slices, garlic cream sauce, Dijon mustard, and mature cheddar. It is a practical choice after a holiday roast or whenever diced ham is waiting in the refrigerator. The recipe takes 1 hour 25 minutes and serves 6, with most of that time spent in the oven. Potatoes sliced about 1/8 inch thick cook evenly in the sauce, while a covered first bake softens them before the final cheddar browns. Resting the dish helps the layers hold together when served in squares. A green salad or steamed vegetables alongside can balance the rich, cheesy layers without complicating the meal.",
+  "whyTitle": "Why thin slices and a rest matter",
+  "whyText": "Even, thin potato slices are central to this bake because thick pieces can remain hard while the cheese on top is already browned. Pressing each layer down puts sauce around the potatoes instead of leaving air pockets, and the mustard and garlic keep the cream from tasting flat. Ham and cheddar already provide plenty of salt, so the sauce needs careful seasoning. A 10-minute rest lets the sauce settle, giving neater squares and a parsley finish that stays fresh.",
+  "faqs": [
+   {
+    "q": "Can I use leftover turkey or chicken instead of ham?",
+    "a": "Yes. The recipe allows leftover turkey or chicken in place of the diced ham, using the same layering method."
+   },
+   {
+    "q": "How do I know the potatoes are done?",
+    "a": "A knife should slide through them easily, the top should be golden and bubbling, and the center should reach 165°F."
+   },
+   {
+    "q": "Why is my bake too salty?",
+    "a": "Ham and cheddar bring considerable salt. Taste the sauce before layering and go easy on added salt."
+   },
+   {
+    "q": "Can ham and potato bake be frozen?",
+    "a": "Yes, freeze portions for up to 2 months. The sauce may split slightly after thawing and reheating."
+   },
+   {
+    "q": "How should leftovers be reheated?",
+    "a": "Refrigerate them within 2 hours and eat within 3 to 4 days. Reheat covered in the oven until bubbling and 165°F in the center."
+   }
+  ],
+  "imageAlt": "Golden ham and potato bake topped with melted cheddar and chopped parsley in a baking dish",
+  "relatedIds": [
+   "slow-cooker-christmas-ham",
+   "pineapple-glazed-baked-ham",
+   "honey-mustard-roast-ham",
+   "crown-roast-of-pork",
+   "christmas-tamales",
+   "apple-stuffed-pork-loin"
+  ]
  },
  {
   "id": "canadian-tourtiere",
   "slug": "canadian-tourtiere",
-  "title": "How to Make Canadian Tourtiere",
+  "title": "How to Make Canadian Tourtiere (2 Hours 10 Minutes)",
   "status": "draft",
   "category": "Dinner",
   "tags": [
@@ -1380,7 +1788,7 @@
    "christmas dinner recipes"
   ],
   "image": "assets/images/recipes/canadian-tourtiere-generated.svg",
-  "description": "Quebec's Christmas Eve meat pie: pork and beef simmered with potato, cinnamon, cloves and savoury under a flaky double crust, served with cranberry sauce.",
+  "description": "Canadian tourtiere with pork, beef, potato and warm spices under a flaky double crust in 2 hours 10 minutes. Serve with cranberry sauce; serves 8.",
   "prepTime": "PT40M",
   "cookTime": "PT1H30M",
   "totalTime": "PT2H10M",
@@ -1404,16 +1812,16 @@
    "1/2 teaspoon ground cinnamon",
    "1/4 teaspoon ground cloves",
    "1/4 teaspoon ground nutmeg",
-   "1/2 teaspoon dried savoury or thyme",
+   "1/2 teaspoon dried savory or thyme",
    "50 g (1/2 cup) fresh breadcrumbs",
    "1 egg, beaten, for egg wash",
    "Cranberry sauce, to serve"
   ],
   "instructions": [
    "Warm the oil in a large pan and soften onion and celery for 6 minutes. Add garlic for 1 minute.",
-   "Add the pork and beef and cook, breaking the meat into fine crumbles, for 10 to 12 minutes until no pink remains and the meat reaches 71°C (160°F). Spoon off excess fat, leaving a little for flavour.",
-   "Stir in potato, stock, salt, pepper, cinnamon, cloves, nutmeg and savoury. Simmer gently for 20 to 25 minutes, stirring often, until the potato is tender and most liquid has gone. The filling should be moist and scoopable, not soupy.",
-   "Stir in breadcrumbs, then spread the filling on a tray and cool completely, then chill for at least 30 minutes. Cold filling keeps the pastry flaky; hot filling melts it.",
+   "Add the pork and beef and cook, breaking the meat into fine crumbles, for 10 to 12 minutes until no pink remains and the meat reaches 71°C (160°F). Spoon off excess fat, leaving a little for flavor.",
+   "Stir in potato, stock, salt, pepper, cinnamon, cloves, nutmeg and savory. Simmer gently for 20 to 25 minutes, stirring often, until the potato is tender and most liquid has gone. The filling should be moist and scoopable, not soupy.",
+   "Stir in breadcrumbs, then spread the filling on a baking sheet and cool completely, then chill for at least 30 minutes. Cold filling keeps the pastry flaky; hot filling melts it.",
    "Heat the oven to 200°C (400°F). Line a 23 cm (9 inch) deep pie dish with one crust, fill with the cold meat mixture and cover with the second crust. Trim, crimp, cut steam vents and brush with egg.",
    "Bake for 45 to 50 minutes until deep golden and the filling bubbles through the vents. Rest for 20 minutes so slices hold together.",
    "Serve warm wedges with cranberry sauce, whose tartness is made for the warm spices."
@@ -1435,7 +1843,7 @@
   ],
   "storage": [
    "Refrigerate within 2 hours and eat within 3 to 4 days.",
-   "Reheat slices in the oven until 74°C (165°F) in the centre.",
+   "Reheat slices in the oven until 74°C (165°F) in the center.",
    "Freeze the baked or unbaked pie for up to 3 months."
   ],
   "nutrition": {
@@ -1448,12 +1856,46 @@
    "sodium": "820 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Canadian tourtiere is Quebec's Christmas Eve meat pie, filled with pork and beef simmered with potato, cinnamon, cloves, nutmeg and savory. Onion, celery and garlic start the filling, then stock helps the potato soften until most of the liquid disappears. Breadcrumbs bind the mixture before it cools and chills, which protects the double crust during baking. Egg wash gives the top a deep golden finish, and a twenty-minute rest makes slices hold together. Cranberry sauce brings tartness against the warm spices. The pie serves eight. Warm wedges make a substantial holiday main course for the table.",
+  "whyTitle": "Why cold filling matters",
+  "whyText": "A moist but not soupy filling keeps the bottom crust baking instead of steaming. Cooling and chilling the meat mixture prevents hot filling from melting the pastry before it reaches the oven. Breadcrumbs absorb remaining juices, and steam vents let the filling bubble without forcing the crust apart. Resting after baking allows the slices to set cleanly. Each step protects the crust and filling.",
+  "faqs": [
+   {
+    "q": "Can I use only pork?",
+    "a": "Yes. All pork works, or ground veal can be added."
+   },
+   {
+    "q": "Why chill the filling?",
+    "a": "Cold filling keeps the pastry flaky; hot filling can make the crust soggy and slumped."
+   },
+   {
+    "q": "How long does the pie bake?",
+    "a": "Bake at 400°F for 45 to 50 minutes, until deep golden and bubbling through the vents."
+   },
+   {
+    "q": "What is served with tourtiere?",
+    "a": "Cranberry sauce is traditional here; a sharp tomato relish can replace it."
+   },
+   {
+    "q": "Can tourtiere be frozen?",
+    "a": "Yes, baked or unbaked, for up to 3 months."
+   }
+  ],
+  "imageAlt": "Canadian tourtiere meat pie with golden double crust and a sliced wedge",
+  "relatedIds": [
+   "roast-goose-with-apples",
+   "classic-roast-turkey",
+   "turkey-pot-pie",
+   "leftover-turkey-curry",
+   "roast-turkey-breast",
+   "herb-butter-turkey-crown"
+  ]
  },
  {
   "id": "christmas-tamales",
   "slug": "christmas-tamales",
-  "title": "How to Make Christmas Tamales",
+  "title": "How to Make Christmas Tamales (4 Hours)",
   "status": "draft",
   "category": "Pork",
   "tags": [
@@ -1474,7 +1916,7 @@
    "tamale steaming time"
   ],
   "image": "assets/images/recipes/christmas-tamales-generated.svg",
-  "description": "Red chile pork wrapped in soft masa and corn husks, steamed until tender: a festive project best made with family, music and a big pot.",
+  "description": "Christmas tamales with red chile pork in soft masa and corn husks, steamed until tender. About 4 hours total and serves 12 people at Christmas.",
   "prepTime": "PT1H",
   "cookTime": "PT3H",
   "totalTime": "PT4H",
@@ -1505,8 +1947,8 @@
    "Toast the guajillo and ancho chiles in a dry pan for 30 seconds per side until fragrant, then soak in hot water for 15 minutes. Blend with the half onion, garlic cloves, cumin, oregano, remaining salt and 250 ml (1 cup) pork broth until smooth; strain if you want a silky sauce.",
    "Simmer the chile sauce in a wide pan for 8 minutes until slightly thickened, then fold in the shredded pork and cook 5 minutes more. The filling should be moist and deeply red, not swimming.",
    "Beat the lard until fluffy, then beat in masa harina, baking powder and warm broth a little at a time until you have a soft, spreadable dough like thick hummus. A small ball should float in cold water when the masa is light enough.",
-   "Spread about 3 tablespoons of masa over the wide end of each husk, add a spoonful of pork down the centre, fold the sides over and fold the narrow end up. Stand the tamales upright, open end up, in a steamer lined with extra husks.",
-   "Steam over simmering water, covered, for 60 to 75 minutes, topping up the water as needed and never letting it boil dry. They are done when the masa pulls cleanly from the husk and the centre is piping hot, 74°C (165°F). Rest 10 minutes before unwrapping; the masa firms as it stands."
+   "Spread about 3 tablespoons of masa over the wide end of each husk, add a spoonful of pork down the center, fold the sides over and fold the narrow end up. Stand the tamales upright, open end up, in a steamer lined with extra husks.",
+   "Steam over simmering water, covered, for 60 to 75 minutes, topping up the water as needed and never letting it boil dry. They are done when the masa pulls cleanly from the husk and the center is piping hot, 74°C (165°F). Rest 10 minutes before unwrapping; the masa firms as it stands."
   ],
   "tips": [
    "Whip the lard properly; light masa is the difference between tender and dense.",
@@ -1538,7 +1980,41 @@
    "sodium": "760 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Christmas tamales are a festive project best shared: red chile pork wrapped in soft masa and corn husks, steamed in a big pot until tender. Pork shoulder simmers until it shreds, and its reserved broth flavors both the guajillo and ancho chile sauce and the masa dough itself. The lard whips fluffy before the masa harina goes in, which keeps the finished tamales light instead of dense. Each husk gets a spread of masa and a spoonful of pork, then the tamales stand upright to steam. The full batch takes about 4 hours and serves twelve.",
+  "whyTitle": "Why light masa and upright steaming matter",
+  "whyText": "Tamale texture lives or dies with the masa. Whipping the lard properly and beating in warm broth a little at a time makes a soft, spreadable dough; a small ball floating in cold water tells you it is light enough. Standing the tamales upright and snug in a husk-lined steamer lets them cook evenly and hold their shape. Resting 10 minutes before unwrapping firms the masa so it pulls cleanly from the husk instead of sticking and tearing.",
+  "faqs": [
+   {
+    "q": "How long do Christmas tamales take to make?",
+    "a": "Plan on about 4 hours in total. The pork simmers about 2 hours until it shreds, the husks soak at least 30 minutes, and the assembled tamales steam for 60 to 75 minutes."
+   },
+   {
+    "q": "How do I know when the masa is light enough?",
+    "a": "Beat the lard until fluffy, then add masa harina, baking powder and warm broth gradually. A small ball of dough should float in cold water when the masa is light enough."
+   },
+   {
+    "q": "How do I know when tamales are done steaming?",
+    "a": "They are done when the masa pulls cleanly from the husk and the center is piping hot at 74°C (165°F). Rest them 10 minutes before unwrapping so the masa firms."
+   },
+   {
+    "q": "Can I make tamales with chicken or without lard?",
+    "a": "Yes. Chicken with a green chile sauce can replace the pork, and vegetable shortening can stand in for the lard for a pork-free masa. Some families add cheese or a green olive."
+   },
+   {
+    "q": "How should leftover tamales be stored?",
+    "a": "Refrigerate them in their husks within 2 hours and eat within 4 to 5 days. They freeze in husks for up to 3 months and steam from frozen for about 30 minutes."
+   }
+  ],
+  "imageAlt": "Christmas tamales in corn husks with red chile pork and soft masa filling",
+  "relatedIds": [
+   "slow-cooker-christmas-ham",
+   "pineapple-glazed-baked-ham",
+   "honey-mustard-roast-ham",
+   "ham-and-potato-bake",
+   "crown-roast-of-pork",
+   "apple-stuffed-pork-loin"
+  ]
  },
  {
   "id": "roast-turkey-breast",
@@ -1629,7 +2105,7 @@
  {
   "id": "honey-mustard-roast-ham",
   "slug": "honey-mustard-roast-ham",
-  "title": "How to Make Honey Mustard Roast Ham",
+  "title": "How to Make Honey Mustard Roast Ham (2 Hours 50 Minutes)",
   "status": "draft",
   "category": "Pork",
   "tags": [
@@ -1650,7 +2126,7 @@
    "mustard glaze ham"
   ],
   "image": "assets/images/recipes/honey-mustard-roast-ham-generated.svg",
-  "description": "A gammon joint simmered until tender, then scored, studded with cloves and roasted in a honey and English mustard glaze until glossy and golden.",
+  "description": "Honey mustard roast ham simmered until tender, scored with cloves and glazed until glossy. Ready in 2 hours 50 minutes, this festive joint serves 10 people.",
   "prepTime": "PT20M",
   "cookTime": "PT2H30M",
   "totalTime": "PT2H50M",
@@ -1673,11 +2149,11 @@
   ],
   "instructions": [
    "Put the gammon in a large pot, cover with cold water and bring to the boil. Drain away this first water; it takes excess salt with it.",
-   "Cover again with fresh cold water, add onion, carrots, celery, bay and peppercorns, and simmer gently for about 2 hours, roughly 25 minutes per 500 g (1 lb) plus 25 minutes. The joint should feel tender when pierced and reach at least 63°C (145°F) in the centre; most cooks take gammon further, to about 70°C (160°F), for easy slicing.",
+   "Cover again with fresh cold water, add onion, carrots, celery, bay and peppercorns, and simmer gently for about 2 hours, roughly 25 minutes per 500 g (1 lb) plus 25 minutes. The joint should feel tender when pierced and reach at least 63°C (145°F) in the center; most cooks take gammon further, to about 70°C (160°F), for easy slicing.",
    "Lift the gammon out and let it cool for 15 minutes. Heat the oven to 200°C (400°F) and line a roasting tray with foil.",
    "Pat the fat dry with paper towels before scoring; glaze grips dry fat and slides off wet fat. Score in clean diamonds without cutting into the meat below.",
    "Cut away the rind, leaving a layer of fat, then score the fat in diamonds and press a clove into each crossing. Stir honey, mustard and brown sugar and brush half over the fat.",
-   "Roast for 12 minutes, brush with the remaining glaze and roast 10 to 15 minutes more until glossy, golden and caramelised at the edges. Watch it; honey burns fast.",
+   "Roast for 12 minutes, brush with the remaining glaze and roast 10 to 15 minutes more until glossy, golden and caramelized at the edges. Watch it; honey burns fast.",
    "Rest for 15 minutes, remove cloves and string, and carve in thick slices. Serve warm, or cool completely for Boxing Day sandwiches."
   ],
   "tips": [
@@ -1691,9 +2167,9 @@
    "Walking away while honey glaze scorches."
   ],
   "substitutions": [
-   "Use Dijon or wholegrain mustard for a milder glaze.",
+   "Use Dijon or whole grain mustard for a milder glaze.",
    "Swap honey for maple syrup.",
-   "A smoked gammon gives a deeper, bacon-like flavour."
+   "A smoked gammon gives a deeper, bacon-like flavor."
   ],
   "storage": [
    "Refrigerate within 2 hours and use within 4 to 5 days.",
@@ -1710,12 +2186,46 @@
    "sodium": "1380 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "This ham cooks in two stages, and each one has a clear job. First the joint simmers gently with onion, carrots, celery, bay leaves and peppercorns after an initial boil whose water is drained away to reduce excess salt. Once tender, it cools briefly so the rind can be removed and the fat scored into diamonds without cutting into the meat. Whole cloves sit at the crossings, and a glaze of honey, English mustard and brown sugar is brushed on in two coats. A short roast turns that glaze glossy and golden before the ham rests and is carved.",
+  "whyTitle": "Why the glaze goes on in two coats",
+  "whyText": "The first coat settles into the scored fat and starts to caramelize, while the second builds the shiny finish. Dry fat helps the glaze grip instead of sliding off, so patting the surface matters before scoring. Honey can scorch quickly, which is why the final minutes need watching. Gentle simmering rather than hard boiling keeps the joint tender enough to slice cleanly, warm or cooled for sandwiches.",
+  "faqs": [
+   {
+    "q": "Why is the first boiling water drained?",
+    "a": "Draining it removes excess salt before the joint simmers in fresh water with vegetables, bay leaves and peppercorns."
+   },
+   {
+    "q": "How long does the ham simmer?",
+    "a": "About 2 hours, roughly 25 minutes per pound plus 25 minutes, until tender when pierced."
+   },
+   {
+    "q": "Why score only the fat?",
+    "a": "Scoring the fat in diamonds lets the glaze sit in the cuts without slicing into the meat below."
+   },
+   {
+    "q": "Can I use a milder mustard?",
+    "a": "Yes. Dijon or wholegrain mustard gives a milder glaze than English mustard, and maple syrup can replace the honey."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "Refrigerate within 2 hours and use within 4 to 5 days, served cold or reheated covered until steaming hot."
+   }
+  ],
+  "imageAlt": "Sliced honey mustard glazed ham with a scored, clove-studded golden fat cap",
+  "relatedIds": [
+   "slow-cooker-christmas-ham",
+   "pineapple-glazed-baked-ham",
+   "ham-and-potato-bake",
+   "crown-roast-of-pork",
+   "christmas-tamales",
+   "apple-stuffed-pork-loin"
+  ]
  },
  {
   "id": "christmas-seafood-paella",
   "slug": "christmas-seafood-paella",
-  "title": "How to Make Christmas Seafood Paella",
+  "title": "How to Make Christmas Seafood Paella (1 Hour 10 Minutes)",
   "status": "draft",
   "category": "Seafood",
   "tags": [
@@ -1736,7 +2246,7 @@
    "seafood rice pan"
   ],
   "image": "assets/images/recipes/christmas-seafood-paella-generated.svg",
-  "description": "Saffron rice cooked in a wide pan with shrimp, mussels, clams and squid, finished with peas, red pepper and lemon: a bright, generous Christmas main.",
+  "description": "Christmas seafood paella with saffron rice, shrimp, mussels, clams and squid, plus peas and lemon. Ready in 1 hour 10 minutes and serving 6 from the pan.",
   "prepTime": "PT30M",
   "cookTime": "PT40M",
   "totalTime": "PT1H10M",
@@ -1747,7 +2257,7 @@
   "difficulty": "Medium",
   "ingredients": [
    "1 teaspoon saffron threads",
-   "1.2 litres (5 cups) hot fish or chicken stock",
+   "1.2 liters (5 cups) hot fish or chicken stock",
    "4 tablespoons olive oil",
    "400 g (14 oz) raw shrimp, peeled, tails on",
    "300 g (10 oz) squid, cleaned and cut into rings",
@@ -1802,6 +2312,40 @@
    "sodium": "920 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Saffron steeped in hot stock gives this wide pan of rice its color and aroma before cooking even starts. Shrimp and squid get only a brief sear at the beginning, then leave the pan so they do not overcook while the rice simmers. Onion, red pepper, garlic, tomato and smoked paprika cook down into a sofrito, and the rice is coated in it before the stock goes in. From that point the rice is left unstirred in an even layer while mussels, clams, peas and pepper strips are added. A short burst of higher heat can crisp the base before the paella rests under a cloth.",
+  "whyTitle": "Why paella rice is never stirred",
+  "whyText": "Stirring releases starch and pushes the texture toward risotto, while an even, thin layer lets the grains cook in the saffron stock and toast at the base. Returning the shrimp and squid only at the end keeps them tender after their first sear. Rotating the pan helps the rice cook evenly across a home burner. The final rest under a cloth lets steam finish the grains before parsley and lemon wedges go on.",
+  "faqs": [
+   {
+    "q": "Why should the rice not be stirred?",
+    "a": "Once the stock is added, stirring makes the grains creamy like risotto. Leaving the rice in an even layer gives paella its texture."
+   },
+   {
+    "q": "What is socarrat and how is it made?",
+    "a": "Socarrat is the crisp rice base. Raise the heat for the last 60 to 90 seconds, listen for a gentle crackle, then remove the pan before it smells burnt."
+   },
+   {
+    "q": "What should I do with shellfish that stay closed?",
+    "a": "Discard any mussels or clams that are cracked, stay open when tapped before cooking, or remain shut after cooking."
+   },
+   {
+    "q": "Can I use a different rice?",
+    "a": "Arborio rice can replace bomba rice if needed, though it needs a little more stock."
+   },
+   {
+    "q": "How should leftovers be reheated?",
+    "a": "Refrigerate within 2 hours and eat within 1 to 2 days. Reheat covered with a splash of stock until 165°F throughout."
+   }
+  ],
+  "imageAlt": "Seafood paella in a wide pan with saffron rice, shrimp, mussels, clams, peas and lemon wedges",
+  "relatedIds": [
+   "christmas-eve-cioppino",
+   "salmon-en-croute",
+   "turkey-pot-pie",
+   "slow-cooker-christmas-ham",
+   "ham-and-potato-bake",
+   "apple-stuffed-pork-loin"
+  ]
  }
 ]

@@ -2,7 +2,7 @@
  {
   "id": "savory-chicken-gizzards",
   "slug": "savory-chicken-gizzards",
-  "title": "Savory Chicken Gizzards",
+  "title": "How to Make Savory Chicken Gizzards (1 Hour 10 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -20,7 +20,7 @@
    "gizzards in tomato sauce"
   ],
   "image": "assets/images/recipes/savory-chicken-gizzards-generated.svg",
-  "description": "Chicken gizzards braised low and slow with onions, red pepper and tomatoes until tender, in a rich savoury sauce made for crusty bread.",
+  "description": "Braise savory chicken gizzards with onions, red pepper and tomatoes until tender in a rich sauce. Ready in 1 hour 10 minutes and serves 4 people.",
   "prepTime": "PT15M",
   "cookTime": "PT55M",
   "totalTime": "PT1H10M",
@@ -47,7 +47,7 @@
   ],
   "instructions": [
    "Trim any tough yellow lining or fat from the gizzards and halve the larger pieces so they cook at the same rate, then pat them dry with paper towels. Dry gizzards brown properly instead of steaming in their own juices.",
-   "Heat the olive oil in a wide, heavy pan over medium-high heat and brown the gizzards in batches for 4 to 5 minutes, turning once, until they take on a deep colour. Lift them out onto a plate and keep every bit of the browned residue in the pan.",
+   "Heat the olive oil in a wide, heavy pan over medium-high heat and brown the gizzards in batches for 4 to 5 minutes, turning once, until they take on a deep color. Lift them out onto a plate and keep every bit of the browned residue in the pan.",
    "Lower the heat to medium, add the sliced onions and red pepper to the same pan, and cook for about 8 minutes, stirring now and then, until soft, sweet and lightly golden at the edges.",
    "Stir in the garlic, smoked paprika and thyme and cook for 30 seconds, just until fragrant, then return the gizzards and any juices to the pan.",
    "Pour in the chopped tomatoes and chicken stock, season with the salt and pepper, and bring everything to a gentle simmer, scraping the bottom of the pan as it heats.",
@@ -61,7 +61,7 @@
    "Add the vinegar at the end so its brightness survives the long braise."
   ],
   "commonMistakes": [
-   "Crowding the pan for browning, which steams the gizzards grey instead of colouring them.",
+   "Crowding the pan for browning, which steams the gizzards grey instead of coloring them.",
    "Rushing the braise and serving chewy gizzards before the connective tissue softens.",
    "Seasoning only at the start and never tasting again after the sauce reduces."
   ],
@@ -85,12 +85,46 @@
    "sodium": "720 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Savory chicken gizzards reward a patient, gentle braise rather than fast cooking. The cleaned, halved gizzards are patted dry and browned in batches first, which builds deep flavor in the pan. Onions and red bell pepper soften in those browned bits, then garlic, smoked paprika and thyme add warmth before chopped tomatoes and chicken stock go in. Covered and simmered very gently for 45 to 50 minutes, the gizzards turn tender and the sauce thickens enough to coat them. A final splash of red wine vinegar and chopped parsley lift the dish for crusty bread.",
+  "whyTitle": "Why a gentle simmer makes them tender",
+  "whyText": "Gizzards are a hard-working muscle with plenty of connective tissue, so they need time at a gentle simmer for that tissue to soften. A hard boil can toughen them and break up the sauce instead. Halving larger pieces helps every piece finish at the same rate, and browning them dry, in batches, avoids steaming. Tenderness when pierced with a knife is the real test here, since the gizzards pass a safe temperature well before they become tender.",
+  "faqs": [
+   {
+    "q": "How do I know when chicken gizzards are tender?",
+    "a": "They should pierce easily with a knife after 45 to 50 minutes of gentle simmering. Temperature alone is not the test, because they are well past 165 degrees F before they turn tender."
+   },
+   {
+    "q": "Why should I brown the gizzards in batches?",
+    "a": "Crowding the pan steams them instead of browning them. Dry pieces in a single layer take on deep color and leave flavorful browned residue for the sauce."
+   },
+   {
+    "q": "Can I add chicken hearts to this recipe?",
+    "a": "Yes. Chicken hearts can cook alongside the gizzards, added for the last 20 minutes of the braise."
+   },
+   {
+    "q": "What can replace the red wine vinegar?",
+    "a": "Lemon juice or apple cider vinegar can replace it. Add the acid at the end so its brightness survives the long cooking."
+   },
+   {
+    "q": "How do I store and reheat leftovers?",
+    "a": "Refrigerate leftovers in a sealed container for up to 3 days, or freeze portions for up to 3 months. Reheat gently, covered, with a splash of water until bubbling hot throughout."
+   }
+  ],
+  "imageAlt": "Savory chicken gizzards braised in tomato sauce with sliced onions, red pepper and chopped parsley",
+  "relatedIds": [
+   "sous-vide-chicken-breast",
+   "air-fryer-crispy-chicken-drumsticks",
+   "trending-hot-honey-fried-chicken",
+   "slow-cooker-creamy-ranch-chicken",
+   "pulled-chicken-sandwiches",
+   "parmesan-crusted-chicken"
+  ]
  },
  {
   "id": "chicken-liver-pate",
   "slug": "chicken-liver-pate",
-  "title": "Chicken Liver Pate",
+  "title": "How to Make Chicken Liver Pate (4 Hours 49 Minutes)",
   "status": "draft",
   "category": "Appetizer",
   "tags": [
@@ -108,7 +142,7 @@
    "creamy liver pate"
   ],
   "image": "assets/images/recipes/chicken-liver-pate-generated.svg",
-  "description": "Silky, rich chicken liver pate under a melted butter seal, made for toast points and cornichons and far easier than it tastes.",
+  "description": "Silky chicken liver pate with thyme, cream and a butter seal, chilled at least 4 hours. Ready in 4 hours 49 minutes and serves 6 with toast.",
   "prepTime": "PT15M",
   "cookTime": "PT14M",
   "totalTime": "PT4H49M",
@@ -125,7 +159,7 @@
    "3 garlic cloves, minced",
    "1 teaspoon fresh thyme leaves",
    "80 ml (1/3 cup) brandy or chicken stock",
-   "80 ml (1/3 cup) double cream (heavy cream)",
+   "80 ml (1/3 cup) heavy cream",
    "1 teaspoon fine salt",
    "1/2 teaspoon black pepper",
    "1/4 teaspoon ground nutmeg",
@@ -147,8 +181,8 @@
   ],
   "commonMistakes": [
    "Overcooking the livers, which makes the pate grainy and bitter.",
-   "Skipping the milk soak and ending up with a stronger, harsher liver flavour.",
-   "Serving it fridge-cold, when the flavour is muted and the texture is hard."
+   "Skipping the milk soak and ending up with a stronger, harsher liver flavor.",
+   "Serving it fridge-cold, when the flavor is muted and the texture is hard."
   ],
   "substitutions": [
    "Use cognac or sherry instead of brandy, or chicken stock for an alcohol-free version.",
@@ -170,12 +204,46 @@
    "sodium": "540 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chicken liver pate is rich and silky, with a melted butter seal that keeps the surface from darkening. The livers soak in milk, then are drained and patted dry so they sear rather than stew. Onion, garlic and thyme build the base before the livers cook just until done, because overcooking makes pate grainy. Brandy or stock lifts the browned bits from the pan, then cream, salt, pepper and nutmeg go into the blender. Chill in ramekins for at least four hours and serve with toasted baguette and cornichons; it serves six.",
+  "whyTitle": "Why the texture stays silky",
+  "whyText": "Soaking in milk softens the liver flavor, while drying the livers well helps them brown instead of steam. Cooking only to 165°F in the thickest piece avoids the grainy, bitter result of overcooked liver. Blending for a full minute, and sieving for an extra-smooth finish, removes lumps. The butter seal protects the surface during chilling and adds richness to each bite.",
+  "faqs": [
+   {
+    "q": "Why soak livers in milk?",
+    "a": "The 20-minute soak prevents a stronger, harsher liver flavor."
+   },
+   {
+    "q": "Can I make it alcohol-free?",
+    "a": "Yes. Use chicken stock instead of brandy."
+   },
+   {
+    "q": "How long must pate chill?",
+    "a": "At least 4 hours, ideally overnight, until firm."
+   },
+   {
+    "q": "How should it be served?",
+    "a": "Let ramekins stand at room temperature for 15 minutes, then serve with toasted baguette and cornichons."
+   },
+   {
+    "q": "How long does it keep?",
+    "a": "Sealed ramekins keep up to 5 days refrigerated; once opened, eat within 3 days."
+   }
+  ],
+  "imageAlt": "Chicken liver pate in ramekins with butter seal, toasted baguette and cornichons",
+  "relatedIds": [
+   "easy-slow-cooker-buffalo-chicken-dip",
+   "ground-chicken-lettuce-cups",
+   "buffalo-chicken-dip-with-blue-cheese",
+   "mini-quiches",
+   "christmas-cheese-ball",
+   "whipped-feta-hot-honey-crostini"
+  ]
  },
  {
   "id": "trending-hot-honey-fried-chicken",
   "slug": "trending-hot-honey-fried-chicken",
-  "title": "Trending Hot Honey Fried Chicken",
+  "title": "How to Make Trending Hot Honey Fried Chicken (2 Hours 42 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -194,7 +262,7 @@
    "chilli honey chicken"
   ],
   "image": "assets/images/recipes/trending-hot-honey-fried-chicken-generated.svg",
-  "description": "Crispy buttermilk fried chicken with a shattering spiced crust, juicy meat and a glossy drizzle of chilli honey, served with pickles.",
+  "description": "Make hot honey fried chicken with buttermilk marinade, spiced crisp crust, chili honey drizzle, and pickles. It takes 2 hours 42 minutes and serves 4.",
   "prepTime": "PT20M",
   "cookTime": "PT22M",
   "totalTime": "PT2H42M",
@@ -214,7 +282,7 @@
    "1 1/2 teaspoons fine salt",
    "Neutral oil, for frying",
    "120 ml (1/2 cup) honey",
-   "1 to 2 teaspoons chilli flakes",
+   "1 to 2 teaspoons chili flakes",
    "1 tablespoon apple cider vinegar",
    "Pickles, to serve"
   ],
@@ -224,7 +292,7 @@
    "Rest the coated chicken on a rack for 10 minutes so the coating hydrates and clings. Meanwhile pour about 5 cm (2 inches) of oil into a deep, heavy pan and heat it to 170°C (340°F).",
    "Fry the chicken in batches without crowding, turning occasionally, for 12 to 15 minutes depending on the size of the pieces, until deeply crisp and golden and the thickest part reads 74°C (165°F) on a thermometer, away from the bone.",
    "Drain the chicken on a clean rack, not paper towels, so the crust stays crisp while you fry the remaining batches, letting the oil return to 170°C (340°F) between batches.",
-   "Warm the honey, chilli flakes and vinegar in a small pan over low heat until runny and fragrant, about 2 minutes. Do not let it boil hard or the honey will darken and turn bitter.",
+   "Warm the honey, chili flakes and vinegar in a small pan over low heat until runny and fragrant, about 2 minutes. Do not let it boil hard or the honey will darken and turn bitter.",
    "Drizzle the hot honey generously over the fried chicken just before serving and bring it to the table with pickles to cut through the richness."
   ],
   "tips": [
@@ -235,7 +303,7 @@
   "commonMistakes": [
    "Frying straight from the fridge without the coating rest, so the crust falls away.",
    "Crowding the pan and dropping the oil temperature with every batch.",
-   "Judging doneness by colour alone instead of checking 74°C (165°F) at the bone."
+   "Judging doneness by color alone instead of checking 74°C (165°F) at the bone."
   ],
   "substitutions": [
    "Use boneless thighs and cut the frying time to 6 to 8 minutes.",
@@ -257,12 +325,46 @@
    "sodium": "980 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Hot honey fried chicken marinates bone-in chicken pieces in buttermilk and hot sauce, coats them in seasoned flour and cornstarch, then fries them until deeply crisp and golden. A warm drizzle of honey, chili flakes, and apple cider vinegar goes over the chicken just before serving, with pickles alongside. The recipe takes 2 hours 42 minutes and serves 4, including at least 2 hours of marinating. Pressing the coating firmly into every crevice and resting it for 10 minutes helps the crust stay attached during frying. Let the oil return to temperature between batches so each piece fries evenly.",
+  "whyTitle": "Crisp crust, glossy heat",
+  "whyText": "Cornstarch in the dredge supports a shattering crust, while smoked paprika and garlic powder season the coating. Keeping the oil at 340°F and frying in batches prevents greasy chicken and burnt crust. Draining on a rack rather than paper towels keeps the underside crisp. Hot honey should be warmed only until runny and fragrant, not boiled hard, so it stays glossy without turning bitter. Drizzle it at the table and serve pickles to cut through the richness.",
+  "faqs": [
+   {
+    "q": "How long should the chicken marinate?",
+    "a": "Marinate it in buttermilk and hot sauce for at least 2 hours, ideally overnight."
+   },
+   {
+    "q": "How do I know fried chicken is done?",
+    "a": "The thickest part should read 165°F on a thermometer, away from the bone. Do not judge by color alone."
+   },
+   {
+    "q": "Can I use boneless thighs?",
+    "a": "Yes. Boneless thighs need about 6 to 8 minutes of frying instead of 12 to 15 minutes."
+   },
+   {
+    "q": "How should leftovers be reheated?",
+    "a": "Refrigerate them for up to 3 days with honey separate. Re-crisp at 400°F for 10 to 12 minutes until hot throughout."
+   },
+   {
+    "q": "Can hot honey fried chicken be frozen?",
+    "a": "Freeze cooked pieces for up to 2 months and reheat from thawed in the oven."
+   }
+  ],
+  "imageAlt": "Crispy fried chicken pieces drizzled with hot honey and served with pickles",
+  "relatedIds": [
+   "slow-cooker-creamy-ranch-chicken",
+   "air-fryer-crispy-chicken-drumsticks",
+   "sous-vide-chicken-breast",
+   "pulled-chicken-sandwiches",
+   "juicy-boneless-chicken-breast",
+   "honey-chicken"
+  ]
  },
  {
   "id": "classic-chicken-salad-sandwiches",
   "slug": "classic-chicken-salad-sandwiches",
-  "title": "Classic Chicken Salad Sandwiches",
+  "title": "How to Make Classic Chicken Salad Sandwiches (55 Minutes)",
   "status": "draft",
   "category": "Salad",
   "tags": [
@@ -282,7 +384,7 @@
    "chicken salad with celery and dill"
   ],
   "image": "assets/images/recipes/classic-chicken-salad-sandwiches-generated.svg",
-  "description": "Deli-style chicken salad, creamy with a little celery crunch, piled into lightly toasted croissants with lettuce, tomato and dill.",
+  "description": "Deli-style chicken salad with celery, dill and lemon in toasted croissants with lettuce and tomato. Ready in 55 minutes, this lunch recipe serves 4 people.",
   "prepTime": "PT15M",
   "cookTime": "PT10M",
   "totalTime": "PT55M",
@@ -297,7 +399,7 @@
    "1 tablespoon Dijon mustard",
    "1 tablespoon lemon juice",
    "2 celery stalks, finely diced",
-   "3 spring onions (scallions), sliced",
+   "3 scallions (scallions), sliced",
    "1 teaspoon celery seeds",
    "1/2 teaspoon garlic powder",
    "3/4 teaspoon fine salt",
@@ -310,8 +412,8 @@
   "instructions": [
    "Make sure the cooked chicken is fully cooled before you start; warm chicken melts the dressing and turns the salad loose. If you are cooking chicken for this, poach or roast it until it reaches 74°C (165°F), then cool and chop it finely.",
    "Whisk the mayonnaise, Dijon mustard, lemon juice, celery seeds, garlic powder, salt and pepper in a large bowl until smooth and evenly seasoned.",
-   "Fold in the chopped chicken, celery and spring onions until every piece is coated but the mixture still holds its shape. Taste and adjust the salt and lemon.",
-   "Cover and chill the salad for 30 minutes so it firms up and the flavours blend. This short rest makes a real difference to the texture.",
+   "Fold in the chopped chicken, celery and scallions until every piece is coated but the mixture still holds its shape. Taste and adjust the salt and lemon.",
+   "Cover and chill the salad for 30 minutes so it firms up and the flavors blend. This short rest makes a real difference to the texture.",
    "Split the croissants and toast them lightly until just crisp at the edges, which stops the filling soaking straight through.",
    "Layer a lettuce leaf and tomato slices on each croissant base, then pile on generous scoops of chicken salad.",
    "Top with fresh dill, close the croissants and serve at once while the pastry is still crisp."
@@ -346,12 +448,46 @@
    "sodium": "860 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "This chicken salad starts with fully cooled, finely chopped chicken, because warm chicken would thin the mayonnaise dressing. The dressing combines mayonnaise, Dijon mustard, lemon juice, celery seeds, garlic powder, salt and pepper before the chicken, diced celery and scallions are folded in. A 30-minute chill firms the mixture and lets the flavors blend, so it can be piled generously rather than sliding out of the sandwich. Lightly toasted croissants add a crisp layer under lettuce and tomato slices. Fresh dill finishes each sandwich, which is best served as soon as it is assembled.",
+  "whyTitle": "A deli texture, built in stages",
+  "whyText": "Finely chopping the chicken gives the salad an even, scoopable texture, while small pieces of celery add crunch without dominating any bite. Chilling is not just waiting time; it firms the dressing and helps the salad hold its shape. Toasting the croissants protects the pastry from the filling, and assembling at the last minute keeps that contrast. Lemon and mustard keep the creamy dressing from tasting flat against the rich croissant.",
+  "faqs": [
+   {
+    "q": "Why must the chicken be cooled first?",
+    "a": "Warm chicken melts and thins the mayonnaise dressing, making the salad loose instead of firm and scoopable."
+   },
+   {
+    "q": "How long should the salad chill?",
+    "a": "Cover and chill it for 30 minutes so it firms up and the flavors blend before assembling the sandwiches."
+   },
+   {
+    "q": "What bread can replace croissants?",
+    "a": "Sourdough, brioche rolls or soft sandwich bread can all be used instead of croissants."
+   },
+   {
+    "q": "Can I make the salad lighter?",
+    "a": "Swap half the mayonnaise for Greek yogurt for a lighter, tangier dressing."
+   },
+   {
+    "q": "How long does the salad keep?",
+    "a": "Keep the salad sealed in the refrigerator for up to 3 days, but assemble sandwiches just before serving. Do not freeze it."
+   }
+  ],
+  "imageAlt": "Chicken salad piled into a toasted croissant with lettuce, tomato slices and fresh dill",
+  "relatedIds": [
+   "rotisserie-chicken-salad",
+   "chicken-caesar-salad",
+   "christmas-cranberry-salad",
+   "waldorf-salad",
+   "trending-hot-honey-fried-chicken",
+   "slow-cooker-creamy-ranch-chicken"
+  ]
  },
  {
   "id": "chicken-vindaloo",
   "slug": "chicken-vindaloo",
-  "title": "Chicken Vindaloo",
+  "title": "How to Make Chicken Vindaloo (1 Hour 58 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -369,7 +505,7 @@
    "vinegar chicken curry"
   ],
   "image": "assets/images/recipes/chicken-vindaloo-generated.svg",
-  "description": "Fiery, tangy Goan chicken vindaloo with vinegar, garlic and warm spices, balanced at the table with basmati rice and a cool cucumber salad.",
+  "description": "Chicken vindaloo with vinegar, garlic, warm spices, tomatoes and potatoes, served over basmati rice. About 1 hour 58 minutes, serves 4 for dinner.",
   "prepTime": "PT20M",
   "cookTime": "PT38M",
   "totalTime": "PT1H58M",
@@ -383,7 +519,7 @@
    "4 tablespoons red wine vinegar",
    "6 garlic cloves, grated",
    "1 tablespoon grated fresh ginger",
-   "2 teaspoons chilli powder",
+   "2 teaspoons chili powder",
    "2 teaspoons smoked paprika",
    "1 teaspoon ground cumin",
    "1 teaspoon ground coriander",
@@ -395,16 +531,16 @@
    "300 g (10 oz) potatoes, cubed",
    "1 teaspoon fine salt",
    "200 ml (3/4 cup plus 1 tablespoon) water",
-   "Fresh coriander (cilantro) and cooked basmati rice, to serve"
+   "Fresh cilantro and cooked basmati rice, to serve"
   ],
   "instructions": [
-   "Mix the vinegar, garlic, ginger, chilli powder, paprika, cumin, coriander, turmeric and cinnamon into a thick paste in a large bowl. Add the chicken chunks and turn them until every piece is coated, then cover and marinate in the fridge for at least 1 hour.",
+   "Mix the vinegar, garlic, ginger, chili powder, paprika, cumin, coriander, turmeric and cinnamon into a thick paste in a large bowl. Add the chicken chunks and turn them until every piece is coated, then cover and marinate in the fridge for at least 1 hour.",
    "Heat the oil in a heavy pan over medium heat and cook the onions for about 10 minutes, stirring often, until deep golden. This slow browning builds the sweetness that balances the vinegar and heat.",
    "Add the chicken with all of its marinade and cook for 8 minutes, stirring regularly, until the sauce darkens, the chicken firms up and the raw spice smell cooks away.",
    "Stir in the tomatoes, potatoes, salt and water, bring to a simmer, then cover and cook gently for 20 to 25 minutes, stirring occasionally, until the chicken is tender, the potatoes are soft and the chicken reads at least 74°C (165°F).",
    "Uncover for the last few minutes if the sauce needs thickening; it should cling to the chicken rather than pool in the pan.",
    "Taste carefully: vindaloo should be hot, tangy and rich all at once. Adjust the salt, or add a small splash more vinegar if the tang has faded.",
-   "Scatter over fresh coriander and serve over basmati rice, with a cool cucumber salad alongside if you like."
+   "Scatter over fresh cilantro and serve over basmati rice, with a cool cucumber salad alongside if you like."
   ],
   "tips": [
    "Marinate for the full hour; the vinegar paste needs time to season the chicken deeply.",
@@ -412,7 +548,7 @@
    "Keep the chilli powder honest but adjustable: start with less if your powder is very hot."
   ],
   "commonMistakes": [
-   "Adding the chicken to pale, undercooked onions and losing the curry's base flavour.",
+   "Adding the chicken to pale, undercooked onions and losing the curry's base flavor.",
    "Boiling hard instead of simmering, which toughens the chicken and splits the sauce.",
    "Forgetting to taste at the end, when the balance of heat, salt and vinegar is decided."
   ],
@@ -422,7 +558,7 @@
    "Use bone-in chicken pieces and add 10 minutes to the simmering time."
   ],
   "storage": [
-   "Refrigerate leftovers for up to 4 days; the flavour deepens overnight.",
+   "Refrigerate leftovers for up to 4 days; the flavor deepens overnight.",
    "Reheat gently until bubbling and piping hot throughout.",
    "Freeze portions for up to 3 months and thaw overnight in the fridge."
   ],
@@ -436,12 +572,46 @@
    "sodium": "780 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chicken vindaloo is a fiery, tangy Goan curry where vinegar, garlic and warm spices do the heavy lifting. Boneless chicken thigh chunks marinate for at least an hour in a thick paste of red wine vinegar, ginger, chili powder, smoked paprika, cumin, coriander, turmeric and cinnamon, so the flavor seasons the meat deeply. Onions brown slowly to build sweetness against the heat, then tomatoes and potatoes simmer with the chicken until everything is tender and the sauce clings. Served over basmati rice with fresh cilantro and a cool cucumber salad, it serves four in about 1 hour 58 minutes.",
+  "whyTitle": "Why the marinade and onions matter",
+  "whyText": "Vindaloo balance comes from two slow steps. The vinegar spice paste needs its full hour to season the chicken, so the tang and heat run through the meat instead of sitting on the surface. Browning the onions properly for about 10 minutes builds the sweetness that keeps that vinegar and chili in check; pale onions make a flat curry. Cooking the chicken in its marinade until the raw spice smell fades, then simmering with tomatoes and potatoes, rounds everything into a rich, clinging sauce.",
+  "faqs": [
+   {
+    "q": "How long should the chicken marinate for vindaloo?",
+    "a": "Marinate the chicken in the vinegar and spice paste for at least 1 hour in the fridge. That time lets the paste season the meat deeply before cooking begins."
+   },
+   {
+    "q": "How spicy is chicken vindaloo, and can I adjust it?",
+    "a": "It is meant to be hot, tangy and rich at once, with 2 teaspoons of chili powder. Start with less if your powder is very hot, and adjust the salt or vinegar at the end."
+   },
+   {
+    "q": "What temperature should the chicken reach?",
+    "a": "Simmer until the chicken is tender, the potatoes are soft and the chicken reads at least 74°C (165°F), about 20 to 25 minutes covered after the tomatoes go in."
+   },
+   {
+    "q": "Can I swap the vinegar or potatoes?",
+    "a": "Malt vinegar or apple cider vinegar can replace the red wine vinegar. Sweet potato can stand in for the potatoes, added for the last 15 minutes only."
+   },
+   {
+    "q": "How long do vindaloo leftovers keep?",
+    "a": "Refrigerate leftovers for up to 4 days; the flavor deepens overnight. Portions also freeze for up to 3 months and should thaw overnight in the fridge before reheating."
+   }
+  ],
+  "imageAlt": "Chicken vindaloo curry with potatoes in a deep red sauce, garnished with fresh cilantro",
+  "relatedIds": [
+   "sous-vide-chicken-breast",
+   "savory-chicken-gizzards",
+   "chipotle-chicken",
+   "air-fryer-crispy-chicken-drumsticks",
+   "tuscan-chicken",
+   "trending-hot-honey-fried-chicken"
+  ]
  },
  {
   "id": "easy-chicken-noodle-casserole",
   "slug": "easy-chicken-noodle-casserole",
-  "title": "Easy Chicken Noodle Casserole",
+  "title": "How to Make Easy Chicken Noodle Casserole (50 Minutes)",
   "status": "draft",
   "category": "Pasta",
   "tags": [
@@ -461,7 +631,7 @@
    "leftover chicken casserole"
   ],
   "image": "assets/images/recipes/easy-chicken-noodle-casserole-generated.svg",
-  "description": "Egg noodles, chicken and peas folded through a creamy cheddar sauce under a buttery crumb, baked until bubbling and golden.",
+  "description": "Make easy chicken noodle casserole with egg noodles, peas, creamy cheddar sauce, and a buttery crumb. It takes 50 minutes and serves 6 for family dinner.",
   "prepTime": "PT16M",
   "cookTime": "PT34M",
   "totalTime": "PT50M",
@@ -495,7 +665,7 @@
    "Take the pan off the heat and stir in the cheddar, dried herbs, salt and pepper until the cheese melts into a smooth sauce. Taste before adding more salt; the cheese and stock already bring plenty.",
    "Fold in the drained noodles, cubed chicken and frozen peas until everything is evenly coated, then spoon the mixture into the prepared dish and level the top.",
    "Mix the breadcrumbs with the melted butter and scatter them evenly over the casserole.",
-   "Bake for 20 to 24 minutes until the edges are bubbling, the crumb is golden and the centre is piping hot, at least 74°C (165°F).",
+   "Bake for 20 to 24 minutes until the edges are bubbling, the crumb is golden and the center is piping hot, at least 74°C (165°F).",
    "Scatter over the parsley, rest for 5 minutes so the sauce settles, and serve straight from the dish."
   ],
   "tips": [
@@ -515,7 +685,7 @@
   ],
   "storage": [
    "Refrigerate leftovers for up to 3 days in a sealed container.",
-   "Reheat covered at 180°C (350°F) until bubbling and hot in the centre.",
+   "Reheat covered at 180°C (350°F) until bubbling and hot in the center.",
    "Assemble a day ahead, refrigerate, and add 10 minutes to the baking time."
   ],
   "nutrition": {
@@ -528,12 +698,46 @@
    "sodium": "920 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Easy chicken noodle casserole combines egg noodles, cubed cooked chicken, and peas in a creamy cheddar sauce, then finishes with a golden breadcrumb topping. It is a dependable family dinner and a useful way to use rotisserie or leftover roast chicken. The recipe takes 50 minutes and serves 6. Cooking the noodles 2 minutes less than the package time leaves them firm enough to finish in the sauce without collapsing. A shallow, wide dish gives more crisp crumb in each serving, and a short rest lets the sauce settle before scooping. Leftovers reheat covered until bubbling, making the dish useful for planned second dinners.",
+  "whyTitle": "Creamy sauce with a crisp top",
+  "whyText": "The contrast between soft noodles, tender chicken, sweet peas, and buttery crumbs makes this casserole satisfying without complicated steps. Whisking stock into the flour mixture gradually helps create a smooth sauce, and melting cheddar off the heat reduces the risk of graininess. Dried herbs, garlic, and onion season the base, while parsley freshens the finished dish. Bake until the edges bubble, the crumb is golden, and the center is at least 165°F. Serve directly from the dish after resting.",
+  "faqs": [
+   {
+    "q": "Can I assemble chicken noodle casserole ahead?",
+    "a": "Yes. Assemble it a day ahead, refrigerate, and add 10 minutes to the baking time."
+   },
+   {
+    "q": "Why undercook the egg noodles?",
+    "a": "They finish cooking in the sauce and absorb moisture in the oven. Starting firm prevents a mushy casserole."
+   },
+   {
+    "q": "What chicken works best?",
+    "a": "Cooked cubed chicken, rotisserie chicken, or leftover roast chicken all work in this recipe."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "Refrigerate them in a sealed container for up to 3 days. Reheat covered at 350°F until bubbling and hot in the center."
+   },
+   {
+    "q": "Can I swap the cheese or peas?",
+    "a": "Use Monterey Jack, Gruyère, or a cheese mix instead of cheddar. Sweet corn or a peas-and-carrots mix can replace the peas."
+   }
+  ],
+  "imageAlt": "Golden chicken noodle casserole with creamy sauce, peas, and a buttery breadcrumb topping",
+  "relatedIds": [
+   "creamy-chicken-pasta",
+   "classic-chicken-casserole",
+   "slow-cooker-creamy-ranch-chicken",
+   "air-fryer-crispy-chicken-drumsticks",
+   "one-pot-chicken-pasta",
+   "classic-chicken-noodle-soup"
+  ]
  },
  {
   "id": "buffalo-chicken-dip-with-blue-cheese",
   "slug": "buffalo-chicken-dip-with-blue-cheese",
-  "title": "Buffalo Chicken Dip with Blue Cheese",
+  "title": "How to Make Buffalo Chicken Dip with Blue Cheese (34 Minutes)",
   "status": "draft",
   "category": "Appetizer",
   "tags": [
@@ -552,7 +756,7 @@
    "buffalo dip for chips"
   ],
   "image": "assets/images/recipes/buffalo-chicken-dip-with-blue-cheese-generated.svg",
-  "description": "The classic party buffalo chicken dip with a blue cheese twist: hot, tangy and creamy, baked until bubbling for celery, carrots and chips.",
+  "description": "Buffalo chicken dip with blue cheese, cheddar and hot sauce, baked until bubbling. Ready in 34 minutes, this warm party dip serves 8 with chips and celery.",
   "prepTime": "PT12M",
   "cookTime": "PT22M",
   "totalTime": "PT34M",
@@ -570,7 +774,7 @@
    "80 g (1/2 cup) crumbled blue cheese",
    "1 teaspoon garlic powder",
    "1/2 teaspoon onion powder",
-   "2 spring onions (scallions), sliced",
+   "2 scallions (scallions), sliced",
    "Celery sticks, carrot sticks and tortilla chips, to serve"
   ],
   "instructions": [
@@ -578,8 +782,8 @@
    "Stir in the buffalo hot sauce, garlic powder and onion powder until the mixture is an even, glossy orange.",
    "Fold in the shredded chicken, grated cheddar and half the crumbled blue cheese, mixing until the chicken is thoroughly coated.",
    "Spread the dip in a small ovenproof skillet or baking dish, level the surface, and scatter the remaining blue cheese over the top.",
-   "Bake for 18 to 22 minutes until the edges are bubbling, the top is golden in spots and the centre is piping hot, at least 74°C (165°F).",
-   "Rest for 5 minutes so the dip thickens slightly, scatter over the spring onions, and serve hot with celery sticks, carrot sticks and tortilla chips for scooping."
+   "Bake for 18 to 22 minutes until the edges are bubbling, the top is golden in spots and the center is piping hot, at least 74°C (165°F).",
+   "Rest for 5 minutes so the dip thickens slightly, scatter over the scallions, and serve hot with celery sticks, carrot sticks and tortilla chips for scooping."
   ],
   "tips": [
    "Soften the cream cheese properly or the dip will never mix smooth.",
@@ -588,7 +792,7 @@
   ],
   "commonMistakes": [
    "Using fridge-cold cream cheese and fighting lumps through the whole bake.",
-   "Baking in a deep dish so the centre stays lukewarm while the top browns.",
+   "Baking in a deep dish so the center stays lukewarm while the top browns.",
    "Serving it straight from the oven before it has thickened."
   ],
   "substitutions": [
@@ -611,12 +815,46 @@
    "sodium": "1080 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Softened cream cheese and sour cream beat together until completely smooth before buffalo hot sauce, garlic powder and onion powder turn the mixture an even glossy orange. Shredded cooked chicken, grated cheddar and half the crumbled blue cheese fold in, so blue cheese flavor runs through the dip rather than sitting only on top. The remaining blue cheese scatters over the surface before baking. Eighteen to 22 minutes in the oven brings bubbling edges and golden spots. A short rest thickens the dip slightly before scallions and dippers join it.",
+  "whyTitle": "Why the blue cheese is split",
+  "whyText": "Half mixed through seasons every scoop, while half on top stays distinct and browns in spots. Starting with softened cream cheese prevents lumps that would never fully melt out. Resting the baked dip for 5 minutes lets it thicken from runny to scoopable. Celery and carrot sticks alongside tortilla chips give both crisp, cool dippers and sturdy ones for scooping while the dip is still warm and bubbling.",
+  "faqs": [
+   {
+    "q": "How long does the dip bake?",
+    "a": "Bake at 375°F for 18 to 22 minutes, until the edges bubble, the top is golden in spots and the center is at least 165°F."
+   },
+   {
+    "q": "Why split the blue cheese?",
+    "a": "Half folds through the dip for flavor in every bite, and the rest scatters on top before baking."
+   },
+   {
+    "q": "What if my crowd dislikes blue cheese?",
+    "a": "Swap it for extra cheddar and a ranch dressing drizzle. Greek yogurt can replace the sour cream."
+   },
+   {
+    "q": "Can I assemble it ahead?",
+    "a": "Yes. Assemble a day ahead, cover, and bake fresh before guests arrive."
+   },
+   {
+    "q": "How should leftovers be reheated?",
+    "a": "Refrigerate for up to 3 days and reheat at 350°F until bubbling hot throughout, stirring once."
+   }
+  ],
+  "imageAlt": "Baked buffalo chicken dip with melted blue cheese, scallions, celery sticks and tortilla chips",
+  "relatedIds": [
+   "easy-slow-cooker-buffalo-chicken-dip",
+   "buffalo-chicken-dip",
+   "whipped-feta-hot-honey-crostini",
+   "ground-chicken-lettuce-cups",
+   "cranberry-walnut-cheese-dip",
+   "christmas-tree-pull-apart-bread"
+  ]
  },
  {
   "id": "french-onion-chicken",
   "slug": "french-onion-chicken",
-  "title": "French Onion Chicken",
+  "title": "How to Make French Onion Chicken (56 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -634,7 +872,7 @@
    "bistro style chicken dinner"
   ],
   "image": "assets/images/recipes/french-onion-chicken-generated.svg",
-  "description": "Golden chicken breasts under sweet caramelised onions and bubbling Gruyere, like French onion soup turned into a main course.",
+  "description": "French onion chicken with caramelized onions and bubbling Gruyère over golden chicken breasts. Ready in 56 minutes and serves 4 people for dinner.",
   "prepTime": "PT14M",
   "cookTime": "PT42M",
   "totalTime": "PT56M",
@@ -662,7 +900,7 @@
    "Melt the butter in a large, heavy pan over medium-low heat, add the sliced onions with the sugar and a pinch of salt, and cook for 22 to 25 minutes, stirring often, until deep golden, soft and sweet. Do not rush this stage; the onions are the sauce.",
    "Stir in the garlic and thyme for 30 seconds, then pour in the stock and balsamic vinegar. Simmer for about 3 minutes, scraping the pan, until the liquid reduces to a glossy, syrupy coating on the onions.",
    "While the onions finish, season the chicken breasts with the salt and pepper. Heat a separate ovenproof skillet over medium-high heat with a drizzle of oil and sear the chicken for 5 to 6 minutes per side until golden and cooked through to 74°C (165°F) in the thickest part.",
-   "Heat the oven grill (broiler) to 220°C (425°F). Spoon the caramelised onions generously over the chicken in the skillet, covering each breast completely.",
+   "Heat the oven grill (broiler) to 220°C (425°F). Spoon the caramelized onions generously over the chicken in the skillet, covering each breast completely.",
    "Scatter the grated Gruyere over the onions and grill for 3 to 4 minutes, watching closely, until the cheese is melted, bubbling and golden in spots.",
    "Scatter over the parsley and serve at once with crusty bread for the onion juices."
   ],
@@ -696,12 +934,46 @@
    "sodium": "840 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "French onion chicken takes everything people love about French onion soup, the sweet caramelized onions and bubbling Gruyère, and turns it into a main course. Four large onions cook low and slow in butter with a little sugar until deep golden, then stock and balsamic vinegar reduce into a glossy coating. Meanwhile chicken breasts sear in a separate skillet until golden and cooked through, ready to be buried under the onions and a blanket of grated Gruyère. A few minutes under the broiler melts the cheese into golden spots. It serves four in about 56 minutes, with crusty bread for the juices.",
+  "whyTitle": "Why the onions need their time",
+  "whyText": "The onions are the sauce in this dish, so rushing them costs the whole recipe its depth. Twenty-two to 25 minutes over medium-low heat, stirred often, turns sliced onions sweet and deep golden without scorching them bitter. Reducing the stock and balsamic into a syrupy coating concentrates that flavor so it clings to the chicken instead of running off. Grating the Gruyère yourself gives the smoothest, bubbliest melt under the broiler, finishing the soup-like effect on top of each breast.",
+  "faqs": [
+   {
+    "q": "How long do the onions take to caramelize?",
+    "a": "Cook the sliced onions in butter with sugar and salt for 22 to 25 minutes over medium-low heat, stirring often, until deep golden, soft and sweet. Scorched onions turn bitter fast."
+   },
+   {
+    "q": "What temperature should the chicken reach?",
+    "a": "Sear the chicken breasts 5 to 6 minutes per side until golden and cooked through to 74°C (165°F) in the thickest part, before topping them with onions and cheese."
+   },
+   {
+    "q": "Can I use a different cheese than Gruyère?",
+    "a": "Yes. Swiss cheese, Emmental or mozzarella can replace the Gruyère. Grating the cheese yourself gives the smoothest, bubbliest melt under the broiler for 3 to 4 minutes."
+   },
+   {
+    "q": "Can part of this dish be made ahead?",
+    "a": "The onions can be caramelized a day ahead and refrigerated. The rest of the dish, searing the chicken and broiling the cheese, comes together quickly at serving time."
+   },
+   {
+    "q": "How should leftovers be reheated?",
+    "a": "Refrigerate leftovers for up to 3 days in a sealed container. Reheat covered at 180°C (350°F) until the chicken is hot throughout, then broil briefly to refresh the cheese."
+   }
+  ],
+  "imageAlt": "French onion chicken breasts topped with caramelized onions and melted golden Gruyère",
+  "relatedIds": [
+   "tuscan-chicken",
+   "trending-hot-honey-fried-chicken",
+   "sous-vide-chicken-breast",
+   "slow-cooker-creamy-ranch-chicken",
+   "savory-chicken-gizzards",
+   "pulled-chicken-sandwiches"
+  ]
  },
  {
   "id": "garlic-butter-chicken",
   "slug": "garlic-butter-chicken",
-  "title": "Garlic Butter Chicken",
+  "title": "How to Make Garlic Butter Chicken (30 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -720,7 +992,7 @@
    "garlic butter chicken with lemon"
   ],
   "image": "assets/images/recipes/garlic-butter-chicken-generated.svg",
-  "description": "Bite-size chicken thigh pieces seared until golden, then tossed in foaming garlic butter with lemon and parsley for an easy skillet dinner.",
+  "description": "Golden chicken thigh pieces tossed in garlic butter with lemon and parsley make an easy 30-minute skillet dinner. This recipe serves 4 people.",
   "prepTime": "PT12M",
   "cookTime": "PT18M",
   "totalTime": "PT30M",
@@ -746,7 +1018,7 @@
    "Pat the chicken chunks dry with paper towels, then season them all over with the smoked paprika, salt and pepper. Dry, seasoned chicken sears; wet chicken steams.",
    "Heat the olive oil in a large skillet over medium-high heat until shimmering. Add the chicken in a single layer, working in two batches if your pan is small, and cook for 6 to 7 minutes, turning occasionally, until golden on several sides and cooked through to 74°C (165°F).",
    "Reduce the heat to medium-low and add the butter. Let it melt and foam, swirling the pan so it picks up the browned bits from the chicken.",
-   "Stir in the minced garlic and cook for 30 seconds, just until fragrant. Garlic burns quickly, so keep it moving and do not let it colour.",
+   "Stir in the minced garlic and cook for 30 seconds, just until fragrant. Garlic burns quickly, so keep it moving and do not let it color.",
    "Add the lemon juice and zest and toss the chicken through the garlic butter for about 1 minute, until every piece is glossy and coated.",
    "Rest the chicken in the pan off the heat for 2 minutes so the sauce clings, scatter over the parsley, and serve over rice or pasta with every drop of the butter spooned over."
   ],
@@ -780,7 +1052,41 @@
    "sodium": "760 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "When dinner needs to be fast but still feel satisfying, bite-size chicken thighs in garlic butter are hard to beat. The pieces are seasoned with smoked paprika, salt and black pepper, then seared in olive oil until golden on several sides. Butter goes into the same skillet, picking up the browned bits before minced garlic, lemon juice and zest turn it into a glossy sauce. Fresh parsley finishes the pan. Spoon the chicken and every drop of butter over cooked rice or pasta for a complete meal that takes 30 minutes and serves four.",
+  "whyTitle": "Why the chicken browns so well",
+  "whyText": "Patting the chicken dry and seasoning it before it reaches the pan helps the surface sear instead of steam. A single layer, cooked in batches when necessary, gives each piece contact with the hot skillet. Lowering the heat before adding butter and garlic protects the garlic from burning, while lemon added near the end keeps its flavor bright. A short two-minute rest lets the sauce cling to the chicken.",
+  "faqs": [
+   {
+    "q": "How do I know the chicken is cooked?",
+    "a": "Cook it until golden and the thickest pieces reach 165°F."
+   },
+   {
+    "q": "Can I use chicken breast?",
+    "a": "Yes. Use breast chunks and shorten the cooking time by a minute or two."
+   },
+   {
+    "q": "Why add garlic after lowering the heat?",
+    "a": "Garlic burns quickly in a very hot pan; medium-low heat lets it become fragrant in about 30 seconds."
+   },
+   {
+    "q": "What can I serve with it?",
+    "a": "Serve it over cooked rice or pasta with the garlic butter spooned over."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate for up to 3 days, or freeze portions for up to 2 months."
+   }
+  ],
+  "imageAlt": "Golden garlic butter chicken pieces with lemon and parsley in a skillet",
+  "relatedIds": [
+   "lemon-chicken",
+   "herb-butter-chicken-breast",
+   "smoky-glazed-chicken-thighs",
+   "juicy-boneless-chicken-breast",
+   "creamy-soup-baked-chicken",
+   "savory-ground-chicken-skillet"
+  ]
  },
  {
   "id": "ground-chicken-meatballs",
@@ -872,7 +1178,7 @@
  {
   "id": "poppy-seed-chicken-casserole",
   "slug": "poppy-seed-chicken-casserole",
-  "title": "Poppy Seed Chicken Casserole",
+  "title": "How to Make Poppy Seed Chicken Casserole (48 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -891,7 +1197,7 @@
    "family chicken casserole dinner"
   ],
   "image": "assets/images/recipes/poppy-seed-chicken-casserole-generated.svg",
-  "description": "Creamy chicken in a sour cream sauce under a buttery poppy-seed cracker crumb, baked until bubbling at the edges and golden on top.",
+  "description": "Bake poppy seed chicken casserole for 6 in 48 minutes, with creamy sour cream sauce, buttery cracker crumb, lemon, garlic, and parsley for a family dinner.",
   "prepTime": "PT14M",
   "cookTime": "PT34M",
   "totalTime": "PT48M",
@@ -918,7 +1224,7 @@
    "Fold in the cubed cooked chicken until every piece is coated in the creamy sauce, then spread the mixture evenly in the prepared dish.",
    "Stir the crushed crackers, melted butter and poppy seeds together until the crumbs look evenly damp, like wet sand.",
    "Scatter the crumb mixture over the chicken in an even layer, right to the edges, so every serving gets some of the crisp topping.",
-   "Bake for 26 to 30 minutes until the sauce is bubbling at the edges, the crumb is golden and the centre is piping hot, at least 74°C (165°F).",
+   "Bake for 26 to 30 minutes until the sauce is bubbling at the edges, the crumb is golden and the center is piping hot, at least 74°C (165°F).",
    "Rest for 5 minutes so the casserole sets slightly, scatter over the parsley, and serve over rice with steamed greens alongside."
   ],
   "tips": [
@@ -951,7 +1257,41 @@
    "sodium": "1020 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Cooked chicken is folded into a smooth sauce of sour cream, condensed chicken soup, lemon juice, garlic powder, and black pepper. The topping is what gives the casserole its contrast: coarsely crushed buttery crackers mixed with melted butter and poppy seeds until evenly damp. Scattering the crumb edge to edge means every serving gets crisp topping and the sauce does not bubble up through bare spots. Bake until bubbling and golden, rest briefly, then serve over rice with steamed greens. Frozen peas or sweet corn can be folded into the chicken layer.",
+  "whyTitle": "Coarse Crumbs Stay Crisp",
+  "whyText": "Finely ground cracker dust can turn pasty, while a mix of crumbs and small pieces keeps the topping crunchy. Enough melted butter helps the crumb brown instead of leaving dry, pale patches. Spreading it to the edges protects the sauce underneath. Resting the casserole for 5 minutes lets servings hold together, and the center should be at least 165°F. Parsley adds a fresh finish after resting.",
+  "faqs": [
+   {
+    "q": "How long does the casserole take?",
+    "a": "It takes 48 minutes total and serves 6."
+   },
+   {
+    "q": "What temperature should the center reach?",
+    "a": "The center should be piping hot, at least 165°F, with sauce bubbling at the edges."
+   },
+   {
+    "q": "Can I assemble it ahead?",
+    "a": "Yes. Assemble without the topping a day ahead and add the crumb just before baking."
+   },
+   {
+    "q": "What soup substitutions work?",
+    "a": "Cream of mushroom or cream of celery soup can replace condensed chicken soup."
+   },
+   {
+    "q": "How do I reheat leftovers?",
+    "a": "Reheat covered at 350°F until bubbling, then uncover briefly to re-crisp the top. Refrigerate leftovers for up to 3 days."
+   }
+  ],
+  "imageAlt": "Poppy seed chicken casserole with golden buttery cracker topping and parsley",
+  "relatedIds": [
+   "classic-chicken-casserole",
+   "trending-hot-honey-fried-chicken",
+   "slow-cooker-creamy-ranch-chicken",
+   "air-fryer-crispy-chicken-drumsticks",
+   "million-dollar-chicken-casserole",
+   "sous-vide-chicken-breast"
+  ]
  },
  {
   "id": "slow-cooker-creamy-ranch-chicken",
@@ -1072,7 +1412,7 @@
  {
   "id": "mexican-shredded-chicken",
   "slug": "mexican-shredded-chicken",
-  "title": "Mexican Shredded Chicken",
+  "title": "How to Make Mexican Shredded Chicken (44 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1090,7 +1430,7 @@
    "tomato chipotle chicken"
   ],
   "image": "assets/images/recipes/mexican-shredded-chicken-generated.svg",
-  "description": "Chicken thighs simmered in a smoky tomato and chipotle sauce until they fall into strands, ready for tacos, burritos and rice bowls.",
+  "description": "Mexican shredded chicken simmered in smoky chipotle tomato sauce, ready in 44 minutes for tacos or bowls. This versatile recipe serves 6. Great for meal prep.",
   "prepTime": "PT12M",
   "cookTime": "PT32M",
   "totalTime": "PT44M",
@@ -1113,7 +1453,7 @@
    "1 teaspoon fine salt",
    "200 ml (3/4 cup plus 1 tablespoon) chicken stock",
    "1 tablespoon lime juice",
-   "Fresh coriander (cilantro), chopped",
+   "Fresh cilantro, chopped",
    "Warm tortillas and avocado, to serve"
   ],
   "instructions": [
@@ -1123,7 +1463,7 @@
    "Nestle the chicken thighs into the sauce in a single layer, cover, and simmer gently for 22 to 25 minutes, turning once, until the chicken is very tender and reads at least 74°C (165°F).",
    "Shred the chicken directly in the sauce with two forks, pulling it into strands that soak up the smoky tomato liquid.",
    "Simmer uncovered for about 5 minutes until the sauce thickens and clings to the shredded chicken, then stir in the lime juice and taste for salt.",
-   "Scatter over the coriander and serve in warm tortillas with avocado, or spoon over rice for burrito bowls."
+   "Scatter over the cilantro and serve in warm tortillas with avocado, or spoon over rice for burrito bowls."
   ],
   "tips": [
    "Thighs stay juicy through the simmer and shred into the best strands.",
@@ -1155,12 +1495,46 @@
    "sodium": "820 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Mexican shredded chicken turns boneless thighs into strands coated in a smoky tomato and chipotle sauce. Onion softens first, then garlic, smoked paprika, cumin and oregano bloom briefly before tomatoes, chipotles in adobo, stock and salt become the simmering liquid. The chicken cooks gently until very tender, then shreds directly in the pan so it absorbs the sauce instead of leaving flavor behind. A short uncovered simmer thickens the coating, and lime juice and cilantro finish it. Serve in warm tortillas with avocado or over rice; it serves six. Leftovers freeze well for later meals.",
+  "whyTitle": "Why shredding in the sauce matters",
+  "whyText": "Chicken thighs stay juicy through the simmer and pull into strands that hold sauce well. Shredding in the pan keeps those strands in contact with the chipotle tomato liquid. Reducing the sauce after shredding helps it cling instead of pooling in a tortilla. Lime at the end brightens the smoke, and extra adobo can be stirred in if more heat is wanted.",
+  "faqs": [
+   {
+    "q": "How spicy is it?",
+    "a": "It starts with two chipotles; more adobo can be added at the end for heat."
+   },
+   {
+    "q": "Can I use chicken breast?",
+    "a": "Yes. Check it a few minutes earlier so it does not dry out, and cook to 165°F."
+   },
+   {
+    "q": "What can replace chipotles in adobo?",
+    "a": "Chipotle paste, or smoked paprika plus chili powder."
+   },
+   {
+    "q": "How should it be served?",
+    "a": "In warm tortillas with avocado, or over rice for burrito bowls."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "Refrigerate in sauce up to 4 days or freeze portions up to 3 months."
+   }
+  ],
+  "imageAlt": "Mexican shredded chicken in chipotle tomato sauce with cilantro and lime",
+  "relatedIds": [
+   "juicy-shredded-chicken",
+   "tuscan-chicken",
+   "trending-hot-honey-fried-chicken",
+   "sweet-and-sour-chicken",
+   "sous-vide-chicken-breast",
+   "slow-cooker-creamy-ranch-chicken"
+  ]
  },
  {
   "id": "sous-vide-chicken-breast",
   "slug": "sous-vide-chicken-breast",
-  "title": "Sous Vide Chicken Breast",
+  "title": "How to Make Sous Vide Chicken Breast (1 Hour 40 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1179,7 +1553,7 @@
    "meal prep chicken breast"
   ],
   "image": "assets/images/recipes/sous-vide-chicken-breast-generated.svg",
-  "description": "Chicken breasts cooked gently in a 65°C (150°F) water bath with garlic, thyme and lemon, then finished with a quick golden butter sear.",
+  "description": "Cook sous vide chicken breast at 150°F with garlic, thyme, and lemon, then finish with a butter sear. It takes 1 hour 40 minutes and serves 4 people.",
   "prepTime": "PT10M",
   "cookTime": "PT1H30M",
   "totalTime": "PT1H40M",
@@ -1203,9 +1577,9 @@
   "instructions": [
    "Season the chicken breasts all over with the salt and pepper. Place them in sous vide bags in a single layer with the olive oil, smashed garlic, thyme sprigs and lemon slices, then seal the bags removing as much air as possible, using a vacuum sealer or the water displacement method.",
    "Heat a water bath with a sous vide circulator to 65°C (150°F). Once it reaches temperature, submerge the bags fully, making sure the chicken stays below the surface and the bags do not block the circulator.",
-   "Cook for 1 1/2 hours. Holding the chicken at 65°C (150°F) for the full time pasteurises it while keeping it juicy; do not shorten the bath. For a firmer, more traditional texture, cook at 68°C (155°F) instead.",
+   "Cook for 1 1/2 hours. Holding the chicken at 65°C (150°F) for the full time pasteurizes it while keeping it juicy; do not shorten the bath. For a firmer, more traditional texture, cook at 68°C (155°F) instead.",
    "Lift the chicken from the bags, discard the bag juices and aromatics, and pat the breasts very dry with paper towels. A dry surface is what browns in the pan.",
-   "Heat a skillet over high heat, add the butter, and when it foams sear the chicken for about 1 minute per side until golden. You are only colouring the outside now; the inside is already cooked.",
+   "Heat a skillet over high heat, add the butter, and when it foams sear the chicken for about 1 minute per side until golden. You are only coloring the outside now; the inside is already cooked.",
    "Rest the chicken for 5 minutes, slice thickly against the grain, scatter over the parsley, and serve with asparagus and lemon wedges."
   ],
   "tips": [
@@ -1214,7 +1588,7 @@
    "Use the full 1 1/2 hours at 65°C (150°F); the holding time is part of the safety of this method."
   ],
   "commonMistakes": [
-   "Shortening the water bath, which leaves the centre undercooked for this temperature.",
+   "Shortening the water bath, which leaves the center undercooked for this temperature.",
    "Searing wet chicken straight from the bag and getting a pale, steamed surface.",
    "Crowding several breasts into one bag so they overlap and cook unevenly."
   ],
@@ -1238,7 +1612,41 @@
    "sodium": "680 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Sous vide chicken breast cooks gently in a 150°F water bath with olive oil, smashed garlic, thyme, and lemon slices, then gets a quick butter sear for color. The method suits cooks who want evenly cooked, juicy chicken for dinner, salads, or sandwiches. The recipe takes 1 hour 40 minutes and serves 4, including 1 1/2 hours in the bath. Keeping the breasts in a single layer helps them cook evenly, and patting them very dry before searing is essential for browning. Slice against the grain and serve with asparagus and lemon wedges. The sliced chicken also works cold in salads and sandwiches straight from the refrigerator.",
+  "whyTitle": "Gentle cooking, quick golden finish",
+  "whyText": "The long, controlled bath is the point of this recipe: holding the chicken at 150°F for the full time pasteurizes it while keeping the meat juicy. Do not shorten that stage. For a firmer, more traditional texture, the recipe gives 155°F as an alternative. The final minute per side in foaming butter only colors the outside, so a dry surface matters more than extra pan time. Parsley, lemon, and asparagus keep the plate bright.",
+  "faqs": [
+   {
+    "q": "Can I shorten the sous vide cooking time?",
+    "a": "No. Cook for the full 1 1/2 hours at 150°F; the holding time is part of the safety of this method."
+   },
+   {
+    "q": "What if I prefer firmer chicken?",
+    "a": "Cook it at 155°F instead of 150°F for a firmer, more traditional texture."
+   },
+   {
+    "q": "Can I use chicken thighs?",
+    "a": "Yes. Use thighs and cook them for 2 hours at the same temperature."
+   },
+   {
+    "q": "How long does cooked chicken keep?",
+    "a": "Refrigerate it in a sealed container for up to 3 days. Unopened cooked bags chilled quickly in iced water keep up to 5 days."
+   },
+   {
+    "q": "Why did my chicken not brown?",
+    "a": "It was probably wet from the bag. Pat the breasts very dry before searing in foaming butter."
+   }
+  ],
+  "imageAlt": "Sliced sous vide chicken breast with a golden butter-seared surface, parsley, lemon, and asparagus",
+  "relatedIds": [
+   "juicy-boneless-chicken-breast",
+   "herb-butter-chicken-breast",
+   "air-fryer-crispy-chicken-drumsticks",
+   "slow-cooker-creamy-ranch-chicken",
+   "pulled-chicken-sandwiches",
+   "healthy-grilled-chicken-breast"
+  ]
  },
  {
   "id": "air-fryer-crispy-chicken-drumsticks",
@@ -1363,7 +1771,7 @@
  {
   "id": "baked-parmesan-chicken-tenders",
   "slug": "baked-parmesan-chicken-tenders",
-  "title": "Baked Parmesan Chicken Tenders",
+  "title": "How to Make Baked Parmesan Chicken Tenders (33 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1382,7 +1790,7 @@
    "oven crispy chicken tenders"
   ],
   "image": "assets/images/recipes/baked-parmesan-chicken-tenders-generated.svg",
-  "description": "Chicken tenderloins in a crisp Parmesan and panko crust, baked on a rack until deep golden and served with a warm garlic marinara dip.",
+  "description": "Bake Parmesan chicken tenders for 4 in 33 minutes, with a crisp panko crust, Italian herbs, garlic, and warm marinara for dipping for a family-friendly dinner.",
   "prepTime": "PT15M",
   "cookTime": "PT18M",
   "totalTime": "PT33M",
@@ -1393,7 +1801,7 @@
   "difficulty": "Easy",
   "ingredients": [
    "600 g (1 lb 5 oz) chicken tenderloins",
-   "60 g (1/2 cup) plain flour (all-purpose flour)",
+   "60 g (1/2 cup) all-purpose flour",
    "2 eggs, beaten",
    "130 g (2 cups) panko breadcrumbs",
    "70 g (3/4 cup) finely grated Parmesan",
@@ -1424,7 +1832,7 @@
   "commonMistakes": [
    "Skipping the flour stage, so the egg and crumbs slide off the chicken.",
    "Crowding the tray so the tenders steam against each other.",
-   "Baking past 74°C (165°F) while chasing colour and drying the chicken out."
+   "Baking past 74°C (165°F) while chasing color and drying the chicken out."
   ],
   "substitutions": [
    "Cut chicken breast into strips if tenderloins are unavailable.",
@@ -1446,12 +1854,46 @@
    "sodium": "860 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chicken tenderloins get a thick, even crust from a three-step coating of flour, beaten egg, and panko mixed with Parmesan, Italian herbs, garlic powder, salt, and pepper. Baking them on a rack lets air circulate underneath, so the underside crisps instead of steaming against the tray. A generous spray of oil helps the panko turn deep golden in the oven. While the tenders bake, tomato passata simmers with garlic into a warm marinara dip. Parsley finishes the platter. Honey mustard or ranch can stand in for the marinara dip. Serve hot.",
+  "whyTitle": "Flour, Egg, Then Firmly Pressed Panko",
+  "whyText": "Skipping the flour stage can make the egg and crumbs slide off the chicken. Pressing the panko mixture firmly onto every side builds the crust that defines these tenders. Space on the rack and oil spray help both sides brown. Baking to 165°F in the thickest tender is the goal; cooking far past that while chasing color can dry the chicken.",
+  "faqs": [
+   {
+    "q": "How long do the tenders take?",
+    "a": "They take 33 minutes total and serve 4."
+   },
+   {
+    "q": "Why bake them on a rack?",
+    "a": "A rack lets air circulate underneath so the underside stays crisp."
+   },
+   {
+    "q": "What temperature should the chicken reach?",
+    "a": "The thickest tender should read 165°F."
+   },
+   {
+    "q": "Can I use chicken breast instead of tenderloins?",
+    "a": "Yes. Cut chicken breast into strips if tenderloins are unavailable."
+   },
+   {
+    "q": "How do I re-crisp leftovers?",
+    "a": "Reheat at 400°F for 6 to 8 minutes until hot throughout. Refrigerate leftovers for up to 3 days."
+   }
+  ],
+  "imageAlt": "Baked Parmesan panko chicken tenders with marinara dip",
+  "relatedIds": [
+   "parmesan-crusted-chicken",
+   "savory-ground-chicken-skillet",
+   "lemon-chicken",
+   "juicy-boneless-chicken-breast",
+   "herb-butter-chicken-breast",
+   "tuscan-chicken"
+  ]
  },
  {
   "id": "bang-bang-chicken",
   "slug": "bang-bang-chicken",
-  "title": "Bang Bang Chicken",
+  "title": "How to Make Bang Bang Chicken (34 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1469,7 +1911,7 @@
    "restaurant style bang bang chicken"
   ],
   "image": "assets/images/recipes/bang-bang-chicken-generated.svg",
-  "description": "Crispy fried chicken pieces tossed at the last moment in a creamy, sweet and spicy bang bang sauce, served over lettuce with rice.",
+  "description": "Make bang bang chicken with crisp fried pieces tossed in creamy sweet chili, hot sauce, honey, and lime. Ready in 34 minutes, this recipe serves 4 people.",
   "prepTime": "PT16M",
   "cookTime": "PT18M",
   "totalTime": "PT34M",
@@ -1485,7 +1927,7 @@
    "1/2 teaspoon black pepper",
    "Neutral oil, for frying",
    "120 g (1/2 cup) mayonnaise",
-   "3 tablespoons sweet chilli sauce",
+   "3 tablespoons sweet chili sauce",
    "1 to 2 tablespoons hot sauce",
    "1 tablespoon honey",
    "1 tablespoon lime juice",
@@ -1497,7 +1939,7 @@
    "Toss the chicken chunks with the cornstarch, salt and pepper until every piece is evenly coated, then rest them for 10 minutes so the coating hydrates and clings.",
    "Pour about 2.5 cm (1 inch) of oil into a deep, heavy pan and heat it to 175°C (350°F).",
    "Fry the chicken in batches without crowding for 5 to 6 minutes, turning once, until crisp and golden and cooked through to 74°C (165°F). Drain on a rack while you fry the rest, letting the oil return to temperature between batches.",
-   "Whisk the mayonnaise, sweet chilli sauce, hot sauce, honey and lime juice in a large bowl until smooth and glossy. Taste and adjust the heat and lime to your liking.",
+   "Whisk the mayonnaise, sweet chili sauce, hot sauce, honey and lime juice in a large bowl until smooth and glossy. Taste and adjust the heat and lime to your liking.",
    "Add the hot fried chicken to the sauce and toss quickly, just before serving, so every piece is coated but the crust stays crisp.",
    "Pile the chicken over shredded lettuce with rice alongside, scatter over the spring onions and sesame seeds, and serve at once."
   ],
@@ -1531,7 +1973,41 @@
    "sodium": "940 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Bang bang chicken coats chunks of chicken thigh in seasoned cornstarch, fries them until crisp and golden, then tosses them at the last moment in a creamy sauce of mayonnaise, sweet chili sauce, hot sauce, honey, and lime juice. Served over shredded lettuce with rice, green onions, and sesame seeds, it makes a lively weeknight dinner. The recipe takes 34 minutes and serves 4. Resting the coated chicken for 10 minutes helps the crust cling, and frying in batches at 350°F keeps the coating crisp instead of steamed. Extra sauce can be adjusted with more lime or hot sauce before the chicken is added.",
+  "whyTitle": "Sauce at the last moment",
+  "whyText": "The timing of the sauce is what protects the crust: toss the hot chicken just before serving so each piece is glossy but still crisp. Sweet chili sauce and honey balance the heat, mayonnaise gives the sauce body, and lime keeps it from tasting heavy. Taste and adjust the hot sauce and lime before adding the chicken. Shredded lettuce adds cool crunch under the warm pieces, while rice makes the dish a complete meal. Serve immediately for the best contrast.",
+  "faqs": [
+   {
+    "q": "Can I air-fry bang bang chicken?",
+    "a": "Yes. Air-fry the coated chicken at 400°F for 12 to 14 minutes, spraying it with oil, then toss in sauce."
+   },
+   {
+    "q": "What temperature should the chicken reach?",
+    "a": "Fry it until crisp, golden, and cooked through to 165°F."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Store chicken and sauce separately in the refrigerator for up to 3 days. Re-crisp the chicken at 400°F for 8 minutes before saucing."
+   },
+   {
+    "q": "Can I use chicken breast?",
+    "a": "Yes. Use breast chunks and fry them for about a minute less, checking that they reach 165°F."
+   },
+   {
+    "q": "Can bang bang chicken be frozen?",
+    "a": "Freezing the sauced chicken is not recommended because the coating loses its crispness."
+   }
+  ],
+  "imageAlt": "Crisp bang bang chicken coated in creamy sauce, topped with green onions and sesame seeds over lettuce",
+  "relatedIds": [
+   "sous-vide-chicken-breast",
+   "slow-cooker-creamy-ranch-chicken",
+   "pulled-chicken-sandwiches",
+   "juicy-boneless-chicken-breast",
+   "honey-chicken",
+   "air-fryer-crispy-chicken-drumsticks"
+  ]
  },
  {
   "id": "garlic-herb-cheese-chicken",

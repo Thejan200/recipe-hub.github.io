@@ -2,7 +2,7 @@
  {
   "id": "chicken-pot-pie-with-biscuits",
   "slug": "chicken-pot-pie-with-biscuits",
-  "title": "Chicken Pot Pie with Biscuits",
+  "title": "How to Make Chicken Pot Pie with Biscuits (1 Hour 5 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -22,7 +22,7 @@
    "chicken pot pie from scratch"
   ],
   "image": "assets/images/recipes/chicken-pot-pie-with-biscuits-generated.svg",
-  "description": "A creamy chicken and vegetable filling baked under golden buttermilk biscuits that soak up a little of the sauce as they cook.",
+  "description": "Make chicken pot pie with biscuits over creamy chicken, carrots, celery, peas, and thyme filling. It takes 1 hour 5 minutes and serves 6 people.",
   "prepTime": "PT25M",
   "cookTime": "PT40M",
   "totalTime": "PT1H5M",
@@ -87,12 +87,46 @@
    "sodium": "780 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chicken pot pie with biscuits bakes a creamy filling of cooked chicken, onion, carrots, celery, garlic, peas, and thyme under eight golden buttermilk biscuits. The biscuits sit directly on the hot filling, absorbing a little sauce underneath while their tops brown. The recipe takes 1 hour 5 minutes and serves 6, making it a comforting one-dish dinner. Keeping the filling bubbling before adding the biscuits helps their bases cook through, and handling the dough as little as possible keeps the crumb tender. Diced potato or sweet corn can be added with the peas for a heartier filling.",
+  "whyTitle": "Hot filling, tender biscuits",
+  "whyText": "Cold butter rubbed into self-raising flour creates coarse crumbs that bake into tender biscuits, especially when the cutter is pressed straight down without twisting. Small gaps between biscuits let steam escape and help them cook evenly. The filling needs bold seasoning because the biscuit topping is mild, and the sauce should be thick enough for the biscuits to sit on top rather than sink. Rest briefly, then spoon a biscuit and plenty of filling into each bowl.",
+  "faqs": [
+   {
+    "q": "Can I freeze chicken pot pie with biscuits?",
+    "a": "Freeze the filling on its own for up to 2 months and make fresh biscuits when serving."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "Refrigerate leftovers in a covered container for up to 3 days. Reheat covered at 350°F until bubbling hot throughout."
+   },
+   {
+    "q": "Why put biscuits on hot filling?",
+    "a": "Hot filling helps the biscuit bases cook through instead of staying doughy underneath."
+   },
+   {
+    "q": "What chicken can I use?",
+    "a": "Use cooked cubed chicken, leftover roast chicken, or rotisserie chicken."
+   },
+   {
+    "q": "Can I swap the cream?",
+    "a": "Yes. Use whole milk instead of cream and simmer a minute longer to thicken the sauce."
+   }
+  ],
+  "imageAlt": "Chicken pot pie topped with golden buttermilk biscuits over creamy vegetable filling",
+  "relatedIds": [
+   "easy-chicken-pot-pie",
+   "sous-vide-chicken-breast",
+   "slow-cooker-chicken-and-dressing",
+   "sheet-pan-chicken-fajitas",
+   "bone-in-chicken-breast-with-garlic-butter",
+   "air-fryer-crispy-chicken-drumsticks"
+  ]
  },
  {
   "id": "creamy-chicken-pot-pie-soup",
   "slug": "creamy-chicken-pot-pie-soup",
-  "title": "Creamy Chicken Pot Pie Soup",
+  "title": "How to Make Creamy Chicken Pot Pie Soup (53 Minutes)",
   "status": "draft",
   "category": "Soup",
   "tags": [
@@ -112,7 +146,7 @@
    "homemade chicken pot pie soup"
   ],
   "image": "assets/images/recipes/creamy-chicken-pot-pie-soup-generated.svg",
-  "description": "All the flavours of a chicken pot pie in a creamy, spoonable soup, finished with a crisp puff pastry disc for dunking.",
+  "description": "Make creamy chicken pot pie soup with potatoes, carrots, peas, thyme, and a crisp puff pastry disc. It takes 53 minutes and serves 6 for a cozy dinner.",
   "prepTime": "PT15M",
   "cookTime": "PT38M",
   "totalTime": "PT53M",
@@ -129,7 +163,7 @@
    "3 celery stalks, diced",
    "400 g (14 oz) potatoes, cubed",
    "4 garlic cloves, minced",
-   "1.2 litres (5 cups) chicken stock",
+   "1.2 liters (5 cups) chicken stock",
    "250 ml (1 cup) cream",
    "150 g (1 cup) frozen peas",
    "1 teaspoon dried thyme",
@@ -154,8 +188,8 @@
   ],
   "commonMistakes": [
    "Boiling the soup hard after adding cream, which can make it split.",
-   "Adding the peas too early so they lose their colour and sweetness.",
-   "Skipping the browning step and losing the savoury base flavour."
+   "Adding the peas too early so they lose their color and sweetness.",
+   "Skipping the browning step and losing the savory base flavor."
   ],
   "substitutions": [
    "Use chicken breast instead of thigh and simmer just until it reaches 74°C (165°F).",
@@ -177,7 +211,41 @@
    "sodium": "720 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Creamy chicken pot pie soup turns the familiar filling into a spoonable bowl with chicken thigh chunks, onion, carrots, celery, potatoes, garlic, thyme, peas, stock, and cream. A crisp puff pastry disc floats on each serving for dunking, giving the soup its pot pie character without lining a pie dish. The recipe takes 53 minutes and serves 6. Browning the chicken first and scraping up the browned bits builds a savory base, while cornstarch whisked into cold cream thickens the soup smoothly. Add the peas near the end so they keep their color and sweetness. Even potato cubes help every spoonful cook at the same pace in the broth.",
+  "whyTitle": "Pot pie comfort, served by the spoonful",
+  "whyText": "The pastry disc matters because it provides the crisp, buttery contrast that makes pot pie satisfying, so bake it until properly golden rather than pale. Potatoes make the soup hearty, carrots and celery add sweetness and structure, and thyme ties the vegetables to the chicken. Avoid boiling hard after adding cream, which can split the soup. Ladle into warm bowls, add a pastry disc to each, and scatter parsley over the top before serving immediately while the pastry is crisp.",
+  "faqs": [
+   {
+    "q": "Can I freeze creamy chicken pot pie soup?",
+    "a": "Yes. Freeze the soup without pastry for up to 2 months and bake fresh pastry discs when serving."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "Refrigerate the soup without pastry for up to 3 days. Reheat gently until steaming hot, without boiling."
+   },
+   {
+    "q": "Can I use chicken breast?",
+    "a": "Yes. Simmer breast just until it reaches 165°F in the thickest piece."
+   },
+   {
+    "q": "What can replace puff pastry discs?",
+    "a": "Warm biscuits or crusty bread can be served instead for dunking."
+   },
+   {
+    "q": "Why whisk cornstarch into cold cream?",
+    "a": "Mixing it into cold cream first helps prevent lumps when the mixture is added to the hot soup."
+   }
+  ],
+  "imageAlt": "Creamy chicken pot pie soup with vegetables, parsley, and a golden puff pastry disc",
+  "relatedIds": [
+   "classic-chicken-noodle-soup",
+   "slow-cooker-chicken-soup",
+   "chicken-and-dumpling-soup",
+   "chicken-tortilla-soup",
+   "creamy-tomato-soup",
+   "chicken-noodle-soup"
+  ]
  },
  {
   "id": "general-tsos-chicken",
@@ -272,7 +340,7 @@
  {
   "id": "mediterranean-lemon-olive-chicken",
   "slug": "mediterranean-lemon-olive-chicken",
-  "title": "Mediterranean Lemon-Olive Chicken",
+  "title": "How to Make Mediterranean Lemon-Olive Chicken (53 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -292,7 +360,7 @@
    "roasted chicken with olives"
   ],
   "image": "assets/images/recipes/mediterranean-lemon-olive-chicken-generated.svg",
-  "description": "Golden chicken thighs roasted with olives, cherry tomatoes and lemon, served over couscous that catches the pan juices.",
+  "description": "Roast Mediterranean lemon-olive chicken for 4 in 53 minutes, with cherry tomatoes, green olives, red onion, garlic, and couscous for a bright one-pan dinner.",
   "prepTime": "PT15M",
   "cookTime": "PT38M",
   "totalTime": "PT53M",
@@ -336,7 +404,7 @@
    "Throwing away the pan juices instead of spooning them over the couscous."
   ],
   "substitutions": [
-   "Use kalamata olives instead of green for a deeper, saltier flavour.",
+   "Use kalamata olives instead of green for a deeper, saltier flavor.",
    "Swap couscous for rice, bulgur or crusty bread to catch the juices.",
    "Boneless thighs work too; start checking them 8 minutes earlier."
   ],
@@ -355,12 +423,46 @@
    "sodium": "920 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chicken thighs roast with cherry tomatoes, green olives, red onion, lemon slices, and garlic until the skin is crisp and the tomatoes burst. Smoked paprika, oregano, salt, and pepper season the chicken, with some rubbed under the skin. While the chicken rests, couscous hydrates in hot chicken stock and is fluffed with a fork to separate the grains. Serving the chicken and vegetables over the couscous lets the lemony pan juices soak into the base instead of being left behind in the pan. Kalamata olives make the pan juices deeper and saltier than green.",
+  "whyTitle": "Pan Juices Belong on the Couscous",
+  "whyText": "Dry skin, a hot oven, and space between thighs help the chicken roast rather than steam. Keeping the skin side up for the whole cooking time supports browning. Couscous should hydrate covered without stirring, which can make it gummy, then be fluffed with a fork. The chicken is ready when the thickest part reaches 165°F without touching bone. Spoon every drop of juice over the top.",
+  "faqs": [
+   {
+    "q": "How long does this chicken dinner take?",
+    "a": "It takes 53 minutes total and serves 4."
+   },
+   {
+    "q": "What temperature should the chicken reach?",
+    "a": "The thickest part should reach 165°F without the thermometer touching bone."
+   },
+   {
+    "q": "Can I use different olives?",
+    "a": "Yes. Kalamata olives give a deeper, saltier flavor than green olives."
+   },
+   {
+    "q": "What can replace couscous?",
+    "a": "Rice, bulgur, or crusty bread can catch the pan juices instead."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate chicken and couscous separately for up to 3 days."
+   }
+  ],
+  "imageAlt": "Mediterranean lemon-olive chicken thighs over couscous with tomatoes",
+  "relatedIds": [
+   "lemon-oregano-chicken-and-potatoes",
+   "mediterranean-chicken-breast",
+   "tuscan-chicken",
+   "thin-sliced-chicken-piccata",
+   "perfect-roast-chicken",
+   "juicy-boneless-chicken-breast"
+  ]
  },
  {
   "id": "mississippi-style-ranch-chicken",
   "slug": "mississippi-style-ranch-chicken",
-  "title": "Mississippi-Style Ranch Chicken",
+  "title": "How to Make Mississippi-Style Ranch Chicken (4 Hours 40 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -380,7 +482,7 @@
    "creamy slow cooker chicken"
   ],
   "image": "assets/images/recipes/mississippi-style-ranch-chicken-generated.svg",
-  "description": "Tangy, buttery slow-cooker chicken with pepperoncini peppers, shredded into a creamy ranch sauce for serving over mashed potatoes.",
+  "description": "Mississippi-style ranch chicken slow-cooked with pepperoncini and cream cheese sauce. Ready in 4 hours 40 minutes, this creamy dinner serves 6 over mash.",
   "prepTime": "PT10M",
   "cookTime": "PT4H30M",
   "totalTime": "PT4H40M",
@@ -440,12 +542,46 @@
    "sodium": "1240 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Ranch seasoning, garlic powder and black pepper go directly over the chicken in the slow cooker, while butter, cream cheese, pepperoncini peppers, brine and stock are added around it so the seasoning stays put. After hours on low, the chicken should shred easily with two forks right in the pot. Stirring melts the cream cheese into the cooking liquid, turning it into a smooth, tangy sauce that coats every strand. A short stand with the lid off lets the sauce thicken slightly. Parsley and extra pepperoncini finish servings spooned over mashed potatoes.",
+  "whyTitle": "Why no extra salt is needed up front",
+  "whyText": "Ranch seasoning mix and pepperoncini brine both bring salt, so tasting before adding more keeps the sauce balanced. Chicken thighs stay juicier than breast over the long cooking time, though either can be used. Keeping the lid on holds heat and moisture in the pot. Shredding in the sauce, rather than on a board, means the chicken absorbs flavor and the cream cheese melts evenly through the liquid.",
+  "faqs": [
+   {
+    "q": "How long does it cook?",
+    "a": "Cook on low for about 4 1/2 hours or on high for about 2 1/2 hours, until the chicken shreds easily and reaches at least 165°F."
+   },
+   {
+    "q": "Should I add salt?",
+    "a": "Taste first. The ranch mix and pepperoncini brine are already salty, so extra salt may not be needed."
+   },
+   {
+    "q": "What can I serve it over?",
+    "a": "Mashed potatoes are the recipe's serving choice, but rice, noodles or soft rolls also work."
+   },
+   {
+    "q": "What if I cannot find pepperoncini?",
+    "a": "Mild banana peppers can be used instead of pepperoncini."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate in the sauce for up to 3 days, or freeze portions in sauce for up to 2 months."
+   }
+  ],
+  "imageAlt": "Creamy shredded ranch chicken with pepperoncini peppers served over mashed potatoes",
+  "relatedIds": [
+   "slow-cooker-creamy-ranch-chicken",
+   "slow-cooker-chicken-and-dressing",
+   "crockpot-honey-garlic-chicken",
+   "chicken-pot-pie-with-biscuits",
+   "smoky-glazed-chicken-thighs",
+   "slow-cooker-chicken-soup"
+  ]
  },
  {
   "id": "lemon-oregano-chicken-and-potatoes",
   "slug": "lemon-oregano-chicken-and-potatoes",
-  "title": "Lemon-Oregano Chicken and Potatoes",
+  "title": "How to Make Lemon-Oregano Chicken and Potatoes (1 Hour 5 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -465,7 +601,7 @@
    "family chicken tray bake"
   ],
   "image": "assets/images/recipes/lemon-oregano-chicken-and-potatoes-generated.svg",
-  "description": "Greek-style chicken roasted with lemony potato wedges that crisp at the edges and turn silky where they catch the juices.",
+  "description": "Roast lemon-oregano chicken and potatoes for 4 in 1 hour 5 minutes, with garlic, olive oil, lemon juice, stock, and crisp potato edges for a complete one-pan dinner.",
   "prepTime": "PT15M",
   "cookTime": "PT50M",
   "totalTime": "PT1H5M",
@@ -508,7 +644,7 @@
   "substitutions": [
    "Use chicken drumsticks or a mix of thighs and drumsticks.",
    "Add wedges of red onion or whole garlic cloves to the pan.",
-   "Swap half the lemon juice for orange juice for a softer citrus flavour."
+   "Swap half the lemon juice for orange juice for a softer citrus flavor."
   ],
   "storage": [
    "Refrigerate leftovers for up to 3 days.",
@@ -525,12 +661,46 @@
    "sodium": "860 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chicken thighs and potato wedges share one pan in this Greek-style dinner, but they need the same lemony seasoning in two parts. Olive oil, lemon juice, garlic, oregano, salt, and pepper coat the potatoes first, with chicken stock poured around them. The thighs are coated in the remaining mixture and nestled skin-side up among the potatoes with lemon slices. Roasting at 410°F crisps the chicken skin and potato edges while the centers turn tender. A short rest lets the pan juices settle before serving. A tomato and cucumber salad adds a fresh contrast alongside it.",
+  "whyTitle": "One Layer Lets Potatoes Crisp",
+  "whyText": "Potatoes piled on top of each other steam and stay pale, so a single layer in a large pan matters. Turning the potatoes once exposes another side to the heat, while leaving chicken skin-side up throughout protects its crisp surface. Fresh lemon juice gives the pan sauce its brightness. The chicken is done when the thickest part reaches 165°F. Resting helps the juices settle before serving.",
+  "faqs": [
+   {
+    "q": "How long does this dinner take?",
+    "a": "It takes 1 hour 5 minutes total and serves 4."
+   },
+   {
+    "q": "What temperature should the chicken reach?",
+    "a": "The thickest part of the chicken should reach 165°F."
+   },
+   {
+    "q": "Can I use drumsticks instead of thighs?",
+    "a": "Yes. Drumsticks or a mix of thighs and drumsticks can be used."
+   },
+   {
+    "q": "What can be added to the pan?",
+    "a": "Red onion wedges or whole garlic cloves can roast with the chicken and potatoes."
+   },
+   {
+    "q": "How do I reheat leftovers?",
+    "a": "Reheat at 375°F until the chicken reaches 165°F and the potatoes crisp again. Refrigerate leftovers for up to 3 days."
+   }
+  ],
+  "imageAlt": "Lemon-oregano roasted chicken thighs with potato wedges and lemon slices",
+  "relatedIds": [
+   "perfect-roast-chicken",
+   "chicken-sausage-and-peppers",
+   "tuscan-chicken",
+   "thin-sliced-chicken-piccata",
+   "sweet-and-sour-chicken",
+   "sous-vide-chicken-breast"
+  ]
  },
  {
   "id": "garlic-herb-grilled-chicken-breast",
   "slug": "garlic-herb-grilled-chicken-breast",
-  "title": "Garlic-Herb Grilled Chicken Breast",
+  "title": "How to Make Garlic-Herb Grilled Chicken Breast (58 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -550,7 +720,7 @@
    "grilled chicken for salads"
   ],
   "image": "assets/images/recipes/garlic-herb-grilled-chicken-breast-generated.svg",
-  "description": "Chicken breast in a garlic, herb and lemon marinade, grilled until charred at the edges and juicy in the middle.",
+  "description": "Garlic-herb grilled chicken breast marinated with lemon, rosemary, thyme and smoked paprika. Ready in 58 minutes, this grilled dinner serves 4 with vegetables.",
   "prepTime": "PT42M",
   "cookTime": "PT16M",
   "totalTime": "PT58M",
@@ -586,7 +756,7 @@
    "Resting before slicing keeps the juices in the meat."
   ],
   "commonMistakes": [
-   "Grilling straight from the fridge, which cooks the outside before the centre.",
+   "Grilling straight from the fridge, which cooks the outside before the center.",
    "Moving the chicken too soon and tearing the surface.",
    "Slicing immediately so the juices run onto the board."
   ],
@@ -610,12 +780,46 @@
    "sodium": "640 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Olive oil, lemon juice, grated garlic, rosemary, thyme, smoked paprika, salt and pepper make a marinade that coats the chicken breasts on all sides. Thirty minutes is the minimum in the refrigerator, and the recipe allows up to 4 hours. Before grilling, excess marinade is shaken off so the surface chars instead of steaming, and the leftover marinade is discarded. Each side grills undisturbed for 6 to 7 minutes, which is how the grill marks form. After a short rest, the chicken is sliced against the grain and served with lemon wedges and grilled vegetables.",
+  "whyTitle": "Why shaking off the marinade matters",
+  "whyText": "A wet surface steams before it can char, so removing the excess helps the chicken brown and take on grill marks. Leaving the first side untouched gives those marks time to form. Discarding the used marinade is a food-safety step, not a flavor loss, since the chicken has already absorbed what it needs. Slicing against the grain after resting keeps each piece tender.",
+  "faqs": [
+   {
+    "q": "How long should the chicken marinate?",
+    "a": "Marinate in the refrigerator for 30 minutes to 4 hours, turning the breasts so they are coated on all sides."
+   },
+   {
+    "q": "How long does it grill?",
+    "a": "Grill over medium-high heat for 6 to 7 minutes per side, until the thickest part reaches 165°F."
+   },
+   {
+    "q": "Why discard the leftover marinade?",
+    "a": "The marinade has been in contact with raw chicken, so it is discarded rather than reused as a sauce."
+   },
+   {
+    "q": "What herbs can replace rosemary and thyme?",
+    "a": "Oregano or Italian seasoning can be used instead, and lime juice can replace the lemon juice."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate cooked chicken for up to 3 days. Marinated raw chicken can be frozen for up to 2 months."
+   }
+  ],
+  "imageAlt": "Sliced garlic-herb grilled chicken breast with grill marks, lemon wedges and grilled vegetables",
+  "relatedIds": [
+   "juicy-shredded-chicken",
+   "herb-butter-chicken-breast",
+   "sous-vide-chicken-breast",
+   "healthy-grilled-chicken-breast",
+   "chicken-and-sweet-potato-skillet",
+   "savory-ground-chicken-skillet"
+  ]
  },
  {
   "id": "ground-chicken-lettuce-cups",
   "slug": "ground-chicken-lettuce-cups",
-  "title": "Ground Chicken Lettuce Cups",
+  "title": "How to Make Ground Chicken Lettuce Cups (29 Minutes)",
   "status": "draft",
   "category": "Appetizer",
   "tags": [
@@ -635,7 +839,7 @@
    "low carb chicken wraps"
   ],
   "image": "assets/images/recipes/ground-chicken-lettuce-cups-generated.svg",
-  "description": "Savoury ground chicken with water chestnuts, ginger and carrot, spooned into crisp lettuce cups with sesame and spring onions.",
+  "description": "Make ground chicken lettuce cups for 4 in 29 minutes, with water chestnuts, ginger, carrot, soy, hoisin-style sauce, sesame, and green onions.",
   "prepTime": "PT15M",
   "cookTime": "PT14M",
   "totalTime": "PT29M",
@@ -655,18 +859,18 @@
    "1 tablespoon hoisin-style sauce",
    "1 tablespoon rice vinegar",
    "1 teaspoon sesame oil",
-   "1 teaspoon chilli sauce",
+   "1 teaspoon chili sauce",
    "12 crisp lettuce leaves",
-   "3 spring onions, sliced",
+   "3 green onions, sliced",
    "Sesame seeds, to serve"
   ],
   "instructions": [
    "Heat the oil in a wok or large frying pan over high heat. Add the ground chicken in an even layer and leave it undisturbed for 3 minutes so it browns properly.",
    "Break the chicken into small crumbles and cook for about 5 minutes more, stirring, until no pink remains and it reaches 74°C (165°F).",
    "Add the garlic, ginger and carrot and stir-fry for 2 minutes until the carrot softens slightly and everything smells fragrant.",
-   "Stir in the water chestnuts, soy sauce, hoisin-style sauce, rice vinegar, sesame oil and chilli sauce. Cook for 2 minutes, tossing, until the mixture looks glossy and the sauce clings to the chicken.",
-   "Taste and adjust with a little more soy for salt, vinegar for tang or chilli sauce for heat.",
-   "Spoon the warm filling into the lettuce leaves, top with spring onions and sesame seeds, and serve straight away to eat with your hands."
+   "Stir in the water chestnuts, soy sauce, hoisin-style sauce, rice vinegar, sesame oil and chili sauce. Cook for 2 minutes, tossing, until the mixture looks glossy and the sauce clings to the chicken.",
+   "Taste and adjust with a little more soy for salt, vinegar for tang or chili sauce for heat.",
+   "Spoon the warm filling into the lettuce leaves, top with green onions and sesame seeds, and serve straight away to eat with your hands."
   ],
   "tips": [
    "Let the chicken sit before stirring so it browns instead of steaming.",
@@ -698,12 +902,46 @@
    "sodium": "980 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Ground chicken lettuce cups depend on contrast: warm, savory filling against cold, crisp leaves. The chicken first sits undisturbed in a hot wok or skillet so it browns instead of releasing water and boiling. Garlic, ginger, and finely diced carrot add fragrance and sweetness, while water chestnuts keep their crunch in the sauce. Soy sauce, hoisin-style sauce, rice vinegar, sesame oil, and chili sauce make the mixture glossy. Spoon it into lettuce leaves just before eating so the cups stay crisp. Ground turkey or pork can replace the chicken without changing method.",
+  "whyTitle": "Browning and Crunch Carry the Dish",
+  "whyText": "Letting the chicken sit for 3 minutes before stirring builds browned flavor. Adding sauce only after browning protects that flavor and helps it cling to the crumbles. Dicing water chestnuts small distributes crunch through every cup. Keeping lettuce leaves cold and dry, and avoiding overfilling, helps them hold the warm filling without tearing. Fill the leaves just before eating to preserve crunch.",
+  "faqs": [
+   {
+    "q": "How long do the lettuce cups take?",
+    "a": "They take 29 minutes total and serve 4, using 12 crisp lettuce leaves."
+   },
+   {
+    "q": "What temperature should the ground chicken reach?",
+    "a": "Cook it until no pink remains and it reaches 165°F."
+   },
+   {
+    "q": "What can replace water chestnuts?",
+    "a": "Finely diced celery or bamboo shoots can be used instead."
+   },
+   {
+    "q": "Can I serve the filling another way?",
+    "a": "Yes. Serve it over rice if lettuce cups feel too fiddly."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate the filling without lettuce for up to 3 days, then reheat and spoon into fresh leaves."
+   }
+  ],
+  "imageAlt": "Ground chicken lettuce cups topped with green onions and sesame seeds",
+  "relatedIds": [
+   "easy-slow-cooker-buffalo-chicken-dip",
+   "tomato-bruschetta",
+   "pomegranate-guacamole",
+   "cranberry-brie-bites",
+   "baked-cranberry-brie",
+   "whipped-feta-hot-honey-crostini"
+  ]
  },
  {
   "id": "rotisserie-chicken-salad",
   "slug": "rotisserie-chicken-salad",
-  "title": "Rotisserie Chicken Salad",
+  "title": "How to Make Rotisserie Chicken Salad (55 Minutes)",
   "status": "draft",
   "category": "Salad",
   "tags": [
@@ -723,7 +961,7 @@
    "best homemade chicken salad"
   ],
   "image": "assets/images/recipes/rotisserie-chicken-salad-generated.svg",
-  "description": "Shredded rotisserie chicken folded into a creamy dressing with grapes, celery and toasted pecans, for sandwiches or over greens.",
+  "description": "Rotisserie chicken salad with grapes, celery and toasted pecans in a creamy Dijon and yogurt dressing. Ready in 55 minutes and serves 4 for lunch.",
   "prepTime": "PT45M",
   "cookTime": "PT10M",
   "totalTime": "PT55M",
@@ -751,7 +989,7 @@
    "Whisk the mayonnaise, Greek yogurt, Dijon mustard, lemon juice, celery seeds, salt and pepper in a large bowl until smooth.",
    "Fold in the shredded chicken, celery and red onion until everything is evenly coated in dressing.",
    "Gently stir through the grapes and most of the pecans, keeping a few pecans back for the top.",
-   "Cover and chill for at least 30 minutes so the flavours come together and the salad firms up.",
+   "Cover and chill for at least 30 minutes so the flavors come together and the salad firms up.",
    "Taste and adjust the lemon or salt, scatter over the reserved pecans, and serve over lettuce with crackers or piled into soft rolls."
   ],
   "tips": [
@@ -761,7 +999,7 @@
   ],
   "commonMistakes": [
    "Adding warm pecans, which soften in the dressing.",
-   "Over-salting before chilling, as the flavours concentrate as it sits.",
+   "Over-salting before chilling, as the flavors concentrate as it sits.",
    "Stirring too hard and breaking the grapes."
   ],
   "substitutions": [
@@ -784,12 +1022,46 @@
    "sodium": "680 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Rotisserie chicken salad turns a store-bought bird into a creamy, crunchy lunch with almost no cooking. Shredded chicken folds into a dressing of mayonnaise, Greek yogurt, Dijon mustard, lemon juice and celery seeds, which keeps things rich but bright. Finely diced celery and red onion add crunch, halved red grapes bring sweetness, and toasted pecans finish it with a nutty bite. After at least 30 minutes of chilling, the flavors come together and the salad firms up enough to pile into soft rolls or spoon over lettuce with crackers. It serves four and takes about 55 minutes, mostly chilling.",
+  "whyTitle": "Why chilling and toasting matter",
+  "whyText": "Two small steps carry this salad. Toasting the pecans for a few minutes until fragrant, then cooling them before they meet the dressing, keeps them crisp instead of softening. Chilling the mixed salad for at least 30 minutes lets the lemon, mustard and celery seed season the chicken properly, so it tastes rounded rather than flat. Halving the grapes helps too, since whole grapes roll out of sandwiches. Holding back a few pecans for the top keeps the crunch visible at serving.",
+  "faqs": [
+   {
+    "q": "How long should chicken salad chill before serving?",
+    "a": "Cover and chill for at least 30 minutes. The salad firms up and the flavors come together during that time; served straight away, it tastes noticeably flatter."
+   },
+   {
+    "q": "Can I make the dressing lighter or tangier?",
+    "a": "Yes. The recipe suggests using all Greek yogurt instead of mayonnaise for a tangier salad. The standard dressing already balances 150 g mayonnaise with 80 g Greek yogurt, Dijon and lemon."
+   },
+   {
+    "q": "What can replace the grapes or pecans?",
+    "a": "Swap the grapes for diced apple or dried cranberries, and use walnuts or almonds instead of pecans. Toast whichever nuts you choose and let them cool before adding them."
+   },
+   {
+    "q": "How should chicken salad be served?",
+    "a": "Serve it over lettuce leaves with crackers, or piled into soft rolls for sandwiches. Taste and adjust the lemon or salt after chilling, and scatter reserved pecans on top."
+   },
+   {
+    "q": "How long does rotisserie chicken salad keep?",
+    "a": "Refrigerate it in a sealed container for up to 3 days and stir well before serving. Do not freeze it, because the dressing and grapes lose their texture."
+   }
+  ],
+  "imageAlt": "Rotisserie chicken salad with halved red grapes, celery and toasted pecans in a creamy dressing",
+  "relatedIds": [
+   "classic-chicken-salad-sandwiches",
+   "chicken-caesar-salad",
+   "christmas-cranberry-salad",
+   "waldorf-salad",
+   "chicken-and-dumpling-soup",
+   "trending-hot-honey-fried-chicken"
+  ]
  },
  {
   "id": "sheet-pan-chicken-fajitas",
   "slug": "sheet-pan-chicken-fajitas",
-  "title": "Sheet Pan Chicken Fajitas",
+  "title": "How to Make Sheet Pan Chicken Fajitas (39 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -809,7 +1081,7 @@
    "homemade fajitas recipe"
   ],
   "image": "assets/images/recipes/sheet-pan-chicken-fajitas-generated.svg",
-  "description": "Smoky chicken strips roasted with sweet peppers and onion on one tray, ready to wrap in warm tortillas with lime and coriander.",
+  "description": "Roast sheet pan chicken fajitas with smoky spices, bell peppers, onion, lime, cilantro, and warm tortillas. Ready in 39 minutes, the recipe serves 4 people.",
   "prepTime": "PT15M",
   "cookTime": "PT24M",
   "totalTime": "PT39M",
@@ -825,7 +1097,7 @@
    "3 tablespoons olive oil",
    "2 teaspoons smoked paprika",
    "1 teaspoon ground cumin",
-   "1 teaspoon chilli powder",
+   "1 teaspoon chili powder",
    "1 teaspoon garlic powder",
    "1 teaspoon fine salt",
    "1/2 teaspoon black pepper",
@@ -836,9 +1108,9 @@
   ],
   "instructions": [
    "Heat the oven to 220°C (425°F). Put the chicken strips, peppers and onion on a large baking tray.",
-   "Drizzle over the olive oil, sprinkle over the smoked paprika, cumin, chilli powder, garlic powder, salt and pepper, and toss with your hands until everything is coated.",
+   "Drizzle over the olive oil, sprinkle over the smoked paprika, cumin, chili powder, garlic powder, salt and pepper, and toss with your hands until everything is coated.",
    "Spread the mixture out in one layer with space between the pieces so it roasts and chars at the edges instead of steaming.",
-   "Roast for 20 to 24 minutes, tossing once halfway, until the chicken reaches 74°C (165°F) and the pepper edges have caught a little colour.",
+   "Roast for 20 to 24 minutes, tossing once halfway, until the chicken reaches 74°C (165°F) and the pepper edges have caught a little color.",
    "Rest the tray for 3 minutes and squeeze lime juice over everything while it is still hot.",
    "Warm the tortillas until soft and pliable, then fill them with the fajita mixture, coriander, sour cream and avocado."
   ],
@@ -872,12 +1144,46 @@
    "sodium": "760 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Sheet pan chicken fajitas roast strips of chicken breast with bell peppers and red onion in olive oil, smoked paprika, cumin, chili powder, garlic powder, salt, and pepper. Everything cooks on one large tray, then gets tucked into warm tortillas with lime, cilantro, sour cream, and avocado. The recipe takes 39 minutes and serves 4, making cleanup simple for a weeknight dinner. Spreading the chicken and vegetables in one layer with space between pieces is essential, because crowding causes steaming instead of roasted, charred edges. Avocado and sour cream can be set out separately so everyone builds a tortilla to taste.",
+  "whyTitle": "Space on the tray creates char",
+  "whyText": "Even chicken strips cook at the same rate, while peppers and onion soften and catch color at the edges in the hot oven. Tossing once halfway exposes different surfaces to the heat. Lime juice squeezed over the tray while it is still hot lifts the smoky spices, and cilantro adds freshness in the tortillas. Warm tortillas wrapped in foil during the last few minutes so they stay soft and pliable. Sour cream and avocado cool the spices without hiding them.",
+  "faqs": [
+   {
+    "q": "What temperature should fajita chicken reach?",
+    "a": "Roast until the chicken reaches 165°F and the pepper edges have caught a little color."
+   },
+   {
+    "q": "Can I use chicken thighs?",
+    "a": "Yes. Thighs make juicier strips and should roast a few minutes longer, until they reach 165°F."
+   },
+   {
+    "q": "How long does the filling keep?",
+    "a": "Refrigerate cooked filling for up to 3 days, or freeze it for up to 2 months and thaw overnight."
+   },
+   {
+    "q": "How should leftovers be reheated?",
+    "a": "Reheat in a hot oven at 400°F until steaming to revive the roasted edges."
+   },
+   {
+    "q": "Can I serve fajitas without tortillas?",
+    "a": "Yes. Serve the chicken and peppers over rice for fajita bowls."
+   }
+  ],
+  "imageAlt": "Sheet pan chicken fajitas with roasted bell peppers and onion, lime wedges, and cilantro",
+  "relatedIds": [
+   "trending-hot-honey-fried-chicken",
+   "sous-vide-chicken-breast",
+   "slow-cooker-creamy-ranch-chicken",
+   "slow-cooker-chicken-and-dressing",
+   "sheet-pan-chicken-and-potatoes",
+   "pulled-chicken-sandwiches"
+  ]
  },
  {
   "id": "thin-sliced-chicken-piccata",
   "slug": "thin-sliced-chicken-piccata",
-  "title": "Thin-Sliced Chicken Piccata",
+  "title": "How to Make Thin-Sliced Chicken Piccata (30 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -897,7 +1203,7 @@
    "restaurant style piccata at home"
   ],
   "image": "assets/images/recipes/thin-sliced-chicken-piccata-generated.svg",
-  "description": "Thin chicken cutlets in a bright lemon, caper and butter sauce, served over angel hair pasta.",
+  "description": "Thin-sliced chicken piccata in a bright lemon, caper and butter sauce over angel hair pasta. Ready in 30 minutes and serves 4 people for dinner.",
   "prepTime": "PT14M",
   "cookTime": "PT16M",
   "totalTime": "PT30M",
@@ -908,7 +1214,7 @@
   "difficulty": "Medium",
   "ingredients": [
    "4 chicken breasts, halved horizontally into cutlets",
-   "60 g (1/2 cup) plain flour",
+   "60 g (1/2 cup) all-purpose flour",
    "1 teaspoon fine salt",
    "1/2 teaspoon black pepper",
    "2 tablespoons olive oil",
@@ -959,7 +1265,41 @@
    "sodium": "820 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Thin-sliced chicken piccata is a fast Italian-American dinner of delicate cutlets in a bright lemon, caper and butter sauce. Chicken breasts halve horizontally into thin cutlets, take a light flour coating, and sear in batches until golden, which takes only a few minutes per side. The sauce builds in the same pan: butter and garlic, then chicken stock, lemon juice and capers simmered until slightly syrupy, with lemon slices added at the end. The cutlets warm back through in the sauce and go over angel hair pasta with plenty spooned on top. Four servings take about 30 minutes.",
+  "whyTitle": "Why thin cutlets and a light coating work",
+  "whyText": "Even, thin cutlets are the key to piccata, because they cook through quickly before they can dry out, reaching 165°F in 3 to 4 minutes per side. Shaking off excess flour keeps the coating delicate; too much flour turns the pan sauce pasty instead of glossy. Scraping up the browned bits as the stock and lemon simmer folds all that seared flavor into the sauce. Adding lemon slices only for the last minute keeps them bright rather than bitter.",
+  "faqs": [
+   {
+    "q": "How thin should the chicken cutlets be?",
+    "a": "Halve each chicken breast horizontally into cutlets so they are even and thin. That evenness lets them sear golden in 3 to 4 minutes per side and cook through to 74°C (165°F)."
+   },
+   {
+    "q": "Why shake off the excess flour?",
+    "a": "A light coating keeps the cutlets delicate. Excess flour makes the lemon sauce turn pasty instead of slightly syrupy and glossy when it simmers in the pan."
+   },
+   {
+    "q": "What can replace the capers or chicken?",
+    "a": "Chopped green olives can stand in for the capers, and turkey cutlets work instead of chicken. The dish also serves well over rice, mashed potatoes or crusty bread."
+   },
+   {
+    "q": "When do the lemon slices go into the sauce?",
+    "a": "Add them for the last minute of simmering, after the stock, lemon juice and capers have reduced slightly. Added late, they stay bright instead of turning bitter."
+   },
+   {
+    "q": "How should piccata leftovers be stored?",
+    "a": "Refrigerate the chicken and sauce together for up to 3 days and reheat gently in a covered pan. Cook fresh pasta when serving leftovers rather than storing it in sauce."
+   }
+  ],
+  "imageAlt": "Thin chicken piccata cutlets in lemon caper butter sauce over angel hair pasta with parsley",
+  "relatedIds": [
+   "easy-chicken-parmesan",
+   "tuscan-chicken",
+   "parmesan-crusted-chicken",
+   "juicy-shredded-chicken",
+   "juicy-boneless-chicken-breast",
+   "herb-butter-chicken-breast"
+  ]
  },
  {
   "id": "air-fryer-honey-garlic-drumsticks",
@@ -1050,7 +1390,7 @@
  {
   "id": "air-fryer-lemon-pepper-chicken-legs",
   "slug": "air-fryer-lemon-pepper-chicken-legs",
-  "title": "Air Fryer Lemon-Pepper Chicken Legs",
+  "title": "How to Make Air Fryer Lemon-Pepper Chicken Legs (36 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1070,7 +1410,7 @@
    "healthy air fryer chicken"
   ],
   "image": "assets/images/recipes/air-fryer-lemon-pepper-chicken-legs-generated.svg",
-  "description": "Chicken legs with crackling skin, bright lemon zest and plenty of black pepper, cooked in the air fryer with very little oil.",
+  "description": "Air fry 8 lemon-pepper chicken legs for 4 in 36 minutes, with crackling skin, lemon zest, cracked pepper, garlic, and very little oil for an easy weeknight dinner.",
   "prepTime": "PT10M",
   "cookTime": "PT26M",
   "totalTime": "PT36M",
@@ -1130,12 +1470,46 @@
    "sodium": "720 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Lemon zest gives these drumsticks bright citrus flavor without wetting the skin the way lemon juice would before cooking. The legs are patted dry, rubbed with olive oil, and coated with zest, cracked black pepper, garlic powder, onion powder, salt, and smoked paprika. In a preheated air fryer, space around each piece helps the skin crisp instead of steam. Flip them halfway, spray lightly again, and cook until crackling. Lemon wedges at the table add fresh juice after the skin is set. Parsley or rosemary can replace the thyme for serving if preferred.",
+  "whyTitle": "Zest Before Cooking, Juice After",
+  "whyText": "Moisture is the main obstacle to crisp air-fryer skin, so drying the drumsticks matters. Lemon zest supplies citrus aroma while keeping the surface dry, and juice is saved for serving. Cracked pepper gives a stronger bite than fine ground pepper. Arranging the legs in one layer with space around them also helps them cook evenly and reach 165°F. That keeps the finish crackling, not soggy.",
+  "faqs": [
+   {
+    "q": "How long do the chicken legs take in the air fryer?",
+    "a": "They take 36 minutes total, including prep and resting, and serve 4."
+   },
+   {
+    "q": "Why use lemon zest instead of juice before cooking?",
+    "a": "Zest adds lemon flavor without wetting the skin, which helps it crisp."
+   },
+   {
+    "q": "What temperature should the drumsticks reach?",
+    "a": "The thickest part should reach 165°F."
+   },
+   {
+    "q": "Can I use chicken thighs?",
+    "a": "Yes. Cook thighs until they reach 165°F."
+   },
+   {
+    "q": "How do I reheat leftovers?",
+    "a": "Reheat in the air fryer at 375°F for 5 to 7 minutes to crisp the skin. Refrigerate leftovers for up to 3 days."
+   }
+  ],
+  "imageAlt": "Air fryer lemon-pepper chicken drumsticks with lemon wedges and thyme",
+  "relatedIds": [
+   "air-fryer-crispy-chicken-drumsticks",
+   "perfect-roast-chicken",
+   "lemon-chicken",
+   "juicy-shredded-chicken",
+   "juicy-boneless-chicken-breast",
+   "herb-butter-chicken-breast"
+  ]
  },
  {
   "id": "baked-chicken-tenderloins",
   "slug": "baked-chicken-tenderloins",
-  "title": "Baked Chicken Tenderloins",
+  "title": "How to Make Baked Chicken Tenderloins (32 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1155,7 +1529,7 @@
    "family chicken tenders"
   ],
   "image": "assets/images/recipes/baked-chicken-tenderloins-generated.svg",
-  "description": "Juicy chicken tenderloins in a golden herb and panko crumb, baked on a rack and served with honey mustard for dipping.",
+  "description": "Crisp panko chicken tenderloins with herbs, garlic and smoked paprika, plus honey mustard dip. Ready in 32 minutes and serving 4 for an easy family dinner.",
   "prepTime": "PT14M",
   "cookTime": "PT18M",
   "totalTime": "PT32M",
@@ -1166,7 +1540,7 @@
   "difficulty": "Easy",
   "ingredients": [
    "600 g (1 1/4 lb) chicken tenderloins",
-   "60 g (1/2 cup) plain flour",
+   "60 g (1/2 cup) all-purpose flour",
    "2 eggs, beaten",
    "140 g (2 1/2 cups) panko breadcrumbs",
    "1 teaspoon dried mixed herbs",
@@ -1180,7 +1554,7 @@
    "1 tablespoon Dijon mustard"
   ],
   "instructions": [
-   "Heat the oven to 220°C (425°F). Set a wire rack over a baking tray and spray it lightly so the crumb crisps underneath as well as on top.",
+   "Heat the oven to 220°C (425°F). Set a wire rack over a baking sheet and spray it lightly so the crumb crisps underneath as well as on top.",
    "Put the flour in one shallow dish, the beaten eggs in a second, and the panko mixed with the herbs, garlic powder, smoked paprika, salt and pepper in a third.",
    "Coat each tenderloin in flour, dip it in egg letting the excess drip off, then press it firmly into the seasoned panko on all sides.",
    "Arrange the crumbed tenderloins on the rack with space between them and spray the tops lightly with oil.",
@@ -1217,7 +1591,41 @@
    "sodium": "780 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "A three-dish coating station keeps these tenderloins neat: flour first, beaten egg second, then panko mixed with dried herbs, garlic powder, smoked paprika, salt and pepper. Pressing the crumbs on firmly helps the coating stay in place during baking. Instead of a flat pan, the chicken sits on a sprayed wire rack so hot air can reach the underside as well as the top. A light spray of oil helps the panko turn golden in the hot oven. While the tenderloins bake and rest, mayonnaise, honey and Dijon mustard become a simple dipping sauce for serving alongside.",
+  "whyTitle": "Why the rack makes a difference",
+  "whyText": "On a flat tray, moisture collects under breaded chicken and softens the crumb. A rack lifts each piece so the coating can crisp underneath too. The flour stage matters because it gives the egg something to hold, and the egg in turn anchors the seasoned panko. Spacing the tenderloins apart, turning them once and resting them briefly all support the same goal: a golden crust around chicken that has not been left in the oven too long.",
+  "faqs": [
+   {
+    "q": "What temperature should the chicken reach?",
+    "a": "Bake until the crumb is golden and the thickest part reaches 165°F, about 15 to 18 minutes, turning once halfway."
+   },
+   {
+    "q": "Can I use chicken breast instead?",
+    "a": "Yes. Cut chicken breast into strips of even thickness and coat them the same way."
+   },
+   {
+    "q": "What can replace the panko?",
+    "a": "Crushed cornflakes can be used instead of panko for extra crunch."
+   },
+   {
+    "q": "How is the dipping sauce made?",
+    "a": "Whisk mayonnaise, honey and Dijon mustard together while the chicken bakes. Greek yogurt can replace the mayonnaise."
+   },
+   {
+    "q": "How do I reheat leftovers?",
+    "a": "Refrigerate for up to 3 days with the dip separate, then reheat at 400°F for 6 to 8 minutes until crisp and hot."
+   }
+  ],
+  "imageAlt": "Golden panko-baked chicken tenderloins served with a small bowl of honey mustard dipping sauce",
+  "relatedIds": [
+   "chicken-pot-pie-with-biscuits",
+   "baked-parmesan-chicken-tenders",
+   "crispy-baked-chicken-legs",
+   "perfect-roast-chicken",
+   "golden-chicken-thighs",
+   "classic-chicken-casserole"
+  ]
  },
  {
   "id": "bone-in-chicken-breast-with-garlic-butter",
@@ -1306,7 +1714,7 @@
  {
   "id": "smoky-glazed-chicken-thighs",
   "slug": "smoky-glazed-chicken-thighs",
-  "title": "Smoky Glazed Chicken Thighs",
+  "title": "How to Make Smoky Glazed Chicken Thighs (32 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1326,7 +1734,7 @@
    "one pan chicken thighs"
   ],
   "image": "assets/images/recipes/smoky-glazed-chicken-thighs-generated.svg",
-  "description": "Boneless chicken thighs seared until deeply browned, then finished in a smoky honey, soy and chipotle glaze.",
+  "description": "Smoky glazed chicken thighs seared, then coated in honey, soy, lime and chipotle glaze. Ready in 32 minutes, this one-pan weeknight dinner serves 4 people.",
   "prepTime": "PT12M",
   "cookTime": "PT20M",
   "totalTime": "PT32M",
@@ -1347,15 +1755,15 @@
    "1 tablespoon lime juice",
    "1 teaspoon chipotle paste",
    "Lime wedges, to serve",
-   "Fresh coriander, chopped, to serve"
+   "Fresh cilantro, chopped, to serve"
   ],
   "instructions": [
    "Pat the thighs dry and season them all over with the smoked paprika, garlic powder, salt and pepper.",
-   "Heat the olive oil in a large frying pan over medium-high heat. Sear the thighs for 6 to 7 minutes on the first side without moving them, until deeply browned.",
+   "Heat the olive oil in a large skillet over medium-high heat. Sear the thighs for 6 to 7 minutes on the first side without moving them, until deeply browned.",
    "Turn and cook for 6 to 7 minutes more until the thickest part reaches 74°C (165°F).",
    "Whisk the honey, soy sauce, lime juice and chipotle paste together, then pour the glaze into the pan around the chicken.",
    "Cook for 1 to 2 minutes, turning the thighs, until the glaze bubbles, turns sticky and coats the chicken in a shiny layer.",
-   "Rest for 5 minutes, slice thickly, scatter with coriander and serve with lime wedges over rice or salad."
+   "Rest for 5 minutes, slice thickly, scatter with cilantro and serve with lime wedges over rice or salad."
   ],
   "tips": [
    "Dry thighs and an undisturbed sear build the browned crust.",
@@ -1387,12 +1795,46 @@
    "sodium": "860 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Smoked paprika, garlic powder, salt and pepper season boneless thighs before they hit a hot skillet. The first side cooks undisturbed for 6 to 7 minutes, which is where the deep browning forms, then the chicken turns and finishes to temperature. Only after that does the glaze enter the pan: honey, soy sauce, lime juice and chipotle paste whisked together. One to two minutes of bubbling turns it sticky and shiny without giving the honey time to scorch. After a short rest, the thighs are sliced and finished with cilantro and lime wedges.",
+  "whyTitle": "Why the glaze goes in last",
+  "whyText": "Honey burns quickly in a ripping-hot pan, so adding the glaze after the chicken is cooked keeps it glossy instead of bitter. Dry thighs and space in the pan support searing rather than steaming. Leaving the first side alone protects the crust while it forms. Slicing after the rest keeps juices in the meat, and fresh lime at serving sharpens the sweet, smoky coating.",
+  "faqs": [
+   {
+    "q": "How long do the thighs sear?",
+    "a": "Sear for 6 to 7 minutes on the first side without moving them, then 6 to 7 minutes more until the thickest part reaches 165°F."
+   },
+   {
+    "q": "Why is the glaze added at the end?",
+    "a": "Honey can scorch in a very hot pan. Added last, the glaze needs only 1 to 2 minutes to bubble, turn sticky and coat the chicken."
+   },
+   {
+    "q": "What can replace chipotle paste?",
+    "a": "Use smoked paprika plus chili flakes instead of chipotle paste, and maple syrup can replace the honey."
+   },
+   {
+    "q": "Can I use chicken breast?",
+    "a": "Yes. Sear chicken breast until it reaches 165°F, then glaze it the same way."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate in the glaze for up to 3 days and reheat gently, covered, until steaming hot."
+   }
+  ],
+  "imageAlt": "Sliced smoky glazed chicken thighs with cilantro and lime wedges over rice",
+  "relatedIds": [
+   "air-fryer-lemon-pepper-chicken-legs",
+   "thin-sliced-chicken-piccata",
+   "sheet-pan-chicken-and-potatoes",
+   "perfect-roast-chicken",
+   "juicy-shredded-chicken",
+   "juicy-boneless-chicken-breast"
+  ]
  },
  {
   "id": "buffalo-chicken-wraps",
   "slug": "buffalo-chicken-wraps",
-  "title": "Buffalo Chicken Wraps",
+  "title": "How to Make Buffalo Chicken Wraps (31 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1412,7 +1854,7 @@
    "family wrap night recipe"
   ],
   "image": "assets/images/recipes/buffalo-chicken-wraps-generated.svg",
-  "description": "Crisp pan-fried chicken strips tossed in buffalo butter sauce, wrapped with lettuce, tomato and cool ranch dressing.",
+  "description": "Buffalo chicken wraps with ranch, lettuce and tomato in warm flour tortillas, plus celery. Ready in 31 minutes, this spicy handheld dinner serves 4 people.",
   "prepTime": "PT15M",
   "cookTime": "PT16M",
   "totalTime": "PT31M",
@@ -1423,7 +1865,7 @@
   "difficulty": "Easy",
   "ingredients": [
    "600 g (1 1/4 lb) chicken breast, cut into strips",
-   "60 g (1/2 cup) plain flour",
+   "60 g (1/2 cup) all-purpose flour",
    "1 teaspoon smoked paprika",
    "1 teaspoon garlic powder",
    "1 teaspoon fine salt",
@@ -1438,10 +1880,10 @@
   ],
   "instructions": [
    "Mix the flour, smoked paprika, garlic powder and salt in a bowl and toss the chicken strips through it until lightly coated on all sides.",
-   "Heat the oil in a large frying pan over medium-high heat and pan-fry the chicken for 6 to 8 minutes, turning now and then, until crisp at the edges and cooked through to 74°C (165°F).",
+   "Heat the oil in a large skillet over medium-high heat and pan-fry the chicken for 6 to 8 minutes, turning now and then, until crisp at the edges and cooked through to 74°C (165°F).",
    "Stir the buffalo hot sauce and melted butter together in a large bowl, add the hot chicken and toss until every strip is coated.",
    "Warm the tortillas in a dry pan or the microwave until soft and pliable so they roll without cracking.",
-   "Spread each tortilla with ranch dressing, then layer lettuce, tomato and buffalo chicken down the centre.",
+   "Spread each tortilla with ranch dressing, then layer lettuce, tomato and buffalo chicken down the center.",
    "Roll the wraps up tightly, tucking in the ends, cut each in half and serve with celery sticks."
   ],
   "tips": [
@@ -1474,12 +1916,46 @@
    "sodium": "1320 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chicken breast strips get a light coating of flour seasoned with smoked paprika, garlic powder and salt before pan-frying. That thin coating crisps at the edges and gives the buffalo sauce something to cling to. Hot sauce whisked with melted butter coats the hot chicken in a large bowl, so every strip is covered. Tortillas warm until soft and pliable, which keeps them from cracking when rolled. Ranch dressing, shredded lettuce and diced tomato layer down the center with the chicken before each wrap is rolled tightly, tucked and cut in half.",
+  "whyTitle": "Why warm tortillas and a light coating matter",
+  "whyText": "Cold tortillas crack at the fold, while warmed ones roll tightly around the filling. The seasoned flour is a thin layer rather than a heavy breading, so the strips stay tender inside with crisp edges. Tossing the chicken in sauce while it is hot helps the coating absorb flavor. Assembling just before serving keeps the lettuce crisp against the warm chicken.",
+  "faqs": [
+   {
+    "q": "How long does the chicken cook?",
+    "a": "Pan-fry the coated strips for 6 to 8 minutes, turning now and then, until crisp at the edges and 165°F throughout."
+   },
+   {
+    "q": "Why warm the tortillas?",
+    "a": "Warm tortillas are soft and pliable, so they roll without cracking around the filling."
+   },
+   {
+    "q": "Can I use leftover chicken?",
+    "a": "Yes. Leftover cooked or rotisserie chicken can be warmed in the buffalo sauce instead of frying fresh strips."
+   },
+   {
+    "q": "What dressing can replace ranch?",
+    "a": "Blue cheese dressing can replace the ranch. Whole wheat tortillas or lettuce leaves can replace the wraps."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate the sauced chicken separately for up to 3 days and assemble wraps fresh so the lettuce stays crisp."
+   }
+  ],
+  "imageAlt": "Buffalo chicken wrap cut in half showing lettuce, tomato and sauced chicken strips",
+  "relatedIds": [
+   "smoky-glazed-chicken-thighs",
+   "air-fryer-lemon-pepper-chicken-legs",
+   "perfect-roast-chicken",
+   "nashville-hot-chicken",
+   "mississippi-style-ranch-chicken",
+   "juicy-shredded-chicken"
+  ]
  },
  {
   "id": "slow-cooker-chicken-and-dressing",
   "slug": "slow-cooker-chicken-and-dressing",
-  "title": "Slow Cooker Chicken and Dressing",
+  "title": "How to Make Slow Cooker Chicken and Dressing (4 Hours 45 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1499,7 +1975,7 @@
    "family slow cooker dinner"
   ],
   "image": "assets/images/recipes/slow-cooker-chicken-and-dressing-generated.svg",
-  "description": "Southern-style chicken thighs slow-cooked over herbed cornbread dressing that soaks up the savoury cooking juices.",
+  "description": "Make slow cooker chicken and dressing with herbed cornbread, sage, thyme, and tender chicken thighs. It takes 4 hours 45 minutes and serves 6 people.",
   "prepTime": "PT15M",
   "cookTime": "PT4H30M",
   "totalTime": "PT4H45M",
@@ -1561,12 +2037,46 @@
    "sodium": "980 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Slow cooker chicken and dressing layers chicken thighs over cubed cornbread seasoned with onion, celery, garlic, sage, and thyme. As it cooks, the dressing absorbs stock, butter, egg, and savory chicken juices, creating a Southern-style main dish with very little hands-on work. The total time is 4 hours 45 minutes for 6 servings, including about 4 1/2 hours on low. Dried cornbread cubes hold their shape better than fresh bread, and gentle stirring keeps some texture. Resting with the lid off helps the top firm before serving with gravy and green beans. Keeping the lid closed during cooking helps the slow cooker maintain steady heat.",
+  "whyTitle": "A hands-off holiday-style main",
+  "whyText": "This recipe is useful when oven space is limited or dinner needs to cook while other dishes are prepared. The cornbread dressing becomes moist and set around the edges, while the thighs on top stay tender and season the mixture below. Sage and thyme give it a familiar holiday flavor without requiring a separate pan of dressing. Scatter parsley over the top for freshness, and serve with gravy if you want extra sauce. Leftovers reheat well when covered until steaming hot.",
+  "faqs": [
+   {
+    "q": "Why use dried cornbread cubes?",
+    "a": "Day-old, dried cornbread holds its shape instead of collapsing into paste during the long cooking time."
+   },
+   {
+    "q": "Can I use chicken breast instead of thighs?",
+    "a": "Yes, but check it earlier so it does not dry out. The chicken should reach at least 165°F."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "Refrigerate leftovers for up to 3 days, or freeze portions for up to 2 months and thaw overnight."
+   },
+   {
+    "q": "How should I reheat chicken and dressing?",
+    "a": "Reheat it covered at 350°F until steaming hot throughout."
+   },
+   {
+    "q": "Can I change the bread or seasoning?",
+    "a": "Use a mix of cornbread and white bread cubes, or swap the sage for poultry seasoning."
+   }
+  ],
+  "imageAlt": "Slow cooker chicken thighs served over herbed cornbread dressing with chopped parsley",
+  "relatedIds": [
+   "slow-cooker-chicken-soup",
+   "slow-cooker-creamy-ranch-chicken",
+   "slow-cooker-chicken",
+   "easy-chicken-pot-pie",
+   "pulled-chicken-sandwiches",
+   "mississippi-style-ranch-chicken"
+  ]
  },
  {
   "id": "chicken-and-sweet-potato-skillet",
   "slug": "chicken-and-sweet-potato-skillet",
-  "title": "Chicken and Sweet Potato Skillet",
+  "title": "How to Make Chicken and Sweet Potato Skillet (42 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1586,7 +2096,7 @@
    "family sheet pan style dinner"
   ],
   "image": "assets/images/recipes/chicken-and-sweet-potato-skillet-generated.svg",
-  "description": "Golden chicken and caramelised sweet potato roasted in one skillet with warm spices, spinach, lime and coriander.",
+  "description": "Chicken and sweet potato skillet with smoked paprika, cumin, spinach, lime and cilantro. Ready in 42 minutes, this one-pan roasted dinner serves 4 people.",
   "prepTime": "PT14M",
   "cookTime": "PT28M",
   "totalTime": "PT42M",
@@ -1607,15 +2117,15 @@
    "1/2 teaspoon black pepper",
    "100 g (3 1/2 oz) baby spinach",
    "1 tablespoon lime juice",
-   "Fresh coriander, chopped, to serve"
+   "Fresh cilantro, chopped, to serve"
   ],
   "instructions": [
    "Heat the oven to 220°C (425°F). Toss the sweet potato cubes and onion wedges in a large ovenproof skillet with half the olive oil and half the smoked paprika, cumin, garlic powder, salt and pepper.",
    "Spread them in one layer and roast for 12 minutes to give the sweet potato a head start.",
    "Meanwhile toss the chicken chunks with the remaining oil and spices until evenly coated.",
-   "Nestle the chicken among the vegetables and roast for 16 to 18 minutes more, until the chicken reaches 74°C (165°F) and the sweet potato edges have caramelised.",
+   "Nestle the chicken among the vegetables and roast for 16 to 18 minutes more, until the chicken reaches 74°C (165°F) and the sweet potato edges have caramelized.",
    "Fold in the baby spinach a handful at a time, letting the heat of the pan wilt it for about 1 minute.",
-   "Finish with the lime juice and coriander and serve straight from the skillet."
+   "Finish with the lime juice and cilantro and serve straight from the skillet."
   ],
   "tips": [
    "Cut sweet potato cubes to a similar size so they cook evenly.",
@@ -1647,12 +2157,46 @@
    "sodium": "680 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Sweet potatoes need a head start, so the cubes and red onion wedges roast first with olive oil and half the spice mix. While they begin to caramelize, chicken chunks are tossed with the remaining oil, smoked paprika, cumin, garlic powder, salt and pepper. The chicken then nestles among the vegetables and roasts until cooked through and the sweet potato edges have browned. Baby spinach wilts in the heat of the skillet in about a minute, keeping its color. Lime juice and cilantro finish the pan before it goes straight to the table.",
+  "whyTitle": "Why the vegetables start alone",
+  "whyText": "Sweet potato cubes take longer than chicken chunks, so roasting everything together from the start would overcook one or undercook the other. Twelve minutes alone gives the vegetables time to soften and brown at the edges. Similar-size cubes cook at a similar pace, and a single uncrowded layer encourages caramelizing instead of steaming. Adding spinach at the very end wilts it gently rather than cooking it down into the pan juices.",
+  "faqs": [
+   {
+    "q": "Why do the sweet potatoes roast first?",
+    "a": "They need longer than the chicken, so they get a 12-minute head start before the chicken joins the skillet."
+   },
+   {
+    "q": "How long does the chicken roast?",
+    "a": "Roast for 16 to 18 minutes more, until the chicken reaches 165°F and the sweet potato edges have caramelized."
+   },
+   {
+    "q": "What greens can replace spinach?",
+    "a": "Kale can replace the spinach; give it about 2 extra minutes to wilt."
+   },
+   {
+    "q": "Can I use regular potatoes?",
+    "a": "Yes. Roast regular potatoes about 5 minutes longer at the start before adding the chicken."
+   },
+   {
+    "q": "How should leftovers be reheated?",
+    "a": "Refrigerate for up to 3 days and reheat at 400°F until the chicken is hot throughout."
+   }
+  ],
+  "imageAlt": "Roasted chicken chunks and sweet potato cubes with wilted spinach in a skillet",
+  "relatedIds": [
+   "smoky-glazed-chicken-thighs",
+   "chicken-sausage-and-peppers",
+   "sheet-pan-chicken-and-potatoes",
+   "sous-vide-chicken-breast",
+   "savory-ground-chicken-skillet",
+   "perfect-roast-chicken"
+  ]
  },
  {
   "id": "braised-chicken-feet",
   "slug": "braised-chicken-feet",
-  "title": "Braised Chicken Feet",
+  "title": "How to Make Braised Chicken Feet (1 Hour 30 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1672,7 +2216,7 @@
    "gelatinous chicken feet recipe"
   ],
   "image": "assets/images/recipes/braised-chicken-feet-generated.svg",
-  "description": "Dim-sum style chicken feet braised in a glossy black bean sauce until tender and gelatinous, finished with chillies and spring onions.",
+  "description": "Dim sum style braised chicken feet in a glossy black bean sauce with ginger, garlic and red chilies. Ready in 1 hour 30 minutes, serves 4 people.",
   "prepTime": "PT20M",
   "cookTime": "PT1H10M",
   "totalTime": "PT1H30M",
@@ -1692,8 +2236,8 @@
    "2 tablespoons brown sugar",
    "1 tablespoon rice vinegar",
    "500 ml (2 cups) chicken stock",
-   "2 red chillies, sliced",
-   "Spring onions, sliced, to serve"
+   "2 red chilies, sliced",
+   "Green onions, sliced, to serve"
   ],
   "instructions": [
    "Bring a pan of water to the boil, blanch the chicken feet for 3 minutes to clean them, then drain, rinse and pat them very dry so they fry safely.",
@@ -1701,7 +2245,7 @@
    "Lower the heat, add the garlic, ginger and fermented black beans, and cook for 1 minute, stirring, until fragrant.",
    "Stir in the soy sauce, oyster-style sauce, brown sugar, rice vinegar and stock, and bring everything to a gentle simmer.",
    "Cover and braise on the lowest heat for 55 to 65 minutes, turning the feet now and then, until they are very tender and the sauce has turned glossy and coats them.",
-   "Scatter over the sliced chillies and spring onions and serve hot with steamed rice."
+   "Scatter over the sliced chilies and green onions and serve hot with steamed rice."
   ],
   "tips": [
    "Dry the feet thoroughly after blanching to reduce splattering.",
@@ -1714,7 +2258,7 @@
    "Rushing the braise before the feet turn tender and gelatinous."
   ],
   "substitutions": [
-   "Use dark soy sauce for part of the soy for a deeper colour.",
+   "Use dark soy sauce for part of the soy for a deeper color.",
    "Add star anise or a cinnamon stick to the braising liquid.",
    "Reduce the chillies for a milder sauce."
   ],
@@ -1733,6 +2277,40 @@
    "sodium": "1240 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Braised chicken feet are a classic Cantonese dim sum dish, often called phoenix claws, and this version keeps the method clear for a home kitchen. The feet are blanched first, dried well, then fried briefly before a long, gentle braise in soy sauce, oyster-style sauce, brown sugar, rice vinegar and chicken stock. Fermented black beans, garlic and fresh ginger give the sauce its savory depth, while sliced red chilies add heat at the end. After about an hour and a half in total, the feet turn tender and gelatinous under a glossy coating, ready to serve hot with steamed rice and sliced green onions for four people.",
+  "whyTitle": "Why the slow braise matters",
+  "whyText": "The texture is the whole point of this dish, and it only comes from patience. Blanching cleans the feet, frying adds light color, and the covered braise on the lowest heat lets the skin and tendons soften without breaking apart. Keeping the liquid at a gentle simmer instead of a hard boil protects that delicate structure. Meanwhile the black beans, soy and sugar reduce into a shiny sauce that clings to every piece, so each bite carries the savory, slightly sweet flavor of the braise.",
+  "faqs": [
+   {
+    "q": "How long do braised chicken feet take to cook?",
+    "a": "Plan on 1 hour 30 minutes in total, including 20 minutes of prep. The covered braise itself runs 55 to 65 minutes on the lowest heat, after a 3-minute blanch and 4 to 5 minutes of frying."
+   },
+   {
+    "q": "Why are the chicken feet blanched before frying?",
+    "a": "Blanching for 3 minutes cleans the feet. Afterward they must be drained, rinsed and patted very dry, because wet feet make hot oil spit dangerously during the frying step."
+   },
+   {
+    "q": "What gives the sauce its glossy finish?",
+    "a": "The soy sauce, oyster-style sauce, brown sugar, rice vinegar and chicken stock simmer down during the long braise until the liquid turns glossy and coats the feet instead of pooling thinly."
+   },
+   {
+    "q": "Can I make the braise milder?",
+    "a": "Yes. The recipe notes suggest reducing the sliced red chilies for a milder sauce. Rinsing the fermented black beans before cooking also takes the edge off their saltiness."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate leftovers in their sauce for up to 3 days and reheat gently, covered, until steaming hot throughout. They can also be frozen in the sauce for up to 2 months and thawed overnight."
+   }
+  ],
+  "imageAlt": "Braised chicken feet in glossy black bean sauce topped with sliced red chilies and green onions",
+  "relatedIds": [
+   "sous-vide-chicken-breast",
+   "savory-chicken-gizzards",
+   "chipotle-chicken",
+   "chicken-pot-pie-with-biscuits",
+   "air-fryer-crispy-chicken-drumsticks",
+   "tuscan-chicken"
+  ]
  }
 ]
