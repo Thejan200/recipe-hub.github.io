@@ -606,7 +606,7 @@
  {
   "id": "marry-me-chicken-pasta",
   "slug": "marry-me-chicken-pasta",
-  "title": "Marry Me Chicken Pasta",
+  "title": "How to Make Marry Me Chicken Pasta (40 Minutes)",
   "status": "draft",
   "category": "Pasta",
   "tags": [
@@ -624,7 +624,7 @@
    "marry me pasta recipe"
   ],
   "image": "assets/images/recipes/marry-me-chicken-pasta-generated.svg",
-  "description": "Creamy sun-dried tomato sauce, golden chicken and tender penne in one pan. This is the well-loved marry me chicken, written as a reliable pasta dinner.",
+  "description": "Marry me chicken pasta with sun-dried tomatoes, spinach, basil and Parmesan cream sauce over penne. A one-pan skillet dinner ready in 40 minutes for 4.",
   "prepTime": "PT14M",
   "cookTime": "PT26M",
   "totalTime": "PT40M",
@@ -644,19 +644,19 @@
    "4 garlic cloves, minced",
    "80 g (1/2 cup) sun-dried tomatoes, sliced",
    "250 ml (1 cup) chicken stock",
-   "200 ml (3/4 cup plus 1 tablespoon) double cream (heavy cream)",
+   "200 ml (3/4 cup plus 1 tablespoon) heavy cream",
    "60 g (2/3 cup) finely grated Parmesan, plus more to serve",
    "80 g (3 oz) baby spinach",
    "Fresh basil leaves, torn",
-   "A pinch of chilli flakes (red pepper flakes), optional"
+   "A pinch of red pepper flakes, optional"
   ],
   "instructions": [
-   "Cook the penne in well-salted boiling water until just al dente, following the packet timing. Reserve 250 ml (1 cup) of the pasta water, then drain the pasta.",
+   "Cook the penne in well-salted boiling water until just al dente, following the package timing. Reserve 250 ml (1 cup) of the pasta water, then drain the pasta.",
    "Season the chicken strips with the Italian herbs, smoked paprika, salt and black pepper. Heat the olive oil in a large deep skillet over medium-high heat and sear the chicken for 6 to 8 minutes, turning occasionally, until golden and cooked through to 74°C (165°F). Lift onto a plate.",
    "Lower the heat to medium. Add the garlic and sun-dried tomatoes to the same pan and cook for about 1 minute until fragrant, scraping up the browned bits.",
    "Pour in the chicken stock and cream. Simmer gently for about 4 minutes until slightly thickened and glossy.",
    "Stir in the Parmesan until melted, then add the spinach and return the chicken with its juices. Stir until the spinach just wilts.",
-   "Add the drained penne and toss everything together, splashing in reserved pasta water a little at a time until the sauce clings to the pasta. Finish with basil, chilli flakes if using and extra Parmesan, and serve at once."
+   "Add the drained penne and toss everything together, splashing in reserved pasta water a little at a time until the sauce clings to the pasta. Finish with basil, red pepper flakes if using and extra Parmesan, and serve at once."
   ],
   "tips": [
    "Reserve pasta water; its starch makes the sauce glossy and clingy.",
@@ -688,7 +688,41 @@
    "sodium": "880 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "This marry me chicken pasta turns the familiar sun-dried tomato and cream sauce into a complete penne dinner for 4, ready in 40 minutes with 14 minutes of prep. Chicken breast strips are seasoned with Italian herbs and smoked paprika, seared until golden, then returned to a glossy sauce of chicken stock, heavy cream, Parmesan, garlic, and sliced sun-dried tomatoes. Baby spinach wilts into the pan at the end, and reserved pasta water loosens the sauce so it clings to the penne. Torn basil and optional red pepper flakes finish it with freshness and gentle heat.",
+  "whyTitle": "What makes this marry me pasta different",
+  "whyText": "Unlike a plain garlic-Parmesan pasta, this version gets its character from sun-dried tomatoes: their concentrated, slightly sweet acidity cuts through the heavy cream and Parmesan. Searing the chicken first leaves browned bits in the skillet, which the garlic, tomatoes, stock, and cream pick up as the sauce simmers. Spinach and basil add a fresh contrast, while starchy pasta water binds everything into a sauce that coats the penne instead of pooling underneath it.",
+  "faqs": [
+   {
+    "q": "How do I know the chicken strips are cooked?",
+    "a": "Sear the evenly sliced strips for 6 to 8 minutes until golden and the thickest piece reads 165°F (74°C). They warm again in the sauce, but should already be cooked through before you set them aside."
+   },
+   {
+    "q": "Can I use a different pasta shape?",
+    "a": "Yes. Rigatoni or fusilli work well because their ridges and curves catch the creamy sun-dried tomato sauce. Cook until just al dente and reserve 1 cup of pasta water before draining."
+   },
+   {
+    "q": "What can I swap for the baby spinach?",
+    "a": "Kale can replace the spinach, but give it a few minutes longer in the hot sauce so it softens properly. Add it before returning the chicken, then toss with the penne once tender."
+   },
+   {
+    "q": "Can I make marry me chicken pasta with thighs?",
+    "a": "Yes, boneless chicken thigh strips give a richer, juicier result. Season and sear them the same way, checking that the thickest strip reaches 165°F (74°C) before building the sauce."
+   },
+   {
+    "q": "How do I store and reheat leftovers?",
+    "a": "Refrigerate in a sealed container for up to 3 days and reheat gently with a splash of milk or stock until piping hot. Freezing is not ideal because pasta softens and cream sauce can split."
+   }
+  ],
+  "imageAlt": "Penne pasta in creamy sun-dried tomato sauce with sliced chicken, spinach, basil and Parmesan",
+  "relatedIds": [
+   "creamy-chicken-pasta",
+   "air-fryer-chicken-tenders",
+   "juicy-boneless-chicken-breast",
+   "easy-chicken-pot-pie",
+   "slow-cooker-creamy-ranch-chicken",
+   "chicken-and-dumpling-soup"
+  ]
  },
  {
   "id": "italian-style-chicken-gnocchi-soup",
@@ -1123,7 +1157,7 @@
  {
   "id": "air-fryer-chicken-tenders",
   "slug": "air-fryer-chicken-tenders",
-  "title": "Air Fryer Chicken Tenders",
+  "title": "How to Make Air Fryer Chicken Tenders (29 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1143,7 +1177,7 @@
    "quick chicken tenders dinner"
   ],
   "image": "assets/images/recipes/air-fryer-chicken-tenders-generated.svg",
-  "description": "Crunchy outside, juicy inside and made for dipping. A seasoned panko crust crisps beautifully in the air fryer with just a spray of oil.",
+  "description": "Crispy air fryer chicken tenders with a seasoned panko crust, ready in 29 minutes for 4. Juicy inside, golden outside, and made for honey mustard dipping.",
   "prepTime": "PT15M",
   "cookTime": "PT14M",
   "totalTime": "PT29M",
@@ -1154,7 +1188,7 @@
   "difficulty": "Easy",
   "ingredients": [
    "600 g (1 lb 5 oz) chicken tenderloins",
-   "80 g (2/3 cup) plain flour (all-purpose flour)",
+   "80 g (2/3 cup) all-purpose flour",
    "2 eggs, beaten",
    "150 g (2 1/2 cups) panko breadcrumbs",
    "1 teaspoon smoked paprika",
@@ -1170,7 +1204,7 @@
    "Preheat the air fryer to 200°C (400°F) for a few minutes and spray the basket lightly with oil.",
    "Arrange the tenders in a single layer with space between them, working in batches if needed. Spray the tops lightly with oil.",
    "Air fry for 7 minutes, then flip each tender, spray again and cook for 5 to 7 minutes more until deep golden, crisp and cooked through to 74°C (165°F) at the thickest part.",
-   "Rest the tenders on a rack for 3 minutes so the crust stays crisp. Serve hot with honey mustard, barbecue sauce or your favourite dip."
+   "Rest the tenders on a rack for 3 minutes so the crust stays crisp. Serve hot with honey mustard, barbecue sauce or your favorite dip."
   ],
   "tips": [
    "Press the panko on firmly; a well-packed crust crisps best.",
@@ -1202,7 +1236,41 @@
    "sodium": "720 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "These air fryer chicken tenders are built for dipping: tenderloins get a three-bowl coating of flour, beaten egg, and panko seasoned with smoked paprika and garlic powder, then cook at 400°F with only a light spray of oil. Prep takes 15 minutes and cooking about 14 minutes, for 29 minutes total and 4 servings. Pressing the panko on firmly and leaving space between pieces lets hot air reach every side, while flipping halfway and resting the tenders on a rack for 3 minutes keeps the crust crisp instead of steaming soft on a plate.",
+  "whyTitle": "Why the panko crust stays crisp",
+  "whyText": "Panko's coarse flakes create a craggy coating with more surface area than fine breadcrumbs, so the tenders brown and crunch without deep frying. The flour layer helps the egg grip the chicken, and the egg in turn holds the seasoned panko in place. A light oil spray encourages even browning, spacing prevents steaming, and the short rack rest lets excess moisture escape rather than softening the underside before serving.",
+  "faqs": [
+   {
+    "q": "How do I know air fryer chicken tenders are done?",
+    "a": "Cook until the crust is deep golden and the thickest part of a tender reads 165°F (74°C) on an instant-read thermometer. That is about 7 minutes before flipping, then 5 to 7 minutes more at 400°F."
+   },
+   {
+    "q": "Can I use chicken breast instead of tenderloins?",
+    "a": "Yes. Cut boneless, skinless chicken breast into even strips so they finish at the same time. Coat them exactly as written, and check the thickest strip for 165°F (74°C) before serving."
+   },
+   {
+    "q": "Why did the coating fall off my tenders?",
+    "a": "Excess flour or egg can loosen the crust, so shake and drip off the extra at each stage. Then press the panko firmly onto every side and flip gently with tongs halfway through cooking."
+   },
+   {
+    "q": "How should I store and reheat leftover tenders?",
+    "a": "Refrigerate leftovers in a sealed container for up to 3 days. Reheat in the air fryer at 375°F (190°C) for 4 to 5 minutes until crisp, steaming hot, and back to a safe serving temperature."
+   },
+   {
+    "q": "Can I freeze cooked chicken tenders?",
+    "a": "Yes, freeze the cooked, cooled tenders for up to 2 months. Reheat them from frozen in the air fryer until the coating is crisp again and the center is hot throughout, checking before serving."
+   }
+  ],
+  "imageAlt": "Golden panko-crusted air fryer chicken tenders on a rack with honey mustard dipping sauce",
+  "relatedIds": [
+   "air-fryer-crispy-chicken-drumsticks",
+   "juicy-boneless-chicken-breast",
+   "easy-chicken-pot-pie",
+   "marry-me-chicken-pasta",
+   "creamy-chicken-pasta",
+   "easy-slow-cooker-buffalo-chicken-dip"
+  ]
  },
  {
   "id": "chicken-and-biscuits",
@@ -1465,7 +1533,7 @@
  {
   "id": "chicken-and-dumpling-soup",
   "slug": "chicken-and-dumpling-soup",
-  "title": "Chicken and Dumpling Soup",
+  "title": "How to Make Chicken and Dumpling Soup (1 Hour 5 Minutes)",
   "status": "draft",
   "category": "Soup",
   "tags": [
@@ -1484,7 +1552,7 @@
    "cozy chicken soup recipe"
   ],
   "image": "assets/images/recipes/chicken-and-dumpling-soup-generated.svg",
-  "description": "Fluffy dumplings poached right in a creamy chicken soup with sweet vegetables and peas. Pure comfort, spoonful after spoonful, all from one pot.",
+  "description": "Chicken and dumpling soup with tender shredded chicken, vegetables, peas and fluffy dumplings poached in the pot. One-pot comfort that serves 6 in 1 hour 5 minutes.",
   "prepTime": "PT20M",
   "cookTime": "PT45M",
   "totalTime": "PT1H5M",
@@ -1500,11 +1568,11 @@
    "3 carrots, sliced",
    "3 celery stalks, sliced",
    "4 garlic cloves, minced",
-   "1.6 litres (6 3/4 cups) chicken stock",
-   "150 ml (2/3 cup) double cream (heavy cream)",
+   "1.6 liters (6 3/4 cups) chicken stock",
+   "150 ml (2/3 cup) heavy cream",
    "150 g (1 cup) frozen peas",
    "1 teaspoon dried thyme",
-   "200 g (1 2/3 cups) self-raising flour (self-rising flour)",
+   "200 g (1 2/3 cups) self-rising flour",
    "60 g (4 tablespoons) cold butter, cubed",
    "120 ml (1/2 cup) milk",
    "1 1/2 teaspoons fine salt, divided",
@@ -1515,7 +1583,7 @@
    "Heat the olive oil in a large pot over medium heat. Cook the onion, carrots and celery for about 7 minutes until softened. Add the garlic and thyme and cook for 30 seconds.",
    "Pour in the chicken stock and add the chicken thighs. Bring to a gentle simmer and cook for 18 to 20 minutes until the chicken is tender and reaches 74°C (165°F).",
    "Lift the chicken onto a board, shred it with two forks and return it to the pot with the peas and cream. Season with most of the salt and the black pepper, taste and adjust, and keep the soup at a gentle simmer.",
-   "Rub the cold butter into the self-raising flour and remaining salt until it looks like coarse crumbs. Stir in the milk to form a soft, sticky dough; do not overmix.",
+   "Rub the cold butter into the self-rising flour and remaining salt until it looks like coarse crumbs. Stir in the milk to form a soft, sticky dough; do not overmix.",
    "Drop 12 spoonfuls of dough onto the surface of the simmering soup, leaving small gaps as they will puff up. Cover with a tight lid and cook for 14 to 16 minutes without lifting the lid, until the dumplings are puffed and cooked through.",
    "Scatter with parsley and serve at once, making sure every bowl gets plenty of soup, chicken and a couple of dumplings."
   ],
@@ -1549,7 +1617,41 @@
    "sodium": "860 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chicken and dumpling soup combines a creamy chicken and vegetable soup with soft dumplings that cook right on the surface, so there is no separate pot to wash. Onion, carrots and celery soften first, then chicken thighs simmer in stock with thyme until tender enough to shred. Peas and heavy cream go back in with the chicken before spoonfuls of simple butter and self-rising flour dough are dropped over the top. Covered and left undisturbed, the dumplings puff in the trapped steam. The soup serves 6 in about 1 hour 5 minutes and is finished with chopped fresh parsley.",
+  "whyTitle": "Why the dumplings puff up light",
+  "whyText": "The dumpling dough uses cold butter rubbed into self-rising flour, then just enough milk to form a soft, sticky mixture. Mixing only until it comes together keeps the dumplings tender instead of dense. Dropping even spoonfuls onto gently simmering soup gives them room to expand, and the tight lid traps steam around their tops while their bases poach in the broth. Keeping the soup at a simmer, not a boil, helps the dumplings hold their shape.",
+  "faqs": [
+   {
+    "q": "Why should I keep the lid on while the dumplings cook?",
+    "a": "The tight lid traps steam, which puffs the dumplings and cooks their tops while the bases poach in the soup. Cook them for 14 to 16 minutes without lifting the lid, until puffed and cooked through."
+   },
+   {
+    "q": "Can I use chicken breast instead of chicken thigh?",
+    "a": "Yes. Use boneless, skinless chicken breast in place of the thigh and simmer it in the stock until the thickest part reaches 74°C (165°F). Shred it with two forks, then return it to the soup."
+   },
+   {
+    "q": "What vegetables can replace the peas?",
+    "a": "Swap the frozen peas for sweet corn or chopped green beans in the same amount. Add them to the pot with the shredded chicken and heavy cream, then season the soup before dropping in the dumpling dough."
+   },
+   {
+    "q": "Can I add herbs to the dumplings?",
+    "a": "Yes. Stir chopped fresh herbs into the dumpling dough before adding the milk, or fold them through gently afterward. Avoid overmixing, because a soft, sticky dough makes lighter dumplings than a smooth, heavily worked one."
+   },
+   {
+    "q": "How do I store and freeze chicken and dumpling soup?",
+    "a": "Refrigerate leftovers in a sealed container for up to 3 days and reheat gently over low heat until piping hot. For freezing, freeze the soup without dumplings for up to 3 months and make fresh dumplings later."
+   }
+  ],
+  "imageAlt": "Bowl of creamy chicken and dumpling soup with fluffy dumplings, carrots, peas and parsley",
+  "relatedIds": [
+   "classic-chicken-noodle-soup",
+   "slow-cooker-chicken-soup",
+   "easy-chicken-pot-pie",
+   "slow-cooker-creamy-ranch-chicken",
+   "juicy-boneless-chicken-breast",
+   "creamy-chicken-pasta"
+  ]
  },
  {
   "id": "chicken-pad-thai",

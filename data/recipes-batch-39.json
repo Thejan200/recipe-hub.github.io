@@ -435,7 +435,7 @@
  {
   "id": "grinch-cookies",
   "slug": "grinch-cookies",
-  "title": "How to Make Grinch Cookies",
+  "title": "How to Make Grinch Cookies (45 Minutes)",
   "status": "draft",
   "category": "Dessert",
   "tags": [
@@ -457,7 +457,7 @@
    "soft sugar cookies"
   ],
   "image": "assets/images/recipes/grinch-cookies-generated.svg",
-  "description": "Soft, bright green sugar cookies with a single red heart pressed into each one. A little peppermint is lovely here, but entirely optional.",
+  "description": "Soft green Grinch cookies with red candy hearts, optional peppermint and tender centers, ready in 45 minutes for Christmas parties and cookie trays.",
   "prepTime": "PT20M",
   "cookTime": "PT10M",
   "totalTime": "PT45M",
@@ -472,30 +472,30 @@
    "2 large eggs, at room temperature",
    "2 teaspoons vanilla extract",
    "1/2 teaspoon peppermint extract, optional",
-   "375 g (3 cups) plain flour",
+   "375 g (3 cups) all-purpose flour",
    "2 tablespoons cornstarch",
    "1 teaspoon baking powder",
    "1/2 teaspoon baking soda",
    "1/2 teaspoon fine salt",
-   "Green gel food colouring",
+   "Green gel food coloring",
    "24 red heart sprinkles or red candy hearts",
    "Red and green candy-coated chocolates, optional, for topping"
   ],
   "instructions": [
    "Beat the butter and sugar for about 2 minutes until light and fluffy. Beat in the eggs one at a time, then the vanilla and the peppermint extract if you are using it.",
    "Whisk the flour, cornstarch, baking powder, baking soda and salt in a separate bowl, then mix into the butter mixture on low speed until just combined. Stop as soon as the flour disappears so the cookies stay tender.",
-   "Add green gel colouring a little at a time, mixing until the dough is an even, vivid green. Gel colour gives a strong shade without making the dough sticky.",
+   "Add green gel coloring a little at a time, mixing until the dough is an even, vivid green. Gel color gives a strong shade without making the dough sticky.",
    "Cover and chill the dough for 20 minutes. Heat the oven to 175°C (350°F) and line two trays with parchment.",
    "Scoop 24 balls of dough, about 1 1/2 tablespoons each, and set them well apart on the trays. Press a red heart sprinkle gently into the top of each ball, and add a few red and green candies if you like.",
-   "Bake for 8 to 10 minutes, until the edges are just set and the centres still look slightly soft. The green should stay bright, so do not wait for browning. Cool on the tray for 10 minutes before moving them."
+   "Bake for 8 to 10 minutes, until the edges are just set and the centers still look slightly soft. The green should stay bright, so do not wait for browning. Cool on the tray for 10 minutes before moving them."
   ],
   "tips": [
-   "Gel colouring keeps the dough firm and the green bright; liquid colouring can make it slack.",
+   "Gel coloring keeps the dough firm and the green bright; liquid coloring can make it slack.",
    "A short chill helps the cookies hold their shape and keeps the hearts in place.",
-   "Pull the cookies while the centres look underdone; they finish setting as they cool."
+   "Pull the cookies while the centers look underdone; they finish setting as they cool."
   ],
   "commonMistakes": [
-   "Overbaking until the edges brown, which dulls the green colour.",
+   "Overbaking until the edges brown, which dulls the green color.",
    "Using too much peppermint, which quickly turns medicinal.",
    "Pressing the heart in after baking, when the surface has set and it will not stick."
   ],
@@ -519,12 +519,46 @@
    "sodium": "120 mg"
   },
   "datePublished": "2026-12-21",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "These Grinch cookies bring a playful pop of green to Christmas cookie trays, school parties, and movie nights at home. The recipe makes 24 soft sugar cookies in about 45 minutes, including a short 20-minute chill that helps each ball hold its shape. Butter and sugar are beaten until fluffy, then flour and cornstarch keep the crumb tender without making the cookies cakey. Gel coloring gives a vivid green shade while keeping the dough firm, and a red heart pressed into every top creates the signature look. Bake them just until the edges set so the centers stay soft as they cool.",
+  "whyTitle": "Why These Grinch Cookies Work",
+  "whyText": "Cornstarch is the quiet helper here, softening the flour mixture so the cookies stay tender instead of crisp. Chilling the dough for 20 minutes limits spreading and keeps the red hearts centered on top. Gel coloring delivers strong green color without extra liquid, while pulling the tray at 8 to 10 minutes prevents browning that would dull the shade. Optional peppermint adds a cool holiday note, but plain vanilla works just as well for younger guests.",
+  "faqs": [
+   {
+    "a": "Yes. The peppermint is optional, so you can leave it out for a classic vanilla sugar cookie. Keep the vanilla extract as written, and the green dough and red hearts will still give the cookies their festive Grinch look.",
+    "q": "Can I leave out the peppermint extract?"
+   },
+   {
+    "a": "Gel coloring gives a vivid green shade without adding much liquid to the dough. Liquid coloring can make the dough slack and sticky, which may cause the cookies to spread more and lose their neat round shape in the oven.",
+    "q": "Why use gel food coloring instead of liquid coloring?"
+   },
+   {
+    "a": "Store the cooled cookies in an airtight tin at room temperature for up to 5 days. For longer storage, freeze baked cookies layered with parchment for up to 2 months, then thaw them at room temperature before serving.",
+    "q": "How long do Grinch cookies stay fresh?"
+   },
+   {
+    "a": "Yes. Freeze scooped dough balls for up to 1 month, then bake them from frozen and add 1 to 2 extra minutes. Press the red hearts on before baking so they stay in place as the cookies set.",
+    "q": "Can I freeze the cookie dough?"
+   },
+   {
+    "a": "Bake for 8 to 10 minutes, until the edges are just set and the centers still look slightly soft. Do not wait for browning, because that dulls the bright green. The centers finish setting as the cookies cool on the tray.",
+    "q": "How do I know when the cookies are done?"
+   }
+  ],
+  "imageAlt": "Soft bright green Grinch sugar cookies topped with small red candy hearts on a baking tray",
+  "relatedIds": [
+   "candy-cane-cookies",
+   "christmas-spritz-cookies",
+   "gingerbread-cookies",
+   "christmas-tree-pull-apart-bread",
+   "cranberry-christmas-mocktail",
+   "homemade-eggnog"
+  ]
  },
  {
   "id": "eggnog-cookies",
   "slug": "eggnog-cookies",
-  "title": "How to Make Eggnog Cookies",
+  "title": "How to Make Eggnog Cookies (1 Hour)",
   "status": "draft",
   "category": "Dessert",
   "tags": [
@@ -546,7 +580,7 @@
    "rum extract cookies"
   ],
   "image": "assets/images/recipes/eggnog-cookies-generated.svg",
-  "description": "Soft, warmly spiced cookies made with real eggnog in both the dough and the glaze, with nutmeg in every bite.",
+  "description": "Soft eggnog cookies with nutmeg, cinnamon and a sweet eggnog glaze in every bite. 20 minutes prep, 12 minutes baking, makes 24 cookies for sharing.",
   "prepTime": "PT20M",
   "cookTime": "PT12M",
   "totalTime": "PT1H",
@@ -556,7 +590,7 @@
   "course": "Dessert",
   "difficulty": "Easy",
   "ingredients": [
-   "315 g (2 1/2 cups) plain flour",
+   "315 g (2 1/2 cups) all-purpose flour",
    "1 teaspoon baking powder",
    "1/2 teaspoon ground nutmeg, plus more for sprinkling",
    "1/2 teaspoon ground cinnamon",
@@ -568,21 +602,21 @@
    "180 ml (3/4 cup) eggnog",
    "1/2 teaspoon vanilla extract",
    "1/2 teaspoon rum extract, optional",
-   "180 g (1 1/2 cups) icing sugar, for the glaze",
+   "180 g (1 1/2 cups) powdered sugar, for the glaze",
    "60 ml (1/4 cup) eggnog, for the glaze"
   ],
   "instructions": [
    "Whisk the flour, baking powder, nutmeg, cinnamon and salt together in a medium bowl and set aside.",
    "Beat the butter, brown sugar and granulated sugar for about 2 minutes until light and fluffy. Beat in the egg yolks, then the eggnog, vanilla and rum extract if using. The mixture may look slightly curdled; it comes together with the flour.",
    "Mix in the dry ingredients on low speed until just combined. Cover and chill for 30 minutes; eggnog dough is soft and needs the chill to scoop neatly.",
-   "Heat the oven to 175°C (350°F) and line two trays with parchment. Scoop 24 balls of dough onto the trays, spacing them well apart.",
-   "Bake for 11 to 13 minutes, until the edges are set and lightly golden and the centres still look soft. Cool on the tray for 10 minutes, then move to a rack to cool completely.",
-   "Whisk the icing sugar with the eggnog for the glaze until smooth and thick enough to coat the back of a spoon. Spoon or drizzle it over the cooled cookies and finish with a light grating of nutmeg before the glaze sets."
+   "Heat the oven to 175°C (350°F) and line two baking sheets with parchment. Scoop 24 balls of dough onto the baking sheets, spacing them well apart.",
+   "Bake for 11 to 13 minutes, until the edges are set and lightly golden and the centers still look soft. Cool on the baking sheet for 10 minutes, then move to a rack to cool completely.",
+   "Whisk the powdered sugar with the eggnog for the glaze until smooth and thick enough to coat the back of a spoon. Spoon or drizzle it over the cooled cookies and finish with a light grating of nutmeg before the glaze sets."
   ],
   "tips": [
-   "Use full-fat eggnog for the richest flavour and softest crumb.",
-   "Freshly grated nutmeg on top makes the eggnog flavour unmistakable.",
-   "Glaze only fully cooled cookies, or the icing will melt and slide off."
+   "Use full-fat eggnog for the richest flavor and softest crumb.",
+   "Freshly grated nutmeg on top makes the eggnog flavor unmistakable.",
+   "Glaze only fully cooled cookies, or the glaze will melt and slide off."
   ],
   "commonMistakes": [
    "Skipping the chill, so the soft dough spreads into thin discs.",
@@ -590,12 +624,12 @@
    "Making the glaze too thin, so it soaks in instead of sitting on top."
   ],
   "substitutions": [
-   "Swap the rum extract for extra vanilla if you prefer no rum flavour.",
+   "Swap the rum extract for extra vanilla if you prefer no rum flavor.",
    "Add white chocolate chips to the dough for a sweeter cookie.",
    "Use dairy-free eggnog and vegan butter for a dairy-free version."
   ],
   "storage": [
-   "Store in an airtight tin at room temperature for up to 5 days, layered with parchment once the glaze is set.",
+   "Store in an airtight container at room temperature for up to 5 days, layered with parchment once the glaze is set.",
    "Freeze unglazed cookies for up to 2 months; thaw, then glaze.",
    "Chilled dough keeps in the fridge for up to 2 days before baking."
   ],
@@ -609,12 +643,46 @@
    "sodium": "85 mg"
   },
   "datePublished": "2026-12-21",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Eggnog cookies put the flavor of the holiday drink into a soft, warmly spiced cookie, with real eggnog in both the dough and the glaze. Brown sugar keeps the centers tender, egg yolks add richness, and nutmeg and cinnamon run through every bite. Prep takes about 20 minutes, the dough chills for 30 minutes so it scoops neatly, and the cookies bake in about 12 minutes. The batch makes 24, ready for a cookie tray or a tin to share. Finish each cooled cookie with eggnog glaze and a light grating of nutmeg before it sets.",
+  "whyTitle": "Why these cookies stay soft",
+  "whyText": "Eggnog dough is soft by nature, so the 30-minute chill is what makes it scoopable and helps the cookies hold their shape in the oven. Baking just until the edges are set and lightly golden, while the centers still look soft, keeps the crumb tender after cooling. Full-fat eggnog gives the richest flavor in both dough and glaze. Glaze only fully cooled cookies, or it melts and slides off instead of setting in a smooth layer.",
+  "faqs": [
+   {
+    "a": "Eggnog makes the dough soft, so 30 minutes in the fridge firms it up enough to scoop neatly into 24 balls. Chilled dough also keeps in the refrigerator for up to 2 days before baking.",
+    "q": "Why does the eggnog cookie dough need chilling?"
+   },
+   {
+    "a": "Bake at 350°F (175°C) for 11 to 13 minutes, until the edges are set and lightly golden and the centers still look soft. Cool them on the baking sheet for 10 minutes before moving.",
+    "q": "How long do eggnog cookies bake, and at what temperature?"
+   },
+   {
+    "a": "Only if you want it: the recipe includes 1/2 teaspoon of rum extract as an option, alongside vanilla. Swap it for extra vanilla if you prefer no rum flavor in the finished cookies.",
+    "q": "Is there rum in these eggnog cookies?"
+   },
+   {
+    "a": "Whisk the powdered sugar with eggnog until thick enough to coat the back of a spoon, then glaze fully cooled cookies. Finish with a light grating of nutmeg before the glaze sets.",
+    "q": "When should I glaze the cookies?"
+   },
+   {
+    "a": "Keep them in an airtight container at room temperature for up to 5 days, layered with parchment once the glaze has set. Unglazed cookies freeze for up to 2 months; thaw, then glaze.",
+    "q": "How should I store eggnog cookies?"
+   }
+  ],
+  "imageAlt": "Soft eggnog cookies with eggnog glaze and a sprinkling of nutmeg",
+  "relatedIds": [
+   "homemade-eggnog",
+   "gingerbread-cookies",
+   "candy-cane-cookies",
+   "christmas-spritz-cookies",
+   "gingerbread-cheesecake",
+   "peppermint-cheesecake"
+  ]
  },
  {
   "id": "christmas-tree-pull-apart-bread",
   "slug": "christmas-tree-pull-apart-bread",
-  "title": "How to Make Christmas Tree Pull-Apart Bread",
+  "title": "How to Make Christmas Tree Pull-Apart Bread (50 Minutes)",
   "status": "draft",
   "category": "Appetizer",
   "tags": [
@@ -636,7 +704,7 @@
    "marinara dip bread"
   ],
   "image": "assets/images/recipes/christmas-tree-pull-apart-bread-generated.svg",
-  "description": "Golden dough balls stuffed with mozzarella, arranged as a Christmas tree and brushed with garlic butter, with warm marinara for dipping.",
+  "description": "Cheesy Christmas tree pull-apart bread with garlic butter and warm marinara, ready in 50 minutes as a festive appetizer for 8 holiday guests.",
   "prepTime": "PT25M",
   "cookTime": "PT25M",
   "totalTime": "PT50M",
@@ -657,7 +725,7 @@
   ],
   "instructions": [
    "Heat the oven to 190°C (375°F) and line a large baking tray with parchment. Cut each biscuit into quarters to give you 32 pieces of dough in total.",
-   "Flatten each piece of dough in your palm, set a cube of mozzarella in the centre, and pull the edges up and over the cheese. Pinch the seam firmly closed and roll gently into a smooth ball, seam side down.",
+   "Flatten each piece of dough in your palm, set a cube of mozzarella in the center, and pull the edges up and over the cheese. Pinch the seam firmly closed and roll gently into a smooth ball, seam side down.",
    "Arrange the balls on the tray in a tree shape: one at the top, then rows of two, three, four, five and six, with the remaining balls forming a short trunk at the bottom. Keep them just touching so they bake into one pull-apart piece.",
    "Stir the garlic into the melted butter and brush about half of it over the tree, getting into the gaps between the balls.",
    "Bake for 20 to 25 minutes, until deep golden and puffed, and the cheese inside is melted. If the top browns too fast, cover loosely with foil for the last 5 minutes.",
@@ -671,7 +739,7 @@
   "commonMistakes": [
    "Leaving gaps between the balls, so the tree bakes as separate rolls instead of one piece.",
    "Using fresh mozzarella, which releases too much water and makes the dough soggy.",
-   "Underbaking, leaving doughy centres around the cheese."
+   "Underbaking, leaving doughy centers around the cheese."
   ],
   "substitutions": [
    "Use refrigerated pizza dough cut into 32 pieces instead of biscuit dough.",
@@ -693,12 +761,46 @@
    "sodium": "780 mg"
   },
   "datePublished": "2026-12-21",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "This Christmas tree pull-apart bread turns simple biscuit dough and mozzarella into a centerpiece appetizer guests can share straight from the tray. It serves 8 and takes about 50 minutes from start to finish, with 25 minutes of hands-on shaping and up to 25 minutes in the oven. Each piece of dough wraps a cube of low-moisture mozzarella, then the balls are arranged in widening rows with a short trunk. Garlic butter brushed on before and after baking adds flavor in every gap, while warm marinara makes an easy dip for each cheesy pull.",
+  "whyTitle": "Why This Pull-Apart Tree Works",
+  "whyText": "Refrigerated biscuit dough keeps the shaping simple, so the focus stays on sealing the cheese inside each ball. Cold low-moisture mozzarella melts into a stretchy center without releasing as much water as fresh mozzarella. Placing the balls just touching lets them bake into one connected tree that still pulls apart easily. Two coats of garlic butter, one before baking and one after, season the crust and the crevices between pieces.",
+  "faqs": [
+   {
+    "a": "Pinch every seam firmly closed and place each ball seam side down on the tray. Keep the mozzarella cold until you wrap it, because cold cheese melts inside the dough rather than leaking out early during baking.",
+    "q": "How do I stop the mozzarella from leaking out?"
+   },
+   {
+    "a": "Yes. Refrigerated pizza dough cut into 32 pieces can replace the biscuit dough. Flatten each piece, wrap it around a mozzarella cube, pinch the seam closed, and arrange the balls in the same Christmas tree shape before baking.",
+    "q": "Can I use pizza dough instead of biscuit dough?"
+   },
+   {
+    "a": "Pepper jack or cheddar can replace the mozzarella for a different cheese pull and flavor. Cut the cheese into 32 small cubes, keep it cold while shaping, and seal each dough ball tightly so the filling stays inside.",
+    "q": "What cheese can I use besides mozzarella?"
+   },
+   {
+    "a": "Refrigerate leftovers for up to 2 days, then reheat at 350°F for 8 to 10 minutes until warm and puffed again. The bread is best fresh within 30 minutes of baking, when the cheese is at its stretchiest.",
+    "q": "How should I reheat leftover pull-apart bread?"
+   },
+   {
+    "a": "Yes. Freeze baked balls for up to 1 month, then reheat them from frozen at 350°F for about 15 minutes. Serve with warm marinara for dipping, and add fresh parsley after reheating for color and flavor.",
+    "q": "Can I freeze the baked bread balls?"
+   }
+  ],
+  "imageAlt": "Golden Christmas tree pull-apart bread made of cheese-filled dough balls brushed with garlic butter and parsley",
+  "relatedIds": [
+   "charcuterie-gingerbread-house",
+   "cranberry-brie-bites",
+   "baked-brie-with-honey",
+   "cocktail-meatballs",
+   "spinach-artichoke-dip",
+   "grinch-cookies"
+  ]
  },
  {
   "id": "charcuterie-gingerbread-house",
   "slug": "charcuterie-gingerbread-house",
-  "title": "How to Make a Charcuterie Gingerbread House",
+  "title": "How to Make a Charcuterie Gingerbread House (1 Hour 15 Minutes)",
   "status": "draft",
   "category": "Appetizer",
   "tags": [
@@ -719,7 +821,7 @@
    "holiday grazing board"
   ],
   "image": "assets/images/recipes/charcuterie-gingerbread-house-generated.svg",
-  "description": "A savoury take on the gingerbread house: crispbread walls, cream-cheese mortar, salami roof shingles and pretzel logs, built to be eaten.",
+  "description": "Build a savory charcuterie gingerbread house with crispbread walls, salami shingles and pretzel logs in 75 minutes for a festive party centerpiece.",
   "prepTime": "PT45M",
   "cookTime": "PT0M",
   "totalTime": "PT1H15M",
@@ -760,7 +862,7 @@
    "Leaving the finished house at room temperature for hours; cured meats and cream cheese need refrigeration and should be eaten within 2 hours of serving."
   ],
   "substitutions": [
-   "Use Boursin or herbed cream cheese for extra flavour in the mortar.",
+   "Use Boursin or herbed cream cheese for extra flavor in the mortar.",
    "Build a smaller house with two walls and a single roof for a snack-size version.",
    "Swap pretzel logs for breadsticks or grissini."
   ],
@@ -779,7 +881,41 @@
    "sodium": "980 mg"
   },
   "datePublished": "2026-12-21",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "A charcuterie gingerbread house gives the classic holiday centerpiece a savory twist that guests can actually dismantle and eat. It serves 10 and takes about 1 hour 15 minutes, including a 20-minute chill that firms the cream cheese mortar before the roof goes on. Rye crispbreads form the walls and gables, salami and pepperoni overlap like shingles, and pretzel logs frame the corners and ridge. Cheese slices become the door and windows, while rosemary, cherry tomatoes, olives, and cornichons finish the scene. Serve it with mustard or honey on the side.",
+  "whyTitle": "Why This Savory House Stands Up",
+  "whyText": "Cream cheese does double duty as both mortar and part of the snack, so generous piping in every joint matters. Chilling the walls before adding the roof lets the structure set firm and carry the weight without leaning. Sturdy rye crispbreads hold their shape better than thin crackers, and overlapping the cured meats like shingles covers the roof evenly. Keeping spare crispbreads nearby makes repairs simple if a wall snaps during building.",
+  "faqs": [
+   {
+    "a": "You can refrigerate the assembled house for up to 24 hours, loosely covered. Add the final decorations just before serving so the rosemary, tomatoes, and olives look fresh, and bring it out no more than 30 minutes before guests arrive.",
+    "q": "How far ahead can I build the charcuterie house?"
+   },
+   {
+    "a": "Breadsticks or grissini can replace the pretzel logs along the corners and ridge. Cut them to fit the house, fix them with dabs of cream cheese, and keep the pretzel-stick fence or swap it for extra breadstick pieces.",
+    "q": "What can I use instead of pretzel logs?"
+   },
+   {
+    "a": "Yes. Build a smaller house with two walls and a single roof for a snack-size version. Use the same cream cheese mortar, chill the walls before adding the roof, and decorate with smaller pieces of cheese, rosemary, and tomatoes.",
+    "q": "Can I make a smaller charcuterie house?"
+   },
+   {
+    "a": "Once served, eat the house within 2 hours and discard anything left at room temperature longer than that. Leftover meats and cheeses can be refrigerated in a sealed container for up to 3 days after the party ends.",
+    "q": "How long can the house sit out during a party?"
+   },
+   {
+    "a": "Mustard or honey on the side pairs well with the salami, pepperoni, cheese, and crispbread as guests pull the house apart. Herbed cream cheese or Boursin can also replace plain cream cheese for extra flavor in the mortar.",
+    "q": "What should I serve with the charcuterie house?"
+   }
+  ],
+  "imageAlt": "Savory charcuterie gingerbread house with crispbread walls, salami and pepperoni roof shingles, pretzel logs and rosemary trees",
+  "relatedIds": [
+   "christmas-tree-pull-apart-bread",
+   "cranberry-brie-bites",
+   "baked-brie-with-honey",
+   "cocktail-meatballs",
+   "spinach-artichoke-dip",
+   "cranberry-christmas-mocktail"
+  ]
  },
  {
   "id": "coquito",
@@ -788,6 +924,7 @@
   "status": "draft",
   "category": "Dessert",
   "tags": [
+   "Drinks",
    "Christmas",
    "Dessert",
    "USA",
