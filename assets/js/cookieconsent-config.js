@@ -20,6 +20,8 @@ const isRecipeCollectionPage = () => (
   /^\/categories\/[^/]+\/?$/.test(window.location.pathname)
 );
 
+const isWhoPage = () => window.location.pathname === '/whos-thejan-mahakumbura.html';
+
 const collectionAdAnchor = () => {
   if (window.location.pathname === '/') {
     return document.querySelector('#featured')?.closest('section') || null;
@@ -32,7 +34,8 @@ const loadAdsterraNativeBanner = () => {
   if (!adsConsentGranted() || document.getElementById(adsterraSlotId)) return;
   const relatedRecipes = document.querySelector('section.related');
   const collectionAnchor = isRecipeCollectionPage() ? collectionAdAnchor() : null;
-  if (!isRecipeDetailPage() && !collectionAnchor) return;
+  const whoAnchor = isWhoPage() ? document.getElementById('how-bitesparks-works') : null;
+  if (!isRecipeDetailPage() && !collectionAnchor && !whoAnchor) return;
 
   const placement = document.createElement('section');
   placement.id = 'adsterra-native-placement';
@@ -44,6 +47,8 @@ const loadAdsterraNativeBanner = () => {
   if (isRecipeDetailPage()) {
     if (!relatedRecipes) return;
     relatedRecipes.before(placement);
+  } else if (whoAnchor) {
+    whoAnchor.before(placement);
   } else {
     collectionAnchor.after(placement);
   }
