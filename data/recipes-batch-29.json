@@ -92,7 +92,7 @@
  {
   "id": "chicken-spaghetti",
   "slug": "chicken-spaghetti",
-  "title": "Chicken Spaghetti",
+  "title": "How to Make Chicken Spaghetti (45 Minutes)",
   "status": "draft",
   "category": "Pasta",
   "tags": [
@@ -112,7 +112,7 @@
    "weeknight casserole"
   ],
   "image": "assets/images/recipes/chicken-spaghetti-generated.svg",
-  "description": "A comforting baked spaghetti with tender chicken, sweet peppers and a creamy tomato-cheese sauce that stays saucy, never dry.",
+  "description": "Chicken spaghetti baked with tomatoes, cream cheese, cheddar and Parmesan until bubbling. Ready in 45 minutes, this cheesy pasta casserole serves 6 people.",
   "prepTime": "PT15M",
   "cookTime": "PT30M",
   "totalTime": "PT45M",
@@ -176,12 +176,46 @@
    "sodium": "720 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "The spaghetti cooks 2 minutes less than the package time, because it will finish in the sauce and the oven. Reserved pasta water is kept back to loosen the sauce later. Onion and red pepper soften before garlic, smoked paprika and Italian herbs bloom briefly, then chopped tomatoes and chicken stock simmer into the base. Cream cheese melts in over low heat until the sauce is completely smooth. Shredded chicken and drained spaghetti fold through, cheddar and Parmesan cover the top, and a short bake melts everything together until bubbling around the edges of the dish.",
+  "whyTitle": "Why the pasta starts undercooked",
+  "whyText": "Spaghetti that is fully tender before baking would turn soft and swollen in the sauce. Stopping 2 minutes early leaves room for it to finish absorbing flavor in the dish. Reserved pasta water adjusts the consistency so the mixture stays glossy rather than stiff. Melting the cream cheese over low heat keeps the tomato sauce smooth instead of grainy, so it coats every strand evenly.",
+  "faqs": [
+   {
+    "q": "Why undercook the spaghetti?",
+    "a": "It finishes in the sauce and oven, so cooking it 2 minutes less than the package time keeps a firm bite."
+   },
+   {
+    "q": "Why reserve pasta water?",
+    "a": "A little reserved water loosens the mixture so it stays glossy and saucy rather than stiff."
+   },
+   {
+    "q": "How long does it bake?",
+    "a": "Bake at 375°F for 15 minutes, until the cheese is melted, golden in patches and bubbling around the edges."
+   },
+   {
+    "q": "What pasta can replace spaghetti?",
+    "a": "Penne or fusilli work well, since the sauce clings to their shapes. Monterey Jack or mozzarella can replace the cheddar."
+   },
+   {
+    "q": "Can I make it ahead?",
+    "a": "Assemble a day ahead, cover and chill, then bake fresh with 5 extra minutes. Leftovers keep up to 3 days."
+   }
+  ],
+  "imageAlt": "Baked chicken spaghetti with melted cheddar and Parmesan and chopped parsley",
+  "relatedIds": [
+   "creamy-chicken-pasta",
+   "easy-chicken-noodle-casserole",
+   "slow-cooker-chicken-soup",
+   "million-dollar-chicken-casserole",
+   "creamy-soup-baked-chicken",
+   "classic-chicken-noodle-soup"
+  ]
  },
  {
   "id": "savory-ground-chicken-skillet",
   "slug": "savory-ground-chicken-skillet",
-  "title": "Savory Ground Chicken Skillet",
+  "title": "How to Make Savory Ground Chicken Skillet (28 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -201,7 +235,7 @@
    "ginger chicken skillet"
   ],
   "image": "assets/images/recipes/savory-ground-chicken-skillet-generated.svg",
-  "description": "A fast, flexible ground chicken dinner with garlic, ginger and crunchy vegetables, ready to spoon into lettuce cups, rice bowls or warm flatbreads.",
+  "description": "Cook a savory ground chicken skillet for 4 in 28 minutes, with garlic, ginger, vegetables, soy, honey, and lime for rice or lettuce cups for a fast weeknight dinner.",
   "prepTime": "PT10M",
   "cookTime": "PT18M",
   "totalTime": "PT28M",
@@ -223,17 +257,17 @@
    "1 tablespoon lime juice",
    "1 teaspoon chili sauce",
    "100 g (3/4 cup) frozen peas",
-   "3 spring onions, sliced",
+   "3 green onions, sliced",
    "Cooked rice or lettuce leaves, to serve",
    "Sesame seeds, to serve"
   ],
   "instructions": [
-   "Heat the oil in a wide skillet over medium-high heat until it shimmers. Add the ground chicken in an even layer and leave it completely undisturbed for 3 minutes — that contact with the hot pan is what builds the savoury browned flavour.",
+   "Heat the oil in a wide skillet over medium-high heat until it shimmers. Add the ground chicken in an even layer and leave it completely undisturbed for 3 minutes — that contact with the hot pan is what builds the savory browned flavor.",
    "Break the chicken into small crumbles with a wooden spoon and cook for 5 to 6 minutes more, stirring now and then, until no pink remains and the meat reaches 74°C (165°F).",
    "Add the onion, grated carrot and red pepper and cook for 4 minutes, stirring, until the vegetables are just tender but still have some bite.",
    "Stir in the garlic and ginger for 30 seconds until fragrant, then pour in the soy sauce, honey, lime juice and chili sauce, scraping up the browned bits from the base of the pan.",
    "Add the frozen peas and simmer for 2 minutes until everything looks glossy and the peas are hot through. Taste and adjust with a little more salt or lime if it needs brightness.",
-   "Serve over cooked rice or spooned into crisp lettuce leaves, scattered with sliced spring onions and sesame seeds."
+   "Serve over cooked rice or spooned into crisp lettuce leaves, scattered with sliced green onions and sesame seeds."
   ],
   "tips": [
    "Leaving the chicken undisturbed at first gives real browning instead of grey, steamed crumbles.",
@@ -242,7 +276,7 @@
   ],
   "commonMistakes": [
    "Stirring the chicken constantly from the start, so it never browns.",
-   "Overcooking the vegetables until they lose their crunch and colour.",
+   "Overcooking the vegetables until they lose their crunch and color.",
    "Adding the garlic too early, where it can catch and turn bitter."
   ],
   "substitutions": [
@@ -265,12 +299,46 @@
    "sodium": "690 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Ground chicken cooks quickly, but it needs contact with a hot pan to develop browned flavor instead of turning gray. Leaving it undisturbed for the first 3 minutes helps that crust form before the meat is broken into crumbles. Onion, grated carrot, and red pepper add sweetness and crunch, while garlic and ginger go in briefly so they stay fragrant. Soy sauce, honey, lime juice, and chili sauce coat everything with a glossy finish. Serve it over rice, in lettuce leaves, or in warm flatbreads. Frozen peas add a final pop of sweetness and color throughout.",
+  "whyTitle": "Browning Comes Before Stirring",
+  "whyText": "Constant stirring at the start releases moisture and prevents the chicken from browning. A wide skillet and an even layer give the meat direct contact with the hot surface. Grated carrot softens quickly and sweetens the pan without losing all texture. Garlic and ginger are added after the vegetables so they do not catch and turn bitter, and lime at the end brightens the soy and honey.",
+  "faqs": [
+   {
+    "q": "How long does this skillet take?",
+    "a": "It takes 28 minutes total and serves 4."
+   },
+   {
+    "q": "Why leave the chicken undisturbed at first?",
+    "a": "Three minutes of contact with the hot pan builds browned, savory flavor."
+   },
+   {
+    "q": "What temperature should ground chicken reach?",
+    "a": "Cook it until no pink remains and it reaches 165°F."
+   },
+   {
+    "q": "Can I use ground turkey?",
+    "a": "Yes. Ground turkey works the same way in this recipe."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "Refrigerate them in a sealed container for up to 3 days, or freeze cooked portions for up to 2 months."
+   }
+  ],
+  "imageAlt": "Savory ground chicken skillet with vegetables, green onions, and sesame seeds",
+  "relatedIds": [
+   "herb-butter-chicken-breast",
+   "sous-vide-chicken-breast",
+   "parmesan-crusted-chicken",
+   "lemon-chicken",
+   "juicy-shredded-chicken",
+   "juicy-boneless-chicken-breast"
+  ]
  },
  {
   "id": "chicken-shawarma",
   "slug": "chicken-shawarma",
-  "title": "Chicken Shawarma",
+  "title": "How to Make Chicken Shawarma (1 Hour 8 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -289,7 +357,7 @@
    "garlic yogurt chicken"
   ],
   "image": "assets/images/recipes/chicken-shawarma-generated.svg",
-  "description": "Warmly spiced chicken with crisp edges, garlic yogurt and crunchy salad, wrapped in soft flatbread for a generous homemade shawarma.",
+  "description": "Homemade chicken shawarma marinated in yogurt and warm spices, roasted until crisp-edged in 1 hour 8 minutes. Wrapped in flatbread; serves 4.",
   "prepTime": "PT50M",
   "cookTime": "PT18M",
   "totalTime": "PT1H8M",
@@ -316,14 +384,14 @@
   ],
   "instructions": [
    "In a large bowl, mix the yogurt, olive oil, lemon juice, grated garlic, cumin, smoked paprika, turmeric, coriander, cinnamon and salt into a thick, fragrant marinade. Add the chicken thighs and turn them until every piece is well coated, then cover and marinate for at least 30 minutes, or ideally 4 hours in the fridge.",
-   "Heat the oven to 220°C (425°F) and line a large baking tray. Spread the chicken out in a single layer with a little space between the pieces so the edges can catch and crisp rather than steam.",
+   "Heat the oven to 220°C (425°F) and line a large baking sheet. Spread the chicken out in a single layer with a little space between the pieces so the edges can catch and crisp rather than steam.",
    "Roast for 16 to 18 minutes until the edges are lightly charred in places and the thickest part of the chicken reaches 74°C (165°F).",
    "Rest the chicken for 5 minutes so the juices settle back into the meat, then slice it thinly across the grain into ribbons.",
    "Warm the flatbreads until soft and pliable. Fill each one with shredded cabbage, sliced tomato, plenty of sliced chicken and a generous spoonful of garlic yogurt sauce.",
    "Roll each wrap up tightly, tucking the ends in, and toast seam-side down in a dry hot pan for 1 minute if you like a crisp outside. Serve straight away."
   ],
   "tips": [
-   "The yogurt marinade tenderises as it flavours, so even 30 minutes makes a difference — 4 hours is better.",
+   "The yogurt marinade tenderises as it flavors, so even 30 minutes makes a difference — 4 hours is better.",
    "Spread the chicken out on the tray; crowded pieces steam and never get those crisp shawarma edges.",
    "Slice across the grain after resting for the most tender bite in the wrap."
   ],
@@ -352,12 +420,46 @@
    "sodium": "760 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chicken shawarma at home starts with a yogurt marinade flavored with lemon, garlic, cumin, smoked paprika, turmeric, coriander and cinnamon. Boneless thighs need at least thirty minutes in the marinade, though four hours gives the spices more time to work. Roasting the pieces in a single layer at high heat creates lightly charred, crisp edges instead of steamed chicken. After resting, the meat is sliced into ribbons and wrapped in warm flatbread with cabbage, tomato and garlic yogurt sauce. A brief toast seam-side down adds a crisp outside. It serves four.",
+  "whyTitle": "Why the edges crisp",
+  "whyText": "Yogurt tenderizes while it carries the spices over every piece of chicken. Spreading the thighs out on the baking sheet gives hot air room to brown the edges rather than trapping steam. Resting before slicing keeps juices in the meat, and cutting across the grain makes each ribbon tender. Warm, pliable flatbread wraps tightly without tearing around the filling. Those details keep every wrap balanced.",
+  "faqs": [
+   {
+    "q": "How long should chicken marinate?",
+    "a": "At least 30 minutes, ideally 4 hours in the refrigerator; raw marinated chicken can wait up to 24 hours."
+   },
+   {
+    "q": "Can I use chicken breast?",
+    "a": "Yes. Reduce roasting time slightly and check the temperature early; cook to 165°F."
+   },
+   {
+    "q": "What can replace flatbread?",
+    "a": "Use warm pita pockets, or serve the chicken over rice as a shawarma bowl."
+   },
+   {
+    "q": "What extra toppings work?",
+    "a": "Pickled onions or cucumber add crunch and sharpness."
+   },
+   {
+    "q": "How long does cooked chicken keep?",
+    "a": "Refrigerate up to 3 days and reheat in a hot pan to revive the edges."
+   }
+  ],
+  "imageAlt": "Chicken shawarma wraps with sliced spiced chicken, cabbage, tomato and garlic yogurt sauce",
+  "relatedIds": [
+   "sous-vide-chicken-breast",
+   "savory-chicken-gizzards",
+   "perfect-roast-chicken",
+   "chipotle-chicken",
+   "chicken-vindaloo",
+   "air-fryer-crispy-chicken-drumsticks"
+  ]
  },
  {
   "id": "juicy-shredded-chicken",
   "slug": "juicy-shredded-chicken",
-  "title": "Juicy Shredded Chicken",
+  "title": "How to Make Juicy Shredded Chicken (35 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -377,7 +479,7 @@
    "shredded chicken thighs"
   ],
   "image": "assets/images/recipes/juicy-shredded-chicken-generated.svg",
-  "description": "Simple poached chicken that shreds into moist strands, ready for tacos, salads, soups, sandwiches and meal prep all week.",
+  "description": "Poach juicy shredded chicken gently with onion, garlic and bay, then season it for tacos and salads. Ready in 35 minutes and serves 6 people.",
   "prepTime": "PT10M",
   "cookTime": "PT25M",
   "totalTime": "PT35M",
@@ -388,7 +490,7 @@
   "difficulty": "Easy",
   "ingredients": [
    "900 g (2 lb) boneless chicken breast or thigh",
-   "1 litre (4 cups) chicken stock or water",
+   "1 liter (4 cups) chicken stock or water",
    "1 onion, quartered",
    "3 garlic cloves, smashed",
    "2 bay leaves",
@@ -438,12 +540,46 @@
    "sodium": "420 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Juicy shredded chicken starts with a gentle poach, not a hard boil. Boneless chicken breast or thigh simmers in chicken stock or water with quartered onion, smashed garlic, bay leaves, peppercorns and salt until it reaches 165 degrees F. After an 8-minute rest, the warm chicken shreds easily along the grain with two forks. Olive oil or melted butter, lemon juice, smoked paprika, garlic powder and a few spoonfuls of the reserved cooking liquid coat every strand. Use it right away in tacos, salads, soups and sandwiches, or chill it for meal prep.",
+  "whyTitle": "Why gentle poaching keeps chicken moist",
+  "whyText": "A rolling boil tightens chicken and squeezes out its juices, while small, lazy bubbles cook it through more gently. Resting the chicken before shredding keeps that moisture in the meat instead of on the board, and shredding while warm lets it fall into strands with little effort. Tossing the shreds with oil or butter, lemon and some hot poaching liquid seasons them and keeps them moist in the fridge, instead of turning stringy as plain stored chicken can.",
+  "faqs": [
+   {
+    "q": "Should I use chicken breast or thigh for shredded chicken?",
+    "a": "Both work with the same timing. Thigh meat gives the juiciest shreds, while breast gives a leaner result."
+   },
+   {
+    "q": "How do I know the poached chicken is done?",
+    "a": "Cook it at a gentle simmer for 16 to 20 minutes, until the thickest part reaches 165 degrees F, then rest it for 8 minutes before shredding."
+   },
+   {
+    "q": "How can I season shredded chicken for tacos?",
+    "a": "Swap the smoked paprika and garlic powder for taco seasoning when the chicken is headed for tacos."
+   },
+   {
+    "q": "Can I use the poaching liquid for anything else?",
+    "a": "Yes. Reserve 1 cup for tossing through the shredded chicken, and use the rest as a light stock for soups and rice."
+   },
+   {
+    "q": "How long does shredded chicken keep?",
+    "a": "Chill it in a little of its cooking liquid for up to 4 days, or freeze shredded portions for up to 3 months and thaw overnight in the fridge."
+   }
+  ],
+  "imageAlt": "Juicy shredded chicken strands tossed with parsley, ready for tacos, salads and sandwiches",
+  "relatedIds": [
+   "juicy-boneless-chicken-breast",
+   "sous-vide-chicken-breast",
+   "parmesan-crusted-chicken",
+   "trending-hot-honey-fried-chicken",
+   "slow-cooker-creamy-ranch-chicken",
+   "pulled-chicken-sandwiches"
+  ]
  },
  {
   "id": "tuscan-chicken",
   "slug": "tuscan-chicken",
-  "title": "Tuscan Chicken",
+  "title": "How to Make Tuscan Chicken (34 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -463,7 +599,7 @@
    "weeknight chicken skillet"
   ],
   "image": "assets/images/recipes/tuscan-chicken-generated.svg",
-  "description": "Golden chicken simmered in a creamy garlic sauce with sun-dried tomatoes and spinach — it tastes like a restaurant dish but comes together in one pan.",
+  "description": "Sear chicken breasts and simmer them in a creamy garlic sauce with sun-dried tomatoes and spinach. This one-pan Tuscan chicken serves 4 in 34 minutes.",
   "prepTime": "PT12M",
   "cookTime": "PT22M",
   "totalTime": "PT34M",
@@ -481,7 +617,7 @@
    "4 garlic cloves, minced",
    "80 g (1/2 cup) sun-dried tomatoes, sliced",
    "250 ml (1 cup) chicken stock",
-   "200 ml (3/4 cup) double cream",
+   "200 ml (3/4 cup) heavy cream",
    "50 g (1/2 cup) grated Parmesan",
    "100 g (3 cups) baby spinach",
    "1 teaspoon lemon zest",
@@ -490,13 +626,13 @@
   "instructions": [
    "Season the chicken breasts all over with the Italian herbs, smoked paprika, salt and black pepper. Heat the olive oil in a large skillet over medium-high heat and sear the chicken for 5 to 6 minutes per side until deeply golden, then set it aside on a plate — it will finish cooking in the sauce.",
    "In the same pan, with all those browned bits still in it, cook the garlic and sliced sun-dried tomatoes for 1 minute until fragrant.",
-   "Pour in the chicken stock and scrape the base of the pan to lift the flavour, then stir in the double cream and Parmesan. Let it simmer gently for 3 minutes until the sauce starts to thicken.",
+   "Pour in the chicken stock and scrape the bottom of the pan to lift the flavor, then stir in the heavy cream and Parmesan. Let it simmer gently for 3 minutes until the sauce starts to thicken.",
    "Return the chicken and any juices to the pan and simmer gently for 5 to 7 minutes, spooning sauce over the top, until the chicken is cooked through to 74°C (165°F) and the sauce coats a spoon.",
    "Fold in the baby spinach a handful at a time until it has just wilted into the sauce. Finish with the lemon zest and torn fresh basil.",
    "Serve straight from the pan with pasta, mashed potato or crusty bread to catch every spoonful of the creamy sauce."
   ],
   "tips": [
-   "Sear first, sauce second: the browned bits from the chicken are the flavour base of the whole dish.",
+   "Sear first, sauce second: the browned bits from the chicken are the flavor base of the whole dish.",
    "Add the spinach at the very end so it wilts bright green instead of turning dull.",
    "A little lemon zest at the finish lifts the richness of the cream."
   ],
@@ -525,12 +661,46 @@
    "sodium": "640 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Tuscan chicken is a one-pan dinner of golden chicken breasts simmered in a creamy garlic sauce with sun-dried tomatoes and baby spinach. The chicken is seasoned with Italian herbs and smoked paprika, seared until deeply golden, then finished gently in the sauce so it stays tender. Parmesan thickens the cream, while lemon zest and fresh basil lift the richness at the end. Serve it straight from the pan with pasta, mashed potatoes, or crusty bread to catch the sauce. Add the spinach only at the finish so it wilts bright green instead of turning dull.",
+  "whyTitle": "Why searing first builds the sauce",
+  "whyText": "Searing the chicken before making the sauce leaves browned bits in the pan, and those bits dissolve into the stock to flavor the whole dish. Garlic and sun-dried tomatoes cook briefly in the same pan, adding fragrance without burning. Simmering the cream gently, rather than boiling it hard, helps the sauce thicken smoothly instead of splitting. Returning the chicken to finish in the sauce also lets the meat absorb the garlic, tomato, and Parmesan flavors.",
+  "faqs": [
+   {
+    "q": "Can I make Tuscan chicken with chicken thighs?",
+    "a": "Yes. Chicken thighs work well; give them a few extra minutes in the sauce and cook until the center reaches 165 degrees F."
+   },
+   {
+    "q": "How can I make the sauce lighter?",
+    "a": "Swap the heavy cream for half cream and half chicken stock. The sauce will be thinner, so simmer it gently until it coats a spoon."
+   },
+   {
+    "q": "Can kale replace the spinach?",
+    "a": "Yes. Use kale instead of spinach and add it about a minute earlier so the leaves have time to soften in the sauce."
+   },
+   {
+    "q": "Why did my cream sauce split?",
+    "a": "Boiling the sauce hard can make it split and turn greasy. Keep it at a gentle simmer while the chicken finishes cooking."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate leftovers in the sauce for up to 3 days, or freeze portions in the sauce for up to 2 months. Reheat gently without boiling."
+   }
+  ],
+  "imageAlt": "Golden Tuscan chicken breasts in creamy garlic sauce with sun-dried tomatoes, spinach, and basil in a skillet",
+  "relatedIds": [
+   "chicken-sausage-and-peppers",
+   "easy-chicken-pot-pie",
+   "trending-hot-honey-fried-chicken",
+   "sous-vide-chicken-breast",
+   "slow-cooker-creamy-ranch-chicken",
+   "slow-cooker-chicken-and-dressing"
+  ]
  },
  {
   "id": "chipotle-chicken",
   "slug": "chipotle-chicken",
-  "title": "Chipotle Chicken",
+  "title": "How to Make Chipotle Chicken (1 Hour 3 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -550,7 +720,7 @@
    "chipotle chicken recipe"
   ],
   "image": "assets/images/recipes/chipotle-chicken-generated.svg",
-  "description": "Smoky, tangy and just spicy enough, this chipotle chicken is perfect sliced over rice bowls with corn, beans and avocado.",
+  "description": "Marinate chicken thighs in chipotle, lime, and honey, then sear until charred at the edges. Ready in 1 hour 3 minutes, this recipe serves 4.",
   "prepTime": "PT45M",
   "cookTime": "PT18M",
   "totalTime": "PT1H3M",
@@ -571,18 +741,18 @@
    "1 teaspoon smoked paprika",
    "1 teaspoon salt",
    "1/2 teaspoon dried oregano",
-   "Fresh coriander, to serve",
+   "Fresh cilantro, to serve",
    "Cooked rice, to serve",
    "Corn and black beans, to serve",
    "Extra lime wedges, to serve"
   ],
   "instructions": [
    "Blend or whisk the minced chipotle peppers, adobo sauce, lime juice, olive oil, honey, grated garlic, cumin, smoked paprika, salt and oregano into a thick, smoky marinade.",
-   "Add the chicken thighs and turn them until every piece is coated, then cover and marinate for at least 30 minutes, or up to 8 hours in the fridge for a deeper flavour.",
-   "Cook the chicken in a hot skillet or grill pan over medium-high heat for 6 to 7 minutes per side until the edges are charred in places and the centre reaches 74°C (165°F). Let the marinade catch slightly — those dark edges are where the flavour lives.",
+   "Add the chicken thighs and turn them until every piece is coated, then cover and marinate for at least 30 minutes, or up to 8 hours in the fridge for a deeper flavor.",
+   "Cook the chicken in a hot skillet or grill pan over medium-high heat for 6 to 7 minutes per side until the edges are charred in places and the center reaches 74°C (165°F). Let the marinade catch slightly — those dark edges are where the flavor lives.",
    "Rest the chicken for 5 minutes so the juices settle back into the meat instead of running onto the board.",
    "Slice the chicken thickly across the grain and spoon over any pan juices so nothing good is left behind.",
-   "Serve over cooked rice with corn, black beans, fresh coriander and extra lime wedges for squeezing over."
+   "Serve over cooked rice with corn, black beans, fresh cilantro and extra lime wedges for squeezing over."
   ],
   "tips": [
    "Marinate for the full time if you can — chipotle and lime need a while to get into the meat.",
@@ -614,7 +784,41 @@
    "sodium": "720 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chipotle chicken brings smoky heat and bright lime to simple rice bowls with corn, black beans, and avocado. Boneless chicken thighs sit in a thick marinade of chipotle peppers in adobo, honey, garlic, cumin, smoked paprika, and oregano for at least 30 minutes, or up to 8 hours in the refrigerator. A hot skillet or grill pan chars the edges while the center cooks through. Resting the meat before slicing keeps the juices in the chicken instead of on the cutting board. Spoon the pan juices over the sliced meat and serve with extra lime wedges.",
+  "whyTitle": "Why marinating and resting matter",
+  "whyText": "Chipotle, lime, and garlic need time to season more than the surface of the chicken, so a longer marinade gives deeper flavor throughout each thigh. Cooking in a properly hot pan lets the marinade catch and char in places instead of steaming the meat pale. Resting for 5 minutes allows the juices to settle back into the chicken. Slicing thickly across the grain then keeps each piece tender and easy to eat over rice.",
+  "faqs": [
+   {
+    "q": "How long can the chicken marinate?",
+    "a": "Marinate it for at least 30 minutes, or up to 8 hours in the refrigerator for deeper flavor. Do not leave raw marinated chicken longer than that before cooking."
+   },
+   {
+    "q": "Can I use chicken breast instead of thighs?",
+    "a": "Yes. Pound the breast to an even thickness and check the temperature a minute early so it does not overcook."
+   },
+   {
+    "q": "What temperature should chipotle chicken reach?",
+    "a": "Cook the chicken for 6 to 7 minutes per side until the edges char in places and the center reaches 165 degrees F."
+   },
+   {
+    "q": "How else can I serve it besides rice bowls?",
+    "a": "Serve the sliced chicken in warm tortillas with avocado for chipotle chicken tacos, with lime wedges for squeezing over."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "Refrigerate leftover chicken for up to 3 days. Reheat the slices in a hot skillet until the edges crisp again and the meat is piping hot."
+   }
+  ],
+  "imageAlt": "Sliced chipotle chicken with charred edges served over rice with corn, black beans, cilantro, and lime wedges",
+  "relatedIds": [
+   "sous-vide-chicken-breast",
+   "savory-chicken-gizzards",
+   "air-fryer-crispy-chicken-drumsticks",
+   "trending-hot-honey-fried-chicken",
+   "slow-cooker-creamy-ranch-chicken",
+   "pulled-chicken-sandwiches"
+  ]
  },
  {
   "id": "easy-chicken-pot-pie",
@@ -742,7 +946,7 @@
  {
   "id": "lemon-chicken",
   "slug": "lemon-chicken",
-  "title": "Lemon Chicken",
+  "title": "How to Make Lemon Chicken (35 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -761,7 +965,7 @@
    "skillet lemon chicken"
   ],
   "image": "assets/images/recipes/lemon-chicken-generated.svg",
-  "description": "Bright lemon, garlic and herbs make this pan chicken fresh and glossy, with a sauce you will want to spoon over everything.",
+  "description": "Lemon chicken seared until golden, then finished in a glossy lemon, garlic, honey and thyme sauce. Ready in 35 minutes and serves 4 people for dinner.",
   "prepTime": "PT15M",
   "cookTime": "PT20M",
   "totalTime": "PT35M",
@@ -772,7 +976,7 @@
   "difficulty": "Easy",
   "ingredients": [
    "4 chicken breasts, about 700 g (1 1/2 lb)",
-   "40 g (1/3 cup) plain flour",
+   "40 g (1/3 cup) all-purpose flour",
    "1 teaspoon salt",
    "1/2 teaspoon black pepper",
    "2 tablespoons olive oil",
@@ -800,7 +1004,7 @@
    "Fresh lemon juice and zest together give brightness that bottled juice cannot match."
   ],
   "commonMistakes": [
-   "Skipping the pounding, so thin ends overcook while the centre is still catching up.",
+   "Skipping the pounding, so thin ends overcook while the center is still catching up.",
    "Boiling the lemon sauce too long, which turns it sharp and bitter.",
    "Crowding the pan so the chicken steams instead of searing golden."
   ],
@@ -824,7 +1028,41 @@
    "sodium": "560 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Lemon chicken is a bright pan dinner where fresh lemon, garlic and herbs turn simple chicken breasts into something glossy and spoonable. The breasts pound to an even thickness, take a light flour coating, and sear until golden, which helps the sauce cling later. Butter, garlic, chicken stock, lemon juice and zest, a little honey and thyme simmer in the same pan, scraping up the browned bits into a syrupy sauce. The chicken warms back through in that sauce, with lemon slices softening alongside. Served over rice, potatoes or green beans, it feeds four in about 35 minutes.",
+  "whyTitle": "Why fresh lemon and even thickness help",
+  "whyText": "Chicken breast cooks juicy when it is an even thickness, so pounding first stops thin edges drying out while the center reaches 165°F. The light flour coating gives the finished sauce something to grip instead of sliding off. Fresh lemon juice and zest together deliver brightness bottled juice cannot match, and the teaspoon of honey rounds the acidity without making the sauce sweet. Reducing the sauce until it coats a spoon concentrates all of that into a glossy finish.",
+  "faqs": [
+   {
+    "q": "How do I keep lemon chicken breasts juicy?",
+    "a": "Pound them to an even thickness so they cook at the same rate, sear 5 to 6 minutes per side, and cook through to 74°C (165°F) before finishing them in the sauce."
+   },
+   {
+    "q": "Why coat the chicken in flour first?",
+    "a": "The light flour coating, seasoned with salt and pepper, helps the lemon sauce cling to the chicken instead of sliding off. Shake off the excess before searing."
+   },
+   {
+    "q": "Can I use chicken thighs or different herbs?",
+    "a": "Chicken thighs work well with a couple of extra minutes per side. Oregano or rosemary can replace the thyme, and a spoonful of cream softens the sauce at the end."
+   },
+   {
+    "q": "When do the lemon slices go in?",
+    "a": "Add them for the last minute of the sauce simmer, so they soften and perfume the sauce. The sauce itself simmers about 4 minutes until slightly syrupy."
+   },
+   {
+    "q": "How should lemon chicken leftovers be stored?",
+    "a": "Refrigerate leftovers in the sauce for up to 3 days. Reheat gently in a covered pan over low heat with a splash of stock until piping hot throughout."
+   }
+  ],
+  "imageAlt": "Lemon chicken breasts in glossy lemon sauce with lemon slices and chopped parsley",
+  "relatedIds": [
+   "parmesan-crusted-chicken",
+   "juicy-boneless-chicken-breast",
+   "herb-butter-chicken-breast",
+   "tuscan-chicken",
+   "trending-hot-honey-fried-chicken",
+   "thin-sliced-chicken-piccata"
+  ]
  },
  {
   "id": "creamy-chicken-pasta",
@@ -950,7 +1188,7 @@
  {
   "id": "herb-butter-chicken-breast",
   "slug": "herb-butter-chicken-breast",
-  "title": "Herb-Butter Chicken Breast",
+  "title": "How to Make Herb-Butter Chicken Breast (30 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -970,7 +1208,7 @@
    "skillet chicken breast"
   ],
   "image": "assets/images/recipes/herb-butter-chicken-breast-generated.svg",
-  "description": "A reliable method for juicy chicken breast with a golden crust, finished in foaming herb butter with garlic and lemon.",
+  "description": "Herb-butter chicken breast seared until golden, then basted in foaming garlic, thyme and lemon butter. Ready in 30 minutes and serves 4 for dinner.",
   "prepTime": "PT10M",
   "cookTime": "PT20M",
   "totalTime": "PT30M",
@@ -996,14 +1234,14 @@
    "Pound the chicken breasts to an even thickness of about 2 cm (3/4 inch) so they cook evenly, then season all over with the salt, smoked paprika, garlic powder and black pepper.",
    "Heat the olive oil in a large skillet over medium-high heat until it shimmers. Lay in the chicken and cook for 6 minutes without moving it — leaving it alone is what builds the deep golden crust.",
    "Flip the chicken and cook for 5 to 7 minutes more until the thickest part reaches 74°C (165°F).",
-   "Reduce the heat to medium-low and add the butter, smashed garlic and thyme sprigs. As the butter foams, tilt the pan and spoon the herb butter over the chicken again and again for 1 minute, basting it in all that flavour.",
+   "Reduce the heat to medium-low and add the butter, smashed garlic and thyme sprigs. As the butter foams, tilt the pan and spoon the herb butter over the chicken again and again for 1 minute, basting it in all that flavor.",
    "Add the lemon juice, take the pan off the heat and rest the chicken for 5 minutes so the juices settle.",
    "Slice the chicken, spoon the warm herb butter from the pan over the top, scatter with chopped parsley and serve."
   ],
   "tips": [
    "Even thickness plus a thermometer is the reliable route to juicy chicken breast every time.",
    "Do not move the chicken during the first 6 minutes — the crust needs undisturbed contact.",
-   "Basting in foaming butter at the end adds flavour and keeps the surface moist."
+   "Basting in foaming butter at the end adds flavor and keeps the surface moist."
   ],
   "commonMistakes": [
    "Cooking uneven breasts, so the thin end dries out before the thick end is safe.",
@@ -1030,12 +1268,46 @@
    "sodium": "540 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Herb-butter chicken breast is a weeknight method built to solve the usual problem of dry, unevenly cooked chicken. The breasts are pounded to an even thickness, seasoned with smoked paprika and garlic powder, then seared undisturbed in a hot skillet so a deep golden crust forms. After flipping, the pan drops to medium-low and butter, smashed garlic and thyme go in, foaming as you spoon it over the chicken again and again. A squeeze of lemon and a short rest finish the dish. In 30 minutes you have juicy, glossy chicken for four, with pan butter worth spooning over everything.",
+  "whyTitle": "Why even thickness and basting help",
+  "whyText": "Chicken breast dries out when thin ends overcook while thick centers catch up, so pounding to about 3/4 inch evens the race. Leaving the chicken alone for the first 6 minutes builds the crust that constant flipping prevents. The final minute of basting in foaming herb butter adds flavor and keeps the surface moist, while resting for 5 minutes lets the juices settle instead of running onto the board. A thermometer reading of 165°F confirms the center is safely cooked.",
+  "faqs": [
+   {
+    "q": "How do I keep chicken breast juicy?",
+    "a": "Pound the breasts to an even thickness of about 2 cm (3/4 inch), sear without moving them for 6 minutes, and cook to 74°C (165°F) in the thickest part. Rest 5 minutes before slicing."
+   },
+   {
+    "q": "Why baste the chicken in butter at the end?",
+    "a": "Foaming butter with garlic and thyme adds flavor and keeps the surface moist. Tilt the pan and spoon it over the chicken repeatedly for 1 minute over medium-low heat."
+   },
+   {
+    "q": "Can I use chicken thighs instead?",
+    "a": "Yes. The recipe notes that thighs work in place of breasts and need a few minutes longer per side. Rosemary or sage sprigs can also replace the thyme in the butter."
+   },
+   {
+    "q": "What internal temperature should chicken breast reach?",
+    "a": "Cook until the thickest part reaches 74°C (165°F). Even thickness plus a thermometer is the reliable route to chicken that is both safe and still juicy."
+   },
+   {
+    "q": "How should leftovers be reheated?",
+    "a": "Refrigerate leftovers for up to 3 days. Reheat gently in a covered pan over low heat with a spoonful of butter until piping hot, or slice them cold for salads and sandwiches."
+   }
+  ],
+  "imageAlt": "Sliced herb-butter chicken breast with golden crust, thyme and pan butter spooned over the top",
+  "relatedIds": [
+   "juicy-boneless-chicken-breast",
+   "sous-vide-chicken-breast",
+   "juicy-shredded-chicken",
+   "parmesan-crusted-chicken",
+   "chipotle-chicken",
+   "trending-hot-honey-fried-chicken"
+  ]
  },
  {
   "id": "crispy-baked-chicken-legs",
   "slug": "crispy-baked-chicken-legs",
-  "title": "Crispy Baked Chicken Legs",
+  "title": "How to Make Crispy Baked Chicken Legs (52 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1054,7 +1326,7 @@
    "chicken legs in the oven"
   ],
   "image": "assets/images/recipes/crispy-baked-chicken-legs-generated.svg",
-  "description": "Crackling skin, juicy meat and a smoky spice rub, all from the oven with almost no hands-on time.",
+  "description": "Bake 8 crispy chicken legs for 4 in 52 minutes, coated with smoked paprika, garlic, brown sugar, chili, and a crackling golden skin with lemon wedges to serve.",
   "prepTime": "PT10M",
   "cookTime": "PT42M",
   "totalTime": "PT52M",
@@ -1115,12 +1387,46 @@
    "sodium": "620 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chicken drumsticks can get crisp skin in the oven when the surface starts dry and hot air can move around each piece. The rub combines olive oil with smoked paprika, garlic powder, onion powder, brown sugar, salt, black pepper, chili powder, and a small amount of baking powder. A rack lifts the legs above the tray while they bake at 425°F. Turning them once helps the skin color evenly. Rest them uncovered, then serve with lemon wedges and chopped parsley. The mixed spice rub can also be prepared ahead and stored.",
+  "whyTitle": "The Rack and Baking Powder Help",
+  "whyText": "Dry skin, a rack, and space between drumsticks are the three main defenses against steamed, soft skin. Baking powder in the rub helps the surface blister and crackle. Resting the legs uncovered is equally important because covering them traps steam against the finish. Dark meat remains juicy a few degrees past the minimum, but the thickest part should reach at least 165°F.",
+  "faqs": [
+   {
+    "q": "How long do the chicken legs take?",
+    "a": "They take 52 minutes total and serve 4."
+   },
+   {
+    "q": "Why is baking powder in the rub?",
+    "a": "It helps the skin blister and crackle as the drumsticks bake."
+   },
+   {
+    "q": "What temperature should the chicken reach?",
+    "a": "The thickest part, away from the bone, should reach at least 165°F."
+   },
+   {
+    "q": "Can I use chicken thighs instead?",
+    "a": "Yes. Bone-in thighs work with the same rub, but they need a few extra minutes."
+   },
+   {
+    "q": "How do I reheat leftovers?",
+    "a": "Reheat in a 400°F oven for 10 to 12 minutes to bring back crisp skin. Refrigerate leftovers for up to 3 days."
+   }
+  ],
+  "imageAlt": "Crispy baked chicken drumsticks with lemon wedges and parsley",
+  "relatedIds": [
+   "golden-chicken-thighs",
+   "classic-chicken-casserole",
+   "parmesan-crusted-chicken",
+   "easy-chicken-pot-pie",
+   "air-fryer-crispy-chicken-drumsticks",
+   "trending-hot-honey-fried-chicken"
+  ]
  },
  {
   "id": "homemade-chicken-stock",
   "slug": "homemade-chicken-stock",
-  "title": "Homemade Chicken Stock",
+  "title": "How to Make Homemade Chicken Stock (2 Hours 45 Minutes)",
   "status": "draft",
   "category": "Soup",
   "tags": [
@@ -1139,7 +1445,7 @@
    "soup base recipe"
   ],
   "image": "assets/images/recipes/homemade-chicken-stock-generated.svg",
-  "description": "A clear, golden stock that makes soups, sauces and rice taste homemade in the best way — freeze it in portions for easy cooking.",
+  "description": "Simmer homemade chicken stock from bones, vegetables and herbs for a clear golden base for soups. Ready in 2 hours 45 minutes and serves 8 people.",
   "prepTime": "PT15M",
   "cookTime": "PT2H30M",
   "totalTime": "PT2H45M",
@@ -1158,12 +1464,12 @@
    "8 sprigs parsley",
    "6 sprigs thyme",
    "1 teaspoon black peppercorns",
-   "2.5 litres (10 cups) cold water",
+   "2.5 liters (10 cups) cold water",
    "1 tablespoon apple cider vinegar",
    "Salt, to finish"
   ],
   "instructions": [
-   "Place the chicken bones, onions, carrots, celery, garlic, bay leaves, parsley, thyme, peppercorns and apple cider vinegar in a large pot and cover with the cold water. Starting cold helps draw out flavour and keeps the stock clearer.",
+   "Place the chicken bones, onions, carrots, celery, garlic, bay leaves, parsley, thyme, peppercorns and apple cider vinegar in a large pot and cover with the cold water. Starting cold helps draw out flavor and keeps the stock clearer.",
    "Bring the pot slowly up to the barest simmer over medium heat. As it heats, skim off any foam that rises to the surface with a spoon — this keeps the finished stock clean and golden.",
    "Simmer very gently, uncovered, for 2 to 2 1/2 hours, with just the occasional bubble breaking the surface. Do not let it boil hard, or the stock will turn cloudy and greasy.",
    "Strain the stock through a fine sieve into a clean pot or large bowl, letting it drip through without pressing on the solids, then discard the bones and vegetables.",
@@ -1172,7 +1478,7 @@
   ],
   "tips": [
    "Cold water, a slow rise and a bare simmer are the secrets to a clear, golden stock.",
-   "Skim early and often in the first half hour for the cleanest flavour.",
+   "Skim early and often in the first half hour for the cleanest flavor.",
    "Salt only at the end, so you can season the final dish properly."
   ],
   "commonMistakes": [
@@ -1200,12 +1506,46 @@
    "sodium": "180 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Homemade chicken stock gives soups, sauces and rice a depth that water alone cannot, and most of the time is hands-off simmering. Chicken bones, wings or a carcass go into a large pot with onions, carrots, celery, garlic, bay leaves, parsley, thyme, peppercorns and a spoonful of apple cider vinegar, covered with cold water. Brought slowly to the barest simmer and skimmed as foam rises, it cooks uncovered for 2 to 2 1/2 hours. Strained without pressing the solids and chilled so the fat lifts off, it stays clear and golden.",
+  "whyTitle": "Why a bare simmer keeps stock clear",
+  "whyText": "Starting with cold water and heating slowly draws out flavor gradually, while skimming the early foam removes impurities before they cloud the pot. A hard boil emulsifies fat into the liquid and turns stock greasy and murky, so only an occasional bubble should break the surface. Letting the strained stock drip through a sieve without pressing keeps fine particles out. Salt goes in only at the end, so the finished dish can be seasoned properly later.",
+  "faqs": [
+   {
+    "q": "What chicken parts make the best stock?",
+    "a": "The recipe uses 2 1/2 lb of chicken bones, wings or carcass. A leftover roast chicken carcass works in place of raw bones and wings."
+   },
+   {
+    "q": "Why is my chicken stock cloudy?",
+    "a": "Boiling it hard emulsifies the fat and clouds the stock. Keep it at the barest simmer, skim foam early, and do not press the solids when straining."
+   },
+   {
+    "q": "Should I salt chicken stock while it simmers?",
+    "a": "Salt it lightly only at the end, after chilling and lifting off the fat, so you can season the final dish properly."
+   },
+   {
+    "q": "Can I concentrate homemade stock for storage?",
+    "a": "Yes. Reduce the strained stock by half for a concentrated version that takes less freezer space, then freeze it in portions."
+   },
+   {
+    "q": "How long does homemade chicken stock keep?",
+    "a": "Refrigerate it for up to 4 days or freeze portions for up to 3 months. Bring frozen stock back to a full simmer before using it in cooking."
+   }
+  ],
+  "imageAlt": "Clear golden homemade chicken stock in a pot with vegetables and herbs",
+  "relatedIds": [
+   "creamy-chicken-pot-pie-soup",
+   "slow-cooker-chicken-soup",
+   "classic-chicken-noodle-soup",
+   "chicken-and-dumpling-soup",
+   "chicken-tortilla-soup",
+   "juicy-shredded-chicken"
+  ]
  },
  {
   "id": "golden-chicken-thighs",
   "slug": "golden-chicken-thighs",
-  "title": "Golden Chicken Thighs",
+  "title": "How to Make Golden Chicken Thighs (45 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1224,7 +1564,7 @@
    "family chicken dinner"
   ],
   "image": "assets/images/recipes/golden-chicken-thighs-generated.svg",
-  "description": "Bone-in thighs roasted until the skin turns deep gold, with garlic and herbs tucked underneath for extra flavour.",
+  "description": "Roast 8 golden chicken thighs for 4 servings in 45 minutes, with crisp skin, smoked paprika, garlic, lemon, and thyme pan juices for a simple family dinner.",
   "prepTime": "PT10M",
   "cookTime": "PT35M",
   "totalTime": "PT45M",
@@ -1247,7 +1587,7 @@
   ],
   "instructions": [
    "Heat the oven to 210°C (410°F). Pat the chicken thighs dry all over with paper towel — dry skin is the secret to crispness, so take a moment over this step.",
-   "Rub the thighs with the olive oil, salt, smoked paprika, garlic powder, dried thyme and black pepper, working some of the seasoning under the skin where you can so the meat itself is flavoured, not just the surface.",
+   "Rub the thighs with the olive oil, salt, smoked paprika, garlic powder, dried thyme and black pepper, working some of the seasoning under the skin where you can so the meat itself is flavored, not just the surface.",
    "Place the thighs skin-side up in a roasting pan with a little space between them, and tuck the smashed garlic cloves and lemon slices around and underneath the chicken.",
    "Roast for 30 to 35 minutes until the skin is deep gold and crisp and the thickest part of the chicken, away from the bone, reaches at least 74°C (165°F).",
    "Rest for 5 minutes, then spoon the garlicky pan juices over the top of each thigh.",
@@ -1256,7 +1596,7 @@
   "tips": [
    "Season under the skin as well as over it, so every bite is flavoured.",
    "Skin-side up with space around each thigh is what lets the skin turn deep gold.",
-   "The garlic and lemon underneath perfume the meat and flavour the pan juices."
+   "The garlic and lemon underneath perfume the meat and flavor the pan juices."
   ],
   "commonMistakes": [
    "Putting damp thighs in the oven, so the skin steams pale instead of crisping.",
@@ -1283,12 +1623,46 @@
    "sodium": "640 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Bone-in, skin-on chicken thighs are well suited to a hot oven because the skin can turn deep gold while the meat stays juicy. Patting the thighs dry is the first step, followed by olive oil, salt, smoked paprika, garlic powder, dried thyme, and black pepper. Some seasoning goes under the skin so the meat itself is flavored. Smashed garlic and lemon slices roast underneath and around the chicken, adding aroma to the pan juices. After a short rest, spoon those juices over each thigh and finish with fresh thyme. Roasted vegetables or a sharp green salad suit the rich pan juices.",
+  "whyTitle": "Dry Skin, Golden Finish",
+  "whyText": "Moisture left on chicken skin can steam in the oven and keep the surface pale. Drying the thighs, arranging them skin-side up, and leaving space between pieces all help hot air reach the skin. Seasoning under the skin flavors the meat, while garlic and lemon underneath perfume the pan juices. Checking the thickest part away from the bone for at least 165°F gives a clear doneness test.",
+  "faqs": [
+   {
+    "q": "How many people does this recipe serve?",
+    "a": "It serves 4, using 8 bone-in, skin-on chicken thighs, and takes 45 minutes total."
+   },
+   {
+    "q": "What temperature should the chicken reach?",
+    "a": "The thickest part, away from the bone, should reach at least 165°F."
+   },
+   {
+    "q": "Can I use boneless thighs?",
+    "a": "Yes, but reduce the roasting time and check the temperature early."
+   },
+   {
+    "q": "What herbs can replace thyme?",
+    "a": "Oregano or rosemary can be used instead of dried thyme."
+   },
+   {
+    "q": "How do I reheat leftovers?",
+    "a": "Reheat them in a 400°F oven until the skin crisps again and the meat is piping hot. Refrigerate leftovers for up to 3 days."
+   }
+  ],
+  "imageAlt": "Golden roasted chicken thighs with lemon slices and thyme",
+  "relatedIds": [
+   "classic-chicken-casserole",
+   "parmesan-crusted-chicken",
+   "easy-chicken-pot-pie",
+   "trending-hot-honey-fried-chicken",
+   "sous-vide-chicken-breast",
+   "slow-cooker-creamy-ranch-chicken"
+  ]
  },
  {
   "id": "instant-pot-salsa-chicken",
   "slug": "instant-pot-salsa-chicken",
-  "title": "Instant Pot Salsa Chicken",
+  "title": "How to Make Instant Pot Salsa Chicken (30 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1308,7 +1682,7 @@
    "burrito bowl chicken"
   ],
   "image": "assets/images/recipes/instant-pot-salsa-chicken-generated.svg",
-  "description": "Three-ingredient magic: chicken pressure-cooked in salsa until it shreds effortlessly for tacos, burrito bowls and nachos.",
+  "description": "Instant Pot salsa chicken with taco seasoning, cumin and lime, shredded in its sauce. Ready in 30 minutes, this pressure cooker dinner serves 6 in tortillas.",
   "prepTime": "PT8M",
   "cookTime": "PT22M",
   "totalTime": "PT30M",
@@ -1325,7 +1699,7 @@
    "1/2 teaspoon salt",
    "120 ml (1/2 cup) chicken stock",
    "1 tablespoon lime juice",
-   "Fresh coriander, to serve",
+   "Fresh cilantro, to serve",
    "Warm tortillas, to serve",
    "Rice, beans and avocado, to serve"
   ],
@@ -1335,7 +1709,7 @@
    "Seal the lid, set the valve to sealing and pressure cook on high for 12 minutes for chicken breast or 14 minutes for chicken thigh.",
    "Let the pressure release naturally for 8 minutes, then carefully release any remaining pressure and open the lid away from your face.",
    "Shred the chicken right in the pot with two forks — it should fall apart effortlessly — and stir it through the salsa sauce. The thickest pieces should have reached 74°C (165°F). Stir in the lime juice.",
-   "Serve in warm tortillas or over rice with beans, avocado and fresh coriander scattered over."
+   "Serve in warm tortillas or over rice with beans, avocado and fresh cilantro scattered over."
   ],
   "tips": [
    "Do not stir the salsa in before cooking; layered on top, it protects the base from scorching.",
@@ -1367,12 +1741,46 @@
    "sodium": "780 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chicken stock goes into the pot first, then the chicken in a single layer with taco seasoning, cumin and salt sprinkled over it. Chunky salsa is spooned on top and deliberately not stirred, which helps the pot come to pressure without scorching. Breast and thigh get slightly different pressure times, followed by a natural release before the lid opens away from your face. The chicken shreds right in the pot and is stirred through the salsa sauce, with lime juice added at the end. Tortillas, or rice with beans and avocado, are the serving options.",
+  "whyTitle": "Why the salsa stays on top",
+  "whyText": "Stirring thick salsa down to the base can scorch before pressure builds, so layering it over the chicken protects the bottom of the pot. The stock underneath provides the liquid the cooker needs. A natural release for 8 minutes lets the pressure drop gradually before any remaining steam is released. Shredding in the pot coats the chicken in sauce, and lime juice stirred in afterward keeps its flavor bright.",
+  "faqs": [
+   {
+    "q": "How long does it pressure cook?",
+    "a": "Cook on high for 12 minutes for chicken breast or 14 minutes for chicken thigh, then let pressure release naturally for 8 minutes."
+   },
+   {
+    "q": "Why not stir the salsa in?",
+    "a": "Keeping the salsa on top of the chicken helps the pot come to pressure without scorching."
+   },
+   {
+    "q": "What temperature should the chicken reach?",
+    "a": "The thickest pieces should reach 165°F before shredding and stirring through the sauce."
+   },
+   {
+    "q": "What salsa variations work?",
+    "a": "Salsa verde gives a tangier, greener version, and fajita seasoning can replace the taco seasoning."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate in the sauce for up to 4 days, or freeze portions in the sauce for up to 3 months."
+   }
+  ],
+  "imageAlt": "Shredded salsa chicken in warm tortillas with avocado, beans and cilantro",
+  "relatedIds": [
+   "chipotle-chicken",
+   "savory-ground-chicken-skillet",
+   "parmesan-crusted-chicken",
+   "lemon-chicken",
+   "juicy-boneless-chicken-breast",
+   "herb-butter-chicken-breast"
+  ]
  },
  {
   "id": "korean-fried-chicken",
   "slug": "korean-fried-chicken",
-  "title": "Korean Fried Chicken",
+  "title": "How to Make Korean Fried Chicken (45 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1391,7 +1799,7 @@
    "crispy chicken bites"
   ],
   "image": "assets/images/recipes/korean-fried-chicken-generated.svg",
-  "description": "Double-fried for a shattering crust, then glazed in a sweet-spicy gochujang sauce with sesame and spring onion.",
+  "description": "Crispy Korean fried chicken, double-fried and tossed in a sweet-spicy gochujang glaze with sesame. Ready in 45 minutes and serves 4 hungry people.",
   "prepTime": "PT20M",
   "cookTime": "PT25M",
   "totalTime": "PT45M",
@@ -1403,7 +1811,7 @@
   "ingredients": [
    "800 g (1 3/4 lb) boneless chicken thigh, cut into chunks",
    "120 g (1 cup) cornstarch",
-   "60 g (1/2 cup) plain flour",
+   "60 g (1/2 cup) all-purpose flour",
    "1 teaspoon salt",
    "1/2 teaspoon black pepper",
    "Oil, for frying",
@@ -1414,15 +1822,15 @@
    "2 garlic cloves, grated",
    "1 teaspoon grated fresh ginger",
    "Sesame seeds, to serve",
-   "Spring onions, sliced, to serve"
+   "Green onions, sliced, to serve"
   ],
   "instructions": [
    "Season the chicken chunks with the salt and black pepper, then coat them in the cornstarch and flour mixed together, pressing the coating on so it clings. Rest the coated chicken for 10 minutes — this pause helps the crust adhere instead of slipping off in the oil.",
    "Heat oil for frying in a deep, heavy pot to 175°C (350°F). Fry the chicken in batches for about 5 minutes, without crowding the pot, until pale golden and cooked through, then drain on a rack.",
-   "Let the oil come back up to temperature and fry the chicken a second time for 2 to 3 minutes until deeply crisp and golden, with the centre at 74°C (165°F). Drain again on the rack — this double fry is what gives the shattering crust.",
+   "Let the oil come back up to temperature and fry the chicken a second time for 2 to 3 minutes until deeply crisp and golden, with the center at 74°C (165°F). Drain again on the rack — this double fry is what gives the shattering crust.",
    "Meanwhile, simmer the gochujang, honey, soy sauce, rice vinegar, grated garlic and ginger in a wide pan for about 2 minutes, stirring, until glossy and slightly thickened.",
    "Add the hot fried chicken to the sauce just before serving and toss quickly until every piece is coated in the sweet-spicy glaze.",
-   "Scatter with sesame seeds and sliced spring onions and serve immediately, while the crust is at its crispest."
+   "Scatter with sesame seeds and sliced green onions and serve immediately, while the crust is at its crispest."
   ],
   "tips": [
    "The 10-minute rest after coating and the double fry are the two secrets to a crust that stays crisp under sauce.",
@@ -1454,12 +1862,46 @@
    "sodium": "840 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Korean fried chicken is all about contrast: a shattering, golden crust under a glossy glaze that is sweet, spicy and savory at once. Boneless chicken thigh chunks get a cornstarch and flour coating, rest briefly so it clings, then fry twice, first until cooked through and again until deeply crisp. The sauce of gochujang, honey, soy sauce, rice vinegar, garlic and ginger simmers for about two minutes until it thickens enough to coat every piece. Tossed at the last moment and finished with sesame seeds and green onions, the whole dish comes together in 45 minutes for four servings.",
+  "whyTitle": "Why double frying is essential",
+  "whyText": "One fry cooks the chicken, but the second fry builds the crust that can stand up to sauce. Resting the coated pieces for 10 minutes helps the coating adhere instead of slipping off in the oil, and frying in batches keeps the temperature steady so the chicken crisps rather than steams. That dry, brittle shell is what keeps the bite crunchy even after the sticky gochujang glaze goes on. Saucing at the last possible moment matters too, because glazed chicken softens as it sits.",
+  "faqs": [
+   {
+    "q": "Why is Korean fried chicken fried twice?",
+    "a": "The first fry, about 5 minutes at 175°C (350°F), cooks the chicken through. The second fry of 2 to 3 minutes makes the crust deeply crisp, which is what keeps it crunchy under the glaze."
+   },
+   {
+    "q": "What temperature should the chicken reach?",
+    "a": "The center should reach 74°C (165°F) by the end of the second fry. Fry in batches without crowding the pot so the oil temperature holds and the coating crisps instead of turning greasy."
+   },
+   {
+    "q": "Can I use chicken wings instead of thigh chunks?",
+    "a": "Yes. Wings work with the same coating and sauce; the recipe suggests giving them a few extra minutes in the first fry so they cook through before the second fry crisps them."
+   },
+   {
+    "q": "What can replace the honey in the glaze?",
+    "a": "Brown sugar or rice syrup can stand in for the honey for a more traditional sweetness. A teaspoon of sesame oil can also be added to the glaze for extra nuttiness."
+   },
+   {
+    "q": "How do I reheat leftovers?",
+    "a": "This chicken is best eaten straight away. Leftovers keep up to 2 days in the fridge and reheat in a hot oven at 200°C (400°F) to revive some of the crunch."
+   }
+  ],
+  "imageAlt": "Crispy Korean fried chicken pieces coated in glossy gochujang glaze with sesame seeds and green onions",
+  "relatedIds": [
+   "trending-hot-honey-fried-chicken",
+   "tuscan-chicken",
+   "sous-vide-chicken-breast",
+   "slow-cooker-creamy-ranch-chicken",
+   "savory-chicken-gizzards",
+   "pulled-chicken-sandwiches"
+  ]
  },
  {
   "id": "secret-chicken-sandwich-sauce",
   "slug": "secret-chicken-sandwich-sauce",
-  "title": "Secret Chicken Sandwich Sauce",
+  "title": "How to Make Secret Chicken Sandwich Sauce (20 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1478,7 +1920,7 @@
    "chicken sandwich at home"
   ],
   "image": "assets/images/recipes/secret-chicken-sandwich-sauce-generated.svg",
-  "description": "A tangy, smoky, honey-kissed sauce for crispy chicken sandwiches, with a simple crunchy chicken fillet to carry it.",
+  "description": "Secret chicken sandwich sauce with honey, mustard and barbecue sauce on crispy chicken brioche buns. Ready in 20 minutes, this sandwich recipe serves 4.",
   "prepTime": "PT8M",
   "cookTime": "PT12M",
   "totalTime": "PT20M",
@@ -1489,7 +1931,7 @@
   "difficulty": "Easy",
   "ingredients": [
    "4 chicken breast fillets",
-   "100 g (3/4 cup) plain flour",
+   "100 g (3/4 cup) all-purpose flour",
    "1 teaspoon smoked paprika",
    "1 teaspoon garlic powder",
    "1 teaspoon salt",
@@ -1505,9 +1947,9 @@
    "1/2 teaspoon smoked paprika, for the sauce"
   ],
   "instructions": [
-   "Whisk the mayonnaise, honey, yellow mustard, barbecue sauce, lemon juice and smoked paprika together into a smooth, tangy sauce, then chill it while you cook the chicken so the flavours meld.",
+   "Whisk the mayonnaise, honey, yellow mustard, barbecue sauce, lemon juice and smoked paprika together into a smooth, tangy sauce, then chill it while you cook the chicken so the flavors meld.",
    "Mix the flour with the smoked paprika, garlic powder and salt, then coat the chicken fillets in the seasoned flour, pressing firmly with your hands so the coating forms a craggy crust.",
-   "Shallow-fry the fillets in hot oil over medium-high heat for 5 to 6 minutes per side until crisp, deep golden and cooked through to 74°C (165°F) in the centre.",
+   "Shallow-fry the fillets in hot oil over medium-high heat for 5 to 6 minutes per side until crisp, deep golden and cooked through to 74°C (165°F) in the center.",
    "Drain the chicken on a rack rather than paper towel so the underside stays crisp.",
    "Toast the brioche buns until golden at the edges — a toasted bun stands up to the sauce far better than a soft one.",
    "Spread the secret sauce generously on both bun halves, layer in shredded lettuce, pickle slices and the hot crispy chicken, then serve at once."
@@ -1542,12 +1984,46 @@
    "sodium": "880 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "The sauce is the headline here: mayonnaise, honey, yellow mustard, barbecue sauce, lemon juice and smoked paprika whisked smooth and chilled while the chicken cooks. Chicken fillets get a seasoned flour coating, pressed on firmly so it forms a craggy crust in the hot oil. Shallow-frying takes 5 to 6 minutes per side, and the fillets drain on a rack so the underside stays crisp. Toasted brioche buns stand up to the sauce better than soft ones. Sauce on both halves, shredded lettuce, pickles and the hot chicken finish each sandwich.",
+  "whyTitle": "Why the sauce chills while the chicken fries",
+  "whyText": "Resting in the refrigerator lets the honey, mustard, barbecue sauce and lemon blend into one flavor instead of tasting like separate ingredients. Pressing the flour coating on by hand builds the uneven crust that crisps in the oil. Draining on a rack rather than paper towels keeps steam from softening the underside. Toasting the buns adds structure, so the generous sauce does not soak straight through.",
+  "faqs": [
+   {
+    "q": "What is in the secret sauce?",
+    "a": "Mayonnaise, honey, yellow mustard, barbecue sauce, lemon juice and smoked paprika, whisked smooth and chilled while the chicken cooks."
+   },
+   {
+    "q": "How long do the fillets fry?",
+    "a": "Shallow-fry for 5 to 6 minutes per side until crisp, deep golden and 165°F in the center."
+   },
+   {
+    "q": "Why drain the chicken on a rack?",
+    "a": "A rack keeps the underside crisp, while paper towels can trap steam against the coating."
+   },
+   {
+    "q": "What buns can replace brioche?",
+    "a": "Potato rolls or soft burger buns work instead of brioche. A slice of cheese can be added on the hot fillet."
+   },
+   {
+    "q": "How long does the sauce keep?",
+    "a": "The sauce keeps in a sealed jar in the refrigerator for up to a week. Assemble sandwiches fresh to keep their crunch."
+   }
+  ],
+  "imageAlt": "Crispy chicken sandwich on a brioche bun with lettuce, pickles and creamy sauce",
+  "relatedIds": [
+   "pulled-chicken-sandwiches",
+   "trending-hot-honey-fried-chicken",
+   "sous-vide-chicken-breast",
+   "slow-cooker-creamy-ranch-chicken",
+   "sheet-pan-chicken-and-potatoes",
+   "poppy-seed-chicken-casserole"
+  ]
  },
  {
   "id": "classic-chicken-casserole",
   "slug": "classic-chicken-casserole",
-  "title": "Classic Chicken Casserole",
+  "title": "How to Make Classic Chicken Casserole (58 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1567,7 +2043,7 @@
    "comfort food casserole"
   ],
   "image": "assets/images/recipes/classic-chicken-casserole-generated.svg",
-  "description": "A bubbling family casserole with chicken, vegetables and a creamy sauce under a golden cheesy crumb.",
+  "description": "Classic chicken casserole with vegetables and rice or pasta in creamy sauce under a cheesy crumb. Ready in 58 minutes and serves 6 people for dinner.",
   "prepTime": "PT18M",
   "cookTime": "PT40M",
   "totalTime": "PT58M",
@@ -1583,7 +2059,7 @@
    "2 carrots, diced",
    "150 g (1 cup) frozen peas",
    "40 g (3 tablespoons) butter",
-   "40 g (1/3 cup) plain flour",
+   "40 g (1/3 cup) all-purpose flour",
    "600 ml (2 1/2 cups) chicken stock",
    "150 ml (2/3 cup) cream",
    "100 g (1 cup) grated cheddar",
@@ -1630,6 +2106,40 @@
    "sodium": "700 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Classic chicken casserole is the bubbling family bake that turns cooked chicken, leftover rice or pasta and frozen peas into a proper dinner. Onion and carrots soften in butter, flour thickens chicken stock and cream into a smooth sauce, and everything folds together with thyme before going into the dish. A topping of grated cheddar mixed with breadcrumbs bakes into a golden, crunchy lid over the creamy filling. It is a genuine clean-out-the-fridge recipe that still feels deliberate, serving six in about 58 minutes with parsley scattered over the top.",
+  "whyTitle": "Why seasoning and the crumb lid matter",
+  "whyText": "A casserole is only as good as its filling, so tasting and seasoning before baking is essential; bland in means bland out. Adding the stock and cream gradually to the flour keeps the sauce smooth instead of lumpy, and simmering until it coats the vegetables means it stays creamy in the oven rather than thinning. The cheddar and breadcrumb mix gives contrast, a crisp golden lid over the soft filling. Resting 5 minutes lets the sauce settle before serving.",
+  "faqs": [
+   {
+    "q": "Can I use leftover chicken and rice in this casserole?",
+    "a": "Yes. The recipe is built for 700 g cooked chicken, cubed, and 300 g cooked rice or pasta. Leftover roast chicken and rice make it a true clean-out-the-fridge dinner."
+   },
+   {
+    "q": "How do I keep the sauce smooth?",
+    "a": "Stir the flour into the softened vegetables, cook 1 minute, then add the chicken stock and cream gradually, stirring as you go, and simmer until the sauce thickens enough to coat the vegetables."
+   },
+   {
+    "q": "How long does the casserole bake?",
+    "a": "Bake 25 to 30 minutes at 190°C (375°F), until bubbling at the edges and the cheesy crumb top is golden and crisp. Rest 5 minutes so the sauce settles."
+   },
+   {
+    "q": "What can replace the peas or cheddar?",
+    "a": "Sweetcorn or chopped green beans can stand in for the peas, and mozzarella or a cheddar and Parmesan mix can replace the cheddar. A spoonful of mustard deepens the sauce."
+   },
+   {
+    "q": "Can the casserole be assembled ahead?",
+    "a": "Assemble it a day ahead without the crumb topping, chill, then top and bake fresh. Leftovers keep covered in the fridge for up to 3 days."
+   }
+  ],
+  "imageAlt": "Classic chicken casserole with golden cheesy breadcrumb topping and chopped parsley",
+  "relatedIds": [
+   "million-dollar-chicken-casserole",
+   "easy-chicken-noodle-casserole",
+   "easy-chicken-pot-pie",
+   "chicken-pot-pie-with-biscuits",
+   "tuscan-chicken",
+   "easy-chicken-parmesan"
+  ]
  }
 ]

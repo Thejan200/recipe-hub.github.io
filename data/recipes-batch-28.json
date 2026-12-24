@@ -252,7 +252,7 @@
  {
   "id": "jalapeno-poppers",
   "slug": "jalapeno-poppers",
-  "title": "Jalapeño Poppers",
+  "title": "How to Make Jalapeño Poppers (45 Minutes)",
   "status": "draft",
   "category": "Appetizer",
   "tags": [
@@ -268,7 +268,7 @@
    "crispy jalapeno poppers"
   ],
   "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cooking-food-stuffed-jalapenos-peppers.jpg",
-  "description": "Fresh jalapeños filled with a cheesy, garlicky centre, crumbed, and baked until crisp and golden for a proper party bite.",
+  "description": "Bake jalapeno poppers filled with cream cheese, cheddar, green onions, garlic, and paprika in crisp panko. They take 45 minutes and serve 6 people.",
   "prepTime": "PT25M",
   "cookTime": "PT20M",
   "totalTime": "PT45M",
@@ -292,7 +292,7 @@
    "Sour cream or ranch-style dip, for serving"
   ],
   "instructions": [
-   "Put on gloves if you have them, then halve the jalapeños lengthways and scrape out the seeds and pale membranes with a small spoon.",
+   "Put on gloves if you have them, then halve the jalapeños lengthwise and scrape out the seeds and pale membranes with a small spoon.",
    "Stir the cream cheese, cheddar, spring onions, garlic, paprika, and salt together until the filling is smooth and evenly mixed.",
    "Spoon the filling into each pepper half, mounding it slightly, then chill the filled peppers for 15 minutes so the cheese firms up.",
    "Heat the oven to 200°C (400°F), line a baking tray, and set out three shallow bowls with the flour, beaten eggs, and panko.",
@@ -330,12 +330,46 @@
    "sodium": "420 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Jalapeno poppers fill halved fresh jalapenos with cream cheese, sharp cheddar, green onions, garlic, smoked paprika, and salt, then coat them in flour, egg, and panko. Baking gives a crisp, golden crumb without deep frying, and a cool sour cream or ranch-style dip balances the heat. The recipe takes 45 minutes and serves 6, with 24 pepper halves for sharing. Removing the seeds and pale membranes keeps the heat friendlier, while chilling the filled peppers firms the cheese before crumbing and baking. Gloves or a thorough handwash after handling cut peppers help prevent stinging eyes later.",
+  "whyTitle": "Crisp crumb, molten center",
+  "whyText": "Pressing panko firmly over the cheesy tops helps the coating stay in place, and the flour and egg stages give it something to hold onto. A light drizzle of oil encourages browning in the oven. Resting the poppers for 5 minutes is important because the filling is molten straight from the tray. Serve them fresh for the crispest crumb, with a cool dip to tame the jalapeno heat and contrast the rich cheese filling.",
+  "faqs": [
+   {
+    "q": "Can jalapeno poppers be made ahead?",
+    "a": "Freeze crumbed, unbaked poppers for up to 1 month and bake from frozen, adding a few minutes."
+   },
+   {
+    "q": "Can I air-fry jalapeno poppers?",
+    "a": "Yes. Air-fry them at 375°F for about 10 minutes instead of baking."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "Refrigerate leftovers for up to 2 days and re-crisp them in a hot oven. They are best served fresh."
+   },
+   {
+    "q": "How can I reduce the heat?",
+    "a": "Remove every seed and pale membrane from the jalapenos before filling them."
+   },
+   {
+    "q": "Can I make them gluten-free?",
+    "a": "Yes. Use gluten-free panko and gluten-free flour for the coating."
+   }
+  ],
+  "imageAlt": "Baked jalapeno poppers with golden panko crumbs and melted cheese filling",
+  "relatedIds": [
+   "pomegranate-guacamole",
+   "parmesan-cheese-straws",
+   "christmas-tree-pull-apart-bread",
+   "white-chocolate-christmas-popcorn",
+   "whipped-feta-hot-honey-crostini",
+   "spinach-puff-pastry-pinwheels"
+  ]
  },
  {
   "id": "tomato-bruschetta",
   "slug": "tomato-bruschetta",
-  "title": "Tomato Bruschetta",
+  "title": "How to Make Tomato Bruschetta (28 Minutes)",
   "status": "draft",
   "category": "Appetizer",
   "tags": [
@@ -352,7 +386,7 @@
    "garlic tomato toast"
   ],
   "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/FreshMozzarellaBruschetta.jpg",
-  "description": "Crisp garlic-rubbed toast piled with juicy tomatoes, basil, and good olive oil, assembled at the last minute so every bite stays crunchy.",
+  "description": "Tomato bruschetta with garlic-rubbed baguette, ripe tomatoes, basil and balsamic, assembled at the last minute. 28 minutes, serves 6 people.",
   "prepTime": "PT20M",
   "cookTime": "PT8M",
   "totalTime": "PT28M",
@@ -388,7 +422,7 @@
   "commonMistakes": [
    "Spooning the topping on early and serving limp, soaked toast.",
    "Cutting the bread too thin, so it shatters under the tomatoes.",
-   "Skipping the garlic rub, which is half the flavour of the dish."
+   "Skipping the garlic rub, which is half the flavor of the dish."
   ],
   "substitutions": [
    "Swap baguette for sourdough slices cut into smaller pieces.",
@@ -410,12 +444,46 @@
    "sodium": "480 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Tomato bruschetta is a simple Italian appetizer where the details decide everything: ripe tomatoes, crisp toast and assembly at the very last minute. The diced tomatoes drain in a sieve first, so their excess juice does not soak the bread, then they mingle with red onion, olive oil, balsamic vinegar and torn basil. Baguette slices bake until golden at the edges and get rubbed with a cut garlic clove while hot, which catches on the rough surface. Spooned generously and finished with more basil and olive oil, twelve toasts serve six people in about 28 minutes.",
+  "whyTitle": "Why draining the tomatoes matters",
+  "whyText": "Bruschetta fails when tomato juice turns crisp toast limp, and draining is the fix. Ten minutes in a sieve removes the watery excess while keeping the tomato pieces juicy, so the topping tastes concentrated instead of diluted. Thick-enough baguette slices hold up under the weight, and the garlic rub on hot toast adds half the flavor of the dish. Assembling in small batches during a party means later guests get the same crunch as the first plate.",
+  "faqs": [
+   {
+    "q": "How do I keep bruschetta from getting soggy?",
+    "a": "Drain the diced tomatoes in a sieve for about 10 minutes before mixing the topping, and spoon it onto the toast only at serving time. Assembled bruschetta goes soft within the hour."
+   },
+   {
+    "q": "What bread works best for bruschetta?",
+    "a": "This recipe uses a baguette cut into 12 slices about 1.5 cm thick, brushed with olive oil and baked 6 to 8 minutes at 200°C (400°F). Sourdough slices cut smaller also work."
+   },
+   {
+    "q": "Why rub the toast with garlic?",
+    "a": "Rubbing a halved garlic clove over hot, rough toast transfers real garlic flavor without raw chunks. Skipping the rub is a common mistake, since it provides half the flavor."
+   },
+   {
+    "q": "Can I add cheese to tomato bruschetta?",
+    "a": "Yes. The recipe suggests small cubes of mozzarella for a caprese-style topping. Sherry vinegar can also replace the balsamic if you want a sharper edge."
+   },
+   {
+    "q": "Can the topping be made ahead?",
+    "a": "Keep the tomato mixture refrigerated for up to 1 day and bring it back to room temperature before serving. Store leftover toasts airtight for up to 2 days and re-crisp them in the oven."
+   }
+  ],
+  "imageAlt": "Tomato bruschetta toasts topped with diced tomatoes, torn basil and olive oil",
+  "relatedIds": [
+   "pomegranate-guacamole",
+   "jalapeno-poppers",
+   "baked-brie-with-honey",
+   "baked-cranberry-brie",
+   "whipped-feta-hot-honey-crostini",
+   "spinach-puff-pastry-pinwheels"
+  ]
  },
  {
   "id": "mini-quiches",
   "slug": "mini-quiches",
-  "title": "Mini Quiches",
+  "title": "How to Make Mini Quiches (52 Minutes)",
   "status": "draft",
   "category": "Appetizer",
   "tags": [
@@ -432,7 +500,7 @@
    "make ahead party food"
   ],
   "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Quiche%20lorraine%2004.jpg",
-  "description": "Little pastry cases filled with a soft egg custard, cheese, spinach, and sweet peppers, baked until just set and easy to eat in two bites.",
+  "description": "Mini quiches with spinach, sweet pepper and Gruyère in golden pastry cases, baked until just set. Ready in 52 minutes, 12 quiches for 8 servings.",
   "prepTime": "PT30M",
   "cookTime": "PT22M",
   "totalTime": "PT52M",
@@ -448,8 +516,8 @@
    "1/2 red pepper, finely diced",
    "60 g (2 oz) baby spinach, roughly chopped",
    "4 large eggs",
-   "180 ml (3/4 cup) double cream or heavy cream",
-   "80 g (3/4 cup) grated Gruyère or mature cheddar",
+   "180 ml (3/4 cup) heavy cream",
+   "80 g (3/4 cup) grated Gruyère or sharp cheddar",
    "1/2 teaspoon fine salt",
    "1/4 teaspoon black pepper",
    "A pinch of ground nutmeg"
@@ -461,7 +529,7 @@
    "Cut 12 pastry rounds of about 9 cm, press them into the muffin holes, and chill the tin for 10 minutes so the pastry holds its shape.",
    "Whisk the eggs, cream, salt, pepper, and nutmeg together until evenly combined, then stir in the grated cheese.",
    "Divide the vegetables between the pastry cases and pour the egg mixture over, filling each case about three-quarters full.",
-   "Bake for 20 to 22 minutes, until the pastry is golden and the centres have only the faintest wobble.",
+   "Bake for 20 to 22 minutes, until the pastry is golden and the centers have only the faintest wobble.",
    "Rest the quiches in the tin for 5 minutes, then lift them out and serve warm or at room temperature."
   ],
   "tips": [
@@ -494,7 +562,41 @@
    "sodium": "360 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Mini quiches are two-bite pastry cases filled with soft egg custard, cheese, spinach and sweet red pepper, made for brunch tables and party platters. The vegetables soften first, then get pressed dry so the custard sets cleanly instead of weeping. Pastry rounds press into a muffin tin and chill briefly to hold their shape, then each case fills about three-quarters full with eggs, cream, grated Gruyère or sharp cheddar and a pinch of nutmeg. Baked until the pastry is golden and the centers barely wobble, twelve quiches serve eight in about 52 minutes.",
+  "whyTitle": "Why dry vegetables and a light fill matter",
+  "whyText": "Excess liquid is the enemy of a clean custard, so squeezing the cooked spinach and pepper dry keeps the filling set instead of watery. Chilling the lined tin for 10 minutes helps the pastry hold its shape as it bakes. Filling each case only three-quarters full leaves room for the eggs to puff without spilling over the edges. A 5-minute rest in the tin then lets the quiches firm up and release cleanly, ready to serve warm or at room temperature.",
+  "faqs": [
+   {
+    "q": "How many mini quiches does this recipe make?",
+    "a": "It makes 12 quiches in a 12-hole muffin tin, listed as 8 servings. Each pastry round is about 9 cm across and fills roughly three-quarters full with custard."
+   },
+   {
+    "q": "Why squeeze the vegetables dry?",
+    "a": "Cooked onion, pepper and spinach hold liquid that makes the custard weep. Pressing them in a sieve before filling keeps the egg mixture set and the pastry crisp."
+   },
+   {
+    "q": "How do I know when mini quiches are done?",
+    "a": "Bake 20 to 22 minutes at 190°C (375°F), until the pastry is golden and the centers have only the faintest wobble. Rest them 5 minutes in the tin before lifting out."
+   },
+   {
+    "q": "Can I change the filling?",
+    "a": "Yes. Swap the spinach and pepper for cooked mushrooms, leeks or sweetcorn, use milk instead of cream for a lighter set, or add small cubes of cooked ham if they need not be vegetarian."
+   },
+   {
+    "q": "How should mini quiches be stored and reheated?",
+    "a": "Refrigerate baked quiches for up to 3 days and reheat at 170°C (340°F) for about 10 minutes until hot and crisp. They also freeze baked for up to 1 month."
+   }
+  ],
+  "imageAlt": "Mini quiches in golden pastry cases with spinach, red pepper and melted cheese",
+  "relatedIds": [
+   "tomato-bruschetta",
+   "jalapeno-poppers",
+   "baked-brie-with-honey",
+   "whipped-feta-hot-honey-crostini",
+   "spinach-puff-pastry-pinwheels",
+   "rosemary-roasted-mixed-nuts"
+  ]
  },
  {
   "id": "bacon-wrapped-dates",

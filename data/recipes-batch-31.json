@@ -2,7 +2,7 @@
  {
   "id": "savory-chicken-livers-with-onions",
   "slug": "savory-chicken-livers-with-onions",
-  "title": "Savory Chicken Livers with Onions",
+  "title": "How to Make Savory Chicken Livers with Onions (53 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -21,7 +21,7 @@
    "tender chicken livers"
   ],
   "image": "assets/images/recipes/savory-chicken-livers-with-onions-generated.svg",
-  "description": "Rich, deeply savoury chicken livers seared fast with sweet golden onions, garlic, smoked paprika and a splash of balsamic vinegar. Serve them on toast or over creamy mashed potato.",
+  "description": "Savory chicken livers seared with golden onions, garlic, smoked paprika and balsamic vinegar. Ready in 53 minutes, this recipe serves 4 on toast or mash.",
   "prepTime": "PT35M",
   "cookTime": "PT18M",
   "totalTime": "PT53M",
@@ -46,8 +46,8 @@
    "Toast or mashed potato, for serving"
   ],
   "instructions": [
-   "Place the chicken livers in a bowl, pour over the milk and leave for 20 minutes. This soaking step mellows their flavour. Drain well and pat each piece very dry with kitchen paper, because surface moisture stops them browning.",
-   "Melt the butter with the olive oil in a large frying pan over medium heat. Add the sliced onions with a pinch of salt and cook for about 10 minutes, stirring now and then, until soft, golden and sweet.",
+   "Place the chicken livers in a bowl, pour over the milk and leave for 20 minutes. This soaking step mellows their flavor. Drain well and pat each piece very dry with paper towels, because surface moisture stops them browning.",
+   "Melt the butter with the olive oil in a large skillet over medium heat. Add the sliced onions with a pinch of salt and cook for about 10 minutes, stirring now and then, until soft, golden and sweet.",
    "Push the onions to one side of the pan and raise the heat to medium-high. Add the livers in a single layer without crowding and sear for 2 to 3 minutes until browned underneath.",
    "Turn the livers and cook for 2 to 3 minutes more, until browned on the outside, tender inside and cooked through to 74°C (165°F) at the thickest part. Avoid cooking them much longer or they turn firm and grainy.",
    "Lower the heat, add the garlic, smoked paprika and thyme, and stir for about 30 seconds until fragrant. Splash in the balsamic vinegar and toss everything together, scraping up the browned bits from the pan.",
@@ -83,12 +83,46 @@
    "sodium": "520 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chicken livers cook quickly, but the details around them decide whether they stay tender or turn firm. Here they soak in milk for 20 minutes, then get patted very dry so they can brown instead of steam in the pan. While that happens, sliced onions soften slowly in butter and olive oil until golden and sweet. The livers sear in a single layer, then garlic, smoked paprika, thyme and balsamic vinegar join the pan for a glossy finish. Parsley goes over the top, and everything is served right away on hot toast or mashed potatoes with the onions and pan juices spooned over.",
+  "whyTitle": "Why the soak and the dry surface matter",
+  "whyText": "The milk soak mellows the flavor before cooking begins, while thorough drying gives the livers direct contact with the hot pan. Crowding works against that browning, so a single layer matters just as much. Golden onions add sweetness against the richness, and the balsamic splash lifts the browned bits from the pan. Garlic and spices go in near the end, where 30 seconds is enough to become fragrant without burning.",
+  "faqs": [
+   {
+    "q": "Why soak chicken livers in milk?",
+    "a": "The recipe soaks them for 20 minutes to mellow their flavor, then drains and pats them very dry before searing."
+   },
+   {
+    "q": "How long do the livers cook?",
+    "a": "They sear for 2 to 3 minutes per side, until browned outside, tender inside and cooked through to 165°F at the thickest part."
+   },
+   {
+    "q": "What can I serve with them?",
+    "a": "Serve them on hot toast or over mashed potatoes. Buttered rice or polenta also work in place of toast or mash."
+   },
+   {
+    "q": "Can I use a different vinegar?",
+    "a": "Yes. Red wine vinegar or lemon juice can replace the balsamic vinegar for a sharper finish."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate them in a sealed container for up to 2 days and reheat gently, covered, over low heat. Freezing is not recommended."
+   }
+  ],
+  "imageAlt": "Savory chicken livers with golden onions, parsley and pan juices served over mashed potatoes",
+  "relatedIds": [
+   "chicken-and-spinach-skillet",
+   "air-fryer-chicken-tenders",
+   "chipotle-honey-chicken",
+   "chicken-pad-thai",
+   "savory-ground-chicken-skillet",
+   "juicy-boneless-chicken-breast"
+  ]
  },
  {
   "id": "chicken-and-spinach-skillet",
   "slug": "chicken-and-spinach-skillet",
-  "title": "Chicken and Spinach Skillet",
+  "title": "How to Make Chicken and Spinach Skillet (34 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -108,7 +142,7 @@
    "chicken breast spinach sauce"
   ],
   "image": "assets/images/recipes/chicken-and-spinach-skillet-generated.svg",
-  "description": "Golden chicken breasts simmered in a creamy garlic and Parmesan spinach sauce, all in one pan. It feels indulgent, eats light, and is ready for rice, pasta or crusty bread.",
+  "description": "Cook chicken and spinach skillet for 4 in 34 minutes, with golden breasts, creamy garlic Parmesan sauce, lemon zest, and baby spinach for an easy one-pan dinner.",
   "prepTime": "PT12M",
   "cookTime": "PT22M",
   "totalTime": "PT34M",
@@ -126,11 +160,11 @@
    "1 onion, finely diced",
    "4 garlic cloves, minced",
    "200 ml (3/4 cup plus 1 tablespoon) chicken stock",
-   "150 ml (2/3 cup) double cream (heavy cream)",
+   "150 ml (2/3 cup) heavy cream",
    "50 g (1/2 cup) finely grated Parmesan",
    "200 g (7 oz) baby spinach",
    "1 teaspoon lemon zest",
-   "A pinch of chilli flakes (red pepper flakes), optional"
+   "A pinch of red pepper flakes, optional"
   ],
   "instructions": [
    "Pat the chicken breasts dry and season both sides with the smoked paprika, salt and black pepper. If a breast is much thicker at one end, press it gently so it cooks evenly.",
@@ -138,7 +172,7 @@
    "Lower the heat to medium. In the same pan, cook the onion for about 4 minutes until soft, scraping up the browned chicken bits. Add the garlic and cook for 30 seconds until fragrant.",
    "Pour in the chicken stock and cream, stirring well. Simmer gently for about 3 minutes until slightly thickened, then stir in the Parmesan until melted and smooth.",
    "Add the spinach a handful at a time, stirring after each addition until it wilts into the sauce. The sauce should look silky and coat the back of a spoon.",
-   "Return the chicken and any resting juices to the pan. Spoon the spinach sauce over the top and warm for 2 minutes. Finish with lemon zest and chilli flakes if using, then serve with rice, pasta or bread."
+   "Return the chicken and any resting juices to the pan. Spoon the spinach sauce over the top and warm for 2 minutes. Finish with lemon zest and red pepper flakes if using, then serve with rice, pasta or bread."
   ],
   "tips": [
    "Let the chicken rest while you make the sauce so it stays juicy.",
@@ -170,12 +204,46 @@
    "sodium": "680 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chicken breasts are seared until deeply golden, then rested while a creamy spinach sauce is built in the same pan. Onion softens in the browned chicken bits, garlic cooks briefly, and chicken stock with heavy cream simmers into a sauce. Parmesan melts in before baby spinach is added a handful at a time so it wilts without overflowing the skillet. Returning the chicken and its resting juices warms everything through. Lemon zest and optional red pepper flakes finish the pan for rice, pasta, or crusty bread. Kale can replace spinach when a longer-cooking green is preferred instead.",
+  "whyTitle": "Rest the Chicken, Wilt Spinach Gradually",
+  "whyText": "Moving chicken too soon can prevent a golden crust from forming, and resting it while the sauce cooks helps it stay juicy. The cream sauce should simmer gently because hard boiling can make it split or turn oily. Spinach wilts down far more than it first appears, so adding it in handfuls keeps the pan manageable. The chicken should reach 165°F in the thickest part.",
+  "faqs": [
+   {
+    "q": "How long does the skillet take?",
+    "a": "It takes 34 minutes total and serves 4."
+   },
+   {
+    "q": "What temperature should the chicken reach?",
+    "a": "The thickest part of each breast should reach 165°F."
+   },
+   {
+    "q": "Can I use chicken thighs?",
+    "a": "Yes. Cook thighs to 165°F instead of using breasts."
+   },
+   {
+    "q": "What greens can replace spinach?",
+    "a": "Kale can be used, but it needs 3 to 4 minutes longer to cook."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "Refrigerate them in a sealed container for up to 3 days and reheat gently with a splash of stock."
+   }
+  ],
+  "imageAlt": "Golden chicken breasts in creamy spinach Parmesan sauce",
+  "relatedIds": [
+   "savory-ground-chicken-skillet",
+   "herb-butter-chicken-breast",
+   "air-fryer-chicken-tenders",
+   "chipotle-honey-chicken",
+   "chicken-pad-thai",
+   "chicken-and-biscuits"
+  ]
  },
  {
   "id": "chicken-vegetable-soup",
   "slug": "chicken-vegetable-soup",
-  "title": "Chicken Vegetable Soup",
+  "title": "How to Make Chicken Vegetable Soup (53 Minutes)",
   "status": "draft",
   "category": "Soup",
   "tags": [
@@ -195,7 +263,7 @@
    "chicken tomato vegetable soup"
   ],
   "image": "assets/images/recipes/chicken-vegetable-soup-generated.svg",
-  "description": "A garden-full soup of tender chicken, potatoes, carrots, celery, green beans and tomatoes in a herby broth. Hearty enough for dinner and gentle enough for any day.",
+  "description": "Chicken vegetable soup with potatoes, carrots, celery, green beans and tomatoes, ready in 53 minutes. This hearty one-pot soup serves 6. Bread for dipping included.",
   "prepTime": "PT15M",
   "cookTime": "PT38M",
   "totalTime": "PT53M",
@@ -212,7 +280,7 @@
    "2 celery stalks, diced",
    "3 garlic cloves, minced",
    "400 g (14 oz) canned chopped tomatoes",
-   "1.4 litres (6 cups) chicken stock",
+   "1.4 liters (6 cups) chicken stock",
    "300 g (10 1/2 oz) potatoes, peeled and cubed",
    "150 g (5 oz) green beans, trimmed and chopped",
    "1 teaspoon dried thyme",
@@ -226,7 +294,7 @@
    "Add the onion, carrots and celery to the same pot. Cook over medium heat for about 6 minutes, stirring now and then, until the onion is soft and the vegetables start to sweeten at the edges.",
    "Stir in the garlic and cook for 30 seconds. Add the chopped tomatoes, chicken stock, potatoes, dried thyme and the browned chicken with any juices.",
    "Bring to a gentle boil, then reduce to a steady simmer. Cover partly and cook for about 18 minutes, until the potatoes are nearly tender and the chicken reaches 74°C (165°F).",
-   "Add the green beans and simmer for 6 to 8 minutes more, until the beans and potatoes are tender but the beans still have some colour.",
+   "Add the green beans and simmer for 6 to 8 minutes more, until the beans and potatoes are tender but the beans still have some color.",
    "Season with salt and black pepper, taste and adjust. Ladle into bowls, scatter with parsley and serve with crusty bread for dipping."
   ],
   "tips": [
@@ -259,12 +327,46 @@
    "sodium": "760 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chicken vegetable soup fills the pot with chicken thighs, potatoes, carrots, celery, green beans and tomatoes in a thyme-seasoned broth. The chicken browns first, then the onion, carrots and celery soften in the same pot before garlic, tomatoes, stock and potatoes join them. Green beans go in near the end so they stay green and tender instead of turning dull. Parsley finishes the bowls, and crusty bread is made for dipping. It is hearty enough for dinner, takes 53 minutes, and serves six without needing a separate side dish.",
+  "whyTitle": "Why the vegetables finish together",
+  "whyText": "Cutting vegetables to a similar size helps them cook at the same pace. Potatoes get a head start in the simmering broth, while green beans are added only for the final six to eight minutes. Keeping the soup at a steady simmer rather than a hard boil protects the potatoes from breaking up and the broth from clouding. Tasting at the end matters in a large pot.",
+  "faqs": [
+   {
+    "q": "Can I use chicken breast?",
+    "a": "Yes. Simmer until it reaches 165°F."
+   },
+   {
+    "q": "What can replace potatoes?",
+    "a": "Sweet potato, or add a drained can of white beans."
+   },
+   {
+    "q": "Why add green beans late?",
+    "a": "Late addition keeps them green and tender-crisp instead of dull and mushy."
+   },
+   {
+    "q": "How long does the soup keep?",
+    "a": "Refrigerate up to 4 days."
+   },
+   {
+    "q": "Can it be frozen?",
+    "a": "Yes, up to 3 months; potatoes soften slightly after thawing."
+   }
+  ],
+  "imageAlt": "Chicken vegetable soup with potatoes, carrots, green beans and parsley",
+  "relatedIds": [
+   "chicken-wild-rice-soup",
+   "chicken-and-dumpling-soup",
+   "italian-style-chicken-gnocchi-soup",
+   "golden-chicken-bone-broth",
+   "slow-cooker-chicken-soup",
+   "creamy-chicken-pot-pie-soup"
+  ]
  },
  {
   "id": "chicken-wild-rice-soup",
   "slug": "chicken-wild-rice-soup",
-  "title": "Chicken Wild Rice Soup",
+  "title": "How to Make Chicken Wild Rice Soup (1 Hour 5 Minutes)",
   "status": "draft",
   "category": "Soup",
   "tags": [
@@ -283,7 +385,7 @@
    "hearty chicken soup recipe"
   ],
   "image": "assets/images/recipes/chicken-wild-rice-soup-generated.svg",
-  "description": "Nutty wild rice, tender shredded chicken, mushrooms and herbs in a creamy broth. A cosy, filling bowl that works for lunch or dinner with good bread.",
+  "description": "Creamy chicken wild rice soup with mushrooms, carrots, celery and thyme, ready in 1 hour 5 minutes. This hearty soup recipe serves 6 people.",
   "prepTime": "PT15M",
   "cookTime": "PT50M",
   "totalTime": "PT1H5M",
@@ -301,8 +403,8 @@
    "2 celery stalks, diced",
    "200 g (7 oz) mushrooms, sliced",
    "4 garlic cloves, minced",
-   "1.6 litres (6 3/4 cups) chicken stock",
-   "200 ml (3/4 cup plus 1 tablespoon) double cream (heavy cream)",
+   "1.6 liters (6 3/4 cups) chicken stock",
+   "200 ml (3/4 cup plus 1 tablespoon) heavy cream",
    "1 teaspoon dried thyme",
    "2 bay leaves",
    "1 1/2 teaspoons fine salt, plus more to taste",
@@ -324,7 +426,7 @@
   ],
   "commonMistakes": [
    "Boiling the cream, which can make the soup split.",
-   "Undercooking the wild rice so the grains stay hard in the centre.",
+   "Undercooking the wild rice so the grains stay hard in the center.",
    "Forgetting to remove the bay leaves before serving."
   ],
   "substitutions": [
@@ -347,12 +449,46 @@
    "sodium": "780 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chicken wild rice soup combines nutty rice, tender shredded chicken and a creamy broth in one pot. Onion, carrots, celery and mushrooms soften first, building the base before garlic, stock, rinsed wild rice blend, thyme and bay leaves go in. Chicken thighs simmer with the rice until both are tender, then the meat is shredded and returned to the pot. Cream is stirred in at the end and warmed gently so the soup stays smooth. Parsley and black pepper finish each bowl, with crusty bread alongside. It serves six. It works for lunch or dinner.",
+  "whyTitle": "Why the finish stays creamy",
+  "whyText": "Rinsing the rice blend removes surface starch and dust before cooking. Simmering the chicken and rice together lets the grains absorb the herbed stock while the thighs become easy to shred. Cream goes in only after the bay leaves are removed, and the final simmer stays gentle to avoid splitting. The soup thickens as it stands, so leftovers may need extra stock when reheated.",
+  "faqs": [
+   {
+    "q": "Can I use half-and-half?",
+    "a": "Yes, instead of cream for a lighter bowl."
+   },
+   {
+    "q": "Can I use leftover cooked chicken?",
+    "a": "Yes. Add it with the cream to warm through."
+   },
+   {
+    "q": "Why avoid boiling after adding cream?",
+    "a": "Boiling can make the soup split; simmer gently for about 3 minutes."
+   },
+   {
+    "q": "How long does it keep?",
+    "a": "Refrigerate up to 4 days."
+   },
+   {
+    "q": "Can it be frozen?",
+    "a": "Yes, up to 3 months; add cream after thawing if possible."
+   }
+  ],
+  "imageAlt": "Creamy chicken wild rice soup with mushrooms, carrots and parsley",
+  "relatedIds": [
+   "chicken-and-dumpling-soup",
+   "italian-style-chicken-gnocchi-soup",
+   "slow-cooker-chicken-soup",
+   "creamy-chicken-pot-pie-soup",
+   "classic-chicken-noodle-soup",
+   "chicken-vegetable-soup"
+  ]
  },
  {
   "id": "chipotle-honey-chicken",
   "slug": "chipotle-honey-chicken",
-  "title": "Chipotle Honey Chicken",
+  "title": "How to Make Chipotle Honey Chicken (54 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -371,7 +507,7 @@
    "smoky honey chicken thighs"
   ],
   "image": "assets/images/recipes/chipotle-honey-chicken-generated.svg",
-  "description": "Sweet honey meets smoky chipotle in a sticky glaze that caramelises at the edges of tender chicken thighs. Serve with lime rice, charred corn or a crunchy slaw.",
+  "description": "Make chipotle honey chicken with smoky chipotle, lime, garlic, and a sticky honey glaze on tender thighs. It takes 54 minutes and serves 4 people.",
   "prepTime": "PT32M",
   "cookTime": "PT22M",
   "totalTime": "PT54M",
@@ -431,12 +567,46 @@
    "sodium": "820 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chipotle honey chicken balances smoky heat from chipotle peppers in adobo with honey, lime juice, soy sauce, garlic, and smoked paprika. The thighs marinate briefly, sear until deeply browned, then finish in a reserved clean glaze that turns sticky and shiny. The recipe takes 54 minutes and serves 4. Setting aside one-third of the mixture before marinating keeps the final glaze safe to use, and letting excess marinade drip off improves browning. Serve with cilantro, lime wedges, rice, charred corn, or a crunchy slaw. Watch the final glaze closely, because honey can scorch quickly over direct heat.",
+  "whyTitle": "Sweet heat with caramelized edges",
+  "whyText": "Honey softens the chipotle's smoke while lime keeps the glaze bright rather than heavy. Searing first builds browned edges, then the short glaze stage coats the chicken without giving the honey time to burn. Resting the meat for 5 minutes helps the juices settle before serving. Spoon any remaining pan glaze over the top and finish with cilantro and lime. For a milder version, orange juice can replace lime, while maple syrup gives a deeper caramel note.",
+  "faqs": [
+   {
+    "q": "Why reserve part of the marinade?",
+    "a": "The reserved portion stays clean and safe to use as a glaze after the chicken has marinated."
+   },
+   {
+    "q": "How long can the chicken marinate?",
+    "a": "Leave it for 20 minutes at room temperature, or up to 4 hours in the refrigerator."
+   },
+   {
+    "q": "What temperature should chipotle honey chicken reach?",
+    "a": "Cook the thighs until deeply browned and 165°F in the thickest part."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "Refrigerate them in a sealed container for up to 3 days, or freeze cooked chicken in its glaze for up to 2 months."
+   },
+   {
+    "q": "Can I use chicken breast?",
+    "a": "Yes. Pound breast evenly and cook it to 165°F, watching closely during the honey glaze stage."
+   }
+  ],
+  "imageAlt": "Glazed chipotle honey chicken thighs garnished with cilantro and lime wedges",
+  "relatedIds": [
+   "air-fryer-chicken-tenders",
+   "juicy-boneless-chicken-breast",
+   "honey-chicken",
+   "sous-vide-chicken-breast",
+   "slow-cooker-creamy-ranch-chicken",
+   "savory-chicken-livers-with-onions"
+  ]
  },
  {
   "id": "crockpot-chicken-and-rice",
   "slug": "crockpot-chicken-and-rice",
-  "title": "Crockpot Chicken and Rice",
+  "title": "How to Make Crockpot Chicken and Rice (4 Hours 27 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -454,7 +624,7 @@
    "creamy chicken rice peas parmesan"
   ],
   "image": "assets/images/recipes/crockpot-chicken-and-rice-generated.svg",
-  "description": "Creamy, comforting chicken and rice from the slow cooker, finished with peas and Parmesan. A complete one-pot family meal with very little hands-on work.",
+  "description": "Creamy crockpot chicken and rice with peas and Parmesan cooks mostly hands-off in 4 hours 27 minutes. This one-pot family meal serves 6. Dinner is handled.",
   "prepTime": "PT12M",
   "cookTime": "PT4H15M",
   "totalTime": "PT4H27M",
@@ -469,7 +639,7 @@
    "1 onion, diced",
    "3 garlic cloves, minced",
    "900 ml (3 3/4 cups) chicken stock",
-   "200 ml (3/4 cup plus 1 tablespoon) double cream (heavy cream)",
+   "200 ml (3/4 cup plus 1 tablespoon) heavy cream",
    "80 g (3/4 cup) finely grated Parmesan",
    "150 g (1 cup) frozen peas",
    "1 teaspoon dried thyme",
@@ -516,12 +686,46 @@
    "sodium": "860 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Crockpot chicken and rice is the kind of dinner that asks for a little layering at the start and then mostly leaves you alone. Onion, garlic, rinsed long-grain rice, stock, thyme and smoked paprika go into the slow cooker first, with chicken thighs laid on top. After about four hours on low, the chicken shreds directly into the rice. Cream, Parmesan and frozen peas finish the pot, turning it creamy without a separate sauce. A five-minute rest thickens everything before parsley goes over the top. It serves six.",
+  "whyTitle": "Why the layers work",
+  "whyText": "Rinsing the rice removes surface starch, helping the finished dish stay creamy rather than gluey. Keeping the chicken on top lets both chicken and rice cook evenly in the stock. Peas go in near the end so they stay bright instead of turning dull and mushy. Resting with the lid off allows the rice to absorb liquid and the sauce to thicken before serving.",
+  "faqs": [
+   {
+    "q": "What rice should I use?",
+    "a": "Use rinsed long-grain rice; brown rice needs extra liquid and time."
+   },
+   {
+    "q": "When are peas added?",
+    "a": "Stir them in with the cream and Parmesan near the end, then cook on high for about 10 minutes."
+   },
+   {
+    "q": "Can I use chicken breast?",
+    "a": "Yes. Check that it reaches 165°F before shredding."
+   },
+   {
+    "q": "Why rest the dish?",
+    "a": "Five minutes with the lid off lets the sauce thicken noticeably."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "Refrigerate up to 3 days or freeze up to 2 months."
+   }
+  ],
+  "imageAlt": "Creamy crockpot chicken and rice with peas, Parmesan and parsley",
+  "relatedIds": [
+   "chicken-and-broccoli-rice-casserole",
+   "chicken-and-spinach-skillet",
+   "chicken-and-biscuits",
+   "10-best-slow-cooker-chicken-dinners",
+   "savory-chicken-livers-with-onions",
+   "herb-roasted-chicken-thighs"
+  ]
  },
  {
   "id": "easy-crockpot-chicken",
   "slug": "easy-crockpot-chicken",
-  "title": "Easy Crockpot Chicken",
+  "title": "How to Make Easy Crockpot Chicken (4 Hours 40 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -540,7 +744,7 @@
    "herby creamy crockpot chicken"
   ],
   "image": "assets/images/recipes/easy-crockpot-chicken-generated.svg",
-  "description": "Herby, creamy slow-cooker chicken with almost no prep. Shred it over mashed potato, rice or buttered noodles and spoon plenty of the sauce over the top.",
+  "description": "Creamy herby crockpot chicken with ranch-style seasoning, peas and parsley in 4 hours 40 minutes. Serve over mash or noodles; serves 6. Comforting and simple.",
   "prepTime": "PT10M",
   "cookTime": "PT4H30M",
   "totalTime": "PT4H40M",
@@ -584,7 +788,7 @@
   "substitutions": [
    "Swap ranch seasoning for Italian herbs and a little garlic powder.",
    "Use half cream cheese and half Greek yogurt, stirred in at the end.",
-   "Add sliced mushrooms with the onion for a deeper savoury sauce."
+   "Add sliced mushrooms with the onion for a deeper savory sauce."
   ],
   "storage": [
    "Refrigerate leftovers in a sealed container for up to 3 days.",
@@ -601,7 +805,41 @@
    "sodium": "790 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Easy crockpot chicken is designed for days when prep time is short but dinner still needs a sauce worth spooning over everything. Sliced onion and garlic form the base, chicken goes on top with ranch-style herb seasoning, smoked paprika, salt and pepper, and stock is poured around the meat. Cubes of cream cheese melt during the slow cook, then the chicken is shredded and stirred into a smooth, herby sauce. Frozen peas and parsley finish it. Serve over mashed potatoes, rice or buttered noodles; the recipe serves six. Leftovers reheat gently with extra stock.",
+  "whyTitle": "Why this sauce comes together",
+  "whyText": "Cubing the cream cheese helps it melt evenly instead of leaving lumps. Pouring stock around, not over, the chicken keeps the seasoning in place while the slow cooker does the work. Shredding the meat in the pot lets every strand pick up sauce. Thighs stay especially juicy on low, while breasts should be checked early so they do not cook past tender into stringy.",
+  "faqs": [
+   {
+    "q": "How long does it cook on low or high?",
+    "a": "About 4 1/2 hours on low or 2 1/2 hours on high, until the chicken reaches 165°F."
+   },
+   {
+    "q": "What can replace ranch seasoning?",
+    "a": "Italian herbs with a little garlic powder."
+   },
+   {
+    "q": "What should I serve it over?",
+    "a": "Mashed potatoes, rice or buttered noodles."
+   },
+   {
+    "q": "Can mushrooms be added?",
+    "a": "Yes. Add sliced mushrooms with the onion for a deeper savory sauce."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "Refrigerate up to 3 days or freeze up to 2 months."
+   }
+  ],
+  "imageAlt": "Creamy shredded crockpot chicken with peas and parsley over mashed potatoes",
+  "relatedIds": [
+   "savory-chicken-livers-with-onions",
+   "crockpot-chicken-and-rice",
+   "chicken-and-spinach-skillet",
+   "air-fryer-chicken-tenders",
+   "slow-cooker-creamy-ranch-chicken",
+   "chipotle-honey-chicken"
+  ]
  },
  {
   "id": "marry-me-chicken-pasta",
@@ -727,7 +965,7 @@
  {
   "id": "italian-style-chicken-gnocchi-soup",
   "slug": "italian-style-chicken-gnocchi-soup",
-  "title": "Italian-Style Chicken Gnocchi Soup",
+  "title": "How to Make Italian-Style Chicken Gnocchi Soup (47 Minutes)",
   "status": "draft",
   "category": "Soup",
   "tags": [
@@ -746,7 +984,7 @@
    "italian style soup chicken"
   ],
   "image": "assets/images/recipes/italian-style-chicken-gnocchi-soup-generated.svg",
-  "description": "Pillowy potato gnocchi, shredded chicken and spinach in a creamy herb broth, in the style of Italian-American restaurant soup. Cosy, filling and simple to make at home.",
+  "description": "Make Italian-style chicken gnocchi soup for 6 in 47 minutes, with shredded chicken, potato gnocchi, spinach, Parmesan, and creamy herb broth.",
   "prepTime": "PT15M",
   "cookTime": "PT32M",
   "totalTime": "PT47M",
@@ -763,8 +1001,8 @@
    "2 carrots, diced",
    "2 celery stalks, diced",
    "4 garlic cloves, minced",
-   "1.4 litres (6 cups) chicken stock",
-   "250 ml (1 cup) double cream (heavy cream)",
+   "6 cups chicken stock",
+   "250 ml (1 cup) heavy cream",
    "1 teaspoon Italian herb seasoning",
    "100 g (3 1/2 oz) baby spinach",
    "50 g (1/2 cup) finely grated Parmesan, plus more to serve",
@@ -809,12 +1047,46 @@
    "sodium": "920 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "This soup combines the comfort of a creamy chicken broth with pillowy potato gnocchi and tender vegetables. Onion, carrots, and celery soften first, then garlic and Italian herb seasoning add fragrance before chicken stock goes into the pot. Once the carrots are tender, cream and shredded cooked chicken join the broth. The gnocchi cook quickly at the end and signal they are ready by floating to the surface. Baby spinach and Parmesan are folded in just before serving, with extra Parmesan for each bowl. White beans can add extra body if a heartier bowl is wanted.",
+  "whyTitle": "Gentle Heat Keeps Gnocchi Tender",
+  "whyText": "Gnocchi need only 3 to 4 minutes and can break apart if the soup boils hard. Keeping the broth at a gentle simmer after adding cream also protects the texture of the soup. Spinach goes in near the end so it wilts without overcooking or darkening. Shredding the chicken fairly fine helps distribute it through every spoonful, and the chicken should be heated through to 165°F.",
+  "faqs": [
+   {
+    "q": "How many servings does the soup make?",
+    "a": "It makes 6 servings in 47 minutes total."
+   },
+   {
+    "q": "How do I know the gnocchi are done?",
+    "a": "They are tender when they float to the surface, usually after 3 to 4 minutes."
+   },
+   {
+    "q": "Can I make the broth lighter?",
+    "a": "Yes. Half-and-half can replace the heavy cream."
+   },
+   {
+    "q": "What greens can replace spinach?",
+    "a": "Chopped kale can be used, but it needs to simmer a little longer."
+   },
+   {
+    "q": "Can I freeze the soup?",
+    "a": "Freeze the broth and chicken without gnocchi, then add fresh gnocchi when reheating. Refrigerated soup keeps for up to 3 days."
+   }
+  ],
+  "imageAlt": "Bowl of creamy chicken gnocchi soup with spinach and Parmesan",
+  "relatedIds": [
+   "chicken-and-dumpling-soup",
+   "slow-cooker-chicken-soup",
+   "creamy-chicken-pot-pie-soup",
+   "classic-chicken-noodle-soup",
+   "chicken-wild-rice-soup",
+   "chicken-vegetable-soup"
+  ]
  },
  {
   "id": "herb-roasted-chicken-thighs",
   "slug": "herb-roasted-chicken-thighs",
-  "title": "Herb-Roasted Chicken Thighs",
+  "title": "How to Make Herb-Roasted Chicken Thighs (52 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -832,7 +1104,7 @@
    "herb butter style chicken thighs"
   ],
   "image": "assets/images/recipes/herb-roasted-chicken-thighs-generated.svg",
-  "description": "Rosemary, thyme, garlic and lemon rubbed over and under crisp chicken skin, roasted over onions that melt into the pan juices. Simple, fragrant and made for a Sunday-style dinner any night.",
+  "description": "Herb-roasted chicken thighs with rosemary, thyme, garlic and lemon over roasted onions. Ready in 52 minutes, this crisp-skinned oven dinner serves 4 people.",
   "prepTime": "PT12M",
   "cookTime": "PT40M",
   "totalTime": "PT52M",
@@ -856,7 +1128,7 @@
   ],
   "instructions": [
    "Heat the oven to 215°C (420°F). Mix the olive oil, rosemary, thyme, garlic, lemon zest, salt and black pepper in a small bowl to make a loose herb paste.",
-   "Pat the chicken thighs dry. Gently loosen the skin on each thigh with your fingers and rub the herb mixture over the meat under the skin as well as over the skin itself, so the flavour reaches the chicken and the skin still crisps.",
+   "Pat the chicken thighs dry. Gently loosen the skin on each thigh with your fingers and rub the herb mixture over the meat under the skin as well as over the skin itself, so the flavor reaches the chicken and the skin still crisps.",
    "Scatter the onion wedges and lemon slices in a roasting pan. Arrange the thighs skin-side up on top in a single layer, leaving a little space between them, and pour the chicken stock around the onions, not over the skin.",
    "Roast for 35 to 40 minutes until the skin is deep golden and crisp and the thickest part of the chicken, away from the bone, reaches 74°C (165°F).",
    "Rest the chicken in the pan for 5 minutes so the juices settle back into the meat.",
@@ -865,7 +1137,7 @@
   "tips": [
    "Dry skin is the key to crisp skin, so pat the thighs well first.",
    "Keep stock off the skin or it will steam instead of crisp.",
-   "Rubbing herbs under the skin flavours the meat directly."
+   "Rubbing herbs under the skin flavors the meat directly."
   ],
   "commonMistakes": [
    "Crowding the pan so the thighs steam rather than roast.",
@@ -892,12 +1164,46 @@
    "sodium": "720 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Rosemary, thyme, grated garlic, lemon zest and olive oil form a loose herb paste that goes both under and over the skin of bone-in thighs. Patting the chicken dry first helps that skin crisp instead of steam. Onion wedges and lemon slices line the roasting pan, the thighs sit skin-side up in a single layer, and chicken stock pours around the onions rather than over the skin. High heat roasts everything until the skin is deep golden. The soft onions, lemon and pan juices are spooned over at serving, with roast potatoes, rice or a green salad alongside.",
+  "whyTitle": "Why the paste goes under the skin",
+  "whyText": "Seasoning only the skin leaves the meat beneath it bland, while paste under the skin flavors the thigh directly as it roasts. Keeping stock away from the skin protects the crisp surface the high heat creates. Space between the thighs lets hot air circulate instead of trapping steam. Resting in the pan for 5 minutes lets juices settle before serving.",
+  "faqs": [
+   {
+    "q": "Why put herb paste under the skin?",
+    "a": "It flavors the meat directly, while paste over the skin seasons the surface as it crisps."
+   },
+   {
+    "q": "How long do the thighs roast?",
+    "a": "Roast at 420°F for 35 to 40 minutes, until the skin is deep golden and crisp and the thickest part, away from bone, reaches 165°F."
+   },
+   {
+    "q": "Can I use dried herbs?",
+    "a": "Yes. Use about 1 teaspoon each of dried rosemary and thyme if fresh herbs are unavailable."
+   },
+   {
+    "q": "What else can I roast this way?",
+    "a": "Skin-on chicken drumsticks work with the same paste, roasted until they reach 165°F. Orange can replace the lemon."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate for up to 3 days and reheat at 400°F until piping hot and the skin crisps again."
+   }
+  ],
+  "imageAlt": "Herb-roasted chicken thighs with crisp skin over roasted onion wedges and lemon slices",
+  "relatedIds": [
+   "savory-chicken-livers-with-onions",
+   "chicken-and-spinach-skillet",
+   "chicken-and-broccoli-rice-casserole",
+   "chicken-and-biscuits",
+   "air-fryer-chicken-tenders",
+   "10-best-slow-cooker-chicken-dinners"
+  ]
  },
  {
   "id": "rotisserie-style-chicken",
   "slug": "rotisserie-style-chicken",
-  "title": "Rotisserie-Style Chicken",
+  "title": "How to Make Rotisserie-Style Chicken (1 Hour 35 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -915,7 +1221,7 @@
    "crispy skin whole chicken oven"
   ],
   "image": "assets/images/recipes/rotisserie-style-chicken-generated.svg",
-  "description": "All the savoury, bronzed flavour of a rotisserie bird from a home oven, with a paprika-herb rub and a hot start for crisp skin. Rest it well and carve at the table.",
+  "description": "Rotisserie-style chicken with paprika-herb rub, roasted hot then lower for bronzed skin in 1 hour 35 minutes. This whole chicken serves 6. Carve at the table.",
   "prepTime": "PT15M",
   "cookTime": "PT1H20M",
   "totalTime": "PT1H35M",
@@ -938,16 +1244,16 @@
    "1 lemon, halved"
   ],
   "instructions": [
-   "Heat the oven to 220°C (425°F). Pat the chicken very dry inside and out with kitchen paper; dry skin browns and crisps far better.",
+   "Heat the oven to 220°C (425°F). Pat the chicken very dry inside and out with paper towels; dry skin browns and crisps far better.",
    "Mix the smoked paprika, garlic powder, onion powder, dried thyme, salt, brown sugar and black pepper. Rub the chicken all over with the olive oil, then massage the seasoning over every surface, including under the skin over the breast if you can loosen it gently.",
    "Place the onion quarters and lemon halves inside the cavity. Tie the legs together with kitchen string and tuck the wing tips under the bird so it roasts evenly.",
    "Set the chicken breast-side up on a rack in a roasting pan. Roast for 25 minutes at the high heat to start the skin bronzing, then reduce the oven to 190°C (375°F).",
    "Roast for 45 to 55 minutes more, basting once with the pan juices, until the thickest part of the thigh reaches 74°C (165°F) and the juices run clear.",
-   "Rest the chicken, loosely covered, for 15 minutes before carving so the juices redistribute. Serve with the pan juices and your favourite sides."
+   "Rest the chicken, loosely covered, for 15 minutes before carving so the juices redistribute. Serve with the pan juices and your favorite sides."
   ],
   "tips": [
    "A hot start gives the bronzed, rotisserie-style skin.",
-   "Use a thermometer in the thigh rather than guessing by colour.",
+   "Use a thermometer in the thigh rather than guessing by color.",
    "Resting is not optional; it keeps the carved meat juicy."
   ],
   "commonMistakes": [
@@ -975,7 +1281,41 @@
    "sodium": "640 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Rotisserie-style chicken brings the bronzed skin and savory seasoning of a store bird to a home oven. A whole chicken is patted very dry, rubbed with olive oil, then coated with smoked paprika, garlic and onion powders, thyme, salt, brown sugar and black pepper. Onion and lemon go inside the cavity, the legs are tied, and the bird roasts on a rack. A hot start begins the browning before the temperature drops to finish cooking. Rest it loosely covered before carving and serve with pan juices; it serves six.",
+  "whyTitle": "Why the skin bronzes",
+  "whyText": "Dry skin browns and crisps far better than wet skin, so patting the chicken dry inside and out is not a throwaway step. The first 25 minutes at 425°F start the color, then 375°F finishes the meat more gently. A rack lifts the bird for even roasting, and resting for fifteen minutes lets juices redistribute before carving instead of running onto the board.",
+  "faqs": [
+   {
+    "q": "How do I know the chicken is done?",
+    "a": "The thickest part of the thigh should reach 165°F and juices should run clear; avoid touching bone with the thermometer."
+   },
+   {
+    "q": "Can I make the rub milder?",
+    "a": "Swap smoked paprika for sweet paprika."
+   },
+   {
+    "q": "Why rest before carving?",
+    "a": "Resting for 15 minutes keeps the carved meat juicy."
+   },
+   {
+    "q": "What can go in the cavity?",
+    "a": "Onion and lemon are used; a halved head of garlic can be added."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "Refrigerate up to 3 days or freeze carved meat up to 3 months."
+   }
+  ],
+  "imageAlt": "Rotisserie-style whole chicken with bronzed paprika-herb skin and lemon",
+  "relatedIds": [
+   "chicken-and-biscuits",
+   "savory-chicken-livers-with-onions",
+   "herb-roasted-chicken-thighs",
+   "easy-crockpot-chicken",
+   "crockpot-chicken-and-rice",
+   "chicken-and-spinach-skillet"
+  ]
  },
  {
   "id": "simple-chicken-alfredo",
@@ -1065,7 +1405,7 @@
  {
   "id": "10-best-slow-cooker-chicken-dinners",
   "slug": "10-best-slow-cooker-chicken-dinners",
-  "title": "10 Best Slow Cooker Chicken Dinners",
+  "title": "How to Make 10 Best Slow Cooker Chicken Dinners (4 Hours 57 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1083,7 +1423,7 @@
    "meal prep slow cooker chicken"
   ],
   "image": "assets/images/recipes/10-best-slow-cooker-chicken-dinners-generated.svg",
-  "description": "One master slow-cooker method, ten dinners. Cook the herby base chicken, shred it, then finish it any of ten ways, from honey garlic and barbecue to salsa verde and chicken curry.",
+  "description": "Make 10 slow cooker chicken dinners from one base for 6 in 4 hours 57 minutes, then finish with sauces from honey garlic to curry for flexible family meals.",
   "prepTime": "PT12M",
   "cookTime": "PT4H45M",
   "totalTime": "PT4H57M",
@@ -1112,15 +1452,15 @@
    "For chipotle lime: 2 minced chipotle peppers in adobo plus juice of 1 lime and 1 tablespoon honey",
    "For chicken curry: 200 ml (3/4 cup plus 1 tablespoon) coconut milk plus 2 tablespoons curry paste",
    "Fresh herbs, to finish",
-   "Rice, mashed potato, noodles or warm rolls, for serving"
+   "Rice, mashed potatoes, noodles or warm rolls, for serving"
   ],
   "instructions": [
    "Scatter the sliced onion and garlic over the base of the slow cooker. Add the chicken thighs, pour in the chicken stock and sprinkle over the smoked paprika, thyme, salt and black pepper.",
    "Cover and cook on low for about 4 1/2 hours or on high for about 2 1/2 hours, until the chicken is very tender, shreds easily and reaches 74°C (165°F).",
    "Shred the chicken directly in its cooking liquid with two forks. If you plan to use a creamy finish, you can ladle off a little liquid first so the sauce stays rich.",
    "Choose one of the ten finishes: honey garlic, barbecue, salsa verde, creamy mushroom, lemon herb, buffalo, teriyaki, Tuscan cream, chipotle lime or chicken curry. Stir the matching sauce ingredients through the shredded chicken.",
-   "Cover and cook on high for about 15 minutes more so the flavours marry and everything is piping hot. For Tuscan cream, stir the spinach in at the very end until just wilted.",
-   "Taste and adjust the seasoning, scatter with fresh herbs and serve over rice, mashed potato or noodles, or piled into warm rolls."
+   "Cover and cook on high for about 15 minutes more so the flavors marry and everything is piping hot. For Tuscan cream, stir the spinach in at the very end until just wilted.",
+   "Taste and adjust the seasoning, scatter with fresh herbs and serve over rice, mashed potatoes or noodles, or piled into warm rolls."
   ],
   "tips": [
    "Thighs shred best and stay juicy through long cooking.",
@@ -1152,7 +1492,41 @@
    "sodium": "840 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "This recipe uses one herby slow-cooker base to create ten different chicken dinners. Boneless, skinless thighs cook over onion and garlic with chicken stock, smoked paprika, thyme, salt, and pepper until tender enough to shred. The shredded chicken stays in its cooking liquid, then one finish is stirred through, such as honey garlic, barbecue, salsa verde, buffalo, teriyaki, Tuscan cream, chipotle lime, or curry. A final 15 minutes on high brings everything together before serving over rice, mashed potatoes, noodles, or rolls. Frozen base portions make later finishes especially convenient for busy evenings ahead.",
+  "whyTitle": "One Base, Ten Finishes",
+  "whyText": "Chicken thighs shred well and stay juicy through long cooking, while breast needs earlier checking so it does not dry out. Keeping some cooking liquid helps the shredded meat stay moist, but ladling off a little before a creamy finish keeps the sauce rich. Creamy ingredients belong at the end rather than the start of the long cook. The chicken should reach 165°F and pull apart easily.",
+  "faqs": [
+   {
+    "q": "How many servings does the base make?",
+    "a": "It serves 6 and takes 4 hours 57 minutes total with the low cooking time."
+   },
+   {
+    "q": "How long does the chicken cook?",
+    "a": "Cook on low for about 4 1/2 hours or on high for about 2 1/2 hours, until tender and 165°F."
+   },
+   {
+    "q": "What are the ten finishes?",
+    "a": "Honey garlic, barbecue, salsa verde, creamy mushroom, lemon herb, buffalo, teriyaki, Tuscan cream, chipotle lime, and chicken curry."
+   },
+   {
+    "q": "Can I freeze the base?",
+    "a": "Yes. Freeze base or finished portions for up to 3 months."
+   },
+   {
+    "q": "How long do finished leftovers keep?",
+    "a": "Refrigerate finished chicken in a sealed container for up to 3 days and reheat gently with a splash of stock."
+   }
+  ],
+  "imageAlt": "Shredded slow cooker chicken served over rice with fresh herbs",
+  "relatedIds": [
+   "slow-cooker-creamy-ranch-chicken",
+   "chicken-and-biscuits",
+   "air-fryer-chicken-tenders",
+   "trending-hot-honey-fried-chicken",
+   "nashville-hot-chicken",
+   "chipotle-honey-chicken"
+  ]
  },
  {
   "id": "air-fryer-chicken-tenders",
@@ -1275,7 +1649,7 @@
  {
   "id": "chicken-and-biscuits",
   "slug": "chicken-and-biscuits",
-  "title": "Chicken and Biscuits",
+  "title": "How to Make Chicken and Biscuits (1 Hour 7 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1293,7 +1667,7 @@
    "golden biscuits creamy chicken"
   ],
   "image": "assets/images/recipes/chicken-and-biscuits-generated.svg",
-  "description": "Creamy chicken stew with carrots, celery and peas under fluffy golden buttermilk biscuits, baked in one dish. Comfort food at its most generous.",
+  "description": "Chicken and biscuits with creamy chicken stew, vegetables and fluffy buttermilk biscuits baked on top. About 1 hour 7 minutes, serves 6 for dinner.",
   "prepTime": "PT25M",
   "cookTime": "PT42M",
   "totalTime": "PT1H7M",
@@ -1309,12 +1683,12 @@
    "2 carrots, diced",
    "2 celery stalks, diced",
    "3 garlic cloves, minced",
-   "50 g (1/3 cup) plain flour (all-purpose flour)",
+   "50 g (1/3 cup) all-purpose flour",
    "700 ml (3 cups) chicken stock",
-   "150 ml (2/3 cup) double cream (heavy cream)",
+   "150 ml (2/3 cup) heavy cream",
    "150 g (1 cup) frozen peas",
    "1 teaspoon dried thyme",
-   "250 g (2 cups) self-raising flour (self-rising flour), plus extra for dusting",
+   "250 g (2 cups) self-rising flour, plus extra for dusting",
    "60 g (4 tablespoons) cold butter, cubed",
    "150 ml (2/3 cup) buttermilk",
    "1 teaspoon fine salt, divided",
@@ -1322,10 +1696,10 @@
   ],
   "instructions": [
    "Heat the oven to 200°C (400°F). Melt the butter in a large pot over medium heat and cook the onion, carrots and celery for about 7 minutes until softened. Add the garlic and cook for 30 seconds.",
-   "Stir in the plain flour and cook for 1 minute, stirring constantly, so the sauce will thicken without a raw flour taste.",
+   "Stir in the all-purpose flour and cook for 1 minute, stirring constantly, so the sauce will thicken without a raw flour taste.",
    "Gradually whisk in the chicken stock and cream, a little at a time at first, to keep the sauce smooth. Simmer for about 4 minutes until thickened enough to coat a spoon.",
    "Stir in the cooked chicken, peas, thyme, half the salt and the black pepper. Simmer until the chicken is heated through to 74°C (165°F), then pour the hot stew into a baking dish and keep it hot.",
-   "Rub the cold butter into the self-raising flour and remaining salt with your fingertips until it looks like coarse crumbs. Stir in the buttermilk with a knife to form a soft dough, then roll or pat it out on a floured surface and cut 8 biscuits.",
+   "Rub the cold butter into the self-rising flour and remaining salt with your fingertips until it looks like coarse crumbs. Stir in the buttermilk with a knife to form a soft dough, then roll or pat it out on a floured surface and cut 8 biscuits.",
    "Arrange the biscuits on top of the hot stew with small gaps between them. Bake for 18 to 22 minutes until the biscuits are golden and cooked through and the stew bubbles at the edges. Rest for 5 minutes and serve straight from the dish."
   ],
   "tips": [
@@ -1358,12 +1732,46 @@
    "sodium": "880 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chicken and biscuits is comfort food at its most generous: a creamy chicken stew with carrots, celery and peas, baked under fluffy golden buttermilk biscuits in one dish. The stew builds like a good gravy, with vegetables softened in butter, flour cooked briefly, then stock and cream whisked in gradually until the sauce coats a spoon. Cooked chicken and peas simmer until heated through before the hot stew goes into the baking dish. Cold butter rubbed into self-rising flour makes a soft dough cut into eight biscuits. It serves six in about 1 hour 7 minutes.",
+  "whyTitle": "Why hot stew and cold butter matter",
+  "whyText": "Two temperatures decide this dish. The biscuits must land on hot stew, because that heat cooks their undersides through instead of leaving doughy bases. Meanwhile the biscuit butter stays cold and gets rubbed in lightly, which is what gives the tops their fluffy rise; overworking the dough makes them tough. Adding the stock gradually keeps the stew sauce smooth rather than lumpy, and small gaps between biscuits let the stew bubble up around them as they bake golden.",
+  "faqs": [
+   {
+    "q": "Why do the biscuits go on hot stew?",
+    "a": "Hot stew cooks the undersides of the biscuits through during baking. Biscuits placed on cold stew stay doughy at the base even when the tops look golden."
+   },
+   {
+    "q": "How do I keep the biscuits fluffy?",
+    "a": "Keep the butter cold, rub it in until the mixture looks like coarse crumbs, and handle the dough gently. Overmixing or overworking makes biscuits heavy and tough."
+   },
+   {
+    "q": "How long does chicken and biscuits bake?",
+    "a": "Bake 18 to 22 minutes at 200°C (400°F), until the biscuits are golden and cooked through and the stew bubbles at the edges. Rest 5 minutes before serving."
+   },
+   {
+    "q": "Can I use leftover or rotisserie chicken?",
+    "a": "Yes. Leftover roast chicken or rotisserie chicken, cubed, works in place of the cooked chicken. Sweetcorn or green beans can replace the peas, and cheddar can go into the dough."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate leftovers in a sealed container for up to 3 days and reheat covered at 180°C (350°F) until piping hot. Freeze the stew without biscuits for up to 3 months."
+   }
+  ],
+  "imageAlt": "Chicken and biscuits with golden buttermilk biscuits over creamy chicken and vegetable stew",
+  "relatedIds": [
+   "air-fryer-chicken-tenders",
+   "sous-vide-chicken-breast",
+   "chipotle-honey-chicken",
+   "chicken-pad-thai",
+   "air-fryer-crispy-chicken-drumsticks",
+   "trending-hot-honey-fried-chicken"
+  ]
  },
  {
   "id": "chicken-and-broccoli-rice-casserole",
   "slug": "chicken-and-broccoli-rice-casserole",
-  "title": "Chicken and Broccoli Rice Casserole",
+  "title": "How to Make Chicken and Broccoli Rice Casserole (56 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1381,7 +1789,7 @@
    "weeknight casserole chicken rice"
   ],
   "image": "assets/images/recipes/chicken-and-broccoli-rice-casserole-generated.svg",
-  "description": "Tender chicken, bright broccoli and fluffy rice baked under a golden cheddar blanket. A complete family dinner in one dish, with a creamy homemade sauce.",
+  "description": "Chicken and broccoli rice casserole with cheddar, smoked paprika and a creamy sauce. Ready in 56 minutes, this bubbling baked family dinner serves 6 people.",
   "prepTime": "PT18M",
   "cookTime": "PT38M",
   "totalTime": "PT56M",
@@ -1397,9 +1805,9 @@
    "1 onion, diced",
    "3 garlic cloves, minced",
    "40 g (3 tablespoons) butter",
-   "40 g (1/4 cup) plain flour (all-purpose flour)",
+   "40 g (1/4 cup) all-purpose flour",
    "700 ml (3 cups) chicken stock",
-   "150 ml (2/3 cup) double cream (heavy cream)",
+   "150 ml (2/3 cup) heavy cream",
    "150 g (1 1/2 cups) grated cheddar, divided",
    "1 teaspoon smoked paprika",
    "1 teaspoon fine salt",
@@ -1412,7 +1820,7 @@
    "Melt the butter in a large pan over medium heat. Cook the onion for about 5 minutes until soft, then add the garlic and flour and cook for 1 minute, stirring constantly.",
    "Gradually whisk in the chicken stock and cream. Simmer for about 4 minutes, stirring, until the sauce thickens enough to coat a spoon. Season with the smoked paprika, salt and black pepper.",
    "Fold in the cooked chicken, rice, broccoli and half the cheddar until everything is coated. Spoon into a casserole dish and scatter the remaining cheddar evenly over the top.",
-   "Bake for 22 to 25 minutes until bubbling at the edges, golden on top and heated through to 74°C (165°F) in the centre. Rest for 5 minutes, scatter with parsley and serve."
+   "Bake for 22 to 25 minutes until bubbling at the edges, golden on top and heated through to 74°C (165°F) in the center. Rest for 5 minutes, scatter with parsley and serve."
   ],
   "tips": [
    "Drain the broccoli well so the casserole stays creamy, not watery.",
@@ -1422,12 +1830,12 @@
   "commonMistakes": [
    "Using fully soft rice, which turns mushy in the oven.",
    "Adding wet broccoli and thinning the cheese sauce.",
-   "Baking until the top is dark but the centre is still cool."
+   "Baking until the top is dark but the center is still cool."
   ],
   "substitutions": [
    "Swap cheddar for mozzarella or a cheddar and Parmesan mix.",
    "Use cauliflower florets instead of broccoli.",
-   "Stir in frozen peas with the broccoli for extra colour."
+   "Stir in frozen peas with the broccoli for extra color."
   ],
   "storage": [
    "Refrigerate leftovers in a sealed container for up to 3 days.",
@@ -1444,12 +1852,46 @@
    "sodium": "820 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "The rice and broccoli are both partly cooked before they meet the sauce, and that timing is deliberate. Rice cooks only until just tender because it will absorb more liquid in the oven, while broccoli florets blanch briefly and drain so they do not water down the casserole. A butter, flour, stock and cream sauce is simmered until it coats a spoon, then seasoned with smoked paprika. Cooked chicken, rice, broccoli and half the cheddar fold together before the rest of the cheese goes on top. Baking finishes when the edges bubble and the center is heated through.",
+  "whyTitle": "Why the components are precooked",
+  "whyText": "Fully soft rice would turn mushy after absorbing sauce in the oven, so it stops at just tender. Blanching the broccoli for 2 minutes starts its cooking without letting it collapse during baking. Draining both well protects the sauce from extra water. Splitting the cheddar means some melts through the filling while the rest forms the golden top. That separation keeps each layer distinct in the finished dish.",
+  "faqs": [
+   {
+    "q": "Why not cook the rice completely first?",
+    "a": "It finishes absorbing sauce in the oven, so cooking it fully soft first would make the casserole mushy."
+   },
+   {
+    "q": "Why blanch the broccoli?",
+    "a": "Two minutes in boiling water starts the cooking, and draining well keeps the florets from watering down the sauce."
+   },
+   {
+    "q": "How long does the casserole bake?",
+    "a": "Bake at 375°F for 22 to 25 minutes, until bubbling, golden on top and 165°F in the center."
+   },
+   {
+    "q": "What can replace broccoli or cheddar?",
+    "a": "Cauliflower can replace the broccoli, and mozzarella or a cheddar-Parmesan mix can replace the cheddar."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate for up to 3 days, or freeze portions for up to 2 months and thaw overnight before reheating."
+   }
+  ],
+  "imageAlt": "Chicken and broccoli rice casserole with melted golden cheddar on top",
+  "relatedIds": [
+   "chicken-and-spinach-skillet",
+   "chicken-and-biscuits",
+   "savory-chicken-livers-with-onions",
+   "air-fryer-chicken-tenders",
+   "10-best-slow-cooker-chicken-dinners",
+   "sheet-pan-chicken-and-potatoes"
+  ]
  },
  {
   "id": "golden-chicken-bone-broth",
   "slug": "golden-chicken-bone-broth",
-  "title": "Golden Chicken Bone Broth",
+  "title": "How to Make Golden Chicken Bone Broth (8 Hours 15 Minutes)",
   "status": "draft",
   "category": "Soup",
   "tags": [
@@ -1467,7 +1909,7 @@
    "sipping chicken bone broth mug"
   ],
   "image": "assets/images/recipes/golden-chicken-bone-broth-generated.svg",
-  "description": "A slow-simmered broth with a deep golden colour from roasted chicken bones, vegetables and herbs. Sip it from a mug or use it to enrich soups, sauces and grains.",
+  "description": "Golden chicken bone broth from roasted bones, vegetables and herbs, simmered gently for 8 hours 15 minutes total. This recipe makes 8 servings.",
   "prepTime": "PT15M",
   "cookTime": "PT8H",
   "totalTime": "PT8H15M",
@@ -1487,11 +1929,11 @@
    "8 sprigs fresh parsley",
    "6 sprigs fresh thyme",
    "1 teaspoon black peppercorns",
-   "3 litres (12 1/2 cups) cold water",
+   "3 liters (12 1/2 cups) cold water",
    "Fine salt, to finish"
   ],
   "instructions": [
-   "Heat the oven to 220°C (425°F). Spread the chicken bones in a roasting pan and roast for about 30 minutes until deeply browned. This roasting step gives the broth its golden colour and extra flavour.",
+   "Heat the oven to 220°C (425°F). Spread the chicken bones in a roasting pan and roast for about 30 minutes until deeply browned. This roasting step gives the broth its golden color and extra flavor.",
    "Tip the roasted bones and any browned juices into a large pot. Add the onions, carrots, celery, garlic, vinegar, bay leaves, parsley, thyme and peppercorns, then cover with the cold water and rest for 20 minutes.",
    "Bring the pot slowly to the barest simmer over medium-low heat. Skim off any foam that rises to the surface for a clearer broth.",
    "Reduce the heat to the lowest setting and simmer very gently for 6 to 8 hours, topping up with water as needed to keep the bones covered. Do not let it boil hard, which makes the broth cloudy and greasy.",
@@ -1511,7 +1953,7 @@
   "substitutions": [
    "Use a leftover roast chicken carcass plus extra backs or wings.",
    "Swap apple cider vinegar for lemon juice or white wine vinegar.",
-   "Add ginger slices and spring onions for a different flavour direction."
+   "Add ginger slices and spring onions for a different flavor direction."
   ],
   "storage": [
    "Refrigerate in sealed containers and use within 4 days.",
@@ -1528,7 +1970,41 @@
    "sodium": "180 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Golden chicken bone broth starts in the oven, where chicken bones roast until deeply browned before they ever meet water. That roasting step is responsible for both the color and much of the flavor. Onions, carrots, celery, garlic, apple cider vinegar, bay leaves, parsley, thyme and peppercorns join the bones for a long, gentle simmer. Skimming foam and keeping the broth below a hard boil helps it stay clear. After straining and chilling, lift off the solidified fat and season lightly. Sip it from a mug or use it in soups, sauces and grains.",
+  "whyTitle": "Why roasting and gentle heat matter",
+  "whyText": "Roasted bones give the broth its golden color and deeper flavor before simmering begins. A bare simmer extracts flavor without emulsifying fat into the liquid, which can make broth cloudy and greasy. Topping up the water keeps the bones covered during the six to eight hours. Chilling before removing the fat gives a cleaner, lighter finish, and salting at the end avoids over-seasoning as it reduces.",
+  "faqs": [
+   {
+    "q": "Why roast the bones first?",
+    "a": "Roasting gives the broth its golden color and extra flavor."
+   },
+   {
+    "q": "How long should it simmer?",
+    "a": "Simmer very gently for 6 to 8 hours, keeping the bones covered with water."
+   },
+   {
+    "q": "Can I use a leftover chicken carcass?",
+    "a": "Yes, plus extra backs or wings if available."
+   },
+   {
+    "q": "How long does it keep in the refrigerator?",
+    "a": "Use it within 4 days."
+   },
+   {
+    "q": "Can bone broth be frozen?",
+    "a": "Yes, in portions for up to 3 months, leaving headroom for expansion."
+   }
+  ],
+  "imageAlt": "Golden chicken bone broth in a mug with herbs and vegetables nearby",
+  "relatedIds": [
+   "homemade-chicken-stock",
+   "creamy-chicken-pot-pie-soup",
+   "chicken-and-dumpling-soup",
+   "slow-cooker-chicken-soup",
+   "italian-style-chicken-gnocchi-soup",
+   "classic-chicken-noodle-soup"
+  ]
  },
  {
   "id": "chicken-and-dumpling-soup",
@@ -1656,7 +2132,7 @@
  {
   "id": "chicken-pad-thai",
   "slug": "chicken-pad-thai",
-  "title": "Chicken Pad Thai",
+  "title": "How to Make Chicken Pad Thai (35 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1675,7 +2151,7 @@
    "sweet sour chicken pad thai"
   ],
   "image": "assets/images/recipes/chicken-pad-thai-generated.svg",
-  "description": "Sweet, sour and savoury rice noodles with chicken, egg, crunchy peanuts and bean sprouts, finished with plenty of lime. A balanced homemade pad thai from one wok.",
+  "description": "Chicken pad thai with rice noodles, egg, bean sprouts and peanuts in a sweet, sour tamarind sauce. Ready in 35 minutes and serves 4 people at home.",
   "prepTime": "PT20M",
   "cookTime": "PT15M",
   "totalTime": "PT35M",
@@ -1698,15 +2174,15 @@
    "4 spring onions (green onions), cut into 4 cm (1 1/2 inch) lengths",
    "60 g (1/2 cup) crushed roasted peanuts",
    "Lime wedges, for serving",
-   "Chilli flakes, for serving"
+   "Chili flakes, for serving"
   ],
   "instructions": [
-   "Soak the rice noodles in warm water for about 20 minutes until pliable but still firm in the centre; they will finish cooking in the wok. Drain well. Whisk the tamarind paste, fish sauce, brown sugar and soy sauce together until the sugar dissolves.",
+   "Soak the rice noodles in warm water for about 20 minutes until pliable but still firm in the center; they will finish cooking in the wok. Drain well. Whisk the tamarind paste, fish sauce, brown sugar and soy sauce together until the sugar dissolves.",
    "Heat 2 tablespoons of the oil in a wok or large skillet over high heat. Stir-fry the chicken slices for 4 to 5 minutes, spreading them out so they brown, until cooked through to 74°C (165°F). Lift onto a plate.",
    "Add the remaining oil to the wok. Add the garlic for a few seconds, then pour in the beaten eggs and scramble softly, breaking them into ribbons.",
    "Add the drained noodles and the tamarind sauce. Toss constantly with tongs for 2 to 3 minutes until the noodles are tender, glossy and have absorbed most of the sauce. Splash in a little water if they look dry.",
    "Return the chicken with any juices, add the bean sprouts and spring onions and toss for about 1 minute more, just until the sprouts start to wilt but stay crunchy.",
-   "Taste and balance: it should be sweet, sour and salty at once. Adjust with more lime juice or a pinch of sugar. Serve immediately topped with crushed peanuts and chilli flakes, with lime wedges alongside."
+   "Taste and balance: it should be sweet, sour and salty at once. Adjust with more lime juice or a pinch of sugar. Serve immediately topped with crushed peanuts and chili flakes, with lime wedges alongside."
   ],
   "tips": [
    "Soak noodles until pliable, not soft; they finish in the sauce.",
@@ -1738,6 +2214,40 @@
    "sodium": "1240 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chicken pad thai brings the sweet, sour and salty balance of the Thai street-food classic to one home wok. Flat rice noodles soak until pliable but still firm, because they finish cooking in the tamarind sauce rather than in water. Chicken slices brown over high heat, eggs scramble into soft ribbons, and everything tosses together with fish sauce, brown sugar and soy until the noodles turn glossy. Bean sprouts and green onions go in last so they stay crunchy, and crushed peanuts, chili flakes and lime wedges finish each plate. It serves four in about 35 minutes.",
+  "whyTitle": "Why noodle timing is everything",
+  "whyText": "Pad thai noodles punish both extremes: boiled soft, they break apart in the wok; under-soaked, they stay stubborn in the sauce. Soaking for about 20 minutes until pliable with a firm center lets them finish in the tamarind mixture, absorbing flavor as they soften. Having every ingredient prepped before the wok heats matters too, because the stir-fry moves fast once it starts. Adding sprouts at the end and tasting for the sweet-sour-salty balance before serving keeps the dish lively.",
+  "faqs": [
+   {
+    "q": "How long should rice noodles soak for pad thai?",
+    "a": "Soak them in warm water for about 20 minutes, until pliable but still firm in the center. They finish cooking in the wok sauce; boiling them soft makes them break apart."
+   },
+   {
+    "q": "What makes pad thai sauce taste balanced?",
+    "a": "The sauce combines tamarind paste, fish sauce, brown sugar and soy sauce. Taste at the end and adjust with more lime juice or a pinch of sugar until it is sweet, sour and salty at once."
+   },
+   {
+    "q": "What temperature should the chicken reach?",
+    "a": "Stir-fry the chicken slices over high heat for 4 to 5 minutes until cooked through to 74°C (165°F), spreading them out so they brown instead of steaming in a crowded wok."
+   },
+   {
+    "q": "Can I add shrimp or swap the peanuts?",
+    "a": "Yes. Shrimp can cook alongside the chicken for a mixed pad thai, and toasted cashews can replace the peanuts. Chicken thigh strips also work, cooked to 74°C (165°F)."
+   },
+   {
+    "q": "How should pad thai leftovers be stored?",
+    "a": "Refrigerate leftovers in a sealed container for up to 2 days and reheat in a hot wok with a splash of water until piping hot. Freezing is not recommended, as the noodles turn brittle."
+   }
+  ],
+  "imageAlt": "Chicken pad thai noodles with egg, bean sprouts, crushed peanuts and lime wedges",
+  "relatedIds": [
+   "chipotle-honey-chicken",
+   "air-fryer-chicken-tenders",
+   "parmesan-crusted-chicken",
+   "juicy-boneless-chicken-breast",
+   "herb-butter-chicken-breast",
+   "tuscan-chicken"
+  ]
  }
 ]

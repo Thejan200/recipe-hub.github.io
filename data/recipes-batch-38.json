@@ -2,7 +2,7 @@
  {
   "id": "christmas-trifle",
   "slug": "christmas-trifle",
-  "title": "How to Make Christmas Trifle",
+  "title": "How to Make Christmas Trifle (4 Hours 45 Minutes)",
   "status": "draft",
   "category": "Dessert",
   "tags": [
@@ -24,7 +24,7 @@
    "trifle with sponge and custard"
   ],
   "image": "assets/images/recipes/christmas-trifle-generated.svg",
-  "description": "Layers of jammy sponge, sherry-kissed berries, set raspberry jelly, thick vanilla custard and softly whipped cream in a glass bowl made for the Christmas table.",
+  "description": "Layer Christmas trifle with jammy sponge, berries, raspberry gelatin, vanilla custard and whipped cream. Ready in 4 hours 45 minutes, serves 10.",
   "prepTime": "PT35M",
   "cookTime": "PT10M",
   "totalTime": "PT4H45M",
@@ -41,8 +41,8 @@
    "300 g (2 cups) raspberries, fresh or frozen",
    "200 g (1 1/3 cups) sliced strawberries",
    "750 ml (3 cups) thick vanilla custard, chilled",
-   "400 ml (1 2/3 cups) double or heavy cream, cold",
-   "2 tablespoons icing (powdered) sugar",
+   "400 ml (1 2/3 cups) heavy cream, cold",
+   "2 tablespoons powdered sugar",
    "1 teaspoon vanilla extract",
    "25 g (1/4 cup) toasted flaked almonds",
    "Extra berries, to decorate"
@@ -52,13 +52,13 @@
    "Drizzle the sherry or orange juice slowly over the sponge. It should moisten the cake without leaving a pool in the bottom of the bowl. Note for alcohol: sherry stays in the finished trifle, so use orange juice if children or anyone avoiding alcohol will be served.",
    "Make the jelly following the packet directions, using slightly less water than stated if you want a firmer set, then let it cool until it is liquid but no longer warm. Scatter the raspberries and strawberries over the sponge, pour the cooled jelly over the fruit, and chill for at least 3 hours, until the jelly is fully set and does not wobble loosely.",
    "Spoon the cold custard over the set jelly in dollops, then spread it gently to the edges with the back of a spoon. Working in dollops stops you dragging the jelly layer out of place. Chill again for 30 minutes so the custard firms up.",
-   "Whip the cream with the icing sugar and vanilla to soft peaks that just hold their shape, then spoon or pipe it over the custard in generous swirls.",
+   "Whip the cream with the powdered sugar and vanilla to soft peaks that just hold their shape, then spoon or pipe it over the custard in generous swirls.",
    "Scatter over the toasted almonds and extra berries just before serving. Scoop down through every layer with a large spoon so each serving gets sponge, jelly, fruit, custard and cream together."
   ],
   "tips": [
    "Chill the jelly layer completely before adding custard, or the layers will bleed into each other.",
    "Use thick custard; a pouring custard will sink and blur the layers.",
-   "Assemble the trifle a day ahead for the sponge to absorb the flavours, but add almonds at the last minute."
+   "Assemble the trifle a day ahead for the sponge to absorb the flavors, but add almonds at the last minute."
   ],
   "commonMistakes": [
    "Pouring hot jelly over the sponge, which melts the jam and makes the base soggy.",
@@ -85,7 +85,41 @@
    "sodium": "180 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Christmas trifle is built for a clear glass bowl, where every layer shows before the first spoon goes in. Cubes of sponge are tossed with warmed raspberry jam, moistened with sweet sherry or orange juice, then covered with raspberries and sliced strawberries. Cooled raspberry gelatin is poured over the fruit and chilled until firmly set, giving the base structure. Thick chilled vanilla custard goes on in dollops so the gelatin stays undisturbed, followed by softly whipped cream, toasted flaked almonds and extra berries. Scoop straight down so each serving includes sponge, fruit, custard and cream together.",
+  "whyTitle": "Why the chilling stages matter",
+  "whyText": "The gelatin needs at least 3 hours to set fully before custard is added, otherwise the layers bleed and the trifle slumps when scooped. Cooling the gelatin until it is liquid but no longer warm also protects the jammy sponge from turning soggy. Thick custard, rather than a pouring kind, sits on top instead of sinking. A further 30 minutes of chilling firms that layer, while soft-peak cream keeps the finish light against the rich custard below.",
+  "faqs": [
+   {
+    "q": "Can I make Christmas trifle without alcohol?",
+    "a": "Yes. Replace the sweet sherry with orange juice or ginger ale. Sherry stays in the finished trifle, so use juice if children or anyone avoiding alcohol will be served."
+   },
+   {
+    "q": "Can I assemble the trifle a day ahead?",
+    "a": "Yes, assembling it ahead lets the sponge absorb the flavors. Add the toasted almonds and extra berries just before serving."
+   },
+   {
+    "q": "Why did my trifle layers bleed together?",
+    "a": "The gelatin was probably still warm or not fully set when the custard went on. Chill it for at least 3 hours and spoon the custard on in dollops."
+   },
+   {
+    "q": "What can I use instead of plain sponge?",
+    "a": "Swiss roll slices can replace plain sponge and create a swirl against the glass. Cherries with cherry gelatin make a Black Forest style version."
+   },
+   {
+    "q": "How should I store leftover trifle?",
+    "a": "Refrigerate it covered for up to 2 days and serve it straight from the fridge. Do not freeze the assembled trifle, because the gelatin and cream split on thawing."
+   }
+  ],
+  "imageAlt": "Christmas trifle in a glass bowl with layers of sponge, red berries, gelatin, vanilla custard and whipped cream",
+  "relatedIds": [
+   "traditional-christmas-fruitcake",
+   "christmas-shortbread-cookies",
+   "gingerbread-men-cookies",
+   "eggnog-cheesecake",
+   "pfeffernusse-cookies",
+   "peppermint-cheesecake"
+  ]
  },
  {
   "id": "chocolate-yule-log",
@@ -179,7 +213,7 @@
  {
   "id": "traditional-christmas-fruitcake",
   "slug": "traditional-christmas-fruitcake",
-  "title": "How to Make Traditional Christmas Fruitcake",
+  "title": "How to Make Traditional Christmas Fruitcake (14 Hours)",
   "status": "draft",
   "category": "Dessert",
   "tags": [
@@ -201,7 +235,7 @@
    "christmas baking cake"
   ],
   "image": "assets/images/recipes/traditional-christmas-fruitcake-generated.svg",
-  "description": "A dark, dense, spice-scented cake packed with soaked dried fruit, cherries and almonds, fed with brandy and made to slice thinly over the holidays.",
+  "description": "Make a traditional Christmas fruitcake for 16 slices in 14 hours total, with soaked dried fruit, cherries, almonds, spices, and brandy or tea.",
   "prepTime": "PT40M",
   "cookTime": "PT2H",
   "totalTime": "PT14H",
@@ -211,17 +245,17 @@
   "course": "Dessert",
   "difficulty": "Medium",
   "ingredients": [
-   "700 g (4 1/2 cups) mixed dried fruit (raisins, sultanas, currants)",
-   "150 g (1 cup) glacé cherries, halved",
+   "700 g (4 1/2 cups) mixed dried fruit (raisins, golden raisins, currants)",
+   "150 g (1 cup) candied cherries, halved",
    "80 g (1/2 cup) mixed candied peel, finely chopped",
    "120 ml (1/2 cup) brandy, plus extra for feeding, or strong black tea for an alcohol-free cake",
    "225 g (1 cup) unsalted butter, softened",
    "200 g (1 cup packed) dark brown sugar",
    "4 large eggs, at room temperature",
-   "1 tablespoon black treacle or molasses",
+   "1 tablespoon molasses",
    "Zest and juice of 1 orange",
    "Zest of 1 lemon",
-   "250 g (2 cups) plain (all-purpose) flour",
+   "250 g (2 cups) all-purpose flour",
    "80 g (3/4 cup) ground almonds",
    "1 teaspoon ground mixed spice",
    "1/2 teaspoon ground cinnamon",
@@ -232,20 +266,20 @@
   ],
   "instructions": [
    "The night before, stir the dried fruit, cherries and peel with the brandy or tea and the orange juice, cover, and leave to soak for at least 8 hours. The fruit should look plump and have absorbed most of the liquid. Alcohol note: brandy used for soaking and feeding remains in the cake, so choose tea and skip feeding if serving anyone who avoids alcohol.",
-   "Heat the oven to 150°C (300°F). Grease a deep 20 cm (8 inch) round cake tin and line the base and sides with a double layer of baking parchment that stands a little above the rim; this protects the long, slow bake.",
-   "Beat the butter and brown sugar for 3 to 4 minutes until lighter in colour, then beat in the treacle and citrus zests. Add the eggs one at a time, beating well after each and adding a spoonful of flour if the mixture looks like curdling.",
+   "Heat the oven to 150°C (300°F). Grease a deep 20 cm (8 inch) round cake pan and line the base and sides with a double layer of baking parchment that stands a little above the rim; this protects the long, slow bake.",
+   "Beat the butter and brown sugar for 3 to 4 minutes until lighter in color, then beat in the treacle and citrus zests. Add the eggs one at a time, beating well after each and adding a spoonful of flour if the mixture looks like curdling.",
    "Fold in the flour, ground almonds, spices, baking powder and salt, then stir in the soaked fruit with any remaining liquid and the chopped nuts. The batter will be very stiff and mostly fruit; that is exactly right.",
-   "Spoon the mixture into the tin, level the top, and make a shallow dip in the centre so the cake bakes flat. Bake for 2 to 2 1/4 hours, covering loosely with foil after the first hour if the top is darkening too fast. A skewer pushed into the centre should come out clean, with no wet batter.",
-   "While the cake is warm, prick the top with a skewer and spoon over 2 tablespoons of brandy if using. Cool completely in the tin, then wrap well in parchment and foil.",
+   "Spoon the mixture into the pan, level the top, and make a shallow dip in the center so the cake bakes flat. Bake for 2 to 2 1/4 hours, covering loosely with foil after the first hour if the top is darkening too fast. A skewer pushed into the center should come out clean, with no wet batter.",
+   "While the cake is warm, prick the top with a skewer and spoon over 2 tablespoons of brandy if using. Cool completely in the pan, then wrap well in parchment and foil.",
    "Store the wrapped cake in a cool place and feed it with a tablespoon of brandy once a week if you like, for up to 4 weeks. Slice thinly with a serrated knife; rich fruitcake is meant for small slices."
   ],
   "tips": [
    "Soak the fruit overnight so it stays moist through the long bake instead of drying out.",
    "Line the tin with double parchment; a single layer scorches during two hours in the oven.",
-   "Let the cake mature at least a few days before slicing for the flavours to settle."
+   "Let the cake mature at least a few days before slicing for the flavors to settle."
   ],
   "commonMistakes": [
-   "Baking at too high a temperature, which burns the fruit on the surface before the centre sets.",
+   "Baking at too high a temperature, which burns the fruit on the surface before the center sets.",
    "Adding all the eggs at once and curdling the batter.",
    "Slicing the cake warm, when it crumbles instead of cutting cleanly."
   ],
@@ -269,12 +303,46 @@
    "sodium": "210 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "This rich fruitcake is planned around soaking and slow baking rather than last-minute mixing. Raisins, golden raisins, currants, candied cherries, and candied peel rest overnight in brandy or strong black tea with orange juice. The batter combines butter, dark brown sugar, eggs, molasses, citrus zest, flour, ground almonds, warm spices, and chopped nuts, but the soaked fruit makes up most of the mixture. A double layer of parchment protects the cake during its long bake. Slice it thinly after it has had time to mature. Marzipan and royal icing are optional for a classic iced finish.",
+  "whyTitle": "Slow Baking Protects the Fruit",
+  "whyText": "Soaking the fruit for at least 8 hours helps it stay moist through about 2 hours in the oven. Double parchment shields the sides and top from scorching, while a shallow dip in the center helps the cake bake flat. Adding eggs one at a time reduces the risk of curdling. If brandy is used for soaking or feeding, it remains in the cake, so tea is the alcohol-free choice.",
+  "faqs": [
+   {
+    "q": "How long does the fruit need to soak?",
+    "a": "Soak it for at least 8 hours, ideally overnight, until plump and most of the liquid is absorbed."
+   },
+   {
+    "q": "Can I make the fruitcake without alcohol?",
+    "a": "Yes. Soak the fruit in strong black tea and skip brandy feeding, or use orange juice as listed in the substitutions."
+   },
+   {
+    "q": "How long does the cake bake?",
+    "a": "Bake it for 2 to 2 1/4 hours at 300°F, covering loosely with foil after the first hour if the top darkens too fast."
+   },
+   {
+    "q": "How many servings does it make?",
+    "a": "The recipe makes 16 servings, and rich fruitcake is meant to be sliced thinly."
+   },
+   {
+    "q": "How should I store it?",
+    "a": "Wrap it well in parchment and foil. An alcohol-fed cake keeps for several weeks in a cool place, while an alcohol-free cake keeps about 1 week."
+   }
+  ],
+  "imageAlt": "Sliced traditional Christmas fruitcake packed with dried fruit and cherries",
+  "relatedIds": [
+   "christmas-trifle",
+   "christmas-shortbread-cookies",
+   "gingerbread-men-cookies",
+   "german-christmas-stollen",
+   "stained-glass-cookies",
+   "pfeffernusse-cookies"
+  ]
  },
  {
   "id": "german-christmas-stollen",
   "slug": "german-christmas-stollen",
-  "title": "How to Make German Christmas Stollen",
+  "title": "How to Make German Christmas Stollen (4 Hours)",
   "status": "draft",
   "category": "Dessert",
   "tags": [
@@ -296,7 +364,7 @@
    "icing sugar stollen"
   ],
   "image": "assets/images/recipes/german-christmas-stollen-generated.svg",
-  "description": "Buttery, spice-warmed yeast bread folded around a marzipan log, studded with rum-soaked raisins and buried under a snowy coat of icing sugar.",
+  "description": "Bake German Christmas stollen with rum-soaked raisins, spices, almonds, marzipan, and a snowy sugar coat. It takes 4 hours and serves 12 people well.",
   "prepTime": "PT50M",
   "cookTime": "PT40M",
   "totalTime": "PT4H",
@@ -325,14 +393,14 @@
    "80 g (2/3 cup) icing (powdered) sugar, for coating"
   ],
   "instructions": [
-   "Soak the raisins in the rum or orange juice for at least 1 hour, ideally overnight, then drain well and pat dry. Alcohol note: most rum flavour stays in the fruit, so use orange juice for an alcohol-free loaf.",
+   "Soak the raisins in the rum or orange juice for at least 1 hour, ideally overnight, then drain well and pat dry. Alcohol note: most rum flavor stays in the fruit, so use orange juice for an alcohol-free loaf.",
    "Mix the flour, yeast, sugar, salt and spices in a large bowl. Add the warm milk, egg and citrus zests and mix to a rough dough, then knead for 8 to 10 minutes until smooth and elastic. The dough will feel firm; stollen dough is richer and heavier than ordinary bread dough.",
    "Knead in the soft butter a little at a time, letting each addition disappear before adding more. This takes patience but gives the tender, buttery crumb. Flatten the dough, scatter over the drained fruit, peel and almonds, and fold and knead gently until evenly distributed.",
    "Cover and leave to rise in a warm place for 1 to 1 1/2 hours, until puffy and roughly half as big again. Butter-rich dough rises slowly, so judge by look rather than the clock.",
-   "Roll the marzipan into a log about 22 cm (9 inches) long. On a floured surface, pat the dough into an oval roughly 28 x 20 cm (11 x 8 inches), lay the marzipan log slightly off centre, and fold the larger side of dough over it, pressing the edge down to seal and leaving the classic stepped shape.",
+   "Roll the marzipan into a log about 22 cm (9 inches) long. On a floured surface, pat the dough into an oval roughly 28 x 20 cm (11 x 8 inches), lay the marzipan log slightly off center, and fold the larger side of dough over it, pressing the edge down to seal and leaving the classic stepped shape.",
    "Place on a parchment-lined baking tray, cover, and proof for 45 to 60 minutes until puffy. Heat the oven to 180°C (350°F).",
-   "Bake for 35 to 40 minutes, until deep golden and the centre reads about 93°C (200°F) on a thermometer. Cover loosely with foil if the sugar-rich crust browns too quickly.",
-   "Brush the hot stollen all over with melted butter, let it soak in for 5 minutes, then dust thickly with icing sugar. Cool completely, wrap well, and rest at least a day before slicing so the crumb sets and flavours meld."
+   "Bake for 35 to 40 minutes, until deep golden and the center reads about 93°C (200°F) on a thermometer. Cover loosely with foil if the sugar-rich crust browns too quickly.",
+   "Brush the hot stollen all over with melted butter, let it soak in for 5 minutes, then dust thickly with icing sugar. Cool completely, wrap well, and rest at least a day before slicing so the crumb sets and flavors meld."
   ],
   "tips": [
    "Drain the soaked fruit well; wet fruit makes the dough slack and hard to shape.",
@@ -347,7 +415,7 @@
   "substitutions": [
    "Replace rum with orange juice for an alcohol-free stollen.",
    "Leave out the marzipan for a plainer Dresden-style loaf, or use almond paste instead.",
-   "Swap almonds for hazelnuts and add dried cranberries for colour."
+   "Swap almonds for hazelnuts and add dried cranberries for color."
   ],
   "storage": [
    "Wrapped airtight, stollen keeps 2 to 3 weeks in a cool place and improves with age.",
@@ -364,12 +432,46 @@
    "sodium": "240 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "German Christmas stollen is a buttery, spice-warmed yeast bread filled with rum-soaked raisins, candied peel, almonds, citrus zest, and a central log of marzipan. After baking, it is brushed with melted butter and dusted thickly with powdered sugar for its snowy finish. The recipe takes 4 hours and serves 12, plus at least a day of resting before slicing for the best texture. Gradually kneading in soft butter creates a tender crumb, while folding the dough over the marzipan gives the classic stepped shape. Re-dust the loaf with powdered sugar before serving if the coating has absorbed moisture.",
+  "whyTitle": "A loaf that improves with rest",
+  "whyText": "Stollen is designed to keep, and the wrapped loaf slices cleaner after the crumb has had a day to set. Cinnamon, cardamom, and nutmeg warm the rich dough, while lemon and orange zest brighten the fruit and almonds. Draining the soaked raisins well prevents the dough from becoming slack. Brushing the hot loaf with butter before dusting helps the powdered sugar coat stick. Orange juice can replace rum for an alcohol-free version, and marzipan can be omitted for a plainer loaf.",
+  "faqs": [
+   {
+    "q": "Can I make stollen without alcohol?",
+    "a": "Yes. Soak the raisins in orange juice instead of rum for an alcohol-free loaf."
+   },
+   {
+    "q": "How long does stollen keep?",
+    "a": "Wrapped airtight, it keeps 2 to 3 weeks in a cool place and improves with age."
+   },
+   {
+    "q": "Can stollen be frozen?",
+    "a": "Yes. Freeze it well wrapped for up to 3 months and thaw it still wrapped."
+   },
+   {
+    "q": "How do I know stollen is baked through?",
+    "a": "It should be deep golden and read about 200°F in the center."
+   },
+   {
+    "q": "Can I leave out the marzipan?",
+    "a": "Yes, omit it for a plainer Dresden-style loaf, or use almond paste instead."
+   }
+  ],
+  "imageAlt": "Sliced German Christmas stollen dusted with powdered sugar, showing marzipan and dried fruit",
+  "relatedIds": [
+   "pfeffernusse-cookies",
+   "lebkuchen",
+   "traditional-christmas-fruitcake",
+   "peppermint-cheesecake",
+   "italian-panettone",
+   "gingerbread-cheesecake"
+  ]
  },
  {
   "id": "italian-panettone",
   "slug": "italian-panettone",
-  "title": "How to Make Italian Panettone",
+  "title": "How to Make Italian Panettone (26 Hours)",
   "status": "draft",
   "category": "Dessert",
   "tags": [
@@ -391,7 +493,7 @@
    "traditional panettone"
   ],
   "image": "assets/images/recipes/italian-panettone-generated.svg",
-  "description": "Tall, golden and feather-light, with a shreddy, buttery crumb, candied orange and raisins, made with a simple overnight starter instead of sourdough.",
+  "description": "Bake tall Italian panettone with candied orange, raisins, citrus, and a buttery shreddy crumb using an overnight starter. It takes 26 hours and serves 12.",
   "prepTime": "PT60M",
   "cookTime": "PT50M",
   "totalTime": "PT26H",
@@ -421,9 +523,9 @@
    "Stir the honey, citrus zests and vanilla together and leave to infuse while the dough rises; this aromatic paste perfumes the whole loaf.",
    "For the second dough, add the remaining flour, 60 ml (1/4 cup) water, 2 yolks, remaining sugar and salt to the risen dough and mix until it comes together, then knead for 10 to 15 minutes until it stretches into a thin, translucent sheet without tearing. This windowpane stage is essential; under-kneaded panettone will not rise tall.",
    "Knead in the remaining butter a spoonful at a time, then the honey mixture, and finally fold in the well-drained raisins and candied peel on the lowest speed just until distributed.",
-   "Rest the dough for 1 hour, then shape it into a tight ball on a lightly buttered surface by folding it over itself and rotating. Place it in a 750 g (1 1/2 lb) panettone paper mould, cover, and proof for 4 to 6 hours, until the dough reaches about 2 cm (3/4 inch) below the rim.",
-   "Heat the oven to 170°C (340°F). Brush the top with milk, score a shallow cross, and set a knob of butter in the centre. Bake for 45 to 50 minutes, covering with foil if it browns too fast, until the centre reads 93 to 96°C (200 to 205°F).",
-   "Immediately push two skewers through the base of the mould and hang the panettone upside down over a deep pot for at least 6 hours, ideally overnight. Cooling upside down stops the delicate crumb collapsing under its own weight. Slice with a serrated knife once fully cool."
+   "Rest the dough for 1 hour, then shape it into a tight ball on a lightly buttered surface by folding it over itself and rotating. Place it in a 750 g (1 1/2 lb) panettone paper mold, cover, and proof for 4 to 6 hours, until the dough reaches about 2 cm (3/4 inch) below the rim.",
+   "Heat the oven to 170°C (340°F). Brush the top with milk, score a shallow cross, and set a knob of butter in the center. Bake for 45 to 50 minutes, covering with foil if it browns too fast, until the center reads 93 to 96°C (200 to 205°F).",
+   "Immediately push two skewers through the base of the mold and hang the panettone upside down over a deep pot for at least 6 hours, ideally overnight. Cooling upside down stops the delicate crumb collapsing under its own weight. Slice with a serrated knife once fully cool."
   ],
   "tips": [
    "Use strong bread flour with at least 13 percent protein; weak flour cannot hold the tall rise.",
@@ -432,12 +534,12 @@
   ],
   "commonMistakes": [
    "Adding butter before the dough is stretchy, which stops gluten developing.",
-   "Under-proofing in the mould, giving a dense, short loaf.",
+   "Under-proofing in the mold, giving a dense, short loaf.",
    "Slicing while warm, which compresses the feathery crumb into gumminess."
   ],
   "substitutions": [
    "Replace raisins and peel with chocolate chips for a chocolate panettone.",
-   "Soak the raisins in rum or marsala for an adult version; the alcohol largely bakes off but flavour remains.",
+   "Soak the raisins in rum or marsala for an adult version; the alcohol largely bakes off but flavor remains.",
    "Use candied lemon peel and dried cranberries for a brighter variation."
   ],
   "storage": [
@@ -455,12 +557,46 @@
    "sodium": "190 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Italian panettone is a tall, golden holiday bread with a feathery, buttery crumb, raisins, candied orange peel, citrus zest, honey, and vanilla. This version uses a simple overnight starter and a second long rise instead of maintaining sourdough, making the process more approachable while keeping the characteristic shreddy texture. Plan on 26 hours total for 12 servings, spread across starter, dough rises, proofing, baking, and cooling. Careful kneading to the windowpane stage, gradual butter additions, and hanging the baked loaf upside down all protect the tall shape and delicate crumb. Slice it with a serrated knife once fully cool to preserve the airy structure.",
+  "whyTitle": "Why panettone needs patience",
+  "whyText": "The slow starter and long first rise build lift and keeping quality before the richer second dough is mixed. Strong bread flour, thorough kneading, and adding butter only after the dough becomes stretchy help it support the fruit and rise high in the mold. Proofing until the dough sits about 3/4 inch below the rim prevents a dense, short loaf. Hanging it upside down after baking keeps the soft crumb from collapsing, and waiting until fully cool protects clean slices.",
+  "faqs": [
+   {
+    "q": "Can I make chocolate panettone instead?",
+    "a": "Yes. Replace the raisins and candied peel with chocolate chips for a chocolate version."
+   },
+   {
+    "q": "Why hang panettone upside down after baking?",
+    "a": "Cooling upside down stops the delicate crumb from collapsing under the loaf's own weight. Leave it hanging for at least 6 hours, ideally overnight."
+   },
+   {
+    "q": "How do I know panettone is baked through?",
+    "a": "The center should read 200 to 205°F. Cover it with foil during baking if the top browns too quickly."
+   },
+   {
+    "q": "How long does panettone keep?",
+    "a": "Wrapped airtight, it keeps about 1 week at room temperature. It can also be frozen, well wrapped, for up to 2 months."
+   },
+   {
+    "q": "What can I do with leftover panettone?",
+    "a": "Toast slices and serve them with mascarpone, or use the bread for bread pudding."
+   }
+  ],
+  "imageAlt": "Tall golden Italian panettone with a domed top, served sliced to show its light crumb",
+  "relatedIds": [
+   "panettone-bread-pudding",
+   "italian-ricotta-cookies",
+   "pizzelle-cookies",
+   "cranberry-pistachio-biscotti",
+   "peppermint-cheesecake",
+   "gingerbread-cheesecake"
+  ]
  },
  {
   "id": "eggnog-cheesecake",
   "slug": "eggnog-cheesecake",
-  "title": "How to Make Eggnog Cheesecake",
+  "title": "How to Make Eggnog Cheesecake (8 Hours)",
   "status": "draft",
   "category": "Dessert",
   "tags": [
@@ -482,7 +618,7 @@
    "festive cheesecake recipe"
   ],
   "image": "assets/images/recipes/eggnog-cheesecake-generated.svg",
-  "description": "A baked, velvety cheesecake scented with nutmeg and a whisper of rum on a buttery graham crust, finished with softly whipped cream.",
+  "description": "Bake eggnog cheesecake with nutmeg, cinnamon, optional rum, and whipped cream on a graham crust. It takes 8 hours including chilling and serves 12 people.",
   "prepTime": "PT30M",
   "cookTime": "PT60M",
   "totalTime": "PT8H",
@@ -510,9 +646,9 @@
   "instructions": [
    "Heat the oven to 165°C (325°F). Mix the crumbs, melted butter and brown sugar until the texture of damp sand, press firmly over the base of a 23 cm (9 inch) springform tin, and bake for 10 minutes. Cool while you make the filling, and wrap the outside of the tin in foil if you plan a water bath.",
    "Beat the cream cheese on low speed just until smooth, then beat in the sugar and flour. Keep the speed low throughout; whipping in air is what makes cheesecakes puff and crack.",
-   "Mix in the eggnog, vanilla, nutmeg, cinnamon and rum if using. Alcohol note: baked rum leaves flavour with only trace alcohol, but use rum extract or leave it out for a fully alcohol-free cake. Check your eggnog too, as some brands contain alcohol.",
+   "Mix in the eggnog, vanilla, nutmeg, cinnamon and rum if using. Alcohol note: baked rum leaves flavor with only trace alcohol, but use rum extract or leave it out for a fully alcohol-free cake. Check your eggnog too, as some brands contain alcohol.",
    "Add the eggs one at a time on the lowest speed, mixing only until each yolk disappears. Pour the batter over the crust and tap the tin gently on the counter to release large air bubbles.",
-   "Bake for 55 to 65 minutes, ideally in a water bath, until the edges are set and matte but the centre still wobbles like set jelly when the tin is nudged. Turn the oven off, prop the door open, and leave the cheesecake inside for 1 hour to cool slowly.",
+   "Bake for 55 to 65 minutes, ideally in a water bath, until the edges are set and matte but the center still wobbles like set jelly when the tin is nudged. Turn the oven off, prop the door open, and leave the cheesecake inside for 1 hour to cool slowly.",
    "Chill, uncovered until cold then covered, for at least 6 hours or overnight. The texture firms and the eggnog spice deepens as it rests.",
    "Whip the cream with the icing sugar to soft peaks, spoon or pipe it over the top, and dust with fresh nutmeg. Slice with a hot knife, wiping the blade clean between cuts."
   ],
@@ -523,8 +659,8 @@
   ],
   "commonMistakes": [
    "Beating the batter on high speed and trapping air that cracks the surface.",
-   "Baking until the centre is fully firm, which gives a dry, grainy slice.",
-   "Cutting before the long chill, when the centre is still too soft to slice."
+   "Baking until the center is fully firm, which gives a dry, grainy slice.",
+   "Cutting before the long chill, when the center is still too soft to slice."
   ],
   "substitutions": [
    "Use gingersnap crumbs instead of graham crackers for a spicier crust.",
@@ -546,7 +682,41 @@
    "sodium": "380 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Eggnog cheesecake turns a favorite holiday drink into a baked, velvety dessert with cream cheese, eggnog, vanilla, freshly grated nutmeg, cinnamon, and optional dark rum or rum extract. A buttery graham cracker crust supports the filling, and softly whipped cream finishes the top. Plan on 8 hours total for 12 servings, including slow cooling and at least 6 hours of chilling. Mixing on low speed, adding eggs one at a time, and using a water bath if possible all help prevent cracks. The center should still wobble slightly when baking ends. Keep the finished cake chilled until serving and return leftovers to the refrigerator promptly.",
+  "whyTitle": "Why slow cooling protects the texture",
+  "whyText": "Cheesecake continues to set as it cools, so baking until the center is fully firm can produce a dry, grainy slice. Leaving it in the turned-off oven with the door propped open for an hour reduces sudden temperature change, and the long chill firms the texture while deepening the eggnog spice. Room-temperature cream cheese and eggs blend smoothly without overbeating. Fresh nutmeg over the whipped cream gives a clearer aroma than pre-ground spice, and a hot, clean knife makes neat slices.",
+  "faqs": [
+   {
+    "q": "Can eggnog cheesecake be made ahead?",
+    "a": "Yes. It needs at least 6 hours of chilling and can be refrigerated, covered, for up to 4 days."
+   },
+   {
+    "q": "Can I leave out the rum?",
+    "a": "Yes. Use rum extract or omit alcohol entirely, and check the eggnog label because some brands contain alcohol."
+   },
+   {
+    "q": "Why did my cheesecake crack?",
+    "a": "Beating in too much air, overbaking, or cooling too quickly can cause cracks. Mix on low, use a water bath if possible, and cool slowly."
+   },
+   {
+    "q": "Can I freeze eggnog cheesecake?",
+    "a": "Freeze slices without the cream topping for up to 2 months and thaw overnight in the refrigerator."
+   },
+   {
+    "q": "What crust can replace graham crackers?",
+    "a": "Gingersnap crumbs make a spicier crust that pairs well with eggnog and nutmeg."
+   }
+  ],
+  "imageAlt": "Slice of eggnog cheesecake with graham crust, whipped cream, and grated nutmeg",
+  "relatedIds": [
+   "peppermint-cheesecake",
+   "gingerbread-cheesecake",
+   "eggnog-cookies",
+   "white-chocolate-cranberry-cookies",
+   "stained-glass-cookies",
+   "snowball-cookies"
+  ]
  },
  {
   "id": "peppermint-cheesecake",
@@ -795,7 +965,7 @@
  {
   "id": "cinnamon-roll-casserole",
   "slug": "cinnamon-roll-casserole",
-  "title": "How to Make Cinnamon Roll Casserole",
+  "title": "How to Make Cinnamon Roll Casserole (50 Minutes)",
   "status": "draft",
   "category": "Breakfast",
   "tags": [
@@ -818,7 +988,7 @@
    "quick holiday brunch recipe"
   ],
   "image": "assets/images/recipes/cinnamon-roll-casserole-generated.svg",
-  "description": "Refrigerated cinnamon rolls baked in a maple egg custard until puffed and golden, then flooded with their own icing for Christmas morning.",
+  "description": "Cinnamon roll casserole baked in maple egg custard with pecans and warm icing drizzled over the top. Ready in 50 minutes and serves 8 for breakfast.",
   "prepTime": "PT15M",
   "cookTime": "PT35M",
   "totalTime": "PT50M",
@@ -830,7 +1000,7 @@
   "ingredients": [
    "2 tubes (about 700 g / 25 oz total) refrigerated cinnamon rolls with icing",
    "4 large eggs",
-   "120 ml (1/2 cup) double or heavy cream",
+   "120 ml (1/2 cup) heavy cream",
    "120 ml (1/2 cup) whole milk",
    "60 ml (1/4 cup) maple syrup",
    "2 teaspoons ground cinnamon",
@@ -838,15 +1008,15 @@
    "1/4 teaspoon fine salt",
    "60 g (1/4 cup) unsalted butter, melted, plus extra for the dish",
    "80 g (3/4 cup) chopped pecans, optional",
-   "Icing (powdered) sugar, to dust"
+   "Powdered sugar, to dust"
   ],
   "instructions": [
-   "Heat the oven to 175°C (350°F) and butter a 23 x 33 cm (9 x 13 inch) baking dish, getting into the corners where the caramelised edges like to stick.",
+   "Heat the oven to 175°C (350°F) and butter a 23 x 33 cm (9 x 13 inch) baking dish, getting into the corners where the caramelized edges like to stick.",
    "Open the cinnamon rolls and set the icing aside at room temperature. Cut each roll into quarters with kitchen scissors, which keeps the spirals neat, and arrange the pieces snugly in the dish, spiral-side up where you can.",
    "Whisk the eggs, cream, milk, maple syrup, cinnamon, vanilla and salt until fully combined and slightly frothy, whisking for a good 30 seconds so the cinnamon disperses instead of floating in streaks.",
    "Pour the custard slowly and evenly over the roll pieces, then drizzle with the melted butter and scatter the pecans if using. Press the pieces down gently so the tops drink in some custard, and rest for 10 minutes if you have time.",
-   "Bake for 32 to 38 minutes, until puffed, deep golden on top, and the centre is set with no liquid custard pooling when you press a piece. Cover loosely with foil for the last 10 minutes if the tops brown too fast.",
-   "Warm the reserved icing for a few seconds until pourable, drizzle it over the hot casserole, dust with icing sugar, and serve straight from the dish."
+   "Bake for 32 to 38 minutes, until puffed, deep golden on top, and the center is set with no liquid custard pooling when you press a piece. Cover loosely with foil for the last 10 minutes if the tops brown too fast.",
+   "Warm the reserved icing for a few seconds until pourable, drizzle it over the hot casserole, dust with powdered sugar, and serve straight from the dish."
   ],
   "tips": [
    "Scissors cut chilled rolls cleanly without squashing the spirals.",
@@ -854,8 +1024,8 @@
    "Warm the icing so it melts into every swirl rather than sitting in blobs."
   ],
   "commonMistakes": [
-   "Cutting rolls too large, leaving doughy centres when the tops are done.",
-   "Underbaking; the centre should be set custard, not wet egg.",
+   "Cutting rolls too large, leaving doughy centers when the tops are done.",
+   "Underbaking; the center should be set custard, not wet egg.",
    "Adding icing before baking, where it burns instead of glazing."
   ],
   "substitutions": [
@@ -878,12 +1048,46 @@
    "sodium": "620 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Cinnamon roll casserole turns two tubes of refrigerated cinnamon rolls into a puffed, golden breakfast bake with almost no fuss. Each roll is cut into quarters with kitchen scissors, which keeps the spirals neat, then arranged snugly in a buttered dish. A custard of eggs, cream, milk, maple syrup, cinnamon and vanilla pours over the pieces, followed by melted butter and chopped pecans if you like. After baking until the center sets, the reserved icing is warmed and drizzled over the hot casserole so it melts into every swirl. It serves eight in about 50 minutes.",
+  "whyTitle": "Why the short rest helps",
+  "whyText": "A 10-minute rest before baking lets the custard soak into the roll pieces instead of pooling underneath them, so the finished casserole is moist throughout rather than soggy on the bottom and dry on top. Whisking the custard for a good 30 seconds disperses the cinnamon evenly instead of leaving it in streaks. Covering loosely with foil for the last 10 minutes protects the tops if they brown too fast, and warming the icing makes it pourable enough to flood the swirls.",
+  "faqs": [
+   {
+    "q": "Can cinnamon roll casserole be assembled the night before?",
+    "a": "Yes. Assemble it the night before, refrigerate, and bake in the morning, adding 5 minutes to the baking time. Leftovers keep up to 3 days refrigerated."
+   },
+   {
+    "q": "How do I know when the casserole is done?",
+    "a": "Bake 32 to 38 minutes at 175°C (350°F), until puffed and deep golden on top and the center is set, with no liquid custard pooling when you press a piece."
+   },
+   {
+    "q": "Why cut the rolls with scissors?",
+    "a": "Kitchen scissors cut chilled rolls cleanly without squashing the spirals, unlike a knife. Arrange the quarters snugly in the dish, spiral-side up where you can."
+   },
+   {
+    "q": "Can I leave out the pecans?",
+    "a": "Yes. The chopped pecans are optional; swap them for walnuts or leave nuts out entirely. Diced apple between the pieces makes a cinnamon apple version."
+   },
+   {
+    "q": "How should leftovers be reheated?",
+    "a": "Refrigerate leftovers for up to 3 days and reheat covered at 160°C (325°F) until hot. Baked portions also freeze for up to 1 month and reheat from thawed."
+   }
+  ],
+  "imageAlt": "Cinnamon roll casserole with golden spirals, chopped pecans and icing drizzled over the top",
+  "relatedIds": [
+   "cranberry-orange-muffins",
+   "gingerbread-pancakes",
+   "christmas-morning-strata",
+   "eggnog-french-toast-bake",
+   "peppermint-hot-chocolate",
+   "peppermint-cheesecake"
+  ]
  },
  {
   "id": "gingerbread-pancakes",
   "slug": "gingerbread-pancakes",
-  "title": "How to Make Gingerbread Pancakes",
+  "title": "How to Make Gingerbread Pancakes (30 Minutes)",
   "status": "draft",
   "category": "Breakfast",
   "tags": [
@@ -906,7 +1110,7 @@
    "warm spice pancakes"
   ],
   "image": "assets/images/recipes/gingerbread-pancakes-generated.svg",
-  "description": "Fluffy pancakes dark with molasses and warm gingerbread spice, made for slow Christmas mornings with butter and maple syrup.",
+  "description": "Gingerbread pancakes with molasses, ginger, cinnamon, cloves and nutmeg for a cozy breakfast. Ready in 30 minutes, this spiced stack recipe serves 4 people.",
   "prepTime": "PT15M",
   "cookTime": "PT15M",
   "totalTime": "PT30M",
@@ -916,7 +1120,7 @@
   "course": "Breakfast",
   "difficulty": "Easy",
   "ingredients": [
-   "220 g (1 3/4 cups) plain (all-purpose) flour",
+   "220 g (1 3/4 cups) all-purpose flour",
    "50 g (1/4 cup packed) light brown sugar",
    "2 teaspoons baking powder",
    "1/2 teaspoon baking soda",
@@ -934,7 +1138,7 @@
   ],
   "instructions": [
    "Whisk the flour, brown sugar, baking powder, baking soda, salt and spices together in a large bowl, breaking up any lumps of brown sugar with your fingers.",
-   "In a second bowl or jug, whisk the buttermilk, eggs, molasses, melted butter and vanilla until smooth. The molasses will streak at first; keep whisking until the mixture is one even caramel colour.",
+   "In a second bowl or jug, whisk the buttermilk, eggs, molasses, melted butter and vanilla until smooth. The molasses will streak at first; keep whisking until the mixture is one even caramel color.",
    "Pour the wet ingredients into the dry and stir with a spatula just until no dry flour remains. A few small lumps are fine and keep the pancakes tender. Rest the batter for 5 to 10 minutes while the pan heats; it will thicken slightly.",
    "Heat a large nonstick or cast-iron pan over medium heat and brush with a thin film of butter. Molasses browns quickly, so medium rather than medium-high heat is your friend here.",
    "Add batter in 60 ml (1/4 cup) scoops, leaving space between pancakes. Cook for 2 to 3 minutes, until bubbles appear across the surface and the edges look set and matte, then flip once and cook 1 to 2 minutes more until golden and cooked through.",
@@ -947,7 +1151,7 @@
   ],
   "commonMistakes": [
    "Overmixing the batter, which develops gluten and makes pancakes tough.",
-   "Cooking on high heat so the outsides burn before the centres set.",
+   "Cooking on high heat so the outsides burn before the centers set.",
    "Pressing pancakes with the spatula, which squeezes out the air you just created."
   ],
   "substitutions": [
@@ -970,12 +1174,46 @@
    "sodium": "560 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Ground ginger, cinnamon, cloves and nutmeg are whisked through the flour so the spice is evenly distributed before any liquid arrives. Buttermilk, eggs, molasses, melted butter and vanilla form the wet mixture, whisked until the molasses streaks disappear into one even color. Combining the two takes only a few strokes, just until no dry flour remains, and small lumps are left alone. The batter rests while the pan heats, then cooks in quarter-cup scoops over medium heat. Finished pancakes stay warm in a low oven while the rest of the batch cooks.",
+  "whyTitle": "Why medium heat suits molasses batter",
+  "whyText": "Molasses browns quickly, so a hotter pan would darken the outside before the center sets. Bubbles across the surface and matte, set edges are the signal to flip, and each pancake flips only once. Overmixing would make the crumb tough, which is why a few small lumps stay in the batter. Resting the batter for 5 to 10 minutes lets it thicken slightly for taller pancakes.",
+  "faqs": [
+   {
+    "q": "Why cook over medium heat?",
+    "a": "Molasses browns quickly, so medium heat lets the pancakes cook through without darkening too fast."
+   },
+   {
+    "q": "When should I flip the pancakes?",
+    "a": "After 2 to 3 minutes, when bubbles appear across the surface and the edges look set and matte. Cook 1 to 2 minutes more."
+   },
+   {
+    "q": "Can I use milk instead of buttermilk?",
+    "a": "Yes. Use milk plus a teaspoon of lemon juice, rested for 5 minutes, or use whole milk as listed."
+   },
+   {
+    "q": "What can replace the molasses?",
+    "a": "Honey gives a milder, lighter pancake. Finely chopped crystallized ginger can be added for extra warmth."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate for up to 2 days, or freeze in a single layer then bag for up to 2 months and toast from frozen."
+   }
+  ],
+  "imageAlt": "Stack of gingerbread pancakes with butter and maple syrup poured over",
+  "relatedIds": [
+   "cranberry-orange-muffins",
+   "cinnamon-roll-casserole",
+   "eggnog-french-toast-bake",
+   "christmas-morning-strata",
+   "peppermint-hot-chocolate",
+   "peppermint-cheesecake"
+  ]
  },
  {
   "id": "eggnog-french-toast-bake",
   "slug": "eggnog-french-toast-bake",
-  "title": "How to Make Eggnog French Toast Bake",
+  "title": "How to Make Eggnog French Toast Bake (8 Hours 5 Minutes)",
   "status": "draft",
   "category": "Breakfast",
   "tags": [
@@ -997,7 +1235,7 @@
    "spiced eggnog casserole"
   ],
   "image": "assets/images/recipes/eggnog-french-toast-bake-generated.svg",
-  "description": "Day-old bread soaked overnight in spiced eggnog custard and baked under a pecan crumble, so Christmas morning starts with the oven doing the work.",
+  "description": "Eggnog French toast bake with cinnamon, nutmeg and a pecan crumble for a holiday morning. Ready in 8 hours 5 minutes with chilling, serving 8 people.",
   "prepTime": "PT20M",
   "cookTime": "PT45M",
   "totalTime": "PT8H5M",
@@ -1016,11 +1254,11 @@
    "1/2 teaspoon freshly grated nutmeg",
    "1 teaspoon vanilla extract",
    "1/4 teaspoon fine salt",
-   "60 g (1/2 cup) plain (all-purpose) flour, for the crumble",
+   "60 g (1/2 cup) all-purpose flour, for the crumble",
    "80 g (1/3 cup packed) light brown sugar, for the crumble",
    "60 g (1/4 cup) cold unsalted butter, cubed",
    "80 g (3/4 cup) chopped pecans",
-   "Icing (powdered) sugar and maple syrup, to serve"
+   "Powdered sugar and maple syrup, to serve"
   ],
   "instructions": [
    "Butter a 23 x 33 cm (9 x 13 inch) baking dish and spread the bread cubes in an even layer. Day-old or lightly dried bread drinks up custard without collapsing; if your bread is very fresh, dry the cubes in a low oven at 140°C (285°F) for 10 minutes first.",
@@ -1028,18 +1266,18 @@
    "Pour the custard slowly over the bread, pressing the cubes down with a spatula so every piece is coated. Cover and refrigerate for at least 4 hours, ideally overnight, turning the top pieces once if you remember.",
    "In the morning, take the dish out of the fridge while the oven heats to 175°C (350°F); a cold glass dish should never go straight into a hot oven.",
    "Rub the flour, brown sugar and cold butter together with your fingertips until crumbly, stir in the pecans, and scatter the crumble evenly over the soaked bread.",
-   "Bake for 42 to 48 minutes, until puffed, golden, and the centre is set with no liquid custard when pressed, reaching about 74°C (165°F) in the middle. Rest for 10 minutes so the custard finishes setting.",
-   "Dust with icing sugar and serve warm with maple syrup."
+   "Bake for 42 to 48 minutes, until puffed, golden, and the center is set with no liquid custard when pressed, reaching about 74°C (165°F) in the middle. Rest for 10 minutes so the custard finishes setting.",
+   "Dust with powdered sugar and serve warm with maple syrup."
   ],
   "tips": [
    "Dry bread is the secret to a custardy, not soggy, bake.",
-   "An overnight soak gives an even texture from edge to centre.",
+   "An overnight soak gives an even texture from edge to center.",
    "Resting after baking lets slices hold together instead of slumping."
   ],
   "commonMistakes": [
    "Using fresh, soft bread that turns to mush in the custard.",
    "Skipping the soak so the top pieces bake dry and hard.",
-   "Overbaking until rubbery; pull it when the centre just sets."
+   "Overbaking until rubbery; pull it when the center just sets."
   ],
   "substitutions": [
    "Swap pecans for walnuts or leave the crumble nut-free.",
@@ -1061,12 +1299,46 @@
    "sodium": "430 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Bread cubes soak in a custard of eggs, eggnog, milk, brown sugar, cinnamon, nutmeg and vanilla, pressed down so every piece is coated. Day-old or lightly dried bread absorbs that custard without collapsing, and the dish rests in the refrigerator for at least 4 hours, ideally overnight. In the morning it comes out while the oven heats, so a cold glass dish does not go straight into the heat. A flour, brown sugar, butter and pecan crumble scatters over the top before baking. Powdered sugar and maple syrup finish the warm servings.",
+  "whyTitle": "Why the overnight soak works",
+  "whyText": "Time lets the custard reach the center of each bread cube instead of only coating the surface, so the bake sets evenly. Drier bread holds its shape through that long soak. Checking the eggnog label matters because some brands contain alcohol; alcohol-free eggnog is the choice if that matters for your table. Resting the baked dish for 10 minutes lets the custard finish setting before serving.",
+  "faqs": [
+   {
+    "q": "How long should the bread soak?",
+    "a": "Cover and refrigerate for at least 4 hours, ideally overnight, but do not hold the unbaked dish longer than 24 hours."
+   },
+   {
+    "q": "What bread works best?",
+    "a": "Brioche, challah or sourdough cubes all work. Day-old or lightly dried bread absorbs custard without collapsing."
+   },
+   {
+    "q": "How do I know it is baked through?",
+    "a": "Bake at 350°F for 42 to 48 minutes, until puffed and golden, the center is set with no liquid custard, and it reaches about 165°F in the middle."
+   },
+   {
+    "q": "Can I change the crumble?",
+    "a": "Swap pecans for walnuts or leave the crumble nut-free. Dried cranberries or diced apple can be added between the bread cubes."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate for up to 3 days and reheat covered at 325°F until hot, or freeze baked portions for up to 1 month."
+   }
+  ],
+  "imageAlt": "Eggnog French toast bake with golden pecan crumble dusted with powdered sugar",
+  "relatedIds": [
+   "cranberry-orange-muffins",
+   "cinnamon-roll-casserole",
+   "gingerbread-pancakes",
+   "christmas-morning-strata",
+   "stained-glass-cookies",
+   "peppermint-cheesecake"
+  ]
  },
  {
   "id": "cranberry-orange-muffins",
   "slug": "cranberry-orange-muffins",
-  "title": "How to Make Cranberry Orange Muffins",
+  "title": "How to Make Cranberry Orange Muffins (42 Minutes)",
   "status": "draft",
   "category": "Breakfast",
   "tags": [
@@ -1089,7 +1361,7 @@
    "winter muffins recipe"
   ],
   "image": "assets/images/recipes/cranberry-orange-muffins-generated.svg",
-  "description": "Tender, orange-scented muffins bursting with tart cranberries and finished with a simple orange glaze, lovely warm from the oven.",
+  "description": "Bake tender cranberry orange muffins with tart berries, citrus zest, and a simple orange glaze. They take 42 minutes and make 12 muffins for breakfast.",
   "prepTime": "PT20M",
   "cookTime": "PT22M",
   "totalTime": "PT42M",
@@ -1118,13 +1390,13 @@
   "instructions": [
    "Heat the oven to 190°C (375°F) and line a 12-cup muffin tin with paper cases. Rub the orange zest into the sugar with your fingertips until fragrant and slightly damp; this releases the citrus oils into every muffin.",
    "Whisk the flour, baking powder, baking soda, salt and cinnamon in a large bowl. In a second bowl, whisk the orange sugar with the eggs until slightly thick, then whisk in the oil, yogurt, orange juice and vanilla.",
-   "Pour the wet ingredients into the dry and fold with a spatula just until no flour streaks remain. Toss the cranberries with the tablespoon of flour, then fold them in gently. Frozen cranberries go in straight from the freezer so they do not bleed colour through the batter.",
-   "Divide the batter between the cases, filling each about three-quarters full. Bake for 20 to 24 minutes, until risen, golden, and a skewer in the centre comes out clean or with a few moist crumbs.",
+   "Pour the wet ingredients into the dry and fold with a spatula just until no flour streaks remain. Toss the cranberries with the tablespoon of flour, then fold them in gently. Frozen cranberries go in straight from the freezer so they do not bleed color through the batter.",
+   "Divide the batter between the cases, filling each about three-quarters full. Bake for 20 to 24 minutes, until risen, golden, and a skewer in the center comes out clean or with a few moist crumbs.",
    "Cool in the tin for 5 minutes, then move to a rack. Whisk the icing sugar with enough orange juice for a thick but pourable glaze and drizzle over the warm muffins.",
    "Serve warm or at room temperature. The tart cranberry pops against the sweet orange crumb, so these need nothing more than coffee beside them."
   ],
   "tips": [
-   "Rubbing zest into sugar spreads orange flavour far better than juice alone.",
+   "Rubbing zest into sugar spreads orange flavor far better than juice alone.",
    "Tossing cranberries in flour helps them stay suspended instead of sinking.",
    "Fill cases three-quarters full for domed tops without spilling."
   ],
@@ -1153,7 +1425,41 @@
    "sodium": "260 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Cranberry orange muffins balance tart berries with a tender, citrus-scented crumb and a thin orange glaze. They fit holiday breakfasts, brunch tables, and coffee breaks, especially when fresh or frozen cranberries are on hand. The recipe takes 42 minutes and makes 12 muffins. Rubbing orange zest into the sugar releases citrus oils throughout the batter, while yogurt or sour cream keeps the crumb moist. Fold the flour-coated cranberries in gently and stop mixing as soon as no flour streaks remain. Frozen berries should go in straight from the freezer to limit color bleeding. A little extra glaze can be spooned over while they are still warm.",
+  "whyTitle": "Bright orange against tart cranberry",
+  "whyText": "Orange appears in the zest, juice, and glaze, so the citrus flavor is present from the first bite through the finish. Cranberries provide sharp bursts that keep the sweet muffin from tasting heavy, and cinnamon adds gentle warmth. Filling the cases about three-quarters full encourages domed tops without spilling. A skewer should come out clean or with a few moist crumbs; baking beyond that point can dry the muffins quickly. Serve them warm or at room temperature with coffee.",
+  "faqs": [
+   {
+    "q": "Can I use frozen cranberries?",
+    "a": "Yes. Add them straight from the freezer so they do not bleed color through the batter."
+   },
+   {
+    "q": "How long do cranberry orange muffins keep?",
+    "a": "Store them airtight at room temperature for up to 3 days. Warm them briefly in a low oven to refresh the crumb."
+   },
+   {
+    "q": "Can I freeze these muffins?",
+    "a": "Freeze them unglazed for up to 2 months, then thaw and add the orange glaze before serving."
+   },
+   {
+    "q": "What if fresh cranberries are unavailable?",
+    "a": "Use dried cranberries soaked briefly in orange juice, as listed in the substitutions."
+   },
+   {
+    "q": "Why did my muffins turn dense?",
+    "a": "Overmixing after adding flour can make muffins dense and tunneled. Fold only until no flour streaks remain."
+   }
+  ],
+  "imageAlt": "Golden cranberry orange muffins with visible cranberries and a drizzle of orange glaze",
+  "relatedIds": [
+   "gingerbread-pancakes",
+   "cinnamon-roll-casserole",
+   "eggnog-french-toast-bake",
+   "christmas-morning-strata",
+   "orange-cranberry-relish",
+   "cranberry-christmas-mocktail"
+  ]
  },
  {
   "id": "christmas-cranberry-punch",
@@ -1281,12 +1587,11 @@
  {
   "id": "mulled-wine",
   "slug": "mulled-wine",
-  "title": "How to Make Mulled Wine",
+  "title": "How to Make Mulled Wine (35 Minutes)",
   "status": "draft",
-  "category": "Appetizer",
+  "category": "Drinks",
   "tags": [
    "Drinks",
-   "Appetizer",
    "Christmas",
    "Germany",
    "Vegetarian",
@@ -1305,7 +1610,7 @@
    "christmas party mulled wine"
   ],
   "image": "assets/images/recipes/mulled-wine-generated.svg",
-  "description": "Red wine gently warmed with orange, cinnamon, cloves and star anise until the whole kitchen smells like a Christmas market. For adults only.",
+  "description": "Make mulled wine for 6 adults in 35 minutes, gently warmed with orange, cinnamon, cloves, star anise, cardamom, and optional brandy for a cozy adult holiday drink.",
   "prepTime": "PT10M",
   "cookTime": "PT25M",
   "totalTime": "PT35M",
@@ -1329,7 +1634,7 @@
   ],
   "instructions": [
    "Pour the wine and orange juice into a large saucepan and add the sugar, orange slices and juice, cinnamon, cloves, star anise, cardamom and bay leaf if using.",
-   "Warm over the lowest heat for 20 to 25 minutes, until steaming and fragrant, keeping the temperature around 70 to 75°C (160 to 170°F). Never let it boil: boiling drives off alcohol, turns the spices bitter, and cooks the wine flavour flat.",
+   "Warm over the lowest heat for 20 to 25 minutes, until steaming and fragrant, keeping the temperature around 70 to 75°C (160 to 170°F). Never let it boil: boiling drives off alcohol, turns the spices bitter, and cooks the wine flavor flat.",
    "Taste and adjust the sweetness, remembering the wine will taste less sweet as it cools slightly in the mug. Stir in the brandy at the end if using, off the heat, so its aroma survives.",
    "Strain into heatproof mugs or glasses, or ladle carefully leaving the spices behind. Garnish each with an orange slice and a cinnamon stick.",
    "Alcohol note: mulled wine is an alcoholic drink for adults, and gentle heating does not remove the alcohol. Serve a separate alcohol-free option, such as mulled apple cider or grape juice warmed with the same spices, for children, drivers and anyone avoiding alcohol."
@@ -1342,7 +1647,7 @@
   "commonMistakes": [
    "Boiling the wine, which makes it bitter and loses the alcohol you paid for.",
    "Leaving spices in for hours until cloves dominate everything.",
-   "Using a heavily oaked wine whose flavours clash with the spices."
+   "Using a heavily oaked wine whose flavors clash with the spices."
   ],
   "substitutions": [
    "Make an alcohol-free version with grape juice and a splash of cranberry juice plus the same spices.",
@@ -1351,7 +1656,7 @@
   ],
   "storage": [
    "Refrigerate leftovers, strained, for up to 3 days and reheat gently without boiling.",
-   "Do not keep mulled wine warm for more than about 2 hours; flavours turn stewed.",
+   "Do not keep mulled wine warm for more than about 2 hours; flavors turn stewed.",
    "Freeze leftover mulled wine in cubes for cooking sauces."
   ],
   "nutrition": {
@@ -1364,17 +1669,50 @@
    "sodium": "15 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Mulled wine should be warmed slowly so the spices perfume the wine without turning bitter. A fruity dry red wine, such as merlot or pinot noir, is combined with orange juice, brown sugar or honey, orange slices, cinnamon, cloves, star anise, cardamom, and an optional bay leaf. The mixture steams at about 160 to 170°F for 20 to 25 minutes and must not boil. Brandy, if used, goes in off the heat. This is an alcoholic drink for adults, so serve a separate alcohol-free option when needed. Orange slices and cinnamon sticks make a simple garnish for mugs.",
+  "whyTitle": "Steaming, Never Boiling",
+  "whyText": "Boiling drives off alcohol, makes spices bitter, and cooks the wine flavor flat. Low heat keeps the drink fragrant while the orange and spices infuse. Sweetness should be adjusted gradually because wines vary in dryness and the drink tastes less sweet as it cools slightly. Straining before serving prevents cloves and other spices from dominating the mug. Strain it before serving for a cleaner mug.",
+  "faqs": [
+   {
+    "q": "How long does mulled wine take?",
+    "a": "It takes 35 minutes total and serves 6 adults."
+   },
+   {
+    "q": "What temperature should it reach?",
+    "a": "Keep it around 160 to 170°F, steaming and fragrant, and never let it boil."
+   },
+   {
+    "q": "Does heating remove the alcohol?",
+    "a": "No. Gentle heating does not remove the alcohol, so mulled wine is for adults only."
+   },
+   {
+    "q": "What is an alcohol-free option?",
+    "a": "Warm grape juice with a splash of cranberry juice and the same spices, or serve mulled apple cider."
+   },
+   {
+    "q": "How long can leftovers be kept?",
+    "a": "Refrigerate strained leftovers for up to 3 days and reheat gently without boiling."
+   }
+  ],
+  "imageAlt": "Mugs of mulled wine with orange slices and cinnamon sticks",
+  "relatedIds": [
+   "mulled-apple-cider",
+   "pomegranate-guacamole",
+   "peppermint-hot-chocolate",
+   "cranberry-christmas-mocktail",
+   "christmas-sangria",
+   "christmas-cranberry-punch"
+  ]
  },
  {
   "id": "mulled-apple-cider",
   "slug": "mulled-apple-cider",
-  "title": "How to Make Mulled Apple Cider",
+  "title": "How to Make Mulled Apple Cider (40 Minutes)",
   "status": "draft",
-  "category": "Appetizer",
+  "category": "Drinks",
   "tags": [
    "Drinks",
-   "Appetizer",
    "Christmas",
    "USA",
    "Vegetarian",
@@ -1393,7 +1731,7 @@
    "festive alcohol free drink"
   ],
   "image": "assets/images/recipes/mulled-apple-cider-generated.svg",
-  "description": "Cloudy apple cider simmered with cinnamon, cloves, star anise and orange until it tastes like the best part of a winter fair. Alcohol-free.",
+  "description": "Alcohol-free mulled apple cider simmered with cinnamon, cloves, star anise, orange and ginger in 40 minutes. This warm holiday drink serves 8.",
   "prepTime": "PT10M",
   "cookTime": "PT30M",
   "totalTime": "PT40M",
@@ -1403,7 +1741,7 @@
   "course": "Drinks",
   "difficulty": "Easy",
   "ingredients": [
-   "2 litres (8 cups) cloudy apple cider or good apple juice (non-alcoholic)",
+   "2 liters (8 cups) cloudy apple cider or good apple juice (non-alcoholic)",
    "1 orange, sliced, plus extra to serve",
    "1 apple, sliced",
    "3 cinnamon sticks",
@@ -1418,12 +1756,12 @@
   "instructions": [
    "Pour the cider into a large pot. In the United States, apple cider here means the cloudy, non-alcoholic juice; check the label if you are elsewhere, where cider may be alcoholic, and choose apple juice for an alcohol-free drink.",
    "Add the orange and apple slices, cinnamon, cloves, star anise, allspice and ginger. Push the cloves into an orange slice if you like, which makes them easy to fish out later.",
-   "Bring to the barest simmer over medium heat, then reduce to low, cover, and steep for 25 to 30 minutes at about 75°C (170°F). Keep it steaming rather than boiling hard, which dulls the fresh apple flavour and can turn spices harsh.",
+   "Bring to the barest simmer over medium heat, then reduce to low, cover, and steep for 25 to 30 minutes at about 75°C (170°F). Keep it steaming rather than boiling hard, which dulls the fresh apple flavor and can turn spices harsh.",
    "Taste and add maple syrup only if your cider needs it; many ciders are sweet enough on their own. Stir in vanilla off the heat if using.",
    "Strain into mugs, or ladle around the spices, and serve with a cinnamon stick and apple slice in each mug. For a party, transfer to a slow cooker on the warm setting and stir now and then."
   ],
   "tips": [
-   "Whole spices give a clear, bright flavour; ground spices make cider gritty and cloudy.",
+   "Whole spices give a clear, bright flavor; ground spices make cider gritty and cloudy.",
    "Steep, do not boil, to keep the apple taste fresh.",
    "Taste before sweetening, as cider sweetness varies by brand."
   ],
@@ -1452,17 +1790,50 @@
    "sodium": "20 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Mulled apple cider fills the kitchen with cinnamon, cloves, star anise and ginger while staying completely alcohol-free. Cloudy apple cider or good apple juice is warmed with orange and apple slices, whole spices and optional allspice, then steeped below a hard boil so the apple flavor stays fresh. Maple syrup or brown sugar is added only if the cider needs it, and vanilla can go in off the heat. Strain it into mugs with cinnamon sticks and apple slices, or hold it warm in a slow cooker for a party. It serves eight.",
+  "whyTitle": "Why steeping beats boiling",
+  "whyText": "Whole spices flavor the cider clearly without making it gritty or cloudy like ground spices can. Keeping the pot steaming at about 170°F for 25 to 30 minutes protects the fresh apple taste and prevents the spices from turning harsh. Tasting before sweetening matters because cider sweetness varies. Removing the spices before storage stops cloves from making leftovers taste medicinal.",
+  "faqs": [
+   {
+    "q": "Is this mulled cider alcohol-free?",
+    "a": "Yes. Use cloudy non-alcoholic apple cider or apple juice; check labels outside the United States."
+   },
+   {
+    "q": "How long should it steep?",
+    "a": "Cover and steep on low for 25 to 30 minutes, steaming rather than boiling."
+   },
+   {
+    "q": "Do I need sweetener?",
+    "a": "Only if your cider needs it; taste first, then add maple syrup or brown sugar."
+   },
+   {
+    "q": "How long can it stay warm for a party?",
+    "a": "Hold it in a slow cooker on warm for up to 3 hours."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "Refrigerate strained cider up to 4 days or freeze up to 2 months."
+   }
+  ],
+  "imageAlt": "Mulled apple cider in mugs with cinnamon sticks, orange and apple slices",
+  "relatedIds": [
+   "peppermint-hot-chocolate",
+   "cranberry-christmas-mocktail",
+   "christmas-cranberry-punch",
+   "whipped-feta-hot-honey-crostini",
+   "orange-cranberry-relish",
+   "homemade-cranberry-sauce"
+  ]
  },
  {
   "id": "peppermint-hot-chocolate",
   "slug": "peppermint-hot-chocolate",
-  "title": "How to Make Peppermint Hot Chocolate",
+  "title": "How to Make Peppermint Hot Chocolate (15 Minutes)",
   "status": "draft",
-  "category": "Appetizer",
+  "category": "Drinks",
   "tags": [
    "Drinks",
-   "Appetizer",
    "Christmas",
    "USA",
    "Vegetarian",
@@ -1481,7 +1852,7 @@
    "peppermint mocha style drink"
   ],
   "image": "assets/images/recipes/peppermint-hot-chocolate-generated.svg",
-  "description": "Real melted chocolate whisked into steaming milk with cocoa and peppermint, topped with whipped cream and crushed candy cane.",
+  "description": "Make peppermint hot chocolate with real melted chocolate, cocoa, steamed milk, whipped cream, and candy cane. Ready in 15 minutes, it serves 4 people.",
   "prepTime": "PT5M",
   "cookTime": "PT10M",
   "totalTime": "PT15M",
@@ -1511,7 +1882,7 @@
   "tips": [
    "Chopping the chocolate finely helps it melt smoothly off the heat.",
    "Warm the mugs with hot water first so the drink stays hot longer.",
-   "Add peppermint off the heat; boiling drives off its fresh flavour."
+   "Add peppermint off the heat; boiling drives off its fresh flavor."
   ],
   "commonMistakes": [
    "Boiling the milk, which forms a skin and scorches on the pan base.",
@@ -1538,17 +1909,50 @@
    "sodium": "180 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Peppermint hot chocolate combines whole milk, cream, cocoa, sugar, and finely chopped dark or semisweet chocolate for a richer drink than cocoa alone. Peppermint extract and vanilla are added off the heat, then each mug is topped with whipped cream, crushed candy cane, and a candy cane stirrer. The recipe takes 15 minutes and serves 4, making it easy for a cozy evening or small holiday gathering. Whisking cocoa with a splash of milk first prevents lumps, and warming the milk without boiling protects its flavor and texture. Start with less peppermint extract, then add drops until the cool finish tastes balanced.",
+  "whyTitle": "Real chocolate for body, mint for finish",
+  "whyText": "Melted chocolate gives this drink body and a glossy finish, while cocoa deepens the chocolate flavor. Adding peppermint gradually matters because extract strength varies and too much can taste medicinal. Warming the mugs first helps the drink stay hot, and the whipped cream softens the cool mint finish. For a crowd, the recipe can be multiplied into a slow cooker on low for 1 to 2 hours, with a whisk before serving. Keep any adult additions in individual mugs.",
+  "faqs": [
+   {
+    "q": "Can I make peppermint hot chocolate ahead?",
+    "a": "Refrigerate leftovers for up to 2 days and reheat gently, whisking well. Do not reboil."
+   },
+   {
+    "q": "How can I serve it to a crowd?",
+    "a": "Multiply the recipe into a slow cooker on low for 1 to 2 hours and whisk before serving."
+   },
+   {
+    "q": "Can I make it dairy-free?",
+    "a": "Yes. Use oat milk and dairy-free chocolate for a vegan version."
+   },
+   {
+    "q": "Why should the milk not boil?",
+    "a": "Boiling can scorch the milk, form a skin, and dull the chocolate flavor. Warm it until steaming, about 160°F."
+   },
+   {
+    "q": "What can replace peppermint extract?",
+    "a": "Steep a peppermint tea bag in the hot milk instead of using extract."
+   }
+  ],
+  "imageAlt": "Mugs of peppermint hot chocolate topped with whipped cream, crushed candy cane, and candy cane stirrers",
+  "relatedIds": [
+   "mulled-apple-cider",
+   "mulled-wine",
+   "christmas-sangria",
+   "cranberry-christmas-mocktail",
+   "christmas-cranberry-punch",
+   "whipped-feta-hot-honey-crostini"
+  ]
  },
  {
   "id": "christmas-sangria",
   "slug": "christmas-sangria",
-  "title": "How to Make Christmas Sangria",
+  "title": "How to Make Christmas Sangria (4 Hours 15 Minutes)",
   "status": "draft",
-  "category": "Appetizer",
+  "category": "Drinks",
   "tags": [
    "Drinks",
-   "Appetizer",
    "Christmas",
    "Vegetarian",
    "Quick & Easy",
@@ -1567,7 +1971,7 @@
    "spiced christmas sangria"
   ],
   "image": "assets/images/recipes/christmas-sangria-generated.svg",
-  "description": "Red wine steeped with cranberry, orange, apple and cinnamon, topped with sparkling water at serving. A make-ahead party pitcher for adults.",
+  "description": "Christmas sangria with red wine, cranberry, orange, apple and cinnamon, topped with sparkling water. 4 hours 15 minutes, serves 8 adults at parties.",
   "prepTime": "PT15M",
   "cookTime": "PT0M",
   "totalTime": "PT4H15M",
@@ -1594,12 +1998,12 @@
   "instructions": [
    "Pour the wine, cranberry juice, orange liqueur or brandy, syrup and orange juice into a large pitcher and stir until the syrup dissolves. Taste now; it should be a touch sweeter than you want the final drink, as ice and sparkling water will dilute it.",
    "Add the orange slices, chopped apple, cranberries, cinnamon sticks and star anise, and stir gently so the fruit is submerged.",
-   "Cover and refrigerate for at least 4 hours, ideally overnight. This rest is where sangria becomes sangria: the fruit flavours the wine and the wine flavours the fruit.",
+   "Cover and refrigerate for at least 4 hours, ideally overnight. This rest is where sangria becomes sangria: the fruit flavors the wine and the wine flavors the fruit.",
    "To serve, fill glasses with ice, ladle in the sangria with some fruit, and top each glass with a splash of sparkling water. Garnish with rosemary for a piney Christmas scent.",
    "Alcohol note: sangria is an alcoholic drink for adults and chilling does not reduce that. Offer a clearly separate alcohol-free pitcher, such as cranberry punch, for children, drivers and anyone avoiding alcohol."
   ],
   "tips": [
-   "Make sangria ahead; even 4 hours of chilling transforms the flavour.",
+   "Make sangria ahead; even 4 hours of chilling transforms the flavor.",
    "Add sparkling water per glass so the pitcher never goes flat.",
    "Use a fruity, medium-bodied red rather than an expensive or very tannic bottle."
   ],
@@ -1611,12 +2015,12 @@
   "substitutions": [
    "Make a white Christmas sangria with white wine, apple juice and green apple.",
    "Swap orange liqueur for brandy or leave spirits out for a lighter version.",
-   "Use pomegranate juice instead of cranberry for a deeper colour."
+   "Use pomegranate juice instead of cranberry for a deeper color."
   ],
   "storage": [
    "Refrigerate, without sparkling water or ice, for up to 2 days.",
    "Remove citrus slices after 24 hours to avoid bitterness.",
-   "Do not freeze; the fruit texture and wine flavour suffer."
+   "Do not freeze; the fruit texture and wine flavor suffer."
   ],
   "nutrition": {
    "calories": 220,
@@ -1628,7 +2032,41 @@
    "sodium": "20 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Christmas sangria is a make-ahead pitcher built for a holiday party, with red wine steeped alongside cranberry juice, orange, apple, fresh cranberries and cinnamon sticks. A dry red such as garnacha or merlot works well, sweetened lightly with simple syrup or honey and deepened with orange liqueur or brandy. The real work happens in the fridge, where at least four hours of chilling let the fruit flavor the wine and the wine flavor the fruit. Topped with sparkling water in each glass and garnished with rosemary, it serves eight adults in about 4 hours 15 minutes, mostly hands-off.",
+  "whyTitle": "Why the long chill matters",
+  "whyText": "Sangria served right after mixing tastes like wine with fruit floating in it, which is exactly what the chilling time fixes. Over four hours or overnight, the orange, apple, cranberries and cinnamon trade flavors with the wine until the pitcher tastes unified and spiced. Adding sparkling water per glass, rather than to the pitcher, keeps every serving fizzy and stops the batch going flat. Tasting before chilling also helps, since ice and soda will dilute the sweetness slightly at serving time.",
+  "faqs": [
+   {
+    "q": "How long should Christmas sangria chill before serving?",
+    "a": "Refrigerate it for at least 4 hours, ideally overnight. That rest is where the fruit flavors the wine and the wine flavors the fruit, so do not serve it immediately."
+   },
+   {
+    "q": "What red wine works best for sangria?",
+    "a": "Choose a fruity, medium-bodied dry red such as garnacha or merlot. The recipe advises against an expensive or very tannic bottle, since the fruit and spices do much of the work."
+   },
+   {
+    "q": "When should the sparkling water be added?",
+    "a": "Add it per glass at serving time, over ice, rather than to the pitcher. That way the pitcher never goes flat, and each of the 8 servings keeps its fizz."
+   },
+   {
+    "q": "Is this sangria suitable for children?",
+    "a": "No. Sangria is an alcoholic drink for adults, and chilling does not change that. Offer a clearly separate alcohol-free pitcher for children, drivers and anyone avoiding alcohol."
+   },
+   {
+    "q": "How long does leftover sangria keep?",
+    "a": "Refrigerate it without sparkling water or ice for up to 2 days. Remove the citrus slices after 24 hours so the pith does not turn the drink bitter, and do not freeze it."
+   }
+  ],
+  "imageAlt": "Pitcher of Christmas sangria with red wine, cranberries, orange slices, apple and cinnamon sticks",
+  "relatedIds": [
+   "mulled-wine",
+   "mulled-apple-cider",
+   "cranberry-christmas-mocktail",
+   "christmas-cranberry-punch",
+   "pomegranate-guacamole",
+   "peppermint-hot-chocolate"
+  ]
  },
  {
   "id": "cranberry-christmas-mocktail",
@@ -1752,7 +2190,7 @@
  {
   "id": "christmas-morning-strata",
   "slug": "christmas-morning-strata",
-  "title": "How to Make Christmas Morning Strata",
+  "title": "How to Make Christmas Morning Strata (8 Hours 25 Minutes)",
   "status": "draft",
   "category": "Breakfast",
   "tags": [
@@ -1773,7 +2211,7 @@
    "family christmas breakfast"
   ],
   "image": "assets/images/recipes/christmas-morning-strata-generated.svg",
-  "description": "Layers of bread, sausage, peppers and cheddar soaked in egg custard overnight and baked golden, ready when the presents are done.",
+  "description": "Christmas morning strata with sausage, peppers, spinach and cheddar soaked overnight in egg custard. About 8 hours 25 minutes, serves 10 for breakfast.",
   "prepTime": "PT30M",
   "cookTime": "PT55M",
   "totalTime": "PT8H25M",
@@ -1788,7 +2226,7 @@
    "1 onion, finely diced",
    "1 red bell pepper, diced",
    "200 g (7 oz) baby spinach, optional",
-   "250 g (2 1/2 cups) grated mature cheddar, divided",
+   "250 g (2 1/2 cups) grated sharp cheddar, divided",
    "10 large eggs",
    "600 ml (2 1/2 cups) whole milk",
    "1 tablespoon Dijon mustard",
@@ -1804,17 +2242,17 @@
    "Cook the onion and pepper in the same pan for 5 to 6 minutes until soft, then add the spinach if using and cook just until wilted. Drain off any liquid; wet vegetables are the main cause of a soggy strata.",
    "Layer half the bread in the dish, scatter over half the sausage mixture and half the cheese, then repeat with the remaining bread, sausage mixture and most of the cheese, saving a handful for the top.",
    "Whisk the eggs, milk, mustard, salt, pepper and paprika until smooth and pour slowly over the layers, pressing down gently so the custard reaches the bottom. Cover and refrigerate overnight, at least 6 hours.",
-   "In the morning, let the dish stand at room temperature for 30 minutes while the oven heats to 175°C (350°F). Scatter over the reserved cheese and bake for 50 to 60 minutes, until puffed, golden, and the centre is set and reads about 71°C (160°F).",
+   "In the morning, let the dish stand at room temperature for 30 minutes while the oven heats to 175°C (350°F). Scatter over the reserved cheese and bake for 50 to 60 minutes, until puffed, golden, and the center is set and reads about 71°C (160°F).",
    "Rest for 10 to 15 minutes before slicing; the strata firms up and cuts into clean squares. Scatter with chives and serve."
   ],
   "tips": [
-   "Drying the bread and draining the vegetables prevents a soggy centre.",
+   "Drying the bread and draining the vegetables prevents a soggy center.",
    "An overnight soak gives an even, custardy texture throughout.",
    "Resting before slicing is what makes neat squares possible."
   ],
   "commonMistakes": [
    "Putting a cold glass dish straight into a hot oven, which can crack it.",
-   "Underbaking so the centre is still liquid egg.",
+   "Underbaking so the center is still liquid egg.",
    "Skipping the seasoning in the custard, leaving the bread layers bland."
   ],
   "substitutions": [
@@ -1837,12 +2275,46 @@
    "sodium": "980 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Christmas morning strata is the make-ahead breakfast that lets the cook enjoy the morning too: bread, sausage, peppers and cheddar layered in a dish, soaked overnight in egg custard, then baked until puffed and golden. Sturdy bread cubes, dried first if fresh, absorb the custard without turning to paste, while browned sausage and drained vegetables keep the center from going soggy. Ten eggs whisked with milk, Dijon mustard and smoked paprika tie the layers together. After an overnight rest and about an hour in the oven, it slices into clean squares for ten servings.",
+  "whyTitle": "Why the overnight soak works",
+  "whyText": "Strata is essentially a savory bread pudding, and time is what makes it custardy instead of patchy. Drying the bread cubes first gives them room to drink in the egg mixture, and an overnight soak of at least 6 hours lets that custard reach every layer evenly. Draining the cooked vegetables protects the texture from excess liquid, the main cause of a soggy center. Resting the baked strata for 10 to 15 minutes before slicing is what makes neat, clean squares possible.",
+  "faqs": [
+   {
+    "q": "How long does strata need to soak before baking?",
+    "a": "Cover and refrigerate the assembled strata overnight, at least 6 hours. Do not hold the unbaked dish longer than 24 hours before baking it the next morning."
+   },
+   {
+    "q": "How do I prevent a soggy strata center?",
+    "a": "Dry fresh bread cubes in a low oven for 10 minutes and drain liquid from the cooked onion, pepper and spinach. Wet vegetables are the main cause of a soggy strata."
+   },
+   {
+    "q": "How do I know when the strata is done?",
+    "a": "Bake 50 to 60 minutes at 175°C (350°F), after 30 minutes at room temperature, until puffed and golden and the center is set and reads about 71°C (160°F)."
+   },
+   {
+    "q": "Can I change the filling?",
+    "a": "Yes. Swap the sausage for diced ham, bacon, or a vegetarian mix of mushrooms and peppers. Gruyère or Monterey Jack can replace the cheddar, and hash browns make a heartier bottom layer."
+   },
+   {
+    "q": "How should leftover strata be stored?",
+    "a": "Refrigerate leftovers for up to 3 days and reheat covered at 160°C (325°F) until hot throughout. Baked squares also freeze for up to 2 months and reheat from thawed."
+   }
+  ],
+  "imageAlt": "Christmas morning strata with golden cheddar top, sausage and peppers, cut into squares",
+  "relatedIds": [
+   "cinnamon-roll-casserole",
+   "cranberry-orange-muffins",
+   "gingerbread-pancakes",
+   "eggnog-french-toast-bake",
+   "stained-glass-cookies",
+   "sausage-breakfast-casserole"
+  ]
  },
  {
   "id": "panettone-bread-pudding",
   "slug": "panettone-bread-pudding",
-  "title": "How to Make Panettone Bread Pudding",
+  "title": "How to Make Panettone Bread Pudding (1 Hour)",
   "status": "draft",
   "category": "Dessert",
   "tags": [
@@ -1864,7 +2336,7 @@
    "panettone pudding with custard"
   ],
   "image": "assets/images/recipes/panettone-bread-pudding-generated.svg",
-  "description": "Leftover panettone torn into a buttered dish, soaked in a warm vanilla custard with a spoonful of marmalade, and baked until golden with a crisp demerara top.",
+  "description": "Turn leftover panettone into bread pudding for 8 in 1 hour, soaked in vanilla custard with marmalade and baked with a crisp sugar top for a warm holiday dessert.",
   "prepTime": "PT20M",
   "cookTime": "PT30M",
   "totalTime": "PT1H",
@@ -1879,27 +2351,27 @@
    "300 ml (1 1/4 cups) double or heavy cream",
    "300 ml (1 1/4 cups) whole milk",
    "5 large eggs",
-   "100 g (1/2 cup) caster (granulated) sugar",
+   "100 g (1/2 cup) granulated sugar",
    "1 teaspoon vanilla extract",
    "60 g (3 tablespoons) orange marmalade",
    "Pinch of fine salt",
-   "2 tablespoons demerara or coarse brown sugar, for the top",
-   "Icing (powdered) sugar, to dust (optional)",
+   "2 tablespoons coarse brown sugar, for the top",
+   "Powdered sugar, to dust (optional)",
    "Vanilla ice cream, pouring cream or custard, to serve"
   ],
   "instructions": [
    "Heat the oven to 180°C (350°F). Butter a 20 x 28 cm (8 x 11 inch) baking dish, or a deep 23 cm (9 inch) round dish, making sure the corners are well coated so the sugary edges release cleanly.",
-   "Cut the panettone into thick slices, then tear or cut it into rough 4 cm (1 1/2 inch) chunks, keeping the crust pieces. Arrange the chunks in the dish in a snug, uneven layer with some pointed pieces facing up; those tips become the crisp, caramelised top.",
+   "Cut the panettone into thick slices, then tear or cut it into rough 4 cm (1 1/2 inch) chunks, keeping the crust pieces. Arrange the chunks in the dish in a snug, uneven layer with some pointed pieces facing up; those tips become the crisp, caramelized top.",
    "Put the cream, milk and butter in a saucepan over medium heat and warm until the butter melts and the mixture is steaming with small bubbles at the edge. Do not let it boil, or the custard can split later.",
-   "In a large bowl, whisk the eggs, caster sugar, vanilla and salt for about a minute until smooth and slightly pale. Pour the hot cream mixture in slowly, whisking constantly, so the eggs warm gradually instead of scrambling. Stir in the marmalade until it melts through the custard.",
+   "In a large bowl, whisk the eggs, granulated sugar, vanilla and salt for about a minute until smooth and slightly pale. Pour the hot cream mixture in slowly, whisking constantly, so the eggs warm gradually instead of scrambling. Stir in the marmalade until it melts through the custard.",
    "Pour the custard slowly over the panettone, pressing the chunks down gently so every piece drinks some in. Leave to soak for 15 minutes, pressing once or twice; the top pieces should look saturated but still hold their shape.",
-   "Scatter the demerara sugar evenly over the top and bake for 25 to 30 minutes, until puffed and deep golden and the custard is just set with a gentle wobble in the centre, about 74°C (165°F) in the middle. Cover loosely with foil if the top darkens too quickly.",
-   "Rest for 10 minutes so the custard settles into a soft, spoonable set. Dust lightly with icing sugar if you like, and serve warm with vanilla ice cream, pouring cream or extra custard."
+   "Scatter the coarse brown sugar evenly over the top and bake for 25 to 30 minutes, until puffed and deep golden and the custard is just set with a gentle wobble in the center, about 74°C (165°F) in the middle. Cover loosely with foil if the top darkens too quickly.",
+   "Rest for 10 minutes so the custard settles into a soft, spoonable set. Dust lightly with powdered sugar if you like, and serve warm with vanilla ice cream, pouring cream or extra custard."
   ],
   "tips": [
    "Day-old panettone absorbs custard better than fresh; dry fresh chunks in a low oven for 8 minutes first.",
    "Warm custard soaks in faster and more evenly than cold custard poured straight from the fridge.",
-   "The marmalade is the quiet flavour lift: it echoes the candied orange already in the panettone."
+   "The marmalade is the quiet flavor lift: it echoes the candied orange already in the panettone."
   ],
   "commonMistakes": [
    "Baking immediately without a soak, leaving dry tops over a wet, eggy base.",
@@ -1926,6 +2398,40 @@
    "sodium": "280 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Leftover panettone already contains dried fruit and citrus flavor, so it makes a bread pudding with very little extra seasoning. The chunks are arranged with some pointed pieces facing up, giving the finished dish crisp, caramelized tips. Warm cream, milk, and butter are whisked slowly into eggs, sugar, vanilla, salt, and orange marmalade to form the custard. After a 15-minute soak, coarse sugar goes over the top and the pudding bakes until puffed and golden. Serve it warm with ice cream, cream, or custard. Apricot jam or orange zest can replace the marmalade if preferred.",
+  "whyTitle": "Soaking Prevents a Dry Top",
+  "whyText": "Day-old panettone absorbs custard better than fresh bread, and warm custard soaks in more evenly than cold custard. Pressing the chunks down during the 15-minute rest helps every piece take in liquid. Baking until the center has a gentle wobble, about 165°F, keeps the custard soft instead of curdled. A 10-minute rest lets it settle into a spoonable set. Serve it warm for the best contrast.",
+  "faqs": [
+   {
+    "q": "Can I use fresh panettone?",
+    "a": "Yes, but day-old panettone absorbs custard better. Fresh chunks can be dried in a low oven for 8 minutes first."
+   },
+   {
+    "q": "How long should the panettone soak?",
+    "a": "Leave it in the custard for 15 minutes, pressing once or twice."
+   },
+   {
+    "q": "What temperature indicates the custard is set?",
+    "a": "The center should be about 165°F and still have a gentle wobble."
+   },
+   {
+    "q": "What can replace panettone?",
+    "a": "Stollen or brioche can be used, with a handful of raisins and 1/2 teaspoon mixed spice added."
+   },
+   {
+    "q": "How do I store leftovers?",
+    "a": "Refrigerate for up to 3 days and reheat covered at 325°F for 15 minutes until hot through."
+   }
+  ],
+  "imageAlt": "Golden panettone bread pudding with a crisp sugar top",
+  "relatedIds": [
+   "italian-ricotta-cookies",
+   "italian-panettone",
+   "cranberry-pistachio-biscotti",
+   "pizzelle-cookies",
+   "snowball-cookies",
+   "gingerbread-crinkle-cookies"
+  ]
  }
 ]

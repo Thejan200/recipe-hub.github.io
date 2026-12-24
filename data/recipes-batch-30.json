@@ -2,7 +2,7 @@
  {
   "id": "creamy-soup-baked-chicken",
   "slug": "creamy-soup-baked-chicken",
-  "title": "Creamy Soup-Baked Chicken",
+  "title": "How to Make Creamy Soup-Baked Chicken (57 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -22,7 +22,7 @@
    "chicken and rice dinner"
   ],
   "image": "assets/images/recipes/creamy-soup-baked-chicken-generated.svg",
-  "description": "Chicken baked under a silky mushroom soup sauce with onion, mushrooms and a Parmesan top, spooned over rice for an easy, comforting dinner.",
+  "description": "Creamy soup-baked chicken with mushrooms, onion, thyme and a Parmesan top over rice. Ready in 57 minutes, this covered oven dinner serves 4 people easily.",
   "prepTime": "PT12M",
   "cookTime": "PT45M",
   "totalTime": "PT57M",
@@ -82,7 +82,41 @@
    "sodium": "980 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Sliced onion and mushrooms form a bed in the baking dish, and the chicken sits on top of them in a single layer. Condensed mushroom soup whisked with milk and garlic becomes the sauce, poured evenly over everything before the dish is covered tightly with foil. That covered stage lets the chicken cook gently in the sauce for 30 minutes. Removing the foil and adding grated Parmesan gives the top a chance to turn golden in places during the final stretch. A short rest, fresh parsley and cooked rice complete the serving plan.",
+  "whyTitle": "Why the dish bakes covered first",
+  "whyText": "Foil traps steam so the chicken cooks gently in the mushroom sauce instead of drying at the surface. Uncovering it later lets excess moisture escape and gives the Parmesan time to color. Keeping the chicken in one layer helps it cook at an even pace. Resting for 5 minutes lets the sauce settle so it spoons over rice rather than running straight off.",
+  "faqs": [
+   {
+    "q": "Can I use thighs instead of breasts?",
+    "a": "Yes. The recipe uses 4 chicken breasts or 8 boneless chicken thighs, arranged in one layer over the vegetables."
+   },
+   {
+    "q": "Why bake covered, then uncovered?",
+    "a": "Covered baking keeps the chicken tender in the sauce; uncovering it lets the Parmesan top turn golden."
+   },
+   {
+    "q": "How do I know it is done?",
+    "a": "The thickest part of the chicken should reach 165°F after 30 minutes covered plus 12 to 15 minutes uncovered."
+   },
+   {
+    "q": "What soup can replace mushroom?",
+    "a": "Cream of chicken or cream of celery soup works in place of condensed mushroom soup."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate for up to 3 days, or freeze the cooked chicken in its sauce for up to 2 months."
+   }
+  ],
+  "imageAlt": "Baked chicken in creamy mushroom sauce with a golden Parmesan top served over rice",
+  "relatedIds": [
+   "juicy-boneless-chicken-breast",
+   "herb-butter-chicken-breast",
+   "classic-chicken-casserole",
+   "baked-parmesan-chicken-tenders",
+   "tuscan-chicken",
+   "sweet-and-sour-chicken"
+  ]
  },
  {
   "id": "slow-cooker-chicken-soup",
@@ -296,7 +330,7 @@
  {
   "id": "perfect-roast-chicken",
   "slug": "perfect-roast-chicken",
-  "title": "Perfect Roast Chicken",
+  "title": "How to Make Perfect Roast Chicken (1 Hour 35 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -316,7 +350,7 @@
    "easy roast chicken"
   ],
   "image": "assets/images/recipes/perfect-roast-chicken-generated.svg",
-  "description": "A whole chicken roasted hot then gentle for crisp, golden skin and juicy meat, stuffed with lemon, garlic and thyme, with a quick pan gravy.",
+  "description": "Roast a whole chicken for 6 in 1 hour 35 minutes, starting hot for crisp golden skin, with lemon, garlic, thyme, and quick pan gravy for a classic family roast.",
   "prepTime": "PT15M",
   "cookTime": "PT1H20M",
   "totalTime": "PT1H35M",
@@ -339,7 +373,7 @@
    "250 ml (1 cup) chicken stock"
   ],
   "instructions": [
-   "Heat the oven to 210°C (410°F). Pat the chicken very dry inside and out with kitchen paper; dry skin is what crisps.",
+   "Heat the oven to 210°C (410°F). Pat the chicken very dry inside and out with paper towels; dry skin is what crisps.",
    "Rub the butter, olive oil, salt, pepper and paprika all over the chicken, working some of the butter under the breast skin where you can loosen it gently with your fingers.",
    "Put the lemon halves, garlic and thyme inside the cavity, tie the legs loosely with kitchen string, and sit the chicken on the onion quarters in a roasting pan.",
    "Roast for 20 minutes, then reduce the heat to 190°C (375°F) and roast for 55 to 65 minutes more, until the skin is deep golden and a thermometer in the thickest part of the thigh, away from the bone, reads 74°C (165°F).",
@@ -354,7 +388,7 @@
   "commonMistakes": [
    "Roasting a wet chicken, which steams the skin instead of crisping it.",
    "Carving straight away so the juices run onto the board.",
-   "Over-stuffing the cavity tightly, which slows cooking in the centre."
+   "Over-stuffing the cavity tightly, which slows cooking in the center."
   ],
   "substitutions": [
    "Rosemary or sage can replace the thyme.",
@@ -376,12 +410,46 @@
    "sodium": "720 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "A whole roast chicken needs dry skin, enough heat at the start, and time to rest before carving. Butter, olive oil, salt, pepper, and smoked paprika coat the bird, with some butter worked under the breast skin. Lemon halves, garlic, and thyme go inside the cavity, while onion quarters support the chicken in the pan. After 20 minutes at 410°F, the heat drops to 375°F for the rest of the roast. Stock stirred into the pan juices makes a quick gravy while the chicken rests. Leftover meat also works well in soups, sandwiches, and salads later.",
+  "whyTitle": "A Hot Start, Then a Gentler Finish",
+  "whyText": "Dry skin crisps better than wet skin, and the first 20 minutes at higher heat help set that golden surface. Butter under the breast skin bastes the leanest meat as it roasts. A thermometer in the thickest part of the thigh, away from the bone, should read 165°F. Resting for 15 minutes before carving keeps more juice in the meat instead of on the board.",
+  "faqs": [
+   {
+    "q": "How long does the roast chicken take?",
+    "a": "It takes 1 hour 35 minutes total and serves 6."
+   },
+   {
+    "q": "What temperature should the thigh reach?",
+    "a": "A thermometer in the thickest part of the thigh, away from the bone, should read 165°F."
+   },
+   {
+    "q": "Why rest the chicken for 15 minutes?",
+    "a": "Resting keeps juices in the meat and gives time to make gravy from the pan juices and stock."
+   },
+   {
+    "q": "Can I change the herbs?",
+    "a": "Yes. Rosemary or sage can replace the thyme."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate leftover meat off the bone for up to 3 days, or freeze cooked portions for up to 3 months."
+   }
+  ],
+  "imageAlt": "Whole roast chicken with crisp golden skin and lemon",
+  "relatedIds": [
+   "sous-vide-chicken-breast",
+   "chicken-pot-pie-with-biscuits",
+   "air-fryer-crispy-chicken-drumsticks",
+   "trending-hot-honey-fried-chicken",
+   "slow-cooker-creamy-ranch-chicken",
+   "savory-chicken-gizzards"
+  ]
  },
  {
   "id": "mediterranean-chicken-breast",
   "slug": "mediterranean-chicken-breast",
-  "title": "Mediterranean Chicken Breast",
+  "title": "How to Make Mediterranean Chicken Breast (32 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -401,7 +469,7 @@
    "low carb chicken dinner"
   ],
   "image": "assets/images/recipes/mediterranean-chicken-breast-generated.svg",
-  "description": "Chicken breast seared with paprika and oregano, then simmered in a tomato and olive sauce and finished with lemon, basil and feta.",
+  "description": "Paprika and oregano chicken breast simmered with tomatoes, green olives, lemon, basil and feta in 32 minutes. This one-pan dinner serves 4. Easy cleanup too.",
   "prepTime": "PT12M",
   "cookTime": "PT20M",
   "totalTime": "PT32M",
@@ -433,7 +501,7 @@
    "Finish with the lemon juice and basil, crumble the feta over the top, and serve with couscous or crusty bread to catch the sauce."
   ],
   "tips": [
-   "Searing first builds flavour that the tomato sauce then picks up.",
+   "Searing first builds flavor that the tomato sauce then picks up.",
    "The teaspoon of honey rounds off the acidity of the tomatoes without making the dish sweet.",
    "Add the feta off the heat so it softens but keeps its crumbly texture."
   ],
@@ -462,12 +530,46 @@
    "sodium": "780 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "This Mediterranean chicken breast keeps everything in one pan, starting with a paprika and oregano sear that leaves flavorful browned bits behind. Onion and garlic soften in the same pan before canned tomatoes, green olives and a teaspoon of honey become a balanced sauce. The chicken returns to simmer gently until cooked through, then lemon juice, torn basil and crumbled feta finish it off the heat. Serve with couscous or crusty bread so none of the tomato and olive sauce is left behind. The whole dinner takes 32 minutes and serves four.",
+  "whyTitle": "Why searing first pays off",
+  "whyText": "Searing the seasoned chicken for about five minutes per side builds flavor that the tomato sauce later picks up. Simmering, rather than boiling hard, after the chicken returns helps keep the breast tender. Honey rounds the acidity of the tomatoes without making the sauce taste sweet. Adding feta at the end lets it soften while keeping its crumbly texture, and lemon and basil keep the finish fresh.",
+  "faqs": [
+   {
+    "q": "Can I use chicken thighs instead?",
+    "a": "Yes. Thighs can replace breast; give them a few extra minutes and cook to 165°F."
+   },
+   {
+    "q": "What olives work here?",
+    "a": "Green olives are used, and Kalamata olives work instead."
+   },
+   {
+    "q": "Can I make it dairy-free?",
+    "a": "Leave out the feta, or swap it for goat cheese if dairy is fine."
+   },
+   {
+    "q": "What should I serve with the sauce?",
+    "a": "Couscous or crusty bread both work well for catching the sauce."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "Refrigerate in the sauce for up to 3 days, or freeze in the sauce for up to 2 months."
+   }
+  ],
+  "imageAlt": "Mediterranean chicken breast in tomato and olive sauce topped with basil and feta",
+  "relatedIds": [
+   "mediterranean-lemon-olive-chicken",
+   "juicy-boneless-chicken-breast",
+   "tuscan-chicken",
+   "sheet-pan-chicken-and-potatoes",
+   "chicken-sausage-and-peppers",
+   "sous-vide-chicken-breast"
+  ]
  },
  {
   "id": "sweet-and-sour-chicken",
   "slug": "sweet-and-sour-chicken",
-  "title": "Sweet and Sour Chicken",
+  "title": "How to Make Sweet and Sour Chicken (38 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -487,7 +589,7 @@
    "chicken and rice dinner"
   ],
   "image": "assets/images/recipes/sweet-and-sour-chicken-generated.svg",
-  "description": "Crisp cornstarch-coated chicken tossed in a glossy sweet and sour pineapple sauce with peppers and onion, served over rice.",
+  "description": "Make sweet and sour chicken for 4 in 38 minutes, with crisp cornstarch-coated thighs, pineapple, peppers, onion, and glossy sauce over rice.",
   "prepTime": "PT18M",
   "cookTime": "PT20M",
   "totalTime": "PT38M",
@@ -510,16 +612,16 @@
    "3 tablespoons ketchup",
    "3 tablespoons brown sugar",
    "2 tablespoons soy sauce",
-   "Spring onions, sliced, to finish",
+   "Green onions, sliced, to finish",
    "Cooked rice, to serve"
   ],
   "instructions": [
    "Toss the chicken chunks in the cornstarch and salt until every piece is coated, shaking off the excess.",
    "Heat the oil in a large pan or wok over medium-high heat and fry the chicken in batches for 6 to 7 minutes, turning, until crisp and golden and cooked through to 74°C (165°F). Set aside; do not crowd the pan or the coating will steam instead of crisp.",
-   "In the same pan, stir-fry the peppers and onion for about 3 minutes until the edges soften but the colours stay bright.",
+   "In the same pan, stir-fry the peppers and onion for about 3 minutes until the edges soften but the colors stay bright.",
    "Whisk the pineapple juice, rice vinegar, ketchup, brown sugar and soy sauce together, pour into the pan with the pineapple chunks, and simmer for about 2 minutes until glossy and slightly thick.",
    "Return the chicken to the pan and toss for 1 minute so every piece is coated in sauce.",
-   "Scatter with spring onions and serve straight away over rice."
+   "Scatter with green onions and serve straight away over rice."
   ],
   "tips": [
    "Fry in batches; a crowded pan is the enemy of a crisp coating.",
@@ -551,7 +653,41 @@
    "sodium": "860 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Sweet and sour chicken works best when the coating stays crisp until the final toss. Boneless, skinless thighs are coated in cornstarch and salt, then fried in batches so the pieces brown instead of steaming. Peppers and onion cook briefly to keep their color and some bite. Pineapple juice, rice vinegar, ketchup, brown sugar, and soy sauce simmer into a glossy sauce with pineapple chunks. The chicken returns for only 1 minute, just long enough to coat each piece before serving over rice. Green onions finish the dish just before it reaches the table.",
+  "whyTitle": "Sauce Last Keeps the Crust Crisp",
+  "whyText": "A crowded pan traps steam and softens the cornstarch coating, so frying in batches is important. Evenly sized chicken pieces also cook at the same rate and reach 165°F without small pieces overcooking. The sauce needs about 2 minutes to become glossy and slightly thick; boiling it too long can make it sticky and dark. Tossing at the end protects the crust.",
+  "faqs": [
+   {
+    "q": "How long does sweet and sour chicken take?",
+    "a": "It takes 38 minutes total and serves 4."
+   },
+   {
+    "q": "Why fry the chicken in batches?",
+    "a": "A crowded pan steams the coating instead of letting it crisp."
+   },
+   {
+    "q": "Can I use chicken breast?",
+    "a": "Yes, but thighs stay juicier when fried."
+   },
+   {
+    "q": "What vinegar can replace rice vinegar?",
+    "a": "Apple cider vinegar can be used instead."
+   },
+   {
+    "q": "How should leftovers be reheated?",
+    "a": "Reheat in a hot pan or air fryer to restore some crispness. Refrigerate leftovers for up to 2 days."
+   }
+  ],
+  "imageAlt": "Sweet and sour chicken with pineapple, peppers, and onion over rice",
+  "relatedIds": [
+   "honey-chicken",
+   "chicken-sausage-and-peppers",
+   "tuscan-chicken",
+   "trending-hot-honey-fried-chicken",
+   "sous-vide-chicken-breast",
+   "slow-cooker-creamy-ranch-chicken"
+  ]
  },
  {
   "id": "juicy-boneless-chicken-breast",
@@ -676,7 +812,7 @@
  {
   "id": "chicken-sausage-and-peppers",
   "slug": "chicken-sausage-and-peppers",
-  "title": "Chicken Sausage and Peppers",
+  "title": "How to Make Chicken Sausage and Peppers (37 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -696,7 +832,7 @@
    "weeknight skillet dinner"
   ],
   "image": "assets/images/recipes/chicken-sausage-and-peppers-generated.svg",
-  "description": "Chicken sausages browned, then braised with sweet peppers, onion and tomatoes with smoked paprika and oregano, ready for rolls or polenta.",
+  "description": "Brown chicken sausages, then simmer them with sweet peppers, onion and tomatoes in one pan. Ready in 37 minutes and serves 4 for dinner tonight.",
   "prepTime": "PT12M",
   "cookTime": "PT25M",
   "totalTime": "PT37M",
@@ -714,21 +850,21 @@
    "400 g (14 oz) canned chopped tomatoes",
    "1 teaspoon smoked paprika",
    "1 teaspoon dried oregano",
-   "1/2 teaspoon chilli flakes",
+   "1/2 teaspoon chili flakes",
    "Salt and black pepper, to taste",
    "Fresh basil leaves, to finish",
    "Crusty rolls or cooked polenta, to serve"
   ],
   "instructions": [
-   "Heat the olive oil in a large pan over medium-high heat and brown the sausages for 6 to 8 minutes, turning them so they colour on all sides. Set aside.",
+   "Heat the olive oil in a large pan over medium-high heat and brown the sausages for 6 to 8 minutes, turning them so they color on all sides. Set aside.",
    "Cook the peppers and onion in the same pan for about 7 minutes, stirring now and then, until soft and sweet at the edges.",
-   "Add the garlic, smoked paprika, oregano and chilli flakes and cook for 30 seconds until fragrant.",
+   "Add the garlic, smoked paprika, oregano and chili flakes and cook for 30 seconds until fragrant.",
    "Pour in the chopped tomatoes, season with salt and pepper, and return the sausages to the pan.",
-   "Simmer for about 10 minutes, until the sausages are cooked through to 74°C (165°F) in the centre and the sauce has thickened.",
+   "Simmer for about 10 minutes, until the sausages are cooked through to 74°C (165°F) in the center and the sauce has thickened.",
    "Scatter with basil and serve piled into crusty rolls or spooned over polenta."
   ],
   "tips": [
-   "Browning the sausages first gives colour and flavour the sauce picks up.",
+   "Browning the sausages first gives color and flavor the sauce picks up.",
    "Let the peppers cook until properly sweet; rushing this step leaves them raw-tasting.",
    "A splash of water loosens the sauce if it thickens too much."
   ],
@@ -744,7 +880,7 @@
   ],
   "storage": [
    "Refrigerate leftovers in the sauce for up to 3 days.",
-   "Reheat in a covered pan until the sausages are piping hot in the centre.",
+   "Reheat in a covered pan until the sausages are piping hot in the center.",
    "Freeze in the sauce for up to 2 months; thaw overnight before reheating."
   ],
   "nutrition": {
@@ -757,12 +893,46 @@
    "sodium": "1240 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Chicken sausage and peppers is a one-pan dinner built in layers, starting with sausages browned on all sides in olive oil. Sliced peppers and onion cook in the same pan until soft and sweet at the edges, picking up the browned flavor left behind. Garlic, smoked paprika, dried oregano and chili flakes bloom briefly before canned chopped tomatoes turn everything into a sauce. The sausages return to simmer until cooked through to 165 degrees F and the sauce thickens around them. Finished with fresh basil, they are ready for crusty rolls or spooned over polenta.",
+  "whyTitle": "Why brown the sausages first",
+  "whyText": "Browning gives the sausages color and flavor that the tomato sauce then picks up, so skipping it leaves both the sausages and the sauce tasting pale. Cooking the peppers and onion in the same pan captures those browned bits, but they need their full time to turn properly sweet rather than raw-tasting. Garlic and spices go in only for the last 30 seconds before the tomatoes, because adding garlic earlier risks burning it while the peppers cook.",
+  "faqs": [
+   {
+    "q": "Can I use pork sausages instead of chicken sausages?",
+    "a": "Yes. Italian pork sausages can replace the chicken sausages, browned first and simmered in the sauce the same way."
+   },
+   {
+    "q": "How do I know the sausages are cooked through?",
+    "a": "Simmer them in the sauce for about 10 minutes, until they reach 165 degrees F in the center and the sauce has thickened."
+   },
+   {
+    "q": "What can I add to sausage and peppers?",
+    "a": "Mushrooms or zucchini can cook with the peppers. Parsley can also replace the basil if that is what you have."
+   },
+   {
+    "q": "What should I serve with chicken sausage and peppers?",
+    "a": "Pile them into crusty rolls for sandwiches or spoon them over cooked polenta, with fresh basil scattered on top."
+   },
+   {
+    "q": "How do I store leftovers?",
+    "a": "Refrigerate leftovers in the sauce for up to 3 days, or freeze in the sauce for up to 2 months. Reheat covered until the sausages are piping hot in the center."
+   }
+  ],
+  "imageAlt": "Chicken sausages simmered with sliced peppers, onion and tomato sauce, topped with fresh basil",
+  "relatedIds": [
+   "slow-cooker-chicken-and-dressing",
+   "sheet-pan-chicken-and-potatoes",
+   "parmesan-crusted-chicken",
+   "easy-chicken-pot-pie",
+   "tuscan-chicken",
+   "trending-hot-honey-fried-chicken"
+  ]
  },
  {
   "id": "oven-baked-chicken-thighs",
   "slug": "oven-baked-chicken-thighs",
-  "title": "Oven-Baked Chicken Thighs",
+  "title": "How to Make Oven-Baked Chicken Thighs (48 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -782,7 +952,7 @@
    "weeknight baked chicken"
   ],
   "image": "assets/images/recipes/oven-baked-chicken-thighs-generated.svg",
-  "description": "Bone-in, skin-on chicken thighs roasted with a honey and Dijon glaze, lemon, garlic and rosemary until the skin turns deep golden.",
+  "description": "Bone-in chicken thighs roasted with honey, Dijon, lemon, garlic and rosemary until deeply golden in 48 minutes. This easy dinner serves 4. Great with potatoes.",
   "prepTime": "PT10M",
   "cookTime": "PT38M",
   "totalTime": "PT48M",
@@ -805,7 +975,7 @@
   ],
   "instructions": [
    "Heat the oven to 210°C (410°F). Whisk the mustard, honey, olive oil, lemon juice, garlic, salt, pepper and rosemary together in a large bowl.",
-   "Pat the chicken thighs dry with kitchen paper, add them to the bowl and coat well, keeping most of the glaze on the skin side.",
+   "Pat the chicken thighs dry with paper towels, add them to the bowl and coat well, keeping most of the glaze on the skin side.",
    "Arrange the thighs skin-side up in a roasting pan in a single layer, tucking the lemon slices around them.",
    "Roast for 32 to 38 minutes, until the skin is deep golden and the thickest part of a thigh, away from the bone, reaches 74°C (165°F). If the honey glaze darkens too fast, cover loosely with foil for the last few minutes.",
    "Rest for 5 minutes, spoon the pan glaze over the thighs, and serve with green beans and roasted potatoes."
@@ -813,16 +983,16 @@
   "tips": [
    "Dry skin before glazing is what lets it crisp and caramelise.",
    "Keep the thighs in one layer with space around them so they roast, not steam.",
-   "Honey browns quickly, so keep an eye on the colour near the end."
+   "Honey browns quickly, so keep an eye on the color near the end."
   ],
   "commonMistakes": [
    "Putting wet chicken straight into the glaze.",
    "Crowding the pan so the skin stays pale and soft.",
-   "Pulling the thighs out by colour alone without checking the temperature."
+   "Pulling the thighs out by color alone without checking the temperature."
   ],
   "substitutions": [
    "Maple syrup can replace the honey.",
-   "Wholegrain mustard gives a milder, speckled glaze.",
+   "whole grain mustard gives a milder, speckled glaze.",
    "Thyme works in place of rosemary."
   ],
   "storage": [
@@ -840,12 +1010,46 @@
    "sodium": "640 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "These oven-baked chicken thighs rely on a short ingredient list and a glaze that does several jobs at once. Dijon mustard, honey, olive oil, lemon juice, grated garlic and rosemary coat bone-in, skin-on thighs before they roast skin-side up with lemon slices around them. The honey helps the skin turn deep golden, while mustard and lemon keep the sweetness in check. After 32 to 38 minutes in a hot oven and a five-minute rest, spoon the pan glaze over the top. Green beans and roasted potatoes make natural sides for four servings.",
+  "whyTitle": "Why the skin turns golden",
+  "whyText": "Dry skin is essential, so the thighs are patted dry before the glaze goes on. Arranging them in a single layer with space around each piece lets them roast instead of steam. Keeping most of the glaze on the skin side concentrates the honey and mustard where browning happens. Because honey darkens quickly, the pan needs watching near the end and foil can cover it loosely if needed.",
+  "faqs": [
+   {
+    "q": "How do I check doneness?",
+    "a": "The thickest part of a thigh, away from the bone, should reach 165°F."
+   },
+   {
+    "q": "What if the glaze darkens too fast?",
+    "a": "Cover the pan loosely with foil for the last few minutes."
+   },
+   {
+    "q": "Can I replace the honey?",
+    "a": "Maple syrup can replace the honey."
+   },
+   {
+    "q": "What mustard alternatives work?",
+    "a": "Wholegrain mustard gives a milder, speckled glaze."
+   },
+   {
+    "q": "How should I reheat leftovers?",
+    "a": "Reheat at 355°F until hot through; the oven crisps the skin better than a microwave."
+   }
+  ],
+  "imageAlt": "Golden oven-baked chicken thighs with honey Dijon glaze, lemon slices and rosemary",
+  "relatedIds": [
+   "golden-chicken-thighs",
+   "creamy-soup-baked-chicken",
+   "perfect-roast-chicken",
+   "smoky-glazed-chicken-thighs",
+   "honey-chicken",
+   "crispy-baked-chicken-legs"
+  ]
  },
  {
   "id": "easy-chicken-parmesan",
   "slug": "easy-chicken-parmesan",
-  "title": "Easy Chicken Parmesan",
+  "title": "How to Make Easy Chicken Parmesan (46 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -865,7 +1069,7 @@
    "comfort food recipe"
   ],
   "image": "assets/images/recipes/easy-chicken-parmesan-generated.svg",
-  "description": "Crisp panko-crumbed chicken topped with a quick garlic tomato sauce and bubbling mozzarella, baked until golden and served with basil.",
+  "description": "Make easy chicken Parmesan with crisp panko chicken, garlic tomato sauce, and mozzarella in 46 minutes. This baked family dinner serves 4 people.",
   "prepTime": "PT18M",
   "cookTime": "PT28M",
   "totalTime": "PT46M",
@@ -876,30 +1080,30 @@
   "difficulty": "Medium",
   "ingredients": [
    "4 chicken breasts, halved horizontally into 8 thin pieces",
-   "80 g (2/3 cup) plain flour",
+   "80 g (2/3 cup) all-purpose flour",
    "2 eggs, beaten",
    "120 g (2 cups) panko breadcrumbs",
    "50 g (1/2 cup) grated Parmesan",
    "1 teaspoon dried Italian herbs",
    "Salt and black pepper, to taste",
    "3 tablespoons olive oil",
-   "400 g (14 oz) tomato passata",
+   "400 g (14 oz) tomato puree",
    "2 garlic cloves, minced",
    "150 g (5 oz) mozzarella, sliced",
    "Fresh basil leaves, to finish"
   ],
   "instructions": [
-   "Heat the oven to 200°C (400°F). Simmer the passata with the garlic, a pinch of salt and pepper for about 8 minutes until slightly thickened; set aside.",
+   "Heat the oven to 200°C (400°F). Simmer the tomato puree with the garlic, a pinch of salt and pepper for about 8 minutes until slightly thickened; set aside.",
    "Season the flour with salt and pepper in one shallow dish, put the beaten eggs in a second, and mix the panko, Parmesan and Italian herbs in a third.",
    "Coat each piece of chicken in flour, then egg, then the panko mixture, pressing the crumbs on firmly so they stick.",
    "Heat the olive oil in a large pan over medium-high heat and fry the chicken for 3 to 4 minutes per side, in batches if needed, until crisp and golden.",
-   "Place the chicken on a baking tray, spoon tomato sauce over each piece and top with mozzarella slices.",
-   "Bake for 10 to 12 minutes, until the cheese is bubbling and the chicken reaches 74°C (165°F) in the centre. Scatter with basil and serve with spaghetti or a green salad."
+   "Place the chicken on a baking sheet, spoon tomato sauce over each piece and top with mozzarella slices.",
+   "Bake for 10 to 12 minutes, until the cheese is bubbling and the chicken reaches 74°C (165°F) in the center. Scatter with basil and serve with spaghetti or a green salad."
   ],
   "tips": [
    "Halving the breasts horizontally keeps them thin enough to cook through before the crumb burns.",
    "Press the crumbs on firmly; a loose coating falls off in the pan.",
-   "Sauce only the centre of each piece if you want the edges to stay crisp."
+   "Sauce only the center of each piece if you want the edges to stay crisp."
   ],
   "commonMistakes": [
    "Skipping the flour stage, so the egg and crumbs slide off.",
@@ -926,12 +1130,46 @@
    "sodium": "980 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Easy chicken Parmesan gives you crisp, golden chicken under a quick garlic tomato sauce and bubbling mozzarella, without deep-frying. Halving the chicken breasts horizontally makes eight thin pieces that cook through before the panko and Parmesan coating burns. Each piece is coated in seasoned flour, beaten egg, and crumbs, then pan-fried until crisp before baking with sauce and cheese. Fresh basil goes on at the end for color and fragrance. Serve the chicken with spaghetti or a green salad, and keep the sauce toward the center if you want the crumb edges to stay crisp.",
+  "whyTitle": "Why the three-step coating works",
+  "whyText": "Flour gives the egg something to cling to, and the egg in turn holds the panko and Parmesan crumbs on the chicken. Pressing the crumbs on firmly prevents loose patches from falling off in the pan. Frying in batches keeps the oil hot so the coating crisps instead of steaming. A short bake then melts the mozzarella and finishes the chicken, while limiting the sauce keeps part of the crust crunchy under the cheese.",
+  "faqs": [
+   {
+    "q": "Can I use regular breadcrumbs instead of panko?",
+    "a": "Yes. Regular breadcrumbs work, although the crust will be a little less crisp than one made with panko."
+   },
+   {
+    "q": "What cheese can replace mozzarella?",
+    "a": "Provolone or a mild cheddar can be used instead of mozzarella slices on top of the tomato sauce."
+   },
+   {
+    "q": "How do I keep the coating crisp?",
+    "a": "Press the crumbs on firmly, fry without overcrowding the pan, and spoon sauce mainly over the center of each piece so the edges stay crisp."
+   },
+   {
+    "q": "Can I prepare the breaded chicken ahead?",
+    "a": "Breaded, uncooked chicken pieces can be frozen for up to 2 months. Cook them from thawed, following the frying and baking steps."
+   },
+   {
+    "q": "How should leftovers be reheated?",
+    "a": "Refrigerate leftovers for up to 2 days. Reheat at 375 degrees F until hot and the coating crisps again."
+   }
+  ],
+  "imageAlt": "Crisp panko chicken Parmesan topped with tomato sauce, melted mozzarella, and fresh basil leaves",
+  "relatedIds": [
+   "chicken-sausage-and-peppers",
+   "tuscan-chicken",
+   "parmesan-crusted-chicken",
+   "easy-chicken-pot-pie",
+   "trending-hot-honey-fried-chicken",
+   "sous-vide-chicken-breast"
+  ]
  },
  {
   "id": "million-dollar-chicken-casserole",
   "slug": "million-dollar-chicken-casserole",
-  "title": "Million Dollar Chicken Casserole",
+  "title": "How to Make Million Dollar Chicken Casserole (53 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -951,7 +1189,7 @@
    "make ahead dinner"
   ],
   "image": "assets/images/recipes/million-dollar-chicken-casserole-generated.svg",
-  "description": "Cooked chicken folded through cream cheese, sour cream and cheddar, baked under a buttery crushed-cracker topping until bubbling and golden.",
+  "description": "Million dollar chicken casserole with cream cheese, cheddar and a buttery cracker topping. Ready in 53 minutes, this creamy baked dinner serves 6 people.",
   "prepTime": "PT15M",
   "cookTime": "PT38M",
   "totalTime": "PT53M",
@@ -972,15 +1210,15 @@
    "Salt and black pepper, to taste",
    "150 g (about 1 sleeve) crushed buttery crackers",
    "60 g (1/4 cup) melted butter",
-   "Spring onions, sliced, to finish"
+   "Scallions, sliced, to finish"
   ],
   "instructions": [
    "Heat the oven to 190°C (375°F) and lightly grease a casserole dish.",
    "Beat the cream cheese, sour cream and chicken stock together until smooth, with no lumps of cream cheese left.",
    "Stir in the cheddar, garlic powder, onion powder, paprika, salt and pepper, then fold in the cooked chicken until every piece is coated.",
    "Spread the mixture evenly in the dish. Mix the crushed crackers with the melted butter and scatter them over the top in an even layer.",
-   "Bake for 28 to 32 minutes, until the casserole is bubbling at the edges, the topping is golden, and the centre is piping hot, at least 74°C (165°F).",
-   "Rest for 5 minutes so it settles and serves neatly, scatter with spring onions, and serve with a crisp salad."
+   "Bake for 28 to 32 minutes, until the casserole is bubbling at the edges, the topping is golden, and the center is piping hot, at least 74°C (165°F).",
+   "Rest for 5 minutes so it settles and serves neatly, scatter with scallions, and serve with a crisp salad."
   ],
   "tips": [
    "Soft cream cheese blends smoothly; cold cream cheese leaves lumps.",
@@ -1012,12 +1250,46 @@
    "sodium": "890 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Cream cheese, sour cream and chicken stock beat together until smooth, with no lumps left, before cheddar and seasonings join the bowl. Cooked chicken cubes fold through that sauce so every piece is coated, then the mixture spreads evenly in a greased casserole dish. Crushed buttery crackers mixed with melted butter form the topping, scattered in an even layer rather than dumped in the center. Baking brings bubbling edges and a golden crust, and a short rest helps it serve neatly. Scallions and a crisp salad finish the plate, and leftovers reheat covered until hot throughout the center.",
+  "whyTitle": "Why the sauce starts lump-free",
+  "whyText": "Cold cream cheese beaten into the other ingredients can leave lumps that stay visible after baking, so softening and beating it smooth first matters. The stock loosens the mixture enough to coat the chicken evenly. An even cracker layer browns at the same pace across the dish. Resting for 5 minutes lets the creamy filling settle so portions hold together instead of sliding.",
+  "faqs": [
+   {
+    "q": "Why beat the cream cheese mixture smooth?",
+    "a": "Softened cream cheese beaten with sour cream and stock until lump-free coats the chicken evenly and bakes into a smooth sauce."
+   },
+   {
+    "q": "How long does it bake?",
+    "a": "Bake at 375°F for 28 to 32 minutes, until bubbling at the edges, golden on top and at least 165°F in the center."
+   },
+   {
+    "q": "What cheese can replace cheddar?",
+    "a": "Monterey Jack or mozzarella can be used instead. Greek yogurt can replace half the sour cream."
+   },
+   {
+    "q": "Can I assemble it ahead?",
+    "a": "Yes. Assemble a day ahead, refrigerate, and bake fresh, adding about 10 minutes."
+   },
+   {
+    "q": "How should leftovers be reheated?",
+    "a": "Refrigerate for up to 3 days. Reheat covered at 340°F until hot, then uncover for a few minutes to re-crisp the topping."
+   }
+  ],
+  "imageAlt": "Creamy chicken casserole with a golden buttery cracker topping and scallions",
+  "relatedIds": [
+   "classic-chicken-casserole",
+   "poppy-seed-chicken-casserole",
+   "creamy-soup-baked-chicken",
+   "tuscan-chicken",
+   "easy-chicken-pot-pie",
+   "easy-chicken-parmesan"
+  ]
  },
  {
   "id": "parmesan-crusted-chicken",
   "slug": "parmesan-crusted-chicken",
-  "title": "Parmesan Crusted Chicken",
+  "title": "How to Make Parmesan Crusted Chicken (37 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1037,7 +1309,7 @@
    "weeknight chicken recipe"
   ],
   "image": "assets/images/recipes/parmesan-crusted-chicken-generated.svg",
-  "description": "Chicken breasts in a crunchy Parmesan and panko crust, pan-fried until deep golden and served with lemon wedges and parsley.",
+  "description": "Make Parmesan crusted chicken with a crunchy panko and Parmesan coating, lemon wedges, and parsley. Ready in 37 minutes, this easy dinner serves 4 people.",
   "prepTime": "PT15M",
   "cookTime": "PT22M",
   "totalTime": "PT37M",
@@ -1063,7 +1335,7 @@
    "Pound the chicken breasts gently to an even thickness and season both sides with salt and pepper.",
    "Set up three shallow dishes: flour in the first, beaten eggs in the second, and panko mixed with the Parmesan, garlic powder and paprika in the third.",
    "Coat each breast in flour, then egg, then the Parmesan crumb, pressing the crumbs on firmly with your hands.",
-   "Heat the olive oil in a large pan over medium heat and cook the chicken for 6 to 7 minutes per side, until deep golden and the centre reaches 74°C (165°F). Adjust the heat if the Parmesan browns too fast.",
+   "Heat the olive oil in a large pan over medium heat and cook the chicken for 6 to 7 minutes per side, until deep golden and the center reaches 74°C (165°F). Adjust the heat if the Parmesan browns too fast.",
    "Rest the chicken on a rack for 5 minutes so the crust stays crisp, then serve with lemon wedges and parsley."
   ],
   "tips": [
@@ -1078,7 +1350,7 @@
   ],
   "substitutions": [
    "Pecorino can replace Parmesan for a sharper crust.",
-   "Add Italian herbs to the crumb for extra flavour.",
+   "Add Italian herbs to the crumb for extra flavor.",
    "Turkey cutlets or pork loin steaks work with the same coating."
   ],
   "storage": [
@@ -1096,12 +1368,46 @@
    "sodium": "760 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Parmesan crusted chicken coats pounded chicken breasts in flour, beaten egg, and a seasoned mixture of panko, finely grated Parmesan, garlic powder, and smoked paprika. Pan-frying over medium heat gives a deep golden crust while the center cooks through. The recipe takes 37 minutes and serves 4, making it a practical weeknight dinner with salad, vegetables, or potatoes. Pounding the breasts to an even thickness helps them cook at the same rate, and pressing the crumbs on firmly keeps the coating in place. Adjust the pan heat if the Parmesan crust starts browning faster than the chicken cooks.",
+  "whyTitle": "Crunch that stays crisp",
+  "whyText": "Finely grated Parmesan mixes through the panko and browns evenly, while medium heat prevents the cheese from scorching before the chicken is done. The flour and egg stages help the crumb adhere instead of slipping off in patches. Resting the cooked chicken on a rack, rather than stacking it on a plate, keeps the underside crisp. Lemon wedges add acidity at the table, and chopped parsley gives a fresh finish to the rich, savory crust.",
+  "faqs": [
+   {
+    "q": "What temperature should Parmesan crusted chicken reach?",
+    "a": "Cook it until deep golden and the center reaches 165°F, about 6 to 7 minutes per side."
+   },
+   {
+    "q": "Can I freeze crusted chicken before cooking?",
+    "a": "Yes. Freeze crumbed uncooked breasts separated with baking paper for up to 2 months."
+   },
+   {
+    "q": "How should leftovers be reheated?",
+    "a": "Refrigerate for up to 2 days and reheat at 375°F on a rack until hot and crisp again."
+   },
+   {
+    "q": "What cheese can replace Parmesan?",
+    "a": "Pecorino can replace Parmesan for a sharper crust. Italian herbs can also be added to the crumb."
+   },
+   {
+    "q": "Why did the coating fall off?",
+    "a": "Skipping the flour stage can make the crumb slip. Coat in flour, then egg, then press the Parmesan crumb on firmly."
+   }
+  ],
+  "imageAlt": "Golden Parmesan and panko crusted chicken breasts garnished with parsley and lemon wedges",
+  "relatedIds": [
+   "juicy-boneless-chicken-breast",
+   "trending-hot-honey-fried-chicken",
+   "sous-vide-chicken-breast",
+   "slow-cooker-creamy-ranch-chicken",
+   "pulled-chicken-sandwiches",
+   "honey-chicken"
+  ]
  },
  {
   "id": "sheet-pan-chicken-and-potatoes",
   "slug": "sheet-pan-chicken-and-potatoes",
-  "title": "Sheet Pan Chicken and Potatoes",
+  "title": "How to Make Sheet Pan Chicken and Potatoes (57 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1121,7 +1427,7 @@
    "minimal washing up dinner"
   ],
   "image": "assets/images/recipes/sheet-pan-chicken-and-potatoes-generated.svg",
-  "description": "Chicken thighs and baby potatoes roasted on one tray with smoked paprika, thyme, red onion and lemon, served straight from the pan.",
+  "description": "Make sheet pan chicken and potatoes for 4 in 57 minutes, with smoked paprika, thyme, red onion, lemon, and crisp baby potato edges for an easy family dinner.",
   "prepTime": "PT15M",
   "cookTime": "PT42M",
   "totalTime": "PT57M",
@@ -1180,12 +1486,46 @@
    "sodium": "720 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "A sheet pan dinner works when the potatoes get a head start before the chicken joins them. Halved baby potatoes and red onion roast first with olive oil, smoked paprika, garlic powder, thyme, salt, and pepper. Chicken thighs are seasoned with the remaining mixture and nestled skin-side up among the potatoes with lemon slices. The second roast crisps the potato edges and turns the chicken skin golden. Squeezing roasted lemon over everything at the end brightens the whole tray before serving. Carrots or peppers can join the tray for more roasted vegetables.",
+  "whyTitle": "A Head Start Syncs the Timing",
+  "whyText": "Raw potatoes need more time than chicken thighs, so roasting them for 15 minutes first helps everything finish together. A single layer with space around the pieces allows crisping instead of steaming. Patting the chicken skin dry before seasoning also supports a golden finish. The thickest part of a thigh should reach 165°F before the pan rests. Serve straight from the tray while everything is hot.",
+  "faqs": [
+   {
+    "q": "How long does the sheet pan dinner take?",
+    "a": "It takes 57 minutes total and serves 4."
+   },
+   {
+    "q": "Why roast the potatoes first?",
+    "a": "A 15-minute head start means the potatoes and chicken finish at the same time."
+   },
+   {
+    "q": "What temperature should the chicken reach?",
+    "a": "The thickest part of a thigh should reach 165°F."
+   },
+   {
+    "q": "What vegetables can be added?",
+    "a": "Carrots or peppers can be added, and sweet potato chunks can replace half the potatoes."
+   },
+   {
+    "q": "How do I reheat leftovers?",
+    "a": "Reheat at 400°F until the potatoes crisp again and the chicken is hot through. Refrigerate leftovers for up to 3 days."
+   }
+  ],
+  "imageAlt": "Sheet pan chicken thighs with baby potatoes, red onion, and lemon",
+  "relatedIds": [
+   "chicken-sausage-and-peppers",
+   "tuscan-chicken",
+   "sheet-pan-chicken-fajitas",
+   "lemon-oregano-chicken-and-potatoes",
+   "trending-hot-honey-fried-chicken",
+   "sweet-and-sour-chicken"
+  ]
  },
  {
   "id": "crockpot-honey-garlic-chicken",
   "slug": "crockpot-honey-garlic-chicken",
-  "title": "Crockpot Honey Garlic Chicken",
+  "title": "How to Make Crockpot Honey Garlic Chicken (4 Hours 55 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1205,7 +1545,7 @@
    "meal prep chicken"
   ],
   "image": "assets/images/recipes/crockpot-honey-garlic-chicken-generated.svg",
-  "description": "Chicken thighs slow-cooked in a honey, soy and garlic sauce with ginger and chilli, thickened at the end until glossy and served over rice.",
+  "description": "Crockpot honey garlic chicken thighs in a sticky soy, ginger and chili sauce over rice. Ready in 4 hours 55 minutes, this slow cooker dinner serves 6.",
   "prepTime": "PT10M",
   "cookTime": "PT4H45M",
   "totalTime": "PT4H55M",
@@ -1222,19 +1562,19 @@
    "6 garlic cloves, minced",
    "1 tablespoon rice vinegar",
    "1 teaspoon grated fresh ginger",
-   "1/2 teaspoon chilli flakes",
+   "1/2 teaspoon chili flakes",
    "2 tablespoons cornstarch",
    "Sesame seeds, to finish",
-   "Spring onions, sliced, to finish",
+   "Scallions, sliced, to finish",
    "Cooked rice and steamed greens, to serve"
   ],
   "instructions": [
-   "Whisk the honey, soy sauce, stock, garlic, rice vinegar, ginger and chilli flakes together in the slow cooker.",
+   "Whisk the honey, soy sauce, stock, garlic, rice vinegar, ginger and chili flakes together in the slow cooker.",
    "Add the chicken thighs and turn them over so every piece is coated in the sauce.",
    "Cover and cook on low for 4 1/2 hours or on high for 2 1/2 hours, until the chicken is very tender and has reached at least 74°C (165°F).",
    "Mix the cornstarch with 3 tablespoons of cold water until smooth, stir it into the sauce, cover, and cook on high for 15 minutes until the sauce turns glossy and thickens.",
    "Shred the chicken in the sauce with two forks, or leave the thighs whole and spoon the sauce over.",
-   "Serve over rice with steamed greens, scattered with sesame seeds and spring onions."
+   "Serve over rice with steamed greens, scattered with sesame seeds and scallions."
   ],
   "tips": [
    "Low-sodium soy sauce keeps the sweet sauce from tipping into too salty.",
@@ -1266,7 +1606,41 @@
    "sodium": "980 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Honey, low-sodium soy sauce, chicken stock, garlic, rice vinegar, ginger and chili flakes are whisked together right in the slow cooker before the chicken thighs go in. Turning the pieces over coats them in the sauce from the start, then the lid stays on while they cook low and slow until very tender. The sauce only becomes glossy at the end, when a cornstarch slurry is stirred in and cooked on high for 15 minutes. Shredding the chicken directly in the pot lets every strand pick up sauce. Rice, steamed greens, sesame seeds and scallions finish the bowls.",
+  "whyTitle": "Why the thickener waits until the end",
+  "whyText": "Cornstarch added at the beginning can turn gluey over hours of slow cooking, so the slurry goes in only for the final stretch. Mixing it with cold water first keeps it smooth instead of lumpy. Low-sodium soy sauce matters because the honey sauce reduces and concentrates as it thickens. Keeping the lid closed holds in heat and moisture, and shredding in the sauce coats the chicken more evenly than spooning sauce over whole pieces.",
+  "faqs": [
+   {
+    "q": "How long does the chicken cook?",
+    "a": "Cook on low for 4 1/2 hours or on high for 2 1/2 hours, until very tender and at least 165°F, then thicken for 15 minutes on high."
+   },
+   {
+    "q": "Why add cornstarch at the end?",
+    "a": "Adding it at the start can make the sauce gluey over hours. Mixed with cold water and added late, it thickens the sauce until glossy."
+   },
+   {
+    "q": "Can I add vegetables to the pot?",
+    "a": "Yes. Broccoli florets can cook in the sauce for the last 30 minutes."
+   },
+   {
+    "q": "What can replace the honey or vinegar?",
+    "a": "Maple syrup can replace part of the honey, and apple cider vinegar can replace the rice vinegar."
+   },
+   {
+    "q": "How should leftovers be stored?",
+    "a": "Refrigerate in the sauce for up to 3 days or freeze in the sauce for up to 3 months."
+   }
+  ],
+  "imageAlt": "Shredded honey garlic chicken in glossy sauce over rice with sesame seeds and scallions",
+  "relatedIds": [
+   "trending-hot-honey-fried-chicken",
+   "slow-cooker-chicken-soup",
+   "parmesan-crusted-chicken",
+   "golden-chicken-thighs",
+   "crispy-baked-chicken-legs",
+   "slow-cooker-creamy-ranch-chicken"
+  ]
  },
  {
   "id": "healthy-grilled-chicken-breast",
@@ -1356,7 +1730,7 @@
  {
   "id": "honey-chicken",
   "slug": "honey-chicken",
-  "title": "Honey Chicken",
+  "title": "How to Make Honey Chicken (32 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1376,7 +1750,7 @@
    "sticky chicken recipe"
   ],
   "image": "assets/images/recipes/honey-chicken-generated.svg",
-  "description": "Crisp cornstarch-coated chicken pieces tossed in a sticky honey and soy glaze with garlic, ginger, sesame and spring onions.",
+  "description": "Make crisp honey chicken tossed in a sticky honey, soy, garlic, and ginger glaze with sesame and green onions. Ready in 32 minutes, it serves 4 people.",
   "prepTime": "PT12M",
   "cookTime": "PT20M",
   "totalTime": "PT32M",
@@ -1395,7 +1769,7 @@
    "2 tablespoons rice vinegar",
    "3 garlic cloves, minced",
    "1 teaspoon grated fresh ginger",
-   "1/2 teaspoon chilli flakes",
+   "1/2 teaspoon chili flakes",
    "Sesame seeds, to finish",
    "Spring onions, sliced, to finish",
    "Cooked rice, to serve"
@@ -1403,7 +1777,7 @@
   "instructions": [
    "Toss the chicken chunks in the cornstarch and salt until evenly coated, shaking off any excess.",
    "Heat the oil in a large pan over medium-high heat and fry the chicken in batches for 6 to 7 minutes, turning, until crisp, golden and cooked through to 74°C (165°F). Set aside.",
-   "In the same pan, simmer the honey, soy sauce, rice vinegar, garlic, ginger and chilli flakes for 2 to 3 minutes, until the sauce thickens enough to coat the back of a spoon.",
+   "In the same pan, simmer the honey, soy sauce, rice vinegar, garlic, ginger and chili flakes for 2 to 3 minutes, until the sauce thickens enough to coat the back of a spoon.",
    "Return the chicken to the pan and toss for 1 minute so every piece is glazed.",
    "Rest off the heat for 2 minutes; the glaze will cling more as it cools slightly. Scatter with sesame seeds and spring onions and serve with rice."
   ],
@@ -1437,12 +1811,46 @@
    "sodium": "920 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Honey chicken coats bite-sized chicken thighs in cornstarch, fries them until crisp and golden, then tosses them in a glossy glaze of honey, soy sauce, rice vinegar, garlic, ginger, and chili flakes. Served over rice with sesame seeds and green onions, it makes a fast, satisfying dinner. The recipe takes 32 minutes and serves 4. Frying in batches protects the coating from steaming, and simmering the sauce until it coats a spoon helps it cling. A brief rest off the heat lets the glaze settle onto each piece. Steamed broccoli can join the pan for a simple one-pan variation with rice.",
+  "whyTitle": "Crisp coating under a sticky glaze",
+  "whyText": "A thin cornstarch coating gives the chicken crisp edges without turning pasty once the glaze is added. Honey provides sweetness and shine, soy sauce adds salt and depth, and rice vinegar keeps the sauce from becoming cloying. Garlic, ginger, and chili flakes bring warmth, while sesame and green onions finish the dish with texture and freshness. Watch the sauce closely because honey can darken and turn bitter if reduced too far. Serve immediately with rice.",
+  "faqs": [
+   {
+    "q": "What temperature should honey chicken reach?",
+    "a": "Fry the pieces until crisp, golden, and cooked through to 165°F."
+   },
+   {
+    "q": "Can I use chicken breast?",
+    "a": "Yes. Cut breast slightly larger than thigh pieces so it stays juicy during frying."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "The dish is best fresh, but leftovers can be refrigerated for up to 2 days."
+   },
+   {
+    "q": "How should I reheat honey chicken?",
+    "a": "Reheat it in a hot pan to revive the coating, adding a splash of water if the glaze is too thick."
+   },
+   {
+    "q": "Can I add vegetables?",
+    "a": "Yes. Add steamed broccoli to the pan with the chicken for a one-pan meal."
+   }
+  ],
+  "imageAlt": "Crisp honey-glazed chicken pieces topped with sesame seeds and sliced green onions, served with rice",
+  "relatedIds": [
+   "sweet-and-sour-chicken",
+   "sous-vide-chicken-breast",
+   "slow-cooker-creamy-ranch-chicken",
+   "pulled-chicken-sandwiches",
+   "juicy-boneless-chicken-breast",
+   "air-fryer-crispy-chicken-drumsticks"
+  ]
  },
  {
   "id": "nashville-hot-chicken",
   "slug": "nashville-hot-chicken",
-  "title": "Nashville Hot Chicken",
+  "title": "How to Make Nashville Hot Chicken (2 Hours 45 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1462,7 +1870,7 @@
    "weekend cooking project"
   ],
   "image": "assets/images/recipes/nashville-hot-chicken-generated.svg",
-  "description": "Buttermilk-marinated fried chicken brushed with a fiery cayenne hot oil, served Nashville style on white bread with pickles.",
+  "description": "Fry Nashville hot chicken marinated in buttermilk, then brush it with fiery cayenne hot oil. Ready in 2 hours 45 minutes and serves 4 people.",
   "prepTime": "PT2H20M",
   "cookTime": "PT25M",
   "totalTime": "PT2H45M",
@@ -1475,7 +1883,7 @@
    "8 bone-in chicken pieces",
    "300 ml (1 1/4 cups) buttermilk",
    "1 tablespoon hot sauce",
-   "150 g (1 1/4 cups) plain flour",
+   "150 g (1 1/4 cups) all-purpose flour",
    "60 g (1/2 cup) cornstarch",
    "2 teaspoons smoked paprika",
    "1 teaspoon garlic powder",
@@ -1484,14 +1892,14 @@
    "80 ml (1/3 cup) hot frying oil, reserved from the pan",
    "2 tablespoons cayenne pepper",
    "1 tablespoon brown sugar",
-   "1 teaspoon chilli powder",
+   "1 teaspoon chili powder",
    "White bread slices and pickles, to serve"
   ],
   "instructions": [
    "Stir the buttermilk and hot sauce together, add the chicken pieces, cover and marinate in the fridge for at least 2 hours.",
    "Mix the flour, cornstarch, paprika, garlic powder and salt in a large dish. Lift each piece of chicken from the marinade, let the excess drip off, and dredge firmly in the flour mixture, pressing it into every fold.",
-   "Heat oil in a deep, heavy pan to 165°C (330°F). Fry the chicken in batches for 12 to 15 minutes, turning once, until deep golden, crisp, and the thickest part reaches 74°C (165°F). Drain on a rack, not kitchen paper, so the crust stays crisp.",
-   "Carefully ladle 80 ml (1/3 cup) of the hot frying oil into a heatproof bowl and whisk in the cayenne, brown sugar and chilli powder.",
+   "Heat oil in a deep, heavy pan to 165°C (330°F). Fry the chicken in batches for 12 to 15 minutes, turning once, until deep golden, crisp, and the thickest part reaches 74°C (165°F). Drain on a rack, not paper towels, so the crust stays crisp.",
+   "Carefully ladle 80 ml (1/3 cup) of the hot frying oil into a heatproof bowl and whisk in the cayenne, brown sugar and chili powder.",
    "Brush the spiced hot oil generously all over the hot chicken.",
    "Serve straight away on white bread with pickles on top to cut through the heat."
   ],
@@ -1525,12 +1933,46 @@
    "sodium": "1180 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Nashville hot chicken is crisp fried chicken with a second layer of heat brushed on at the end. Bone-in pieces marinate for at least 2 hours in buttermilk and hot sauce, then get dredged firmly in flour and cornstarch seasoned with smoked paprika, garlic powder and salt. Fried in batches until deep golden and cooked to 165 degrees F, the chicken drains on a rack so the crust stays crisp. Hot frying oil whisked with cayenne, brown sugar and chili powder is brushed generously over the hot pieces, served Nashville style on white bread with pickles.",
+  "whyTitle": "Why the spiced oil goes on hot chicken",
+  "whyText": "Brushing the cayenne oil over chicken straight from the fryer lets it soak into the craggy coating instead of pooling on a cooled crust, so the heat and color coat every ridge. Pressing the dredge firmly into every fold builds that craggy surface in the first place. Draining on a rack, rather than paper towels, keeps steam from softening the crust underneath. The pickles and white bread are not decoration: they cut through the heat and catch the spiced oil.",
+  "faqs": [
+   {
+    "q": "How spicy is Nashville hot chicken?",
+    "a": "With 2 tablespoons of cayenne in the hot oil, it is fiery. Reduce the cayenne to 1 tablespoon for a milder version."
+   },
+   {
+    "q": "How long should the chicken marinate?",
+    "a": "Marinate the pieces in buttermilk and hot sauce in the fridge for at least 2 hours, which seasons and tenderizes the meat."
+   },
+   {
+    "q": "Can I use boneless chicken instead?",
+    "a": "Boneless thighs can be used; shorten the frying time and check that the thickest part reaches 165 degrees F."
+   },
+   {
+    "q": "How is Nashville hot chicken traditionally served?",
+    "a": "Serve it straight away on white bread with pickles on top. It also works in brioche buns with slaw as a hot chicken sandwich."
+   },
+   {
+    "q": "How do I reheat leftover hot chicken?",
+    "a": "It is best eaten immediately, but leftovers keep refrigerated for up to 2 days. Reheat at 400 degrees F on a rack until hot and crisp again."
+   }
+  ],
+  "imageAlt": "Nashville hot chicken pieces with a deep red cayenne coating served on white bread with pickles",
+  "relatedIds": [
+   "trending-hot-honey-fried-chicken",
+   "slow-cooker-creamy-ranch-chicken",
+   "sous-vide-chicken-breast",
+   "pulled-chicken-sandwiches",
+   "juicy-boneless-chicken-breast",
+   "air-fryer-crispy-chicken-drumsticks"
+  ]
  },
  {
   "id": "pulled-chicken-sandwiches",
   "slug": "pulled-chicken-sandwiches",
-  "title": "Pulled Chicken Sandwiches",
+  "title": "How to Make Pulled Chicken Sandwiches (47 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1550,7 +1992,7 @@
    "crowd feeding recipe"
   ],
   "image": "assets/images/recipes/pulled-chicken-sandwiches-generated.svg",
-  "description": "Chicken thighs simmered in smoky barbecue sauce until they pull apart, shredded back into the sauce and piled into brioche buns with slaw and pickles.",
+  "description": "Make pulled chicken sandwiches with smoky barbecue sauce, coleslaw, and pickles in toasted brioche buns. Ready in 47 minutes, the recipe serves 6 people.",
   "prepTime": "PT12M",
   "cookTime": "PT35M",
   "totalTime": "PT47M",
@@ -1610,7 +2052,41 @@
    "sodium": "980 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Pulled chicken sandwiches simmer boneless thighs in barbecue sauce, chicken stock, brown sugar, smoked paprika, garlic, and mustard until the meat separates into tender strands. Piled into toasted brioche buns with coleslaw and pickles, they make an easy family dinner or casual gathering meal. The recipe takes 47 minutes and serves 6. After shredding, a short uncovered simmer thickens the sauce so it coats the chicken instead of soaking straight through the buns. Extra barbecue sauce at the table lets everyone adjust sweetness and smoke to taste. The filling can also be spooned over baked potatoes or rice when buns are not available.",
+  "whyTitle": "Why thighs work for pulling",
+  "whyText": "Chicken thighs stay juicy during the gentle simmer and shred into strands that hold the barbecue sauce well. Keeping the heat at a simmer rather than a hard boil protects the texture, while shredding with two forks leaves pieces substantial enough to pile into buns. Toasting the brioche gives the sandwich structure against the saucy filling. Coleslaw adds crunch and freshness, pickles bring acidity, and the final sauce reduction keeps every bite glossy rather than watery.",
+  "faqs": [
+   {
+    "q": "What temperature should the chicken reach?",
+    "a": "Simmer it until very tender and at least 165°F, then shred it in the pot with two forks."
+   },
+   {
+    "q": "Can pulled chicken be made ahead?",
+    "a": "Yes. Refrigerate it in its sauce for up to 3 days and reheat gently in a covered pan until piping hot."
+   },
+   {
+    "q": "Can I freeze pulled chicken?",
+    "a": "Freeze it in the sauce for up to 3 months. Thaw overnight and reheat gently before serving."
+   },
+   {
+    "q": "What can I serve instead of brioche buns?",
+    "a": "Serve the chicken over baked potatoes or rice, or swap the coleslaw for pickled red onions."
+   },
+   {
+    "q": "Why simmer again after shredding?",
+    "a": "About 5 minutes uncovered thickens the sauce and helps it coat the shredded chicken instead of making the sandwiches watery."
+   }
+  ],
+  "imageAlt": "Pulled barbecue chicken piled into toasted brioche buns with coleslaw and pickles",
+  "relatedIds": [
+   "slow-cooker-creamy-ranch-chicken",
+   "juicy-boneless-chicken-breast",
+   "air-fryer-crispy-chicken-drumsticks",
+   "easy-chicken-pot-pie",
+   "secret-chicken-sandwich-sauce",
+   "air-fryer-chicken-tenders"
+  ]
  },
  {
   "id": "stuffed-chicken-breast",
