@@ -87,7 +87,7 @@
  {
   "id": "slow-cooker-chicken-soup",
   "slug": "slow-cooker-chicken-soup",
-  "title": "Slow Cooker Chicken Soup",
+  "title": "How to Make Slow Cooker Chicken Soup (6 Hours 35 Minutes)",
   "status": "draft",
   "category": "Soup",
   "tags": [
@@ -108,7 +108,7 @@
    "healthy chicken soup"
   ],
   "image": "assets/images/recipes/slow-cooker-chicken-soup-generated.svg",
-  "description": "A hands-off slow cooker chicken soup with carrots, celery, peas and egg noodles, finished with lemon and parsley so it tastes fresh, not flat.",
+  "description": "Hands-off slow cooker chicken soup with shredded thighs, carrots, celery, peas and egg noodles. Six hours on low, finished with lemon, serves 6.",
   "prepTime": "PT15M",
   "cookTime": "PT6H20M",
   "totalTime": "PT6H35M",
@@ -123,7 +123,7 @@
    "3 carrots, sliced",
    "3 celery stalks, sliced",
    "4 garlic cloves, minced",
-   "1.6 litres (6 3/4 cups) chicken stock",
+   "1.6 liters (6 3/4 cups) chicken stock",
    "2 bay leaves",
    "1 teaspoon dried thyme",
    "1 teaspoon salt",
@@ -170,7 +170,41 @@
    "sodium": "820 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "This slow cooker chicken soup is the hands-off counterpart to a stovetop pot: chicken thighs, onion, carrots, celery, garlic, stock, bay leaves, and thyme all go into the cooker together with no sauteing first. After 15 minutes of prep, it cooks on low for 6 hours, or on high for 3 hours, and serves 6. The thighs shred into juicy strands, then egg noodles and frozen peas cook on high for only 15 to 20 minutes so they stay distinct. Lemon juice and parsley stirred in at serving keep the long-cooked broth tasting fresh.",
+  "whyTitle": "Why noodles and lemon wait until the end",
+  "whyText": "A slow cooker is excellent for tenderizing chicken thighs and melding carrots, celery, garlic, and thyme into the stock, but it is hard on delicate ingredients. Egg noodles left for hours would swell and turn mushy, and peas would lose their color, so both join only for the final high-heat stage. Lemon juice and parsley are also finishing ingredients: added after the long cook, they lift the broth instead of fading into it.",
+  "faqs": [
+   {
+    "q": "Should I cook this soup on low or high?",
+    "a": "Cook on low for 6 hours or on high for 3 hours, until the thighs shred easily and have reached at least 165°F (74°C). Low gives the most hands-off timing for a full day."
+   },
+   {
+    "q": "Why are the noodles added at the end?",
+    "a": "Egg noodles would swell and turn mushy over the long cook, so stir them in with the frozen peas after shredding the chicken. Cook on high for 15 to 20 minutes until just tender."
+   },
+   {
+    "q": "Can I use chicken breast instead of thighs?",
+    "a": "Yes, but check breast earlier so it does not dry out during the long cook. It must reach 165°F (74°C); thighs are more forgiving here and shred into juicier strands."
+   },
+   {
+    "q": "How should I store slow cooker chicken soup?",
+    "a": "Refrigerate for up to 3 days, adding a splash of stock when reheating because the noodles soften and absorb liquid. Warm gently on the stove until steaming hot throughout; do not boil hard."
+   },
+   {
+    "q": "Can I freeze this chicken soup?",
+    "a": "Freeze the soup without noodles for up to 3 months. When serving, thaw and reheat until steaming hot, then cook fresh egg noodles and peas in the broth until tender."
+   }
+  ],
+  "imageAlt": "Slow cooker chicken soup with shredded chicken, carrots, celery, peas and egg noodles, garnished with parsley",
+  "relatedIds": [
+   "classic-chicken-noodle-soup",
+   "chicken-and-dumpling-soup",
+   "easy-slow-cooker-buffalo-chicken-dip",
+   "slow-cooker-creamy-ranch-chicken",
+   "easy-chicken-pot-pie",
+   "juicy-boneless-chicken-breast"
+  ]
  },
  {
   "id": "greek-chicken",
@@ -522,7 +556,7 @@
  {
   "id": "juicy-boneless-chicken-breast",
   "slug": "juicy-boneless-chicken-breast",
-  "title": "Juicy Boneless Chicken Breast",
+  "title": "How to Make Juicy Boneless Chicken Breast (28 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -542,7 +576,7 @@
    "low carb chicken"
   ],
   "image": "assets/images/recipes/juicy-boneless-chicken-breast-generated.svg",
-  "description": "Evenly pounded chicken breast, seared until golden and served with a silky garlic, mustard and lemon pan sauce made in the same pan.",
+  "description": "Juicy boneless chicken breast in 28 minutes: evenly pounded, pan-seared until golden, with garlic, Dijon and lemon pan sauce for an easy weeknight dinner.",
   "prepTime": "PT10M",
   "cookTime": "PT18M",
   "totalTime": "PT28M",
@@ -552,7 +586,7 @@
   "course": "Main Course",
   "difficulty": "Easy",
   "ingredients": [
-   "4 boneless, skinless chicken breasts",
+   "4 boneless, skinless chicken breasts (about 170-200 g / 6-7 oz each)",
    "1 teaspoon salt",
    "1 teaspoon smoked paprika",
    "1/2 teaspoon garlic powder",
@@ -566,9 +600,9 @@
    "Fresh parsley, chopped, to finish"
   ],
   "instructions": [
-   "Place the chicken breasts between sheets of baking paper and pound the thick end gently until each breast is an even thickness. Season both sides with the salt, paprika, garlic powder and pepper.",
+   "Place the chicken breasts between sheets of parchment paper and pound the thick end gently until each breast is an even thickness, about 2 cm (3/4 inch). Season both sides with the salt, paprika, garlic powder and pepper.",
    "Heat the olive oil in a large pan over medium-high heat. Sear the chicken for about 6 minutes on the first side without moving it, until a golden crust forms.",
-   "Flip and cook for 5 to 7 minutes more, until the thickest part reaches 74°C (165°F). Move the chicken to a warm plate to rest; this resting time is not optional.",
+   "Flip and cook for 5 to 7 minutes more, until the thickest part reaches 74°C (165°F). Move the chicken to a warm plate and rest for 5 minutes; this resting time is not optional.",
    "Melt the butter in the same pan, add the garlic for 30 seconds, then pour in the stock and mustard, scraping up the browned bits from the base.",
    "Simmer for about 3 minutes until slightly reduced, then stir in the lemon juice and any juices from the resting chicken.",
    "Slice the chicken, spoon the sauce over, scatter with parsley and serve immediately."
@@ -576,7 +610,7 @@
   "tips": [
    "Even thickness is the whole trick; a tapered breast always overcooks at the thin end.",
    "Leave the chicken alone while it sears so the crust can form.",
-   "The browned bits in the pan are flavour, so scrape them into the sauce."
+   "The browned bits in the pan are flavor, so scrape them into the sauce."
   ],
   "commonMistakes": [
    "Cooking cold chicken straight from the fridge, which sears unevenly.",
@@ -584,8 +618,8 @@
    "Boiling the sauce hard until the butter splits."
   ],
   "substitutions": [
-   "Swap Dijon for wholegrain mustard for a milder sauce.",
-   "Use lime juice and coriander instead of lemon and parsley.",
+   "Swap Dijon for whole-grain mustard for a milder sauce.",
+   "Use lime juice and cilantro instead of lemon and parsley.",
    "Chicken thighs work too; allow a few extra minutes."
   ],
   "storage": [
@@ -603,7 +637,41 @@
    "sodium": "690 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Juicy boneless chicken breast does not need a marinade, a brine, or an hour in the oven. It needs even thickness and a hot pan. Pounding the thick end level means the whole breast cooks at the same rate, so you get a golden crust outside without drying out the thin end. This version is ready in 28 minutes for 4 servings, and the garlic, Dijon, and lemon pan sauce is made in the same skillet while the chicken rests, picking up all the browned flavor left behind. Serve it sliced over rice, mashed potatoes, or a simple salad for an easy high-protein weeknight dinner.",
+  "whyTitle": "Why this method keeps chicken breast juicy",
+  "whyText": "Chicken breast dries out when one part is done long before the rest. Leveling the thickness fixes that before the pan is even hot. Leaving the chicken alone for the first 6 minutes builds the golden crust, and resting it for 5 minutes lets the juices settle back through the meat. The sauce matters too: stock loosens the browned bits, mustard gives it body, and lemon at the end keeps it bright. Spoon it over the sliced chicken so every bite gets some.",
+  "faqs": [
+   {
+    "q": "How do I know the chicken is cooked through?",
+    "a": "The thickest part should reach 74°C (165°F) on an instant-read thermometer, and the juices should run clear. Check before resting, then leave the chicken for 5 minutes so the juices settle before slicing and serving."
+   },
+   {
+    "q": "Why pound the chicken first?",
+    "a": "An uneven breast overcooks at the thin end while the thick end finishes cooking. Pounding the thick end to an even thickness, about 2 cm (3/4 inch), is the single biggest step toward juicy, evenly cooked results."
+   },
+   {
+    "q": "Can I use chicken thighs instead?",
+    "a": "Yes. Boneless chicken thighs work well with the same seasoning and pan sauce. Allow a few extra minutes in the pan and cook them until the thickest part reaches 74°C (165°F), then rest before slicing."
+   },
+   {
+    "q": "Can I make the sauce without mustard?",
+    "a": "Leave the Dijon mustard out and add extra lemon juice to taste at the end. The sauce will be thinner and brighter, but the butter, garlic, chicken stock and browned pan bits still give it plenty of flavor."
+   },
+   {
+    "q": "How do I store and reheat leftovers?",
+    "a": "Refrigerate leftover chicken in its sauce for up to 3 days, or freeze sliced chicken in the sauce for up to 2 months. Reheat gently in a covered pan over low heat until just hot through."
+   }
+  ],
+  "imageAlt": "Sliced juicy boneless chicken breast with garlic lemon pan sauce and parsley",
+  "relatedIds": [
+   "air-fryer-chicken-tenders",
+   "marry-me-chicken-pasta",
+   "creamy-chicken-pasta",
+   "classic-chicken-noodle-soup",
+   "slow-cooker-creamy-ranch-chicken",
+   "easy-chicken-pot-pie"
+  ]
  },
  {
   "id": "chicken-sausage-and-peppers",
@@ -1631,7 +1699,7 @@
  {
   "id": "classic-chicken-noodle-soup",
   "slug": "classic-chicken-noodle-soup",
-  "title": "Classic Chicken Noodle Soup",
+  "title": "How to Make Classic Chicken Noodle Soup (55 Minutes)",
   "status": "draft",
   "category": "Soup",
   "tags": [
@@ -1652,7 +1720,7 @@
    "cold weather recipe"
   ],
   "image": "assets/images/recipes/classic-chicken-noodle-soup-generated.svg",
-  "description": "A clear golden broth with tender shredded chicken, sweet carrots, celery and soft egg noodles, finished with lemon and parsley.",
+  "description": "Classic stovetop chicken noodle soup with clear golden broth, shredded thighs, carrots, celery and egg noodles. Ready in 55 minutes and serves 6.",
   "prepTime": "PT15M",
   "cookTime": "PT40M",
   "totalTime": "PT55M",
@@ -1668,7 +1736,7 @@
    "3 carrots, sliced",
    "3 celery stalks, sliced",
    "4 garlic cloves, minced",
-   "1.8 litres (7 1/2 cups) chicken stock",
+   "1.8 liters (7 1/2 cups) chicken stock",
    "2 bay leaves",
    "1 teaspoon dried thyme",
    "180 g (6 oz) egg noodles",
@@ -1713,6 +1781,40 @@
    "sodium": "760 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "This classic chicken noodle soup is the stovetop version: onion, carrots, and celery soften in olive oil first, then boneless chicken thighs simmer gently in stock with bay leaves and thyme for 18 to 20 minutes. With 15 minutes of prep and 40 minutes of cooking, it serves 6 in 55 minutes total. Shredding the thighs and returning them to the clear golden broth keeps every spoonful meaty, while egg noodles go in only for the final 6 to 8 minutes. Lemon juice and parsley at the end brighten the broth without making it taste lemony.",
+  "whyTitle": "Why a gentle stovetop simmer matters",
+  "whyText": "Keeping this soup at a gentle simmer rather than a rolling boil protects both the broth and the chicken. A hard boil can cloud the stock and toughen the meat, while steady, quiet heat lets the thighs become tender enough to shred and gives the carrots and celery time to sweeten the broth. Adding noodles near the end, then seasoning with lemon and parsley, keeps their texture soft but distinct and the flavor clear.",
+  "faqs": [
+   {
+    "q": "How long do the chicken thighs need to simmer?",
+    "a": "Simmer the thighs gently for 18 to 20 minutes, until tender and cooked through to 165°F (74°C) at the thickest part. Then lift them out, shred into bite-size pieces, and return them to the broth."
+   },
+   {
+    "q": "Can I use chicken breast in this soup?",
+    "a": "Yes, chicken breast works, but check it a few minutes earlier than thighs so it stays juicy. It is done at 165°F (74°C); shred it and return it to the pot before adding noodles."
+   },
+   {
+    "q": "When should the egg noodles go in?",
+    "a": "Add the egg noodles after shredding and returning the chicken, then simmer for 6 to 8 minutes until just tender. Adding them earlier lets them swell, soften too much, and absorb excess broth."
+   },
+   {
+    "q": "How do I store chicken noodle soup?",
+    "a": "Refrigerate the soup for up to 3 days and add a splash of stock when reheating, since noodles absorb liquid. Reheat gently until steaming hot throughout rather than boiling it hard."
+   },
+   {
+    "q": "Can I freeze classic chicken noodle soup?",
+    "a": "Freeze the soup without noodles for up to 3 months for the best texture. Thaw, reheat until steaming hot, and cook fresh egg noodles in the broth for 6 to 8 minutes before serving."
+   }
+  ],
+  "imageAlt": "Bowl of classic chicken noodle soup with clear broth, shredded chicken, carrots, celery and egg noodles",
+  "relatedIds": [
+   "slow-cooker-chicken-soup",
+   "chicken-and-dumpling-soup",
+   "easy-chicken-pot-pie",
+   "juicy-boneless-chicken-breast",
+   "air-fryer-chicken-tenders",
+   "creamy-chicken-pasta"
+  ]
  }
 ]

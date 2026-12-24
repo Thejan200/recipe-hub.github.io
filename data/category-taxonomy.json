@@ -33,7 +33,8 @@
         "Dessert",
         "Pasta",
         "Salad",
-        "Appetizer"
+        "Appetizer",
+        "Drinks"
       ]
     },
     {
@@ -220,6 +221,12 @@
       "label": "🎃 Scary Halloween Recipes",
       "description": "Playful Halloween party food with spooky shapes, bold colours, and practical step-by-step methods for sharing.",
       "icon": "🎃",
+      "showOnLanding": true
+    },
+    "Drinks": {
+      "label": "Drinks",
+      "description": "Festive punches, mocktails, hot drinks and party sips for every celebration.",
+      "icon": "🥤",
       "showOnLanding": true
     }
   },

@@ -956,7 +956,7 @@
  {
   "id": "slow-cooker-creamy-ranch-chicken",
   "slug": "slow-cooker-creamy-ranch-chicken",
-  "title": "Slow Cooker Creamy Ranch Chicken",
+  "title": "How to Make Slow Cooker Creamy Ranch Chicken (4 Hours 40 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -975,7 +975,7 @@
    "creamy slow cooker chicken"
   ],
   "image": "assets/images/recipes/slow-cooker-creamy-ranch-chicken-generated.svg",
-  "description": "Slow cooker ranch chicken with cream cheese, bacon and cheddar, shredded straight in the pot for rice, potatoes or warm rolls.",
+  "description": "Slow cooker creamy ranch chicken with cream cheese, cheddar and bacon, shredded in the pot for rice, potatoes or rolls. Serves 6 with 10 minutes of prep.",
   "prepTime": "PT10M",
   "cookTime": "PT4H30M",
   "totalTime": "PT4H40M",
@@ -989,9 +989,9 @@
    "40 g (about 1 1/2 packets) ranch seasoning mix",
    "225 g (8 oz) cream cheese, cubed",
    "120 ml (1/2 cup) chicken stock",
-   "150 g (1 1/2 cups) grated cheddar",
+   "150 g (1 1/2 cups) shredded cheddar",
    "100 g (3/4 cup) cooked bacon, crumbled",
-   "3 spring onions (scallions), sliced",
+   "3 scallions (green onions), sliced",
    "1/2 teaspoon black pepper",
    "Cooked rice, mashed potatoes or warm rolls, to serve"
   ],
@@ -1000,8 +1000,8 @@
    "Pour the chicken stock around the chicken, not over it, so the seasoning stays put, then dot the cream cheese cubes over the top.",
    "Cover and cook on low for 4 1/2 hours or on high for 2 1/2 hours, until the chicken shreds easily with a fork and reads at least 74°C (165°F) in the thickest part.",
    "Shred the chicken directly in the pot with two forks, then stir well until the cream cheese melts completely into a smooth, creamy sauce coating every strand.",
-   "Stir in the grated cheddar and half the crumbled bacon, cover again, and leave for 5 minutes until the cheese has melted through.",
-   "Serve spooned over rice, mashed potatoes or into warm rolls, topped with the remaining bacon and the sliced spring onions."
+   "Stir in the shredded cheddar and half the crumbled bacon, cover again, and leave for 5 minutes until the cheese has melted through.",
+   "Serve spooned over rice, mashed potatoes or into warm rolls, topped with the remaining bacon and the sliced scallions."
   ],
   "tips": [
    "Pour the stock around the chicken so the ranch seasoning stays on the meat.",
@@ -1033,7 +1033,41 @@
    "sodium": "1180 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Slow cooker creamy ranch chicken is a hands-off dinner built from chicken, ranch seasoning, cream cheese and chicken stock. Everything goes into the slow cooker in layers, then cooks on low for 4 1/2 hours or on high for 2 1/2 hours until the chicken shreds easily with a fork. The cream cheese melts into the cooking liquid as you stir, making a smooth sauce without a separate pan. Cheddar and crumbled bacon finish the dish, with scallions on top. It serves 6 after about 10 minutes of prep and can be spooned over rice, mashed potatoes or warm rolls.",
+  "whyTitle": "Why shredding in the pot matters",
+  "whyText": "Shredding the chicken directly in the slow cooker keeps every strand in contact with the warm cream cheese sauce, so the meat absorbs flavor instead of drying out on a board. Pouring the stock around the chicken, rather than over it, leaves the ranch seasoning where it was sprinkled. Adding the cheddar only at the end lets it melt smoothly into the finished sauce, and covering the pot for 5 minutes gives the cheese time to blend through.",
+  "faqs": [
+   {
+    "q": "Should I use chicken breast or chicken thigh?",
+    "a": "Either works in this recipe, using 900 g (2 lb) of boneless chicken. Thigh gives a richer result and forgives extra cooking time, while breast shreds into leaner strands once it reaches at least 74°C (165°F)."
+   },
+   {
+    "q": "How long does ranch chicken cook in the slow cooker?",
+    "a": "Cook it covered on low for 4 1/2 hours or on high for 2 1/2 hours. The chicken is ready to shred when it pulls apart easily with a fork and reads at least 74°C (165°F)."
+   },
+   {
+    "q": "What can I serve with creamy ranch chicken?",
+    "a": "Spoon it over cooked rice or mashed potatoes, or pile it into warm rolls. Finish each serving with the remaining crumbled bacon and sliced scallions so the creamy chicken has a salty, fresh topping."
+   },
+   {
+    "q": "Can I use a different cheese instead of cheddar?",
+    "a": "Yes. Swap the shredded cheddar for Monterey Jack or a Mexican cheese blend in the same amount. Stir it in after shredding, cover the slow cooker and leave it for 5 minutes until melted through."
+   },
+   {
+    "q": "How do I store, freeze and reheat leftovers?",
+    "a": "Refrigerate leftovers in a sealed container for up to 4 days, or freeze portions for up to 3 months and thaw overnight. Reheat gently in a covered pan with a splash of stock until hot throughout."
+   }
+  ],
+  "imageAlt": "Slow cooker creamy ranch chicken shredded in cheese sauce with bacon and sliced scallions",
+  "relatedIds": [
+   "easy-slow-cooker-buffalo-chicken-dip",
+   "slow-cooker-chicken-soup",
+   "slow-cooker-christmas-ham",
+   "easy-chicken-pot-pie",
+   "juicy-boneless-chicken-breast",
+   "creamy-chicken-pasta"
+  ]
  },
  {
   "id": "mexican-shredded-chicken",
@@ -1209,7 +1243,7 @@
  {
   "id": "air-fryer-crispy-chicken-drumsticks",
   "slug": "air-fryer-crispy-chicken-drumsticks",
-  "title": "Air Fryer Crispy Chicken Drumsticks",
+  "title": "How to Make Air Fryer Crispy Chicken Drumsticks (1 Hour 42 Minutes)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -1228,7 +1262,7 @@
    "air fryer chicken with ranch"
   ],
   "image": "assets/images/recipes/air-fryer-crispy-chicken-drumsticks-generated.svg",
-  "description": "Buttermilk-marinated chicken drumsticks in a crunchy spiced coating, crisped in the air fryer and served with ranch dressing and celery.",
+  "description": "Air fryer crispy chicken drumsticks marinated in buttermilk and hot sauce, coated in spiced flour and served with ranch and celery. Serves 4 in 1 hour 42 minutes.",
   "prepTime": "PT16M",
   "cookTime": "PT26M",
   "totalTime": "PT1H42M",
@@ -1241,7 +1275,7 @@
    "8 chicken drumsticks, about 1 kg (2 lb 4 oz)",
    "250 ml (1 cup) buttermilk",
    "1 tablespoon hot sauce",
-   "140 g (1 cup plus 2 tablespoons) plain flour (all-purpose flour)",
+   "140 g (1 cup plus 2 tablespoons) all-purpose flour",
    "50 g (1/3 cup plus 1 tablespoon) cornstarch",
    "2 teaspoons smoked paprika",
    "1 teaspoon garlic powder",
@@ -1252,7 +1286,7 @@
    "Ranch dressing and celery sticks, to serve"
   ],
   "instructions": [
-   "Whisk the buttermilk and hot sauce in a large bowl, add the drumsticks and turn them until coated. Cover and marinate in the fridge for at least 1 hour.",
+   "Whisk the buttermilk and hot sauce in a large bowl, add the drumsticks and turn them until coated. Cover and marinate in the refrigerator for at least 1 hour.",
    "Stir the flour, cornstarch, smoked paprika, garlic powder, onion powder, salt and pepper together in a wide shallow dish.",
    "Lift each drumstick from the marinade, let the excess drip off, and dredge firmly in the flour mixture, pressing the coating on all over.",
    "Rest the coated drumsticks on a rack for 10 minutes while you preheat the air fryer to 200°C (400°F). The rest helps the coating set so it stays crisp.",
@@ -1268,7 +1302,7 @@
   "commonMistakes": [
    "Crowding the basket, which steams the coating soft instead of crisping it.",
    "Skipping the oil spray and ending up with pale, floury patches.",
-   "Judging doneness by the coating colour instead of checking 74°C (165°F)."
+   "Judging doneness by the coating color instead of checking 74°C (165°F)."
   ],
   "substitutions": [
    "Use chicken thighs and add 2 to 3 minutes to the cooking time.",
@@ -1290,7 +1324,41 @@
    "sodium": "920 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Air fryer crispy chicken drumsticks start with a buttermilk and hot sauce marinade that seasons the meat before it ever meets the coating. After at least 1 hour in the refrigerator, each drumstick is dredged in flour and cornstarch with smoked paprika, garlic powder and onion powder, then rested so the crust can set. A generous spray of oil and space between the pieces help the hot air crisp every side at 200°C (400°F). The recipe makes 8 drumsticks for 4 servings in about 1 hour 42 minutes, including marinating, and is served with ranch dressing and celery sticks.",
+  "whyTitle": "Why the coating stays crisp",
+  "whyText": "Cornstarch mixed with the flour lightens the coating, while pressing the mixture firmly onto each drumstick helps it cling instead of falling away in the basket. Resting the coated chicken for 10 minutes gives the flour time to hydrate and set. Oil spray is equally important: it browns the surface and covers dry flour patches that would otherwise stay pale. Cooking in a single layer, in two batches if needed, keeps the drumsticks crisping rather than steaming.",
+  "faqs": [
+   {
+    "q": "How long should the drumsticks marinate?",
+    "a": "Marinate the drumsticks in the buttermilk and hot sauce for at least 1 hour in the refrigerator. Turn them until coated before covering the bowl, then let the excess marinade drip off before dredging each piece."
+   },
+   {
+    "q": "How do I know the drumsticks are cooked through?",
+    "a": "The coating should be deep golden and crisp, and the thickest part of the chicken should read 74°C (165°F) on a thermometer inserted away from the bone. Rest the drumsticks for 5 minutes before serving."
+   },
+   {
+    "q": "Can I use chicken thighs instead of drumsticks?",
+    "a": "Yes. Chicken thighs can replace the drumsticks using the same marinade and coating. Add 2 to 3 minutes to the cooking time and check that the thickest part reaches 74°C (165°F) before resting and serving."
+   },
+   {
+    "q": "What can I use instead of buttermilk?",
+    "a": "Replace the buttermilk with plain yogurt thinned with a splash of milk. Whisk it with the hot sauce, coat the drumsticks well and marinate for at least 1 hour before dredging them in the seasoned flour mixture."
+   },
+   {
+    "q": "How do I reheat leftover drumsticks so they crisp again?",
+    "a": "Refrigerate leftovers in a sealed container for up to 3 days. Re-crisp them in the air fryer at 190°C (375°F) for 5 to 6 minutes, until the coating is crisp again and the chicken is hot throughout."
+   }
+  ],
+  "imageAlt": "Crispy golden air fryer chicken drumsticks with spiced coating, ranch dressing and celery sticks",
+  "relatedIds": [
+   "air-fryer-chicken-tenders",
+   "juicy-boneless-chicken-breast",
+   "easy-slow-cooker-buffalo-chicken-dip",
+   "easy-chicken-pot-pie",
+   "slow-cooker-creamy-ranch-chicken",
+   "charcuterie-gingerbread-house"
+  ]
  },
  {
   "id": "baked-parmesan-chicken-tenders",
@@ -1555,7 +1623,7 @@
  {
   "id": "easy-slow-cooker-buffalo-chicken-dip",
   "slug": "easy-slow-cooker-buffalo-chicken-dip",
-  "title": "Easy Slow Cooker Buffalo Chicken Dip",
+  "title": "How to Make Easy Slow Cooker Buffalo Chicken Dip (2 Hours 25 Minutes)",
   "status": "draft",
   "category": "Appetizer",
   "tags": [
@@ -1574,7 +1642,7 @@
    "buffalo dip with ranch and cheddar"
   ],
   "image": "assets/images/recipes/easy-slow-cooker-buffalo-chicken-dip-generated.svg",
-  "description": "Everything goes into the slow cooker and two hours later this buffalo chicken dip is hot, creamy and ready to scoop with chips and vegetables.",
+  "description": "Easy slow cooker buffalo chicken dip with ranch, cheddar and mozzarella, hot and creamy in about 2 hours 25 minutes for game day and parties.",
   "prepTime": "PT10M",
   "cookTime": "PT2H15M",
   "totalTime": "PT2H25M",
@@ -1591,7 +1659,7 @@
    "150 g (1 1/2 cups) grated cheddar",
    "80 g (3/4 cup) grated mozzarella",
    "1 teaspoon garlic powder",
-   "3 spring onions (scallions), sliced",
+   "3 scallions (green onions), sliced",
    "Tortilla chips, carrot sticks and celery sticks, to serve"
   ],
   "instructions": [
@@ -1600,7 +1668,7 @@
    "Shred the chicken directly in the pot with two forks, then stir well until the cream cheese melts completely into the sauce and every strand is coated.",
    "Stir in the grated cheddar, mozzarella and garlic powder, cover again, and cook for 15 minutes more until the cheese has melted through.",
    "Switch the slow cooker to warm for serving and give the dip one final stir so it is glossy and even.",
-   "Scatter over the spring onions and serve straight from the pot with tortilla chips, carrot sticks and celery sticks."
+   "Scatter over the scallions and serve straight from the pot with tortilla chips, carrot sticks and celery sticks."
   ],
   "tips": [
    "Shred the chicken in the pot so it soaks the sauce back up as you stir.",
@@ -1632,6 +1700,40 @@
    "sodium": "1020 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "This easy slow cooker buffalo chicken dip is made for game days, potlucks, and holiday snack tables where a hot, scoopable appetizer needs to hold well. It serves 10 and takes about 2 hours 25 minutes, with only 10 minutes of prep before the slow cooker does the work. Chicken breast cooks low and slow with cream cheese, buffalo hot sauce, and ranch dressing until it shreds easily with two forks. Cheddar and mozzarella melt through at the end, then scallions go on top and the dip is served straight from the warm pot with chips and vegetables.",
+  "whyTitle": "Why the Slow Cooker Method Works",
+  "whyText": "Cooking the chicken directly in the buffalo sauce and ranch lets it absorb flavor while it becomes tender enough to shred. Cubed cream cheese melts evenly into the sauce without lumps, coating every strand of chicken. Adding the cheddar and mozzarella after shredding gives a smooth, glossy finish instead of an oily top. Keeping the cooker on warm for serving holds the dip at a scoopable texture for hours during a party.",
+  "faqs": [
+   {
+    "a": "Cook on low for 2 hours, until the chicken shreds easily with a fork and reads at least 165°F in the thickest part. Then shred it in the pot and stir until the cream cheese melts completely into the sauce.",
+    "q": "How do I know the chicken is cooked through?"
+   },
+   {
+    "a": "Yes. Boneless chicken thighs make a richer dip and shred just as easily after slow cooking. Keep the same cream cheese, buffalo hot sauce, ranch dressing, and cheese amounts, and check that the chicken reaches 165°F before shredding.",
+    "q": "Can I use chicken thighs instead of breast?"
+   },
+   {
+    "a": "Tortilla chips, carrot sticks, and celery sticks are the serving choices in the recipe. The cool, crunchy vegetables balance the hot buffalo sauce and creamy cheese, while sturdy chips hold up well for scooping the shredded chicken dip.",
+    "q": "What can I serve with buffalo chicken dip?"
+   },
+   {
+    "a": "Refrigerate leftovers in a sealed container for up to 3 days. Reheat in the slow cooker on low or in a covered pan until bubbling hot, stirring well so the cheese and sauce return to a smooth, scoopable texture.",
+    "q": "How long do leftovers keep in the fridge?"
+   },
+   {
+    "a": "Yes. Freeze portions for up to 2 months and thaw them overnight in the refrigerator before reheating. Warm the dip until bubbling hot, stir well, and add fresh sliced scallions on top before serving with chips and vegetables.",
+    "q": "Can I freeze buffalo chicken dip?"
+   }
+  ],
+  "imageAlt": "Creamy slow cooker buffalo chicken dip topped with sliced scallions and served with tortilla chips, carrots and celery",
+  "relatedIds": [
+   "spinach-artichoke-dip",
+   "cocktail-meatballs",
+   "christmas-tree-pull-apart-bread",
+   "charcuterie-gingerbread-house",
+   "cranberry-brie-bites",
+   "baked-brie-with-honey"
+  ]
  }
 ]

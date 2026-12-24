@@ -619,7 +619,7 @@
  {
   "id": "easy-chicken-pot-pie",
   "slug": "easy-chicken-pot-pie",
-  "title": "Easy Chicken Pot Pie",
+  "title": "How to Make Easy Chicken Pot Pie (1 Hour)",
   "status": "draft",
   "category": "Chicken",
   "tags": [
@@ -639,7 +639,7 @@
    "cozy chicken dinner"
   ],
   "image": "assets/images/recipes/easy-chicken-pot-pie-generated.svg",
-  "description": "Flaky pastry over a creamy filling of chicken, peas, carrots and herbs — the coziest way to turn leftover chicken into a celebration.",
+  "description": "Easy chicken pot pie with flaky puff pastry over creamy chicken, peas, carrots and thyme. Ready in 1 hour and serves 6, perfect for leftover chicken.",
   "prepTime": "PT25M",
   "cookTime": "PT35M",
   "totalTime": "PT1H",
@@ -649,14 +649,14 @@
   "course": "Main Course",
   "difficulty": "Easy",
   "ingredients": [
-   "1 sheet ready-rolled puff pastry",
+   "1 sheet puff pastry",
    "600 g (1 1/3 lb) cooked chicken, cubed",
    "50 g (3 1/2 tablespoons) butter",
    "1 onion, diced",
    "2 carrots, diced",
    "2 celery stalks, diced",
    "3 garlic cloves, minced",
-   "50 g (1/3 cup) plain flour",
+   "50 g (1/3 cup) all-purpose flour",
    "600 ml (2 1/2 cups) chicken stock",
    "150 ml (2/3 cup) milk or cream",
    "150 g (1 cup) frozen peas",
@@ -669,7 +669,7 @@
    "Heat the oven to 200°C (400°F). Melt the butter in a large pan over medium heat and cook the onion, carrots and celery for about 7 minutes, stirring now and then, until softened and sweet.",
    "Add the garlic and flour and cook for 1 minute, stirring, so the flour loses its raw taste. Gradually whisk in the chicken stock and milk or cream, a little at a time, until the sauce is smooth with no lumps.",
    "Simmer for 4 minutes, stirring, until the sauce thickens enough to coat the vegetables. Stir in the cubed chicken, frozen peas, thyme, salt and black pepper, and taste for seasoning.",
-   "Spoon the hot filling into a pie dish and level the top. Lay the puff pastry over it, trim the excess, crimp the edges to the rim of the dish and cut a small steam vent in the centre.",
+   "Spoon the hot filling into a pie dish and level the top. Lay the puff pastry over it, trim the excess, crimp the edges to the rim of the dish and cut a small steam vent in the center.",
    "Brush the pastry all over with beaten egg for a deep golden shine, then bake for 25 to 30 minutes until the pastry is puffed, crisp and richly golden and the filling is bubbling at the edges.",
    "Rest the pie for 10 minutes before serving so the filling sets slightly and slices spoon out neatly. Scatter with chopped parsley at the table."
   ],
@@ -703,7 +703,41 @@
    "sodium": "680 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Easy chicken pot pie turns cooked chicken into a warm, spoonable dinner under a crisp puff pastry lid. The filling starts with onion, carrots and celery softened in butter, then flour, chicken stock and milk or cream make a smooth sauce that coats every piece of chicken. Frozen peas and thyme go in at the end, so the vegetables keep their color and the herbs stay fresh tasting. It serves 6 and takes about 1 hour from start to finish, including 25 to 30 minutes in the oven. Use rotisserie chicken or leftover roast chicken, then rest the baked pie for 10 minutes before serving with chopped parsley.",
+  "whyTitle": "Why this chicken pot pie works",
+  "whyText": "The sauce is built in the same pan as the vegetables, so the flour cooks briefly before the stock and milk or cream are whisked in gradually. That order helps prevent lumps and gives the filling enough body to sit under the pastry without turning watery. Hot filling under cold puff pastry also helps the underside cook through, while the egg wash encourages a deep golden top. A small steam vent lets excess moisture escape as the pie bakes.",
+  "faqs": [
+   {
+    "q": "Can I use rotisserie chicken for this pot pie?",
+    "a": "Yes. Rotisserie chicken is ideal, and leftover roast chicken works just as well. You need 600 g, about 1 1/3 lb, of cooked chicken cut into cubes before it is stirred into the hot sauce."
+   },
+   {
+    "q": "Can I make the filling ahead of time?",
+    "a": "Yes. Make the filling a day ahead and chill it, covered, in the refrigerator. When you are ready to bake, add the cold puff pastry, brush it with beaten egg and bake until golden and bubbling."
+   },
+   {
+    "q": "What can I use instead of frozen peas?",
+    "a": "Swap the peas for the same amount of sweet corn or chopped green beans. Add them with the cooked chicken and thyme so they heat through in the sauce without needing a separate cooking step."
+   },
+   {
+    "q": "How do I store and reheat leftover pot pie?",
+    "a": "Refrigerate leftovers, covered, for up to 3 days. Reheat in the oven at 180°C (350°F) until the pastry crisps again and the filling is bubbling, rather than using a microwave that softens the pastry."
+   },
+   {
+    "q": "Can I use a different pastry for the lid?",
+    "a": "Yes. Shortcrust pastry can replace the puff pastry for a more traditional, sturdy lid. Keep it cold until it goes over the hot filling, cut a steam vent and brush it with beaten egg before baking."
+   }
+  ],
+  "imageAlt": "Golden puff pastry chicken pot pie with creamy chicken, peas and carrots, garnished with parsley",
+  "relatedIds": [
+   "chicken-and-dumpling-soup",
+   "slow-cooker-creamy-ranch-chicken",
+   "juicy-boneless-chicken-breast",
+   "classic-chicken-noodle-soup",
+   "slow-cooker-chicken-soup",
+   "creamy-chicken-pasta"
+  ]
  },
  {
   "id": "lemon-chicken",
@@ -795,7 +829,7 @@
  {
   "id": "creamy-chicken-pasta",
   "slug": "creamy-chicken-pasta",
-  "title": "Creamy Chicken Pasta",
+  "title": "How to Make Creamy Chicken Pasta (34 Minutes)",
   "status": "draft",
   "category": "Pasta",
   "tags": [
@@ -815,7 +849,7 @@
    "family pasta dinner"
   ],
   "image": "assets/images/recipes/creamy-chicken-pasta-generated.svg",
-  "description": "Silky garlic-Parmesan sauce clings to every twist of pasta, with juicy chicken and sweet peas for a weeknight favourite.",
+  "description": "Creamy chicken pasta in a silky garlic-Parmesan sauce with sweet peas and basil, ready in 34 minutes for 4. A simple weeknight penne or fusilli dinner.",
   "prepTime": "PT12M",
   "cookTime": "PT22M",
   "totalTime": "PT34M",
@@ -833,7 +867,7 @@
    "3 garlic cloves, minced",
    "1 small onion, diced",
    "250 ml (1 cup) chicken stock",
-   "200 ml (3/4 cup) double cream",
+   "200 ml (3/4 cup) heavy cream",
    "60 g (2/3 cup) grated Parmesan, plus extra to serve",
    "120 g (3/4 cup) frozen peas",
    "Salt and black pepper",
@@ -842,14 +876,14 @@
   "instructions": [
    "Cook the pasta in well-salted boiling water until just al dente, then reserve 250 ml (1 cup) of the pasta water before draining — that starchy water is what makes the sauce silky.",
    "Season the sliced chicken with the smoked paprika, Italian herbs, salt and black pepper. Heat the olive oil in a large pan over medium-high heat and sear the chicken for 6 to 8 minutes, turning now and then, until golden and cooked through to 74°C (165°F). Set it aside.",
-   "In the same pan, cook the onion for 4 minutes until soft, add the garlic for 30 seconds, then pour in the chicken stock and double cream. Simmer gently for 4 minutes until the sauce starts to thicken.",
+   "In the same pan, cook the onion for 4 minutes until soft, add the garlic for 30 seconds, then pour in the chicken stock and heavy cream. Simmer gently for 4 minutes until the sauce starts to thicken.",
    "Stir in the Parmesan until it melts into the sauce, then add the frozen peas and return the chicken with any juices.",
    "Toss everything with the drained pasta, adding splashes of the reserved pasta water until the sauce turns glossy and clings to every piece.",
    "Rest for 2 minutes so the sauce settles onto the pasta, then scatter with fresh basil and extra Parmesan and serve."
   ],
   "tips": [
    "Pasta water is not optional — its starch turns cream and cheese into a sauce that clings.",
-   "Sear the chicken in the same pan you build the sauce in, so none of the flavour is wasted.",
+   "Sear the chicken in the same pan you build the sauce in, so none of the flavor is wasted.",
    "Pull the pasta a minute early; it finishes cooking as it tosses in the hot sauce."
   ],
   "commonMistakes": [
@@ -877,7 +911,41 @@
    "sodium": "700 mg"
   },
   "datePublished": "2026-12-18",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "This creamy chicken pasta keeps the sauce simple and focused: garlic, Parmesan, chicken stock, and heavy cream, with sweet frozen peas and basil rather than sun-dried tomatoes or spinach. It serves 4 in 34 minutes, with 12 minutes of prep and 22 minutes of cooking. Sliced chicken breast seasoned with smoked paprika and Italian herbs sears in the same pan used for the sauce, so the browned bits flavor every bite. Penne or fusilli is tossed with splashes of reserved pasta water until the sauce turns glossy, then rested for 2 minutes so it settles onto the pasta.",
+  "whyTitle": "How pasta water makes the sauce silky",
+  "whyText": "Cream and Parmesan alone can sit heavily on pasta or turn slightly grainy, but reserved pasta water changes the texture. Its starch helps the stock, heavy cream, and melted cheese emulsify into a glossy sauce that clings to penne ridges and fusilli twists. Adding the water gradually lets you stop at the right consistency, and pulling the pasta a minute early means it finishes in the sauce without going soft.",
+  "faqs": [
+   {
+    "q": "How do I know the sliced chicken is done?",
+    "a": "Sear the chicken for 6 to 8 minutes, turning now and then, until golden and cooked through to 165°F (74°C). Set it aside while you build the sauce, then return it with any juices."
+   },
+   {
+    "q": "Which pasta shape works best here?",
+    "a": "Penne or fusilli are written for this recipe because both hold the garlic-Parmesan sauce well. Rigatoni or fettuccine can also work; cook until just al dente and reserve pasta water before draining."
+   },
+   {
+    "q": "Can I use chicken thigh instead of breast?",
+    "a": "Yes, sliced boneless chicken thigh gives extra juiciness. Season and sear it the same way, checking the thickest piece reaches 165°F (74°C) before you make the cream sauce."
+   },
+   {
+    "q": "What vegetables can I add to creamy chicken pasta?",
+    "a": "The recipe includes frozen peas for sweetness and color. Baby spinach can be stirred in with the peas for a greener version; let it just wilt before tossing everything with the pasta."
+   },
+   {
+    "q": "How do I reheat leftover creamy pasta?",
+    "a": "Refrigerate leftovers for up to 3 days. Reheat gently with a splash of milk or stock, stirring until hot and glossy again; extra reserved pasta water also helps loosen the sauce."
+   }
+  ],
+  "imageAlt": "Creamy garlic-Parmesan chicken pasta with penne, sliced chicken, peas, basil and grated Parmesan",
+  "relatedIds": [
+   "marry-me-chicken-pasta",
+   "air-fryer-chicken-tenders",
+   "juicy-boneless-chicken-breast",
+   "slow-cooker-creamy-ranch-chicken",
+   "easy-chicken-pot-pie",
+   "classic-chicken-noodle-soup"
+  ]
  },
  {
   "id": "herb-butter-chicken-breast",
