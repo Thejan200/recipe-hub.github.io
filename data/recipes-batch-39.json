@@ -2,7 +2,7 @@
  {
   "id": "peanut-butter-buckeyes",
   "slug": "peanut-butter-buckeyes",
-  "title": "How to Make Peanut Butter Buckeyes",
+  "title": "How to Make Peanut Butter Buckeyes (1 Hour 10 Minutes)",
   "status": "draft",
   "category": "Dessert",
   "tags": [
@@ -24,7 +24,7 @@
    "chocolate dipped peanut butter balls"
   ],
   "image": "assets/images/recipes/peanut-butter-buckeyes-generated.svg",
-  "description": "Creamy peanut butter centres dipped in chocolate with a little tan circle left showing on top, just like the Ohio nut they are named for.",
+  "description": "Peanut butter buckeyes with creamy centers dipped in semi-sweet chocolate, leaving a peanut butter circle. Ready in 1 hour 10 minutes, making 24 candies.",
   "prepTime": "PT30M",
   "cookTime": "PT10M",
   "totalTime": "PT1H10M",
@@ -36,39 +36,39 @@
   "ingredients": [
    "125 g (1/2 cup) creamy peanut butter, not natural style",
    "115 g (1/2 cup) butter, softened",
-   "240 g (2 cups) icing sugar, sifted",
+   "240 g (2 cups) powdered sugar, sifted",
    "1 teaspoon vanilla extract",
    "1/4 teaspoon fine salt",
    "255 g (1 1/2 cups) semi-sweet chocolate chips",
    "1 1/2 teaspoons coconut oil or vegetable shortening"
   ],
   "instructions": [
-   "Beat the peanut butter and butter together until completely smooth, then mix in the vanilla and salt. Add the icing sugar in two additions, mixing on low until a soft, rollable dough forms that holds together when squeezed.",
+   "Beat the peanut butter and butter together until completely smooth, then mix in the vanilla and salt. Add the powdered sugar in two additions, mixing on low until a soft, rollable dough forms that holds together when squeezed.",
    "Roll the mixture into 24 balls, about 2.5 cm (1 inch) across, and set them on a parchment-lined tray. Push a toothpick into the top of each ball.",
-   "Freeze the tray for at least 30 minutes. The centres need to be properly firm or they will slump and slide off the toothpick in the warm chocolate.",
+   "Freeze the tray for at least 30 minutes. The centers need to be properly firm or they will slump and slide off the toothpick in the warm chocolate.",
    "Melt the chocolate chips with the coconut oil in a heatproof bowl over barely simmering water, or in the microwave in 20-second bursts, stirring until glossy and fluid.",
    "Holding the toothpick, dip each frozen ball into the chocolate, leaving a small circle of peanut butter uncovered at the top. Let the excess drip back into the bowl, then return the buckeye to the tray.",
    "Chill for 15 minutes until the chocolate is set. Smooth over the toothpick hole with a fingertip warmed in hot water if you like a neat finish, then keep them cold until serving."
   ],
   "tips": [
    "Conventional creamy peanut butter holds its shape far better than natural peanut butter, which tends to separate.",
-   "Keep half the tray in the freezer while you dip the first half, so every centre stays firm.",
+   "Keep half the tray in the freezer while you dip the first half, so every center stays firm.",
    "A narrow, deep bowl of chocolate makes dipping easier than a wide, shallow one."
   ],
   "commonMistakes": [
-   "Dipping centres that are only chilled, not frozen, so they soften and fall into the chocolate.",
+   "Dipping centers that are only chilled, not frozen, so they soften and fall into the chocolate.",
    "Covering the whole ball in chocolate, which loses the buckeye look.",
    "Overheating the chocolate until it turns thick and dull instead of fluid and glossy."
   ],
   "substitutions": [
    "Use dark chocolate chips for a less sweet shell.",
    "Swap the coconut oil for a teaspoon of butter if that is what you have.",
-   "Roll the centres in finely chopped peanuts before dipping for extra crunch."
+   "Roll the centers in finely chopped peanuts before dipping for extra crunch."
   ],
   "storage": [
    "Store in an airtight container in the fridge for up to 2 weeks, layered with parchment.",
    "Freeze for up to 3 months and thaw in the fridge before serving.",
-   "Serve straight from the fridge so the centres stay firm and fudgy."
+   "Serve straight from the fridge so the centers stay firm and fudgy."
   ],
   "nutrition": {
    "calories": 150,
@@ -80,12 +80,46 @@
    "sodium": "85 mg"
   },
   "datePublished": "2026-12-21",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Creamy peanut butter and softened butter beat together until smooth, then vanilla, salt and powdered sugar turn the mixture into a soft dough that holds together when squeezed. Rolling it into 24 balls and freezing them on a tray is the step that makes dipping possible. A toothpick in each frozen ball acts as a handle, so the chocolate can cover everything except a small circle at the top. Melted chocolate chips with coconut oil stay fluid and glossy for dipping. After a short chill, the shell sets and the candies are kept cold until serving.",
+  "whyTitle": "Why freezing comes before dipping",
+  "whyText": "Room-temperature peanut butter centers would slump and slide off the toothpick in warm chocolate. At least 30 minutes in the freezer firms them enough to dip cleanly and keep their round shape. Leaving a small circle uncovered is what gives buckeyes their look. Smoothing the toothpick hole with a fingertip warmed in hot water gives a neater finish once the chocolate has set.",
+  "faqs": [
+   {
+    "q": "What peanut butter should I use?",
+    "a": "Use creamy peanut butter, not natural style, beaten with softened butter until completely smooth."
+   },
+   {
+    "q": "Why freeze the balls before dipping?",
+    "a": "Freeze them for at least 30 minutes so the centers stay firm and do not slump or slide off the toothpick in warm chocolate."
+   },
+   {
+    "q": "How is the chocolate melted?",
+    "a": "Melt the chips with coconut oil over barely simmering water, or in the microwave in 20-second bursts, stirring until glossy."
+   },
+   {
+    "q": "Can I use different chocolate?",
+    "a": "Dark chocolate chips give a less sweet shell. Butter can replace the coconut oil if needed."
+   },
+   {
+    "q": "How long do buckeyes keep?",
+    "a": "Store them layered with parchment in the refrigerator for up to 2 weeks, or freeze for up to 3 months."
+   }
+  ],
+  "imageAlt": "Peanut butter buckeyes with chocolate shells and small peanut butter circles on top",
+  "relatedIds": [
+   "peppermint-bark",
+   "snowball-cookies",
+   "gingerbread-crinkle-cookies",
+   "christmas-crack-saltine-toffee",
+   "white-chocolate-cranberry-cookies",
+   "stained-glass-cookies"
+  ]
  },
  {
   "id": "christmas-crack-saltine-toffee",
   "slug": "christmas-crack-saltine-toffee",
-  "title": "How to Make Christmas Crack Saltine Toffee",
+  "title": "How to Make Christmas Crack Saltine Toffee (1 Hour 20 Minutes)",
   "status": "draft",
   "category": "Dessert",
   "tags": [
@@ -107,7 +141,7 @@
    "christmas bark crackers"
   ],
   "image": "assets/images/recipes/christmas-crack-saltine-toffee-generated.svg",
-  "description": "Crisp saltines under a layer of buttery brown-sugar toffee and melted chocolate, broken into sweet-salty shards for the cookie tray.",
+  "description": "Make Christmas crack saltine toffee in 1 hour 20 minutes for 40 sweet-salty pieces with buttery brown-sugar toffee and a smooth chocolate top.",
   "prepTime": "PT10M",
   "cookTime": "PT10M",
   "totalTime": "PT1H20M",
@@ -125,7 +159,7 @@
    "Flaky sea salt, optional"
   ],
   "instructions": [
-   "Heat the oven to 175°C (350°F). Line a rimmed baking tray about 25 x 38 cm (10 x 15 inches) with foil or parchment and arrange the saltines in a single tight layer, salty side up, covering the base.",
+   "Heat the oven to 175°C (350°F). Line a rimmed baking sheet about 25 x 38 cm (10 x 15 inches) with foil or parchment and arrange the saltines in a single tight layer, salty side up, covering the base.",
    "Melt the butter and brown sugar in a medium saucepan over medium heat, stirring until the sugar dissolves. Bring it to a steady boil and cook for 3 minutes, stirring often, until thick, glossy and a shade darker. Hot toffee is unforgiving, so keep hands and sleeves clear.",
    "Pour the toffee over the crackers at once and spread it to the edges with a spatula, working quickly before it starts to set.",
    "Bake for 5 minutes, until the toffee is bubbling across the whole tray. Take it out and scatter the chocolate chips evenly over the hot surface.",
@@ -162,12 +196,46 @@
    "sodium": "110 mg"
   },
   "datePublished": "2026-12-21",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Saltine crackers may look plain, but they give this holiday candy its salty crunch and sturdy base. A quick butter and brown-sugar toffee is poured over the crackers, baked until bubbling, then covered with semi-sweet chocolate that melts from the heat of the tray. Sprinkles, chopped pecans, crushed candy canes, or flaky sea salt can finish the top while the chocolate is still wet. The hardest part is waiting for the slab to chill completely so it breaks into clean shards instead of bending or smearing. Serve the pieces on a cookie tray or pack them for gifting.",
+  "whyTitle": "Why the Chill Matters",
+  "whyText": "Boiling the butter and sugar for the full 3 minutes helps the mixture become toffee instead of a greasy, grainy layer. A tight single layer of crackers also prevents hot toffee from pooling on the foil and burning. After baking, the chocolate needs only 2 minutes on the hot surface before spreading. Cooling first at room temperature and then refrigerating for at least 40 minutes gives the finished candy a firm snap when broken.",
+  "faqs": [
+   {
+    "q": "How long does Christmas crack take to make?",
+    "a": "The total time is 1 hour 20 minutes, including 20 minutes of cooling at room temperature and at least 40 minutes in the refrigerator."
+   },
+   {
+    "q": "Why did my toffee turn out grainy?",
+    "a": "The butter and brown sugar may not have boiled long enough. Cook the mixture for 3 minutes, stirring often, until it looks thick, glossy, and slightly darker."
+   },
+   {
+    "q": "Can I use a different cracker?",
+    "a": "Yes. Graham crackers or pretzel thins can replace the saltines for a different crunch."
+   },
+   {
+    "q": "What chocolate works for the topping?",
+    "a": "The recipe uses semi-sweet chocolate chips, but milk, dark, or white chocolate can be substituted."
+   },
+   {
+    "q": "How should I store the finished pieces?",
+    "a": "Keep them in an airtight container at room temperature for up to 1 week, layered with parchment, or refrigerate for up to 2 weeks."
+   }
+  ],
+  "imageAlt": "Broken pieces of saltine cracker toffee topped with chocolate",
+  "relatedIds": [
+   "snowball-cookies",
+   "stained-glass-cookies",
+   "peppermint-cheesecake",
+   "peppermint-bark",
+   "grinch-cookies",
+   "gingerbread-cheesecake"
+  ]
  },
  {
   "id": "raspberry-almond-thumbprint-cookies",
   "slug": "raspberry-almond-thumbprint-cookies",
-  "title": "How to Make Raspberry Almond Thumbprint Cookies",
+  "title": "How to Make Raspberry Almond Thumbprint Cookies (1 Hour)",
   "status": "draft",
   "category": "Dessert",
   "tags": [
@@ -189,7 +257,7 @@
    "almond icing cookies"
   ],
   "image": "assets/images/recipes/raspberry-almond-thumbprint-cookies-generated.svg",
-  "description": "Buttery almond shortbread rolled in chopped almonds, filled with bright raspberry preserves and finished with a fine almond glaze.",
+  "description": "Raspberry almond thumbprint cookies with buttery shortbread, chopped almonds and almond glaze. Ready in 1 hour, this holiday batch makes 30 cookies to share.",
   "prepTime": "PT45M",
   "cookTime": "PT15M",
   "totalTime": "PT1H",
@@ -204,12 +272,12 @@
    "2 large eggs, separated",
    "3/4 teaspoon almond extract",
    "1/4 teaspoon vanilla extract",
-   "280 g (2 1/4 cups) plain flour",
+   "280 g (2 1/4 cups) all-purpose flour",
    "2 teaspoons cornstarch",
    "1/2 teaspoon fine salt",
    "170 g (1 1/2 cups) finely chopped almonds",
    "160 g (1/2 cup) raspberry preserves",
-   "120 g (1 cup) icing sugar, for the glaze",
+   "120 g (1 cup) powdered sugar, for the glaze",
    "1 teaspoon almond extract, for the glaze",
    "1 to 2 tablespoons milk or water, for the glaze"
   ],
@@ -218,8 +286,8 @@
    "Mix in the flour, cornstarch and salt on low speed until a soft dough forms. Cover and chill for at least 30 minutes so the balls roll cleanly and keep their shape.",
    "Heat the oven to 175°C (350°F) and line two trays with parchment. Roll the dough into 30 balls, about 2.5 cm (1 inch) across.",
    "Whisk the egg whites until just foamy. Dip each ball in egg white, then roll it in the chopped almonds, pressing gently so the nuts stick all over.",
-   "Set the balls on the trays and press a deep well into the centre of each with your thumb or the end of a wooden spoon, without pressing through the base. Spoon about 1/2 teaspoon of raspberry preserves into each well.",
-   "Bake for 13 to 15 minutes, until the edges are set and only lightly golden. Cool on the tray for 10 minutes, then whisk the icing sugar, almond extract and enough milk for a thin glaze and drizzle it over the cooled cookies."
+   "Set the balls on the trays and press a deep well into the center of each with your thumb or the end of a wooden spoon, without pressing through the base. Spoon about 1/2 teaspoon of raspberry preserves into each well.",
+   "Bake for 13 to 15 minutes, until the edges are set and only lightly golden. Cool on the tray for 10 minutes, then whisk the powdered sugar, almond extract and enough milk for a thin glaze and drizzle it over the cooled cookies."
   ],
   "tips": [
    "Chilling the dough stops the wells from spreading flat in the oven.",
@@ -233,7 +301,7 @@
   ],
   "substitutions": [
    "Use apricot, blackberry or strawberry preserves instead of raspberry.",
-   "Replace the almond extract with vanilla for a nut-free flavour, and roll in coarse sugar instead of almonds.",
+   "Replace the almond extract with vanilla for a nut-free flavor, and roll in coarse sugar instead of almonds.",
    "Leave off the glaze for a plainer cookie-tray look."
   ],
   "storage": [
@@ -251,12 +319,46 @@
    "sodium": "55 mg"
   },
   "datePublished": "2026-12-21",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "These cookies layer almond flavor in three places: extract in the dough, finely chopped almonds around each ball, and a thin almond glaze drizzled over the top. Butter and sugar are beaten until pale before egg yolks, almond extract and vanilla go in, then flour, cornstarch and salt form a soft dough. Chilling makes the dough easier to roll into 30 balls and helps the thumbprint wells keep their shape. Egg white helps the chopped almonds stick before raspberry preserves fill each center. The cookies bake only until the edges set and turn lightly golden, keeping the shortbread tender.",
+  "whyTitle": "Why chilling keeps the wells defined",
+  "whyText": "Warm dough spreads, and a spread cookie loses the deep well that holds the preserves. Thirty minutes in the refrigerator firms the butter so each ball rolls cleanly and bakes with its shape intact. Finely chopped almonds coat the surface evenly, while coarse pieces tend to fall away. Filling the wells generously but not to overflowing leaves room for the preserves to bubble without spilling onto the tray.",
+  "faqs": [
+   {
+    "q": "Why chill the dough?",
+    "a": "Chilling for at least 30 minutes helps the balls roll cleanly, keep their shape and hold a defined thumbprint well."
+   },
+   {
+    "q": "How much preserves goes in each cookie?",
+    "a": "Spoon about 1/2 teaspoon of raspberry preserves into each well, without pressing through the base."
+   },
+   {
+    "q": "How long do they bake?",
+    "a": "Bake at 350°F for 13 to 15 minutes, until the edges are set and only lightly golden."
+   },
+   {
+    "q": "What other fillings work?",
+    "a": "Apricot, blackberry or strawberry preserves can replace the raspberry preserves."
+   },
+   {
+    "q": "How should the cookies be stored?",
+    "a": "Store them in an airtight tin at room temperature for up to 5 days, layered with parchment, or freeze baked cookies for up to 2 months."
+   }
+  ],
+  "imageAlt": "Raspberry almond thumbprint cookies coated in chopped almonds with red jam centers and glaze drizzle",
+  "relatedIds": [
+   "jam-thumbprint-cookies",
+   "candy-cane-cookies",
+   "snowball-cookies",
+   "gingerbread-crinkle-cookies",
+   "eggnog-cookies",
+   "white-chocolate-cranberry-cookies"
+  ]
  },
  {
   "id": "hot-cocoa-cookies",
   "slug": "hot-cocoa-cookies",
-  "title": "How to Make Hot Cocoa Cookies",
+  "title": "How to Make Hot Cocoa Cookies (2 Hours)",
   "status": "draft",
   "category": "Dessert",
   "tags": [
@@ -278,7 +380,7 @@
    "festive sprinkle cookies"
   ],
   "image": "assets/images/recipes/hot-cocoa-cookies-generated.svg",
-  "description": "Fudgy chocolate cookies topped with a soft marshmallow, a spoonful of chocolate icing and festive sprinkles, like a mug of cocoa in cookie form.",
+  "description": "Bake 24 hot cocoa cookies in 2 hours total, with fudgy chocolate dough, puffed marshmallow tops, cocoa icing, and festive sprinkles for a festive cookie tray.",
   "prepTime": "PT25M",
   "cookTime": "PT15M",
   "totalTime": "PT2H",
@@ -290,7 +392,7 @@
   "ingredients": [
    "115 g (1/2 cup) unsalted butter, cut into cubes",
    "255 g (1 1/2 cups) semi-sweet chocolate, chopped",
-   "190 g (1 1/2 cups) plain flour",
+   "190 g (1 1/2 cups) all-purpose flour",
    "25 g (1/4 cup) unsweetened cocoa powder",
    "1 1/2 teaspoons baking powder",
    "1/4 teaspoon fine salt",
@@ -298,7 +400,7 @@
    "3 large eggs, at room temperature",
    "1 1/2 teaspoons vanilla extract",
    "12 large marshmallows, cut in half horizontally",
-   "180 g (1 1/2 cups) icing sugar, for the icing",
+   "180 g (1 1/2 cups) powdered sugar, for the icing",
    "45 g (3 tablespoons) unsalted butter, melted, for the icing",
    "18 g (3 tablespoons) unsweetened cocoa powder, for the icing",
    "3 tablespoons hot water, for the icing",
@@ -310,7 +412,7 @@
    "Whisk the warm chocolate mixture into the eggs, then fold in the dry ingredients until no flour streaks remain. The batter will be soft, more like brownie batter than cookie dough.",
    "Cover and chill for 1 hour, until firm enough to scoop. Heat the oven to 165°C (325°F) and line two trays with parchment.",
    "Scoop 24 balls of dough onto the trays, spacing them well apart. Bake for 10 minutes, then press a marshmallow half, cut side down, onto each cookie and bake for 3 to 5 minutes more, until the marshmallow puffs and the edges are set.",
-   "Cool for 10 minutes. Whisk the icing sugar, melted butter, cocoa and hot water into a pourable icing, spoon a little over each marshmallow, and add sprinkles before it sets."
+   "Cool for 10 minutes. Whisk the powdered sugar, melted butter, cocoa and hot water into a pourable icing, spoon a little over each marshmallow, and add sprinkles before it sets."
   ],
   "tips": [
    "Chilling is essential; warm batter spreads into thin puddles instead of fudgy cookies.",
@@ -319,12 +421,12 @@
   ],
   "commonMistakes": [
    "Baking the marshmallows for the full time, which browns and toughens them.",
-   "Overbaking until the centres look dry; they should still look soft when they come out.",
+   "Overbaking until the centers look dry; they should still look soft when they come out.",
    "Skipping the chill and ending up with flat, greasy cookies."
   ],
   "substitutions": [
    "Use mini marshmallows in a small pile if large ones are not available.",
-   "Add a pinch of cinnamon or espresso powder to deepen the cocoa flavour.",
+   "Add a pinch of cinnamon or espresso powder to deepen the cocoa flavor.",
    "Swap the sprinkles for crushed candy cane or mini chocolate chips."
   ],
   "storage": [
@@ -342,12 +444,46 @@
    "sodium": "95 mg"
   },
   "datePublished": "2026-12-21",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "These cookies start like brownie batter rather than stiff cookie dough. Butter and semi-sweet chocolate are melted together, cooled briefly, and whisked into brown sugar, eggs, and vanilla before the flour and cocoa are folded in. Chilling for 1 hour firms the soft batter enough to scoop. After 10 minutes in the oven, a marshmallow half is pressed onto each cookie for the final few minutes. Cocoa icing and sprinkles finish the tops while the cookies are still slightly warm. Crushed candy cane or mini chocolate chips can replace the sprinkles.",
+  "whyTitle": "Chilling Turns Batter Into Cookies",
+  "whyText": "Warm chocolate batter spreads into thin puddles, so the 1-hour chill is essential for thick, fudgy cookies. Cooling the melted chocolate for 5 minutes also keeps it from scrambling the eggs. Marshmallows go on near the end because baking them for the full time can brown and toughen them. The centers should still look soft when the cookies come out.",
+  "faqs": [
+   {
+    "q": "How many cookies does the recipe make?",
+    "a": "It makes 24 cookies, with a total time of 2 hours including chilling."
+   },
+   {
+    "q": "Why chill the batter for 1 hour?",
+    "a": "Chilling firms the soft batter so it scoops and bakes into fudgy cookies instead of spreading flat."
+   },
+   {
+    "q": "When do the marshmallows go on?",
+    "a": "After the cookies bake for 10 minutes, press a marshmallow half onto each one and bake 3 to 5 minutes more."
+   },
+   {
+    "q": "Can I use mini marshmallows?",
+    "a": "Yes. Use a small pile of mini marshmallows if large ones are not available."
+   },
+   {
+    "q": "How long do the cookies keep?",
+    "a": "Store them in an airtight container at room temperature for up to 4 days, layered with parchment."
+   }
+  ],
+  "imageAlt": "Fudgy hot cocoa cookies topped with marshmallow, chocolate icing, and sprinkles",
+  "relatedIds": [
+   "chocolate-peppermint-cookies",
+   "stained-glass-cookies",
+   "white-chocolate-cranberry-cookies",
+   "snowball-cookies",
+   "snickerdoodle-cookies",
+   "raspberry-almond-thumbprint-cookies"
+  ]
  },
  {
   "id": "whipped-feta-hot-honey-crostini",
   "slug": "whipped-feta-hot-honey-crostini",
-  "title": "How to Make Whipped Feta Hot Honey Crostini",
+  "title": "How to Make Whipped Feta Hot Honey Crostini (25 Minutes)",
   "status": "draft",
   "category": "Appetizer",
   "tags": [
@@ -369,7 +505,7 @@
    "festive cheese appetizer"
   ],
   "image": "assets/images/recipes/whipped-feta-hot-honey-crostini-generated.svg",
-  "description": "Silky whipped feta with lemon and garlic spooned onto crisp toasted bread, finished with a warm drizzle of chilli honey.",
+  "description": "Blend feta, cream cheese, yogurt, lemon, and garlic, then spoon it onto crisp crostini with hot honey. Ready in 25 minutes, this appetizer serves 8.",
   "prepTime": "PT15M",
   "cookTime": "PT10M",
   "totalTime": "PT25M",
@@ -388,15 +524,15 @@
    "1/2 teaspoon lemon zest",
    "1/4 teaspoon black pepper",
    "80 ml (1/4 cup) honey",
-   "1/2 teaspoon chilli flakes, plus more to taste",
+   "1/2 teaspoon chili flakes, plus more to taste",
    "1 baguette or small artisan loaf, sliced into 16 rounds",
    "Thyme leaves or chopped pistachios, optional, to finish"
   ],
   "instructions": [
    "Put the feta, cream cheese, yogurt, garlic, olive oil, lemon juice, lemon zest and black pepper in a food processor. Blend for 1 to 2 minutes, scraping down the sides once, until completely smooth and fluffy with no crumbly flecks left.",
    "Taste before adding salt; feta is already salty and usually needs none. Cover and refrigerate if you are making it ahead, then let it sit at room temperature for 15 minutes before serving so it spreads easily.",
-   "Heat the oven to 200°C (400°F). Brush both sides of the bread slices lightly with olive oil and toast on a tray for 6 to 8 minutes, turning once, until crisp and golden at the edges.",
-   "Warm the honey and chilli flakes in a small pan over low heat for about 2 minutes, swirling until fluid and fragrant. Do not let it boil, or the honey will darken and lose its floral flavour.",
+   "Heat the oven to 200°C (400°F). Brush both sides of the bread slices lightly with olive oil and toast on a baking sheet for 6 to 8 minutes, turning once, until crisp and golden at the edges.",
+   "Warm the honey and chili flakes in a small pan over low heat for about 2 minutes, swirling until fluid and fragrant. Do not let it boil, or the honey will darken and lose its floral flavor.",
    "Spread a generous spoonful of whipped feta over each warm crostini, swirling it with the back of the spoon to make little ridges that catch the honey.",
    "Drizzle the warm hot honey over the top, scatter with thyme or pistachios if using, and serve straight away while the bread is still crisp."
   ],
@@ -430,7 +566,41 @@
    "sodium": "430 mg"
   },
   "datePublished": "2026-12-21",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Whipped feta hot honey crostini pair a silky, tangy cheese spread with crisp toasted bread and a warm drizzle of chili honey. Feta is blended with cream cheese, Greek yogurt, garlic, olive oil, lemon juice, and zest until completely smooth and fluffy, with no crumbly flecks left. Baguette rounds are brushed with olive oil and toasted until golden at the edges, so they stay crisp under the soft cheese. Assemble the crostini just before serving, swirling the feta to make ridges that catch the honey, and finish with thyme or chopped pistachios if you like.",
+  "whyTitle": "Why blending and warm honey matter",
+  "whyText": "Blending the feta long enough, with cream cheese and yogurt, turns a crumbly cheese into a smooth, spoonable whip; under-blending leaves a grainy texture. Letting cold feta sit out briefly before blending also helps it smooth out. Warming the honey with chili flakes makes it fluid enough to drizzle in thin ribbons instead of landing in blobs, but boiling it would darken the honey and dull its floral flavor. Crisp bread keeps each bite structured.",
+  "faqs": [
+   {
+    "q": "Can whipped feta be made ahead?",
+    "a": "Yes. Whipped feta keeps in the refrigerator for up to 4 days. Let it sit at room temperature for 15 minutes before serving so it spreads easily."
+   },
+   {
+    "q": "Should I add salt to the whipped feta?",
+    "a": "Taste before adding salt. Feta is already salty, so the spread usually needs no extra salt."
+   },
+   {
+    "q": "How long does hot honey keep?",
+    "a": "Hot honey keeps at room temperature for up to 1 month in a sealed jar. Warm it gently before drizzling so it flows in thin ribbons."
+   },
+   {
+    "q": "What can replace the baguette?",
+    "a": "Pita chips, crackers, or cucumber rounds can be used instead of toasted baguette slices under the whipped feta."
+   },
+   {
+    "q": "Can I make the honey milder?",
+    "a": "Yes. Use plain honey with a pinch of smoked paprika for warmth without chili heat, or reduce the chili flakes to taste."
+   }
+  ],
+  "imageAlt": "Crostini topped with swirled whipped feta, a drizzle of hot honey, thyme leaves, and chopped pistachios",
+  "relatedIds": [
+   "christmas-tree-pull-apart-bread",
+   "rosemary-roasted-mixed-nuts",
+   "charcuterie-gingerbread-house",
+   "white-chocolate-christmas-popcorn",
+   "spinach-puff-pastry-pinwheels",
+   "pomegranate-guacamole"
+  ]
  },
  {
   "id": "grinch-cookies",
@@ -920,13 +1090,12 @@
  {
   "id": "coquito",
   "slug": "coquito",
-  "title": "How to Make Coquito",
+  "title": "How to Make Coquito (4 Hours 15 Minutes)",
   "status": "draft",
-  "category": "Dessert",
+  "category": "Drinks",
   "tags": [
    "Drinks",
    "Christmas",
-   "Dessert",
    "USA",
    "Vegetarian",
    "coquito recipe",
@@ -943,14 +1112,14 @@
    "cinnamon coconut drink"
   ],
   "image": "assets/images/recipes/coquito-generated.svg",
-  "description": "Puerto Rico's creamy coconut Christmas drink, rich with coconut milk, warm spices and a gentle kick of rum. The rum is optional; it is delicious without it too.",
+  "description": "Blend creamy coquito with coconut milk, cream of coconut, warm spices, and optional rum for holiday serving. It takes 4 hours 15 minutes and serves 12.",
   "prepTime": "PT15M",
   "cookTime": "PT0M",
   "totalTime": "PT4H15M",
   "servings": 12,
   "calories": 290,
   "cuisine": "American",
-  "course": "Dessert",
+  "course": "Drinks",
   "difficulty": "Easy",
   "ingredients": [
    "400 ml (1 can, 13.5 oz) coconut milk",
@@ -968,8 +1137,8 @@
    "Shake the coconut milk and cream of coconut well before opening, then pour both into a blender. Add the evaporated milk and condensed milk.",
    "Add the vanilla, cinnamon and nutmeg. If you are using the eggs, add them now, and use only pasteurized eggs for food safety since the drink is not cooked.",
    "Blend for 1 to 2 minutes until completely smooth and slightly frothy, with no streaks of cream of coconut left. Taste and adjust the spice; it should smell warmly of cinnamon without tasting gritty.",
-   "Add the rum if using and blend briefly just to combine. Start with less than you think you want; coquito is rich and sweet, and the rum flavour grows as it chills. For an alcohol-free version, leave the rum out entirely and add an extra splash of evaporated milk.",
-   "Pour into clean glass bottles or a large jar, seal, and refrigerate for at least 4 hours, ideally overnight. The flavours settle and the texture thickens as it chills.",
+   "Add the rum if using and blend briefly just to combine. Start with less than you think you want; coquito is rich and sweet, and the rum flavor grows as it chills. For an alcohol-free version, leave the rum out entirely and add an extra splash of evaporated milk.",
+   "Pour into clean glass bottles or a large jar, seal, and refrigerate for at least 4 hours, ideally overnight. The flavors settle and the texture thickens as it chills.",
    "Shake the bottle well before serving, since coconut fat rises and firms in the fridge. Pour small glasses over ice if you like, dust with cinnamon, and add a cinnamon stick. This drink contains alcohol when made with rum, so label the bottle clearly for guests."
   ],
   "tips": [
@@ -1002,6 +1171,40 @@
    "sodium": "95 mg"
   },
   "datePublished": "2026-12-21",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Coquito is Puerto Rico's creamy coconut holiday drink, blended from coconut milk, cream of coconut, evaporated milk, sweetened condensed milk, vanilla, cinnamon, and nutmeg. White rum is optional, so the same rich base can be served with or without alcohol. The recipe takes 4 hours 15 minutes and serves 12, with at least 4 hours needed for chilling. Blending until completely smooth prevents streaks of cream of coconut, and an overnight rest lets the spices settle and the texture thicken. Shake the bottle before pouring because coconut fat rises in the refrigerator. Pour it over ice if you like, or serve it straight from the chilled bottle.",
+  "whyTitle": "Rich, spiced, and made to chill",
+  "whyText": "Coquito is meant to be served in small glasses because the coconut and condensed milk make it rich and sweet. Cinnamon and nutmeg provide warmth without hiding the coconut, while vanilla rounds out the flavor. If rum is used, adding it gradually matters because its flavor becomes more noticeable as the drink chills. Label the bottle clearly for guests, dust each glass with cinnamon, and add a cinnamon stick if desired. An alcohol-free version simply omits the rum and adds a splash of evaporated milk.",
+  "faqs": [
+   {
+    "q": "Can coquito be made without rum?",
+    "a": "Yes. Leave out the rum and add an extra splash of evaporated milk for an alcohol-free version."
+   },
+   {
+    "q": "How long should coquito chill?",
+    "a": "Refrigerate it for at least 4 hours, ideally overnight, so the flavors settle and the texture thickens."
+   },
+   {
+    "q": "Are the eggs required?",
+    "a": "No, the eggs are optional for a richer texture. If using them, choose pasteurized eggs because the drink is not cooked."
+   },
+   {
+    "q": "How long does coquito keep?",
+    "a": "Keep it refrigerated in sealed bottles for up to 1 week with rum, or up to 4 days without rum."
+   },
+   {
+    "q": "Can I freeze coquito?",
+    "a": "Freezing is not recommended because the coconut emulsion can separate and turn grainy when thawed."
+   }
+  ],
+  "imageAlt": "Small glasses of creamy coquito dusted with cinnamon and served with cinnamon sticks",
+  "relatedIds": [
+   "peppermint-cheesecake",
+   "gingerbread-cheesecake",
+   "peppermint-bark",
+   "grinch-cookies",
+   "fruitcake-cookies",
+   "white-chocolate-cranberry-cookies"
+  ]
  }
 ]

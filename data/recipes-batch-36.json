@@ -2,7 +2,7 @@
  {
   "id": "crispy-roast-potatoes",
   "slug": "crispy-roast-potatoes",
-  "title": "How to Make Crispy Roast Potatoes",
+  "title": "How to Make Crispy Roast Potatoes (1 Hour 5 Minutes)",
   "status": "draft",
   "category": "Dinner",
   "tags": [
@@ -22,7 +22,7 @@
    "roast potatoes for turkey"
   ],
   "image": "assets/images/recipes/crispy-roast-potatoes-generated.svg",
-  "description": "Golden roast potatoes with shatteringly crisp edges and fluffy centres, scented with garlic and rosemary for the Christmas table.",
+  "description": "Crispy roast potatoes with fluffy centers, garlic and rosemary, roasted in olive oil until deep golden. Ready in 1 hour 5 minutes, serves 6.",
   "prepTime": "PT15M",
   "cookTime": "PT50M",
   "totalTime": "PT1H5M",
@@ -32,19 +32,19 @@
   "course": "Side Dish",
   "difficulty": "Easy",
   "ingredients": [
-   "1.5 kg (3 lb 5 oz) floury potatoes, such as Maris Piper or russet, peeled and cut into large chunks",
+   "1.5 kg (3 lb 5 oz) starchy potatoes, such as Maris Piper or russet, peeled and cut into large chunks",
    "80 ml (1/3 cup) olive oil",
    "6 garlic cloves, lightly crushed with skins on",
    "3 sprigs fresh rosemary",
    "1 teaspoon fine salt",
    "1/2 teaspoon black pepper",
-   "1 teaspoon baking soda (bicarbonate of soda)",
+   "1 teaspoon baking soda",
    "Flaky salt, to finish"
   ],
   "instructions": [
-   "Heat the oven to 220\u00b0C (425\u00b0F) and put a large roasting tray in to heat while you prepare the potatoes. A hot tray starts the crust forming the moment the potatoes land.",
-   "Put the potato chunks in a large pan, cover with cold salted water and add the baking soda. Bring to the boil, then simmer for 8 to 10 minutes until the outsides are soft and starting to fray but a knife still meets resistance in the centre.",
-   "Drain well, return the potatoes to the hot dry pan and shake firmly a few times. The roughened, floury edges are what turn into the crisp crust, so do not skip this step.",
+   "Heat the oven to 220°C (425°F) and put a large roasting tray in to heat while you prepare the potatoes. A hot tray starts the crust forming the moment the potatoes land.",
+   "Put the potato chunks in a large pan, cover with cold salted water and add the baking soda. Bring to the boil, then simmer for 8 to 10 minutes until the outsides are soft and starting to fray but a knife still meets resistance in the center.",
+   "Drain well, return the potatoes to the hot dry pan and shake firmly a few times. The roughened, starchy edges are what turn into the crisp crust, so do not skip this step.",
    "Pour the olive oil into the hot roasting tray, add the potatoes in a single layer with space between them, and season with the salt and pepper. Turn each piece so it is coated in oil.",
    "Roast for 25 minutes, then turn the potatoes and add the crushed garlic and rosemary sprigs. Roast for a further 20 to 25 minutes until deep golden and crisp on several sides.",
    "Lift onto a warm serving dish, discard the rosemary stems, scatter with flaky salt and serve immediately while the crust is at its crispest."
@@ -60,13 +60,13 @@
    "Roasting at too low a temperature, so the potatoes absorb oil before browning."
   ],
   "substitutions": [
-   "Swap olive oil for goose fat, duck fat or beef dripping for a richer traditional flavour.",
+   "Swap olive oil for goose fat, duck fat or beef dripping for a richer traditional flavor.",
    "Use thyme or sage instead of rosemary.",
    "Add lemon zest and chilli flakes for a brighter, spicier finish."
   ],
   "storage": [
    "Best eaten straight from the oven; leftovers keep 2 days in the fridge in an airtight container.",
-   "Re-crisp in a hot oven at 220\u00b0C (425\u00b0F) for 10 to 12 minutes; avoid the microwave.",
+   "Re-crisp in a hot oven at 220°C (425°F) for 10 to 12 minutes; avoid the microwave.",
    "Freeze par-boiled, oiled chunks on a tray, then bag for up to 1 month and roast from frozen, adding 15 minutes."
   ],
   "nutrition": {
@@ -79,12 +79,46 @@
    "sodium": "430 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Crispy roast potatoes are the side dish people quietly judge a holiday dinner by, and this method is built for shattering edges with fluffy centers. Starchy potatoes such as russets are parboiled in salted water with baking soda, drained, then shaken in the hot pan so their outsides roughen and fray. Those rough edges, coated in olive oil and roasted in a preheated tray at high heat, become the crisp crust. Garlic cloves and rosemary join halfway through so they perfume the oil without burning. Six servings take about 1 hour 5 minutes.",
+  "whyTitle": "Why rough edges make the crust",
+  "whyText": "Smooth potato surfaces roast into smooth, leathery skins, so the recipe deliberately roughens them. Baking soda in the parboiling water softens the outsides, and shaking the drained chunks in the hot pan frays those surfaces into a floury coating. In hot oil, that coating fries into a thick, craggy crust while the centers stay fluffy. Space between pieces lets hot air circulate instead of steaming them, and a preheated tray starts the crust forming the moment the potatoes land.",
+  "faqs": [
+   {
+    "q": "What potatoes make the crispiest roast potatoes?",
+    "a": "Choose starchy, floury potatoes such as Maris Piper or russet. Waxy varieties stay smooth and never develop the rough crust that turns crisp in the oven."
+   },
+   {
+    "q": "Why add baking soda to the parboiling water?",
+    "a": "The baking soda helps the outsides soften and fray during the 8 to 10 minute simmer. Shaking the drained potatoes then roughens those edges, which become the crisp crust."
+   },
+   {
+    "q": "When should the garlic and rosemary go in?",
+    "a": "Add them after the first 25 minutes of roasting, when you turn the potatoes. That timing perfumes the oil without burning the garlic during the full roast at 220°C (425°F)."
+   },
+   {
+    "q": "Can I use a different fat for roasting?",
+    "a": "Yes. Goose fat, duck fat or beef dripping can replace the olive oil for a richer, traditional flavor. Thyme or sage can stand in for the rosemary."
+   },
+   {
+    "q": "How do I re-crisp leftover roast potatoes?",
+    "a": "Leftovers keep 2 days in the fridge in an airtight container. Re-crisp them in a hot oven at 220°C (425°F) for 10 to 12 minutes and avoid the microwave, which softens the crust."
+   }
+  ],
+  "imageAlt": "Crispy roast potatoes with deep golden edges, garlic cloves and rosemary sprigs",
+  "relatedIds": [
+   "scalloped-potatoes",
+   "sausage-and-sage-stuffing",
+   "potato-gratin-dauphinoise",
+   "garlic-mashed-potatoes",
+   "sweet-potato-casserole",
+   "roasted-root-vegetables"
+  ]
  },
  {
   "id": "garlic-mashed-potatoes",
   "slug": "garlic-mashed-potatoes",
-  "title": "How to Make Garlic Mashed Potatoes",
+  "title": "How to Make Garlic Mashed Potatoes (35 Minutes)",
   "status": "draft",
   "category": "Dinner",
   "tags": [
@@ -104,7 +138,7 @@
    "Christmas dinner sides"
   ],
   "image": "assets/images/recipes/garlic-mashed-potatoes-generated.svg",
-  "description": "Silky mashed potatoes whipped with garlic-infused milk, butter and a touch of sour cream, finished with chives.",
+  "description": "Silky garlic mashed potatoes with butter, sour cream and chives, ready in 35 minutes for 6 servings. Warm garlic milk keeps them fluffy. Perfect beside roast meats.",
   "prepTime": "PT15M",
   "cookTime": "PT20M",
   "totalTime": "PT35M",
@@ -125,7 +159,7 @@
   ],
   "instructions": [
    "Put the potatoes in a large pan, cover with cold water, add a generous pinch of salt and bring to the boil. Simmer for 15 to 18 minutes until a knife slides through with no resistance.",
-   "While the potatoes cook, warm the milk with the smashed garlic in a small pan over low heat for about 8 minutes, without boiling, so the milk takes on a gentle garlic flavour. Remove the garlic cloves.",
+   "While the potatoes cook, warm the milk with the smashed garlic in a small pan over low heat for about 8 minutes, without boiling, so the milk takes on a gentle garlic flavor. Remove the garlic cloves.",
    "Drain the potatoes thoroughly, return them to the hot pan over low heat for 1 minute, shaking now and then, to drive off surface moisture.",
    "Mash with a potato masher or ricer until smooth. A ricer gives the lightest result; never use a food processor, which turns potatoes gluey.",
    "Beat in the butter first, then gradually add the warm garlic milk and the sour cream, mashing after each addition until fluffy and holding soft peaks.",
@@ -143,12 +177,12 @@
   ],
   "substitutions": [
    "Use cream cheese or Greek yogurt instead of sour cream for tang.",
-   "Roast the garlic first for a sweeter, mellower flavour.",
+   "Roast the garlic first for a sweeter, mellower flavor.",
    "Swap chives for parsley or spring onion tops."
   ],
   "storage": [
    "Refrigerate leftovers for up to 3 days in an airtight container.",
-   "Reheat gently in a pan with a splash of milk, stirring, or covered in a 160\u00b0C (325\u00b0F) oven for 20 minutes.",
+   "Reheat gently in a pan with a splash of milk, stirring, or covered in a 160°C (325°F) oven for 20 minutes.",
    "Freeze in portions for up to 1 month; thaw overnight and reheat with extra butter."
   ],
   "nutrition": {
@@ -161,12 +195,46 @@
    "sodium": "620 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Garlic mashed potatoes get their gentle flavor from milk warmed with smashed garlic, rather than raw garlic stirred in at the end. Yukon Gold potatoes simmer until a knife slides through easily, then they are drained and dried briefly in the hot pan before mashing. Butter goes in first, followed gradually by the warm garlic milk and room-temperature sour cream, until the potatoes hold soft peaks. Salt, pepper, extra butter and chives finish the bowl. The side dish takes 35 minutes and serves six, making it a practical choice for a holiday table.",
+  "whyTitle": "Why the mash stays silky",
+  "whyText": "Drying the drained potatoes for a minute drives off surface moisture, so the dairy enriches instead of thinning the mash. Warm milk and butter blend in smoothly, while adding liquid gradually prevents a loose puree. A masher or ricer keeps the texture light; a food processor can turn potatoes gluey. Seasoning in stages matters because potatoes need more salt than many cooks expect.",
+  "faqs": [
+   {
+    "q": "Which potatoes are used?",
+    "a": "Yukon Gold potatoes, peeled and cut into even chunks."
+   },
+   {
+    "q": "Why warm the milk with garlic?",
+    "a": "It gives the milk a gentle garlic flavor without boiling; the cloves are removed before mashing."
+   },
+   {
+    "q": "Can I replace sour cream?",
+    "a": "Cream cheese or Greek yogurt can be used for tang."
+   },
+   {
+    "q": "How do I reheat them?",
+    "a": "Warm gently with a splash of milk, or covered in a 325°F oven for 20 minutes."
+   },
+   {
+    "q": "Can mashed potatoes be frozen?",
+    "a": "Yes, in portions for up to 1 month; thaw overnight and reheat with extra butter."
+   }
+  ],
+  "imageAlt": "Garlic mashed potatoes topped with butter and sliced chives",
+  "relatedIds": [
+   "scalloped-potatoes",
+   "sweet-potato-casserole",
+   "potato-gratin-dauphinoise",
+   "crispy-roast-potatoes",
+   "cornbread-dressing",
+   "classic-bread-stuffing"
+  ]
  },
  {
   "id": "scalloped-potatoes",
   "slug": "scalloped-potatoes",
-  "title": "How to Make Scalloped Potatoes",
+  "title": "How to Make Scalloped Potatoes (1 Hour 20 Minutes)",
   "status": "draft",
   "category": "Dinner",
   "tags": [
@@ -186,7 +254,7 @@
    "potato gratin style bake"
   ],
   "image": "assets/images/recipes/scalloped-potatoes-generated.svg",
-  "description": "Thinly sliced russet potatoes layered with onion, Parmesan and fresh dill, baked in cream until golden and bubbling.",
+  "description": "Layer russet potatoes with onion, Parmesan, dill, and seasoned cream for scalloped potatoes in 1 hour 20 minutes. This golden side serves 8.",
   "prepTime": "PT20M",
   "cookTime": "PT1H",
   "totalTime": "PT1H20M",
@@ -198,7 +266,7 @@
   "ingredients": [
    "1.2 kg (2 lb 10 oz) russet potatoes, peeled and sliced 3 mm (1/8 inch) thick",
    "1 medium onion, very thinly sliced",
-   "480 ml (2 cups) double (heavy) cream",
+   "480 ml (2 cups) heavy cream",
    "120 ml (1/2 cup) whole milk",
    "90 g (1 cup) finely grated Parmesan, divided",
    "2 garlic cloves, finely grated",
@@ -209,7 +277,7 @@
    "Butter, for greasing the dish"
   ],
   "instructions": [
-   "Heat the oven to 175\u00b0C (350\u00b0F) and butter a 23 cm (9 inch) baking dish. Slice the potatoes evenly, ideally with a mandoline, and do not rinse them; the surface starch helps thicken the cream.",
+   "Heat the oven to 175°C (350°F) and butter a 23 cm (9 inch) baking dish. Slice the potatoes evenly, ideally with a mandoline, and do not rinse them; the surface starch helps thicken the cream.",
    "Stir the cream, milk, garlic, salt, pepper and nutmeg together in a jug so the seasoning is distributed through every layer.",
    "Arrange a third of the potato slices in the dish, overlapping slightly. Scatter over half the onion, a third of the Parmesan and a third of the dill.",
    "Repeat with another layer of potatoes, the remaining onion, Parmesan and dill, then finish with the last of the potatoes in a neat overlapping pattern.",
@@ -223,18 +291,18 @@
    "Pour the cream slowly and press the layers so no dry pockets remain."
   ],
   "commonMistakes": [
-   "Slicing potatoes too thick, leaving firm centres after the top browns.",
+   "Slicing potatoes too thick, leaving firm centers after the top browns.",
    "Rinsing the slices and losing the starch that thickens the sauce.",
    "Serving immediately, when the cream is still runny."
   ],
   "substitutions": [
-   "Swap half the Parmesan for Gruy\u00e8re or mature cheddar.",
-   "Use thyme instead of dill for a more classic flavour.",
+   "Swap half the Parmesan for Gruyère or mature cheddar.",
+   "Use thyme instead of dill for a more classic flavor.",
    "Replace some cream with chicken or vegetable stock for a lighter bake."
   ],
   "storage": [
    "Refrigerate covered for up to 3 days.",
-   "Reheat covered at 160\u00b0C (325\u00b0F) for 25 to 30 minutes until piping hot throughout.",
+   "Reheat covered at 160°C (325°F) for 25 to 30 minutes until piping hot throughout.",
    "Assemble a day ahead, refrigerate, and add 10 minutes to the covered baking time."
   ],
   "nutrition": {
@@ -247,12 +315,46 @@
    "sodium": "560 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Scalloped potatoes are a dependable holiday side when you want something creamy that can bake while the main dish rests. Thin russet slices are layered with onion, Parmesan, and fresh dill, then covered with cream and milk seasoned with garlic, nutmeg, salt, and pepper. The dish bakes covered first so the potatoes soften, then uncovered until the top turns golden and the cream bubbles around the edges. A short rest helps the sauce settle before serving. Slice the potatoes evenly, ideally with a mandoline, and do not rinse them; their surface starch helps thicken the cream as the layers bake.",
+  "whyTitle": "Why even slices and resting help",
+  "whyText": "Potato slices of the same thickness finish cooking at the same rate, so the top can brown without leaving firm centers underneath. Leaving the surface starch on the slices gives the cream more body, and pouring the liquid slowly helps it seep between layers instead of pooling on top. Pressing the layers down gently removes dry pockets. Resting the finished bake for 10 minutes lets the sauce thicken further, making each portion hold together better on the plate.",
+  "faqs": [
+   {
+    "q": "Can I assemble scalloped potatoes a day ahead?",
+    "a": "Yes. Assemble the dish, refrigerate it, and add 10 minutes to the covered baking time before uncovering it to brown."
+   },
+   {
+    "q": "Why should I not rinse the potato slices?",
+    "a": "The surface starch helps thicken the cream during baking. Rinsing removes that starch and can leave the sauce thinner."
+   },
+   {
+    "q": "How do I know the potatoes are done?",
+    "a": "The top should be golden, the cream bubbling, and a knife should slide through the layers with no resistance after the uncovered bake."
+   },
+   {
+    "q": "What can I use instead of dill?",
+    "a": "Fresh thyme gives a more classic flavor. You can also swap half the Parmesan for Gruyere or mature cheddar."
+   },
+   {
+    "q": "How should leftovers be reheated?",
+    "a": "Refrigerate covered leftovers for up to 3 days. Reheat them covered at 325 degrees F for 25 to 30 minutes, until piping hot throughout."
+   }
+  ],
+  "imageAlt": "Golden baked scalloped potatoes in a white dish, topped with melted Parmesan and fresh dill",
+  "relatedIds": [
+   "sweet-potato-casserole",
+   "garlic-mashed-potatoes",
+   "cornbread-dressing",
+   "wild-rice-pilaf",
+   "orange-cranberry-relish",
+   "homemade-cranberry-sauce"
+  ]
  },
  {
   "id": "potato-gratin-dauphinoise",
   "slug": "potato-gratin-dauphinoise",
-  "title": "How to Make Potato Gratin Dauphinoise",
+  "title": "How to Make Potato Gratin Dauphinoise (1 Hour 35 Minutes)",
   "status": "draft",
   "category": "Dinner",
   "tags": [
@@ -272,7 +374,7 @@
    "garlic cream potatoes"
   ],
   "image": "assets/images/recipes/potato-gratin-dauphinoise-generated.svg",
-  "description": "The classic French gratin: fine potato slices slowly baked in garlic cream with thyme and nutmeg until meltingly tender.",
+  "description": "Classic potato gratin dauphinoise with thin slices baked in garlic cream, thyme and nutmeg until golden. Ready in 1 hour 35 minutes, serves 8.",
   "prepTime": "PT20M",
   "cookTime": "PT1H15M",
   "totalTime": "PT1H35M",
@@ -293,11 +395,11 @@
    "1/2 teaspoon white pepper"
   ],
   "instructions": [
-   "Heat the oven to 160\u00b0C (325\u00b0F). Rub a 23 cm (9 inch) gratin dish with the halved garlic clove, then butter it generously.",
+   "Heat the oven to 160°C (325°F). Rub a 23 cm (9 inch) gratin dish with the halved garlic clove, then butter it generously.",
    "Put the cream, milk, grated garlic, thyme, nutmeg, salt and pepper in a wide pan and warm over medium heat until steaming but not boiling.",
    "Add the potato slices to the hot cream and simmer very gently for 8 to 10 minutes, stirring carefully, until the slices are just starting to soften and the cream thickens slightly with their starch.",
    "Remove the thyme sprigs, then tip everything into the prepared dish and level the top, pressing the slices down so they are just covered by cream.",
-   "Dot with the butter and bake for 55 to 65 minutes until the top is deep golden in patches and a knife slides through the centre with no resistance.",
+   "Dot with the butter and bake for 55 to 65 minutes until the top is deep golden in patches and a knife slides through the center with no resistance.",
    "Rest for at least 15 minutes before serving; the gratin firms up and the cream clings to each slice instead of pooling."
   ],
   "tips": [
@@ -311,13 +413,13 @@
    "Cutting in too soon, before the gratin has set."
   ],
   "substitutions": [
-   "Add a handful of grated Gruy\u00e8re on top if you prefer a cheesy crust.",
+   "Add a handful of grated Gruyère on top if you prefer a cheesy crust.",
    "Infuse the cream with a bay leaf alongside the thyme.",
    "Layer in thinly sliced celeriac for a lighter, earthier version."
   ],
   "storage": [
    "Refrigerate for up to 3 days, covered.",
-   "Reheat covered at 160\u00b0C (325\u00b0F) for 30 minutes, uncovering for the last 10 to refresh the top.",
+   "Reheat covered at 160°C (325°F) for 30 minutes, uncovering for the last 10 to refresh the top.",
    "Freeze baked portions for up to 1 month; thaw overnight before reheating."
   ],
   "nutrition": {
@@ -330,12 +432,46 @@
    "sodium": "540 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Potato gratin dauphinoise is the French side dish of thinly sliced potatoes baked slowly in garlic cream, and it earns its place on a holiday table without needing cheese. Waxy potatoes such as Charlotte or Yukon Gold are cut about 1/8 inch thick, then simmered briefly in cream and milk with garlic, thyme and nutmeg before going into a buttered dish. That short stovetop start helps the slices cook evenly and thickens the cream with their own starch. After roughly an hour and thirty-five minutes, plus a rest, you get meltingly tender layers under a deep golden top for eight servings.",
+  "whyTitle": "Why simmering first helps",
+  "whyText": "Starting the potatoes in hot cream solves the two problems that ruin a gratin: uneven cooking and a thin, pooling sauce. The gentle 8 to 10 minute simmer softens the slices and lets their starch thicken the cream before baking even begins. A low oven at 325°F then keeps that cream silky instead of splitting, while the top slowly turns golden. The final 15-minute rest lets everything set, so each serving holds together in tender layers rather than sliding apart on the plate.",
+  "faqs": [
+   {
+    "q": "Does potato gratin dauphinoise contain cheese?",
+    "a": "Not in the traditional version, and not in this recipe. The golden top comes from the cream itself. If you prefer a cheesy crust, the recipe suggests adding a handful of grated Gruyère on top."
+   },
+   {
+    "q": "What potatoes work best for dauphinoise?",
+    "a": "Use waxy potatoes such as Charlotte or Yukon Gold, sliced 2 to 3 mm (1/8 inch) thick. Floury potatoes can collapse into mash instead of holding their slices during the long bake."
+   },
+   {
+    "q": "Why rest the gratin before serving?",
+    "a": "Rest for at least 15 minutes after baking. The gratin firms up during that time, and the cream clings to each slice instead of pooling in the dish when you cut into it."
+   },
+   {
+    "q": "How do I know when the gratin is done?",
+    "a": "Bake 55 to 65 minutes at 160°C (325°F), until the top is deep golden in patches and a knife slides through the center with no resistance."
+   },
+   {
+    "q": "Can I reheat leftover dauphinoise?",
+    "a": "Yes. Refrigerate it covered for up to 3 days, then reheat covered at 160°C (325°F) for 30 minutes, uncovering for the last 10 minutes to refresh the top."
+   }
+  ],
+  "imageAlt": "Golden potato gratin dauphinoise with thin layered slices in a baked cream sauce",
+  "relatedIds": [
+   "scalloped-potatoes",
+   "garlic-mashed-potatoes",
+   "sweet-potato-casserole",
+   "sausage-and-sage-stuffing",
+   "crispy-roast-potatoes",
+   "cornbread-dressing"
+  ]
  },
  {
   "id": "sweet-potato-casserole",
   "slug": "sweet-potato-casserole",
-  "title": "How to Make Sweet Potato Casserole",
+  "title": "How to Make Sweet Potato Casserole (1 Hour 5 Minutes)",
   "status": "draft",
   "category": "Dinner",
   "tags": [
@@ -355,7 +491,7 @@
    "southern sweet potato casserole"
   ],
   "image": "assets/images/recipes/sweet-potato-casserole-generated.svg",
-  "description": "Whipped sweet potatoes with vanilla and warm spice under a crunchy brown sugar pecan topping, a Christmas dinner favourite.",
+  "description": "Sweet potato casserole with vanilla, cinnamon and crunchy pecan topping, ready in 1 hour 5 minutes. This holiday side dish serves 8 people. A holiday favorite.",
   "prepTime": "PT20M",
   "cookTime": "PT45M",
   "totalTime": "PT1H5M",
@@ -378,7 +514,7 @@
    "120 g (1 1/4 cups) chopped pecans"
   ],
   "instructions": [
-   "Heat the oven to 175\u00b0C (350\u00b0F) and butter a 23 x 33 cm (9 x 13 inch) baking dish.",
+   "Heat the oven to 175°C (350°F) and butter a 23 x 33 cm (9 x 13 inch) baking dish.",
    "Boil the sweet potato chunks in salted water for 15 to 18 minutes until completely tender, then drain very well and let them steam dry in the colander for a few minutes.",
    "Mash the sweet potatoes until smooth, then beat in half the melted butter, the granulated sugar, eggs, milk, vanilla, cinnamon and salt until light and evenly combined.",
    "Spread the mixture into the prepared dish and smooth the top.",
@@ -402,7 +538,7 @@
   ],
   "storage": [
    "Refrigerate covered for up to 4 days.",
-   "Reheat at 175\u00b0C (350\u00b0F) for 20 to 25 minutes until hot and the topping crisps again.",
+   "Reheat at 175°C (350°F) for 20 to 25 minutes until hot and the topping crisps again.",
    "Assemble without the topping a day ahead; add topping just before baking."
   ],
   "nutrition": {
@@ -415,12 +551,46 @@
    "sodium": "310 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Sweet potato casserole pairs a smooth, vanilla-scented filling with a crunchy brown sugar and pecan topping. Sweet potatoes boil until completely tender, then drain and steam dry so the casserole sets instead of weeping. Butter, sugar, eggs, milk, cinnamon and salt are beaten into the mash before it spreads into a 9 by 13 inch dish. The topping is rubbed into clumps and scattered over the top, then baked until crisp and deep golden with bubbling edges. Rest ten minutes before serving; the casserole serves eight. Leftovers reheat well for another holiday meal.",
+  "whyTitle": "Why the topping stays crunchy",
+  "whyText": "Draining and steam-drying the sweet potatoes removes water that would thin the filling. Letting the mash cool slightly before adding eggs prevents them from scrambling. Rubbing the topping into clumps creates crisp, uneven pieces rather than a flat layer, and baking uncovered lets it brown. Waiting until the topping is properly crisp matters because a pale topping softens as the casserole stands.",
+  "faqs": [
+   {
+    "q": "Can I assemble it ahead?",
+    "a": "Assemble without topping a day ahead; add topping just before baking."
+   },
+   {
+    "q": "Can walnuts replace pecans?",
+    "a": "Yes, walnuts or a mix of walnuts and pecans work."
+   },
+   {
+    "q": "How long does it bake?",
+    "a": "Bake at 350°F for 35 to 40 minutes, until the topping is crisp and edges bubble."
+   },
+   {
+    "q": "How do I reheat leftovers?",
+    "a": "Reheat at 350°F for 20 to 25 minutes until hot and the topping crisps again."
+   },
+   {
+    "q": "How long does it keep?",
+    "a": "Refrigerate covered for up to 4 days."
+   }
+  ],
+  "imageAlt": "Sweet potato casserole with golden brown sugar pecan topping",
+  "relatedIds": [
+   "scalloped-potatoes",
+   "garlic-mashed-potatoes",
+   "potato-gratin-dauphinoise",
+   "cornbread-dressing",
+   "classic-bread-stuffing",
+   "crispy-roast-potatoes"
+  ]
  },
  {
   "id": "green-beans-almondine",
   "slug": "green-beans-almondine",
-  "title": "How to Make Green Beans Almondine",
+  "title": "How to Make Green Beans Almondine (20 Minutes)",
   "status": "draft",
   "category": "Vegetarian",
   "tags": [
@@ -441,7 +611,7 @@
    "toasted almond green beans"
   ],
   "image": "assets/images/recipes/green-beans-almondine-generated.svg",
-  "description": "Bright green beans tossed in lemon butter with golden toasted almonds and garlic, an elegant five-ingredient Christmas side.",
+  "description": "Make green beans almondine for 6 in 20 minutes, blanched bright green and tossed in lemon butter with garlic and golden toasted almonds for a holiday side dish.",
   "prepTime": "PT10M",
   "cookTime": "PT10M",
   "totalTime": "PT20M",
@@ -461,8 +631,8 @@
   ],
   "instructions": [
    "Bring a large pan of salted water to the boil. Add the beans and cook for 3 to 4 minutes until bright green and just tender with a little bite.",
-   "Drain and immediately plunge into a bowl of iced water to stop the cooking and fix the colour. Drain again and pat dry; wet beans will spit in the butter and dilute the sauce.",
-   "Toast the almonds in a large dry frying pan over medium heat for 2 to 3 minutes, stirring, until golden at the edges. Tip onto a plate.",
+   "Drain and immediately plunge into a bowl of iced water to stop the cooking and fix the color. Drain again and pat dry; wet beans will spit in the butter and dilute the sauce.",
+   "Toast the almonds in a large dry skillet over medium heat for 2 to 3 minutes, stirring, until golden at the edges. Tip onto a plate.",
    "Melt the butter in the same pan, add the garlic and cook for 30 seconds until fragrant but not browned.",
    "Add the beans and toss for 2 to 3 minutes until heated through and glossy with butter.",
    "Remove from the heat, add the lemon zest and juice, salt and pepper, then fold through most of the almonds. Serve topped with the rest."
@@ -470,7 +640,7 @@
   "tips": [
    "Blanching and shocking keeps the beans vivid green on the Christmas table.",
    "Toast the almonds separately so they stay crisp and do not burn in the butter.",
-   "Add lemon off the heat to keep its flavour fresh."
+   "Add lemon off the heat to keep its flavor fresh."
   ],
   "commonMistakes": [
    "Overcooking the beans until they turn olive and limp.",
@@ -497,12 +667,46 @@
    "sodium": "330 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Green beans almondine is a simple side dish where timing keeps the beans vivid instead of olive and limp. The beans blanch for 3 to 4 minutes, then go straight into iced water to stop the cooking. After drying, they are warmed in butter with garlic until glossy. Almonds toast separately so they stay crisp and do not burn, then most are folded through the beans and the rest scattered on top. Lemon zest and juice are added off the heat for fresh flavor. Hazelnuts or pine nuts can replace the almonds for a variation.",
+  "whyTitle": "Blanch, Shock, and Dry",
+  "whyText": "Brief blanching cooks the beans until just tender, and iced water fixes their bright green color. Drying them before they meet the butter prevents spitting and keeps the sauce from becoming watery. Toasting almonds separately protects their crunch. Garlic needs only 30 seconds in butter; browning it can make the whole dish bitter. Lemon added off heat keeps flavor fresh and bright.",
+  "faqs": [
+   {
+    "q": "How long does green beans almondine take?",
+    "a": "It takes 20 minutes total and serves 6."
+   },
+   {
+    "q": "Why put the beans in iced water?",
+    "a": "It stops the cooking and helps keep the beans bright green."
+   },
+   {
+    "q": "Can I prepare the beans ahead?",
+    "a": "Yes. Blanch them a day ahead, refrigerate, and finish them in butter before serving."
+   },
+   {
+    "q": "What nuts can replace almonds?",
+    "a": "Hazelnuts or pine nuts can be used instead."
+   },
+   {
+    "q": "How long do leftovers keep?",
+    "a": "Leftovers keep for 2 days refrigerated and should be reheated briefly in a hot pan."
+   }
+  ],
+  "imageAlt": "Bright green beans almondine with toasted almonds and lemon",
+  "relatedIds": [
+   "honey-glazed-carrots",
+   "creamed-spinach",
+   "cauliflower-cheese-bake",
+   "braised-red-cabbage",
+   "wild-rice-pilaf",
+   "roasted-root-vegetables"
+  ]
  },
  {
   "id": "brussels-sprouts-with-bacon",
   "slug": "brussels-sprouts-with-bacon",
-  "title": "How to Make Brussels Sprouts with Bacon",
+  "title": "How to Make Brussels Sprouts with Bacon (45 Minutes)",
   "status": "draft",
   "category": "Dinner",
   "tags": [
@@ -521,7 +725,7 @@
    "easy Brussels sprouts side"
   ],
   "image": "assets/images/recipes/brussels-sprouts-with-bacon-generated.svg",
-  "description": "Halved Brussels sprouts roasted cut-side down with smoky bacon until caramelised at the edges and tender in the middle.",
+  "description": "Brussels sprouts roasted cut-side down with bacon and garlic, finished with balsamic or lemon in 45 minutes. This holiday side dish serves 6.",
   "prepTime": "PT15M",
   "cookTime": "PT30M",
   "totalTime": "PT45M",
@@ -540,10 +744,10 @@
    "1 tablespoon balsamic vinegar or lemon juice, to finish"
   ],
   "instructions": [
-   "Heat the oven to 220\u00b0C (425\u00b0F). Put the bacon in a cold large cast-iron or ovenproof frying pan, then set over medium heat and cook for 6 to 8 minutes until the fat renders and the bacon is crisp. Lift the bacon out, leaving the fat in the pan.",
+   "Heat the oven to 220°C (425°F). Put the bacon in a cold large cast-iron or ovenproof frying pan, then set over medium heat and cook for 6 to 8 minutes until the fat renders and the bacon is crisp. Lift the bacon out, leaving the fat in the pan.",
    "Add the olive oil and garlic to the bacon fat, then arrange the sprouts cut-side down in a single layer. Season with salt and pepper; go lightly, as the bacon adds salt later.",
-   "Cook undisturbed on the hob for 3 to 4 minutes so the cut faces start to brown, then transfer the pan to the oven.",
-   "Roast for 15 to 18 minutes until the sprouts are deeply caramelised underneath and tender when pierced.",
+   "Cook undisturbed on the stovetop for 3 to 4 minutes so the cut faces start to brown, then transfer the pan to the oven.",
+   "Roast for 15 to 18 minutes until the sprouts are deeply caramelized underneath and tender when pierced.",
    "Return the bacon to the pan, toss everything together and roast for 2 more minutes to rewarm.",
    "Finish with the balsamic vinegar or lemon juice, taste for seasoning and serve straight from the pan."
   ],
@@ -564,7 +768,7 @@
   ],
   "storage": [
    "Refrigerate leftovers for up to 3 days.",
-   "Reheat in a hot pan or 220\u00b0C (425\u00b0F) oven for 8 minutes to restore crisp edges.",
+   "Reheat in a hot pan or 220°C (425°F) oven for 8 minutes to restore crisp edges.",
    "Trim and halve sprouts a day ahead; store covered in the fridge."
   ],
   "nutrition": {
@@ -577,12 +781,46 @@
    "sodium": "520 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Brussels sprouts with bacon turn a simple side dish into something people reach for twice. Bacon starts in a cold cast-iron or ovenproof pan so its fat renders before the halved sprouts go in cut-side down with olive oil and garlic. A few undisturbed minutes on the stovetop, followed by roasting, gives the flat faces deep caramelization while the centers become tender. The crisp bacon returns at the end, and balsamic vinegar or lemon juice balances the smoky richness. Serve straight from the pan; the recipe serves six in 45 minutes.",
+  "whyTitle": "Why cut-side down matters",
+  "whyText": "Placing every sprout cut-side down and leaving it undisturbed creates the browned, caramelized face that makes this dish work. Starting the bacon cold renders more fat for cooking, and a single layer prevents steaming. Salt is added lightly because the bacon brings more later. Acid at the end cuts through the richness and keeps the smoky flavor from feeling heavy.",
+  "faqs": [
+   {
+    "q": "Why start bacon in a cold pan?",
+    "a": "It renders more fat, which is then used to cook the sprouts."
+   },
+   {
+    "q": "Can I use pancetta?",
+    "a": "Yes. Pancetta or smoked turkey bacon can replace streaky bacon."
+   },
+   {
+    "q": "How do I finish the sprouts?",
+    "a": "Add balsamic vinegar or lemon juice, taste for seasoning, and serve from the pan."
+   },
+   {
+    "q": "Can I prep the sprouts ahead?",
+    "a": "Yes. Trim and halve them a day ahead and store covered in the refrigerator."
+   },
+   {
+    "q": "How do I reheat leftovers?",
+    "a": "Reheat in a hot pan or 425°F oven for 8 minutes to restore crisp edges."
+   }
+  ],
+  "imageAlt": "Roasted Brussels sprouts with bacon and caramelized cut sides in a pan",
+  "relatedIds": [
+   "scalloped-potatoes",
+   "cornbread-dressing",
+   "classic-bread-stuffing",
+   "sweet-potato-casserole",
+   "garlic-mashed-potatoes",
+   "sausage-and-sage-stuffing"
+  ]
  },
  {
   "id": "honey-glazed-carrots",
   "slug": "honey-glazed-carrots",
-  "title": "How to Make Honey Glazed Carrots",
+  "title": "How to Make Honey Glazed Carrots (30 Minutes)",
   "status": "draft",
   "category": "Vegetarian",
   "tags": [
@@ -602,7 +840,7 @@
    "make ahead Christmas carrots"
   ],
   "image": "assets/images/recipes/honey-glazed-carrots-generated.svg",
-  "description": "Whole baby carrots steamed until tender, then glossed in a honey, butter and orange glaze with fresh thyme.",
+  "description": "Honey glazed carrots steamed until tender, then glossed in honey, butter, orange and fresh thyme. Ready in 30 minutes and serves 6 people as a side.",
   "prepTime": "PT10M",
   "cookTime": "PT20M",
   "totalTime": "PT30M",
@@ -659,12 +897,46 @@
    "sodium": "320 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Honey glazed carrots are a holiday side that looks polished but asks very little of the cook. Whole baby carrots steam until just tender, which keeps their sweetness and shape better than boiling, then they move into a pan of melted butter, honey, orange juice and zest. The glaze bubbles for a few minutes until syrupy before the carrots go in, so it clings to every surface instead of pooling in the dish. Fresh thyme leaves finish the pan with a savory note against the sweetness. Six servings come together in about 30 minutes, with no chopping required.",
+  "whyTitle": "Why steam first, glaze second",
+  "whyText": "Separating the cooking from the glazing gives you control over both. Steaming brings the carrots to tenderness without waterlogging them, so they hold their shape and natural sweetness. Reducing the honey and orange glaze before the carrots enter means it is already syrupy enough to coat, and a short toss in the pan adds shine and light caramel edges. Watching the heat matters at the end, because honey burns quickly once it starts to darken.",
+  "faqs": [
+   {
+    "q": "Why steam the carrots instead of boiling them?",
+    "a": "Steaming for 8 to 10 minutes keeps the carrots tender but holding their shape, with their sweetness intact. Boiling them to mush before glazing is a common mistake."
+   },
+   {
+    "q": "How do I get the glaze to coat the carrots?",
+    "a": "Let the butter, honey, orange juice and zest bubble for 2 to 3 minutes until syrupy before adding the steamed carrots. A thin glaze never coats properly and pools in the pan."
+   },
+   {
+    "q": "Can I make honey glazed carrots ahead?",
+    "a": "Yes. Steam the carrots and refrigerate them for up to 2 days, then glaze before serving. The glaze itself can be made a day ahead and rewarmed."
+   },
+   {
+    "q": "What can replace the honey or thyme?",
+    "a": "Maple syrup works instead of honey, and parsley or dill can stand in for the thyme. A pinch of cinnamon or ground ginger adds warmth to the glaze."
+   },
+   {
+    "q": "How long do leftover glazed carrots keep?",
+    "a": "Leftovers keep for 3 days in the fridge. Reheat them gently in a pan with a splash of water so the glaze loosens and coats the carrots again."
+   }
+  ],
+  "imageAlt": "Honey glazed baby carrots with a glossy orange butter glaze and fresh thyme leaves",
+  "relatedIds": [
+   "wild-rice-pilaf",
+   "braised-red-cabbage",
+   "roasted-root-vegetables",
+   "green-beans-almondine",
+   "creamed-spinach",
+   "orange-cranberry-relish"
+  ]
  },
  {
   "id": "homemade-cranberry-sauce",
   "slug": "homemade-cranberry-sauce",
-  "title": "How to Make Homemade Cranberry Sauce",
+  "title": "How to Make Homemade Cranberry Sauce (20 Minutes)",
   "status": "draft",
   "category": "Appetizer",
   "tags": [
@@ -685,7 +957,7 @@
    "whole berry cranberry sauce"
   ],
   "image": "assets/images/recipes/homemade-cranberry-sauce-generated.svg",
-  "description": "Fresh cranberries simmered with apple and citrus zest into a glossy, jewel-red sauce that sets softly as it cools.",
+  "description": "Simmer homemade cranberry sauce with fresh cranberries, apple and citrus zest until glossy and soft-set. Ready in 20 minutes, serves 8 people.",
   "prepTime": "PT5M",
   "cookTime": "PT15M",
   "totalTime": "PT20M",
@@ -705,7 +977,7 @@
    "1 small cinnamon stick (optional)"
   ],
   "instructions": [
-   "Put the sugar, water or apple juice, salt and cinnamon stick, if using, in a medium saucepan and bring to the boil, stirring until the sugar dissolves.",
+   "Put the sugar, water or apple juice, salt and cinnamon stick, if using, in a medium saucepan and bring to a boil, stirring until the sugar dissolves.",
    "Add the cranberries and diced apple, return to a gentle boil, then reduce the heat to medium-low.",
    "Simmer for 10 to 12 minutes, stirring occasionally. The berries will pop and burst, the apple will soften, and the sauce will thicken enough to leave a trail when you draw a spoon across the pan.",
    "Remove from the heat, discard the cinnamon stick and stir in the citrus zest and orange juice. Taste: it should be tart-sweet; add a spoonful more sugar if needed.",
@@ -714,8 +986,8 @@
   ],
   "tips": [
    "Judge doneness by texture, not the clock; the sauce thickens more as it cools.",
-   "Citrus zest added at the end keeps the flavour bright.",
-   "Make it days ahead; the flavour improves as it rests."
+   "Citrus zest added at the end keeps the flavor bright.",
+   "Make it days ahead; the flavor improves as it rests."
   ],
   "commonMistakes": [
    "Overcooking until the sauce turns stiff and jammy.",
@@ -742,12 +1014,46 @@
    "sodium": "40 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Homemade cranberry sauce tastes brighter and fresher than anything spooned from a can, and it takes only one saucepan. Sugar dissolves in water or apple juice with a pinch of salt and an optional cinnamon stick, then fresh or frozen cranberries and finely diced tart apple go in. As the mixture simmers for 10 to 12 minutes, the berries pop, the apple softens and the sauce thickens enough to leave a trail behind a spoon. Citrus zest and orange juice stirred in off the heat keep the flavor lively, and chilling sets it softly.",
+  "whyTitle": "Why the sauce sets as it cools",
+  "whyText": "Cranberries are naturally rich in pectin, so the sauce firms up as it chills even though it looks loose in the hot pan. That is why judging by texture matters more than the clock: stop when a spoon leaves a trail, because overcooking turns it stiff and jammy. Adding zest and juice after cooking protects their fresh flavor from the heat. At least 2 hours in the fridge gives a soft set that spoons neatly beside turkey or ham.",
+  "faqs": [
+   {
+    "q": "Can I use frozen cranberries for cranberry sauce?",
+    "a": "Yes. The recipe works with 12 oz of fresh or frozen cranberries, rinsed and picked over before cooking."
+   },
+   {
+    "q": "How far ahead can I make cranberry sauce?",
+    "a": "It keeps refrigerated for up to 10 days in a clean sealed jar, and the flavor improves as it rests, so making it days ahead works well."
+   },
+   {
+    "q": "Why is my cranberry sauce too runny?",
+    "a": "It may need more chilling time, since the natural pectin sets the sauce as it cools. Refrigerate it for at least 2 hours before judging the texture."
+   },
+   {
+    "q": "What can I add to cranberry sauce for extra flavor?",
+    "a": "Grated fresh ginger or a splash of port makes a more grown-up version. Pear or raisins can replace the apple, and maple syrup or brown sugar can replace part of the sweetness."
+   },
+   {
+    "q": "Can I freeze homemade cranberry sauce?",
+    "a": "Yes. Freeze it for up to 3 months and thaw overnight in the fridge. Stir before serving if a little liquid separates."
+   }
+  ],
+  "imageAlt": "Homemade cranberry sauce with whole berries in a bowl, glossy and jewel red",
+  "relatedIds": [
+   "orange-cranberry-relish",
+   "mulled-apple-cider",
+   "wild-rice-pilaf",
+   "sweet-potato-casserole",
+   "scalloped-potatoes",
+   "garlic-mashed-potatoes"
+  ]
  },
  {
   "id": "orange-cranberry-relish",
   "slug": "orange-cranberry-relish",
-  "title": "How to Make Orange Cranberry Relish",
+  "title": "How to Make Orange Cranberry Relish (10 Minutes)",
   "status": "draft",
   "category": "Appetizer",
   "tags": [
@@ -769,7 +1075,7 @@
    "old fashioned cranberry relish"
   ],
   "image": "assets/images/recipes/orange-cranberry-relish-generated.svg",
-  "description": "A fresh, no-cook relish of raw cranberries and whole orange, sweetened and chilled until the flavours marry.",
+  "description": "Make fresh orange cranberry relish in 10 minutes, then chill at least 4 hours. This no-cook holiday side serves 8 with turkey, ham, or cheese.",
   "prepTime": "PT10M",
   "cookTime": "PT0M",
   "totalTime": "PT10M",
@@ -789,13 +1095,13 @@
    "Cut the orange quarters into smaller chunks so the processor can break them down evenly, keeping the peel on for its aromatic oils and gentle bitterness.",
    "Put the cranberries, orange and apple, if using, in a food processor. Pulse in short bursts, scraping down the sides, until finely chopped but not pureed; you want a relish texture with visible flecks of peel.",
    "Tip into a bowl and stir in the sugar and salt. Taste and add more sugar a tablespoon at a time if it is too sharp; the sweetness will mellow as it rests.",
-   "Cover and refrigerate for at least 4 hours, ideally overnight, so the sugar dissolves and the flavours blend.",
+   "Cover and refrigerate for at least 4 hours, ideally overnight, so the sugar dissolves and the flavors blend.",
    "Stir well before serving cold alongside roast turkey, ham or cheese."
   ],
   "tips": [
    "Pulse, do not blend; texture is what makes this a relish.",
    "An overnight rest transforms it from sharp to balanced.",
-   "Keep the orange peel on for colour and fragrance."
+   "Keep the orange peel on for color and fragrance."
   ],
   "commonMistakes": [
    "Processing to a smooth puree, losing the relish bite.",
@@ -805,12 +1111,12 @@
   "substitutions": [
    "Add chopped pecans or walnuts just before serving.",
    "Stir in a spoonful of orange marmalade for depth.",
-   "Use a blood orange for a deeper colour."
+   "Use a blood orange for a deeper color."
   ],
   "storage": [
    "Refrigerate for up to 7 days; stir before serving.",
    "Freeze for up to 2 months; thaw in the fridge and stir well.",
-   "Flavour is best after 1 to 2 days of resting."
+   "flavor is best after 1 to 2 days of resting."
   ],
   "nutrition": {
    "calories": 90,
@@ -822,12 +1128,46 @@
    "sodium": "30 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Orange cranberry relish brings a bright, fresh contrast to rich holiday mains without turning on the stove. Raw cranberries and a whole orange, peel included, are pulsed until finely chopped, then sweetened with sugar and a pinch of salt. A small tart apple is optional for extra body. The mixture needs at least four hours in the refrigerator, and overnight is better, so the sugar dissolves and the sharp edges mellow. Serve it cold with roast turkey, ham, or cheese. Pulse in short bursts and scrape the processor bowl often; the goal is a spoonable relish with visible peel, not a smooth puree.",
+  "whyTitle": "Why chilling matters",
+  "whyText": "Resting gives the sugar time to dissolve and draw juice from the cranberries and orange, turning separate sharp flavors into one balanced relish. The peel adds fragrance and gentle bitterness, while removing the seeds prevents a harsh taste. Keeping the chop coarse preserves bite and helps the relish sit neatly beside sliced meat instead of running across the plate. Stir before serving, since juices collect as it rests, and add sugar only a spoonful at a time if needed.",
+  "faqs": [
+   {
+    "q": "How far ahead can I make orange cranberry relish?",
+    "a": "Make it at least 4 hours ahead, ideally overnight. It keeps in the refrigerator for up to 7 days, and the flavor is best after 1 to 2 days of resting."
+   },
+   {
+    "q": "Should the orange peel stay on?",
+    "a": "Yes. Wash the orange, remove the seeds, and leave the peel on for its aromatic oils, gentle bitterness, color, and fragrance."
+   },
+   {
+    "q": "What if the relish tastes too sharp?",
+    "a": "Stir in more sugar a tablespoon at a time. Keep in mind that the sweetness mellows as the relish rests, so taste again after chilling before adding much more."
+   },
+   {
+    "q": "Can I freeze cranberry relish?",
+    "a": "Yes. Freeze it for up to 2 months, thaw it in the refrigerator, and stir well before serving."
+   },
+   {
+    "q": "What can I add just before serving?",
+    "a": "Chopped pecans or walnuts add crunch. A spoonful of orange marmalade can also be stirred in for extra depth."
+   }
+  ],
+  "imageAlt": "Bowl of bright red orange cranberry relish with visible flecks of orange peel beside sliced roast turkey",
+  "relatedIds": [
+   "homemade-cranberry-sauce",
+   "wild-rice-pilaf",
+   "christmas-cranberry-salad",
+   "mulled-apple-cider",
+   "green-beans-almondine",
+   "cranberry-orange-muffins"
+  ]
  },
  {
   "id": "classic-bread-stuffing",
   "slug": "classic-bread-stuffing",
-  "title": "How to Make Classic Bread Stuffing",
+  "title": "How to Make Classic Bread Stuffing (1 Hour 5 Minutes)",
   "status": "draft",
   "category": "Dinner",
   "tags": [
@@ -846,7 +1186,7 @@
    "Christmas dinner stuffing"
   ],
   "image": "assets/images/recipes/classic-bread-stuffing-generated.svg",
-  "description": "Buttery bread cubes baked with onion, celery and fresh herbs until crisp on top and soft and savoury underneath.",
+  "description": "Bake classic bread stuffing with butter, onion, celery, and fresh herbs until crisp on top. Ready in 1 hour 5 minutes, this side dish serves 8.",
   "prepTime": "PT20M",
   "cookTime": "PT45M",
   "totalTime": "PT1H5M",
@@ -870,12 +1210,12 @@
    "1/2 teaspoon black pepper"
   ],
   "instructions": [
-   "Heat the oven to 175\u00b0C (350\u00b0F) and butter a 23 x 33 cm (9 x 13 inch) baking dish. Spread the bread cubes on a tray and toast for 10 to 12 minutes until dry and lightly golden; dry bread absorbs stock without turning to mush.",
+   "Heat the oven to 175°C (350°F) and butter a 23 x 33 cm (9 x 13 inch) baking dish. Spread the bread cubes on a baking sheet and toast for 10 to 12 minutes until dry and lightly golden; dry bread absorbs stock without turning to mush.",
    "Melt the butter in a large pan over medium heat. Add the onion and celery with a pinch of salt and cook for 8 to 10 minutes until soft and sweet.",
    "Stir in the garlic, sage and thyme and cook for 1 minute until fragrant, then scrape everything into a large bowl with the toasted bread and parsley.",
    "Whisk the eggs into 480 ml (2 cups) of the warm stock, pour over the bread and toss gently. Add more stock a splash at a time until the bread is moist throughout but not soggy; it should clump when pressed.",
    "Season with the salt and pepper, taste a cube and adjust. Tip into the prepared dish and press down lightly, leaving the top rough for crisp edges.",
-   "Cover with foil and bake for 25 minutes, then uncover and bake for 20 to 25 minutes more until golden and crisp on top and piping hot in the centre. Rest 10 minutes before serving."
+   "Cover with foil and bake for 25 minutes, then uncover and bake for 20 to 25 minutes more until golden and crisp on top and piping hot in the center. Rest 10 minutes before serving."
   ],
   "tips": [
    "Day-old or toasted bread is essential for texture.",
@@ -894,7 +1234,7 @@
   ],
   "storage": [
    "Refrigerate leftovers for up to 3 days.",
-   "Reheat covered at 175\u00b0C (350\u00b0F) for 20 minutes, uncovering at the end to re-crisp.",
+   "Reheat covered at 175°C (350°F) for 20 minutes, uncovering at the end to re-crisp.",
    "Assemble a day ahead without baking; add 10 minutes to the covered time."
   ],
   "nutrition": {
@@ -907,12 +1247,46 @@
    "sodium": "640 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Classic bread stuffing is the savory, buttery side that belongs beside roast turkey, chicken, or ham. Day-old white or sourdough bread cubes are toasted until dry, then tossed with onion and celery softened in butter, garlic, sage, thyme, and parsley. Warm stock whisked with eggs moistens the bread without making it soggy, so the baked stuffing stays soft underneath with a golden, crisp top. Add the stock gradually and stop when the mixture clumps when pressed. Rest the dish for 10 minutes before serving so the center settles and portions spoon out neatly.",
+  "whyTitle": "Why toasted bread and gradual stock matter",
+  "whyText": "Dry, toasted bread absorbs stock evenly while keeping its cube shape, whereas fresh soft bread can collapse into paste. Adding warm stock a splash at a time lets you stop at moist rather than wet, which is the difference between tender stuffing and a heavy, soggy bake. Leaving the top rough exposes more edges to the oven heat during the uncovered bake. Confident seasoning matters too, because plain bread needs enough salt and herbs to taste savory throughout.",
+  "faqs": [
+   {
+    "q": "Can classic bread stuffing be assembled ahead?",
+    "a": "Yes. Assemble it a day ahead without baking, refrigerate it, and add 10 minutes to the covered baking time."
+   },
+   {
+    "q": "How can I make the stuffing vegetarian?",
+    "a": "Use vegetable stock and olive oil in place of chicken stock and butter, keeping the onion, celery, garlic, and herbs the same."
+   },
+   {
+    "q": "What extras can I add to bread stuffing?",
+    "a": "Chopped apple or dried cranberries add sweetness. Swapping half the bread for cornbread gives the stuffing a Southern twist."
+   },
+   {
+    "q": "How much stock should the bread absorb?",
+    "a": "Start with 2 cups whisked with the eggs, then add more a splash at a time until the bread is moist throughout but not soggy and clumps when pressed."
+   },
+   {
+    "q": "How should leftovers be reheated?",
+    "a": "Refrigerate leftovers for up to 3 days. Reheat covered at 350 degrees F for 20 minutes, uncovering at the end to crisp the top again."
+   }
+  ],
+  "imageAlt": "Baking dish of classic bread stuffing with a golden crisp top, celery, onion, and fresh herbs",
+  "relatedIds": [
+   "sausage-and-sage-stuffing",
+   "scalloped-potatoes",
+   "cornbread-dressing",
+   "sweet-potato-casserole",
+   "garlic-mashed-potatoes",
+   "brussels-sprouts-with-bacon"
+  ]
  },
  {
   "id": "cornbread-dressing",
   "slug": "cornbread-dressing",
-  "title": "How to Make Cornbread Dressing",
+  "title": "How to Make Cornbread Dressing (1 Hour 15 Minutes)",
   "status": "draft",
   "category": "Dinner",
   "tags": [
@@ -931,7 +1305,7 @@
    "baked cornbread dressing"
   ],
   "image": "assets/images/recipes/cornbread-dressing-generated.svg",
-  "description": "Golden cornbread crumbled with celery, peppers, sage and stock, baked into a moist Southern-style dressing with a crisp top.",
+  "description": "Bake Southern cornbread dressing with celery, peppers, sage and stock for a moist center and crisp top. Ready in 1 hour 15 minutes, serves 10.",
   "prepTime": "PT25M",
   "cookTime": "PT50M",
   "totalTime": "PT1H15M",
@@ -942,7 +1316,7 @@
   "difficulty": "Medium",
   "ingredients": [
    "For the cornbread: 150 g (1 cup) yellow cornmeal",
-   "125 g (1 cup) plain (all-purpose) flour",
+   "125 g (1 cup) all-purpose flour",
    "2 tablespoons granulated sugar",
    "1 tablespoon baking powder",
    "1 teaspoon fine salt",
@@ -961,17 +1335,17 @@
    "1/2 teaspoon black pepper"
   ],
   "instructions": [
-   "Heat the oven to 200\u00b0C (400\u00b0F) and grease a 23 cm (9 inch) square tin. Whisk the cornmeal, flour, sugar, baking powder and salt, then whisk in the buttermilk, eggs and half the melted butter until just combined.",
+   "Heat the oven to 200°C (400°F) and grease a 23 cm (9 inch) square pan. Whisk the cornmeal, flour, sugar, baking powder and salt, then whisk in the buttermilk, eggs and half the melted butter until just combined.",
    "Bake the cornbread for 20 to 22 minutes until golden and a skewer comes out clean. Cool, then crumble into a large bowl; ideally leave it uncovered for a few hours or overnight to dry slightly.",
-   "Lower the oven to 175\u00b0C (350\u00b0F) and butter a 23 x 33 cm (9 x 13 inch) dish. Melt the remaining butter in a large pan and cook the onion, celery and peppers for 8 to 10 minutes until soft.",
+   "Lower the oven to 175°C (350°F) and butter a 23 x 33 cm (9 x 13 inch) dish. Melt the remaining butter in a large pan and cook the onion, celery and peppers for 8 to 10 minutes until soft.",
    "Stir in the sage and poultry seasoning for 1 minute, then add the vegetables to the cornbread with the parsley.",
    "Whisk the beaten eggs into 600 ml (2 1/2 cups) warm stock, pour over and toss gently. Add more stock until the mixture is very moist and holds together when pressed, then season with salt and pepper.",
-   "Spread into the dish and bake for 35 to 40 minutes until set in the centre, golden on top and crisp at the edges. Rest 10 minutes before serving."
+   "Spread into the dish and bake for 35 to 40 minutes until set in the center, golden on top and crisp at the edges. Rest 10 minutes before serving."
   ],
   "tips": [
    "Slightly stale cornbread absorbs stock without disintegrating.",
    "The mixture should look almost too moist before baking; it firms as it cooks.",
-   "Bell peppers add colour and sweetness against the sage."
+   "Bell peppers add color and sweetness against the sage."
   ],
   "commonMistakes": [
    "Using sweet cake-like cornbread, which makes the dressing sugary.",
@@ -985,7 +1359,7 @@
   ],
   "storage": [
    "Refrigerate for up to 3 days.",
-   "Reheat covered at 175\u00b0C (350\u00b0F) for 25 minutes with a splash of stock.",
+   "Reheat covered at 175°C (350°F) for 25 minutes with a splash of stock.",
    "Freeze baked portions for up to 1 month; thaw overnight before reheating."
   ],
   "nutrition": {
@@ -998,12 +1372,46 @@
    "sodium": "720 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Cornbread dressing begins with a pan of golden cornbread baked from cornmeal, flour, buttermilk, eggs and butter, then crumbled and left to dry slightly. Onion, celery and red and green bell peppers soften in butter before fresh sage and poultry seasoning join them. The vegetables are tossed with the cornbread and parsley, then warm chicken stock whisked with beaten eggs is poured over until the mixture is very moist and holds together when pressed. Baked in a buttered dish, it sets in the center with a golden top and crisp edges for the holiday table.",
+  "whyTitle": "Why the mixture should look almost too moist",
+  "whyText": "Dry, slightly stale cornbread drinks up stock without falling apart, but it keeps absorbing as it bakes, so a mixture that looks almost too wet beforehand sets into a moist dressing rather than a dry, crumbly one. Adding stock gradually, from 2 1/2 cups upward, lets you judge by feel: it should hold together when pressed. Tossing gently protects the crumb from turning to paste, and the peppers add color and sweetness against the sage.",
+  "faqs": [
+   {
+    "q": "Why should the cornbread dry out before making dressing?",
+    "a": "Slightly stale cornbread absorbs stock without disintegrating. Ideally, crumble it and leave it uncovered for a few hours or overnight."
+   },
+   {
+    "q": "How much stock does cornbread dressing need?",
+    "a": "Start with 2 1/2 cups of warm stock whisked with the eggs, then add more, up to 3 cups, until the mixture is very moist and holds together when pressed."
+   },
+   {
+    "q": "Can I make cornbread dressing without meat?",
+    "a": "Yes. Use vegetable stock for a meat-free version. Cooked crumbled sausage can be added instead for a heartier dressing."
+   },
+   {
+    "q": "Can I make it plainer, without peppers?",
+    "a": "Yes. Swap the peppers for extra celery and onion for a classic plain version, keeping the sage and poultry seasoning."
+   },
+   {
+    "q": "How do I store and reheat cornbread dressing?",
+    "a": "Refrigerate it for up to 3 days, or freeze baked portions for up to 1 month. Reheat covered at 350 degrees F for 25 minutes with a splash of stock."
+   }
+  ],
+  "imageAlt": "Baked cornbread dressing with a golden crisp top in a rectangular dish, flecked with peppers and herbs",
+  "relatedIds": [
+   "sweet-potato-casserole",
+   "scalloped-potatoes",
+   "garlic-mashed-potatoes",
+   "classic-bread-stuffing",
+   "brussels-sprouts-with-bacon",
+   "wild-rice-pilaf"
+  ]
  },
  {
   "id": "sausage-and-sage-stuffing",
   "slug": "sausage-and-sage-stuffing",
-  "title": "How to Make Sausage and Sage Stuffing",
+  "title": "How to Make Sausage and Sage Stuffing (1 Hour 10 Minutes)",
   "status": "draft",
   "category": "Dinner",
   "tags": [
@@ -1022,7 +1430,7 @@
    "sage and onion stuffing"
   ],
   "image": "assets/images/recipes/sausage-and-sage-stuffing-generated.svg",
-  "description": "Savoury sausage meat folded through herbed bread cubes with onion and celery, baked until golden and crisp-edged.",
+  "description": "Bake sausage and sage stuffing with herbed bread cubes, onion, and celery in 1 hour 10 minutes. Crisp-edged and savory, it serves 8 people at the table.",
   "prepTime": "PT20M",
   "cookTime": "PT50M",
   "totalTime": "PT1H10M",
@@ -1046,7 +1454,7 @@
    "1/2 teaspoon black pepper"
   ],
   "instructions": [
-   "Heat the oven to 190\u00b0C (375\u00b0F) and butter a 23 x 33 cm (9 x 13 inch) baking dish. Toast the bread cubes on a tray for 8 to 10 minutes until dry at the edges.",
+   "Heat the oven to 190°C (375°F) and butter a 23 x 33 cm (9 x 13 inch) baking dish. Toast the bread cubes on a tray for 8 to 10 minutes until dry at the edges.",
    "Brown the sausage meat in a large pan over medium-high heat for 8 to 10 minutes, breaking it into small crumbles, until cooked through and golden in places. Lift out with a slotted spoon.",
    "Melt the butter in the same pan and cook the onion and celery for 7 to 8 minutes until soft, scraping up the browned bits. Stir in the sage and thyme for 1 minute.",
    "Combine the bread, sausage, vegetables and parsley in a large bowl. Whisk the egg into 360 ml (1 1/2 cups) stock, pour over and toss; add more stock until the bread is moist but not wet.",
@@ -1054,7 +1462,7 @@
    "Cover with foil and bake for 25 minutes, then uncover and bake for 20 to 25 minutes until crisp and deep golden on top. Rest 10 minutes before serving."
   ],
   "tips": [
-   "Brown the sausage well; those caramelised bits flavour the whole dish.",
+   "Brown the sausage well; those caramelised bits flavor the whole dish.",
    "Taste before salting, as sausage meat varies in seasoning.",
    "A rough top maximises the crisp, golden edges."
   ],
@@ -1070,7 +1478,7 @@
   ],
   "storage": [
    "Refrigerate leftovers for up to 3 days; reheat until piping hot throughout.",
-   "Reheat covered at 175\u00b0C (350\u00b0F) for 25 minutes, uncovering to re-crisp.",
+   "Reheat covered at 175°C (350°F) for 25 minutes, uncovering to re-crisp.",
    "Freeze baked stuffing for up to 1 month; thaw overnight before reheating."
   ],
   "nutrition": {
@@ -1083,12 +1491,46 @@
    "sodium": "860 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Sausage and sage stuffing turns day-old bread into a savory holiday side with crisp edges and a moist center. Pork sausage is browned into small crumbles, then combined with toasted bread cubes, onion, celery, sage, thyme, and parsley. Warm chicken stock and a beaten egg bind the mixture, but the bread should be moist rather than wet before it goes into the dish. Baking it covered first heats the center through, and uncovering it at the end creates the deep golden top. Roughing up the surface before baking gives you more crisp edges in every serving.",
+  "whyTitle": "Why browning and a rough top matter",
+  "whyText": "Browning the sausage well creates caramelized bits that season the whole dish, and cooking the onion and celery in the same pan picks up that flavor. Toasting the bread first helps it absorb stock without collapsing into mush. Adding the stock gradually keeps the mixture moist but not soggy. A rough, uneven top exposes more bread to the oven heat during the uncovered bake, so the finished stuffing has a crisp crust over a tender interior.",
+  "faqs": [
+   {
+    "q": "How much stock should I add to the stuffing?",
+    "a": "Start with 1 1/2 cups whisked with the egg, then add more only until the bread is moist but not wet. Too much stock makes the stuffing steam and turn soggy."
+   },
+   {
+    "q": "Can I use a different sausage?",
+    "a": "Yes. Italian sausage adds fennel warmth, while chicken sausage makes a lighter version. Taste before salting because sausage seasoning varies."
+   },
+   {
+    "q": "How do I get a crisp top?",
+    "a": "Rough up the surface before baking, cover with foil for 25 minutes, then bake uncovered for 20 to 25 minutes until crisp and deep golden."
+   },
+   {
+    "q": "Can sausage stuffing be frozen?",
+    "a": "Yes. Freeze baked stuffing for up to 1 month, thaw it overnight, and reheat until piping hot throughout."
+   },
+   {
+    "q": "What extras can I add?",
+    "a": "Chopped chestnuts or apple give the stuffing a festive twist. Rosemary can also replace the sage alongside the thyme."
+   }
+  ],
+  "imageAlt": "Baking dish of golden sausage and sage stuffing with crisp bread edges and chopped fresh herbs",
+  "relatedIds": [
+   "classic-bread-stuffing",
+   "crispy-roast-potatoes",
+   "scalloped-potatoes",
+   "cornbread-dressing",
+   "turkey-pot-pie",
+   "sweet-potato-casserole"
+  ]
  },
  {
   "id": "wild-rice-pilaf",
   "slug": "wild-rice-pilaf",
-  "title": "How to Make Wild Rice Pilaf",
+  "title": "How to Make Wild Rice Pilaf (1 Hour)",
   "status": "draft",
   "category": "Vegetarian",
   "tags": [
@@ -1109,7 +1551,7 @@
    "herb wild rice pilaf"
   ],
   "image": "assets/images/recipes/wild-rice-pilaf-generated.svg",
-  "description": "Nutty wild rice simmered in stock with garlic and herbs, folded with dried cranberries, pecans and parsley.",
+  "description": "Cook wild rice pilaf with garlic, thyme, dried cranberries, toasted pecans, and parsley for a nutty side dish. It takes 1 hour and serves 6 people.",
   "prepTime": "PT10M",
   "cookTime": "PT50M",
   "totalTime": "PT1H",
@@ -1143,7 +1585,7 @@
   "tips": [
    "Rinsing wild rice removes dust and keeps grains separate.",
    "The covered rest finishes the cooking and improves texture.",
-   "Toast the pecans for deeper flavour and crunch."
+   "Toast the pecans for deeper flavor and crunch."
   ],
   "commonMistakes": [
    "Lifting the lid repeatedly and losing steam.",
@@ -1157,7 +1599,7 @@
   ],
   "storage": [
    "Refrigerate for up to 4 days.",
-   "Reheat covered with a splash of stock at 160\u00b0C (325\u00b0F) for 20 minutes, or in a pan over low heat.",
+   "Reheat covered with a splash of stock at 160°C (325°F) for 20 minutes, or in a pan over low heat.",
    "Freeze for up to 2 months; thaw overnight and reheat thoroughly."
   ],
   "nutrition": {
@@ -1170,12 +1612,46 @@
    "sodium": "520 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Wild rice pilaf brings nutty grains together with onion, garlic, thyme, bay leaf, dried cranberries, toasted pecans, and parsley. It works as a holiday side dish or a hearty base for roasted vegetables and poultry. The recipe takes 1 hour and serves 6, including a covered simmer and a 10-minute steam off the heat. Toasting the rinsed rice briefly in oil or butter coats the grains before stock is added. Folding in the cranberries, pecans, and parsley with a fork keeps the pilaf fluffy rather than mashed. A splash of stock during reheating helps the grains stay moist and separate.",
+  "whyTitle": "Nutty grains with sweet and crunchy accents",
+  "whyText": "Wild rice has a firmer, chewier texture than white rice, so it holds up well beside rich main dishes. Dried cranberries add sweetness and color, toasted pecans provide crunch, and parsley keeps the finish fresh. The covered rest is important because it finishes cooking the grains and improves their texture. Check blends from 35 minutes, since they may cook faster than pure wild rice. Serve warm with a few extra pecans and cranberries scattered over the top.",
+  "faqs": [
+   {
+    "q": "How do I know wild rice is done?",
+    "a": "The grains should be tender and some may split open. Blends can cook faster, so begin checking from 35 minutes."
+   },
+   {
+    "q": "Can I make wild rice pilaf ahead?",
+    "a": "Yes. Refrigerate it for up to 4 days and reheat covered with a splash of stock."
+   },
+   {
+    "q": "Can wild rice pilaf be frozen?",
+    "a": "Freeze it for up to 2 months, thaw overnight, and reheat thoroughly before serving."
+   },
+   {
+    "q": "What can replace pecans or cranberries?",
+    "a": "Use walnuts or slivered almonds instead of pecans, and dried cherries or chopped apricots instead of cranberries."
+   },
+   {
+    "q": "How should leftovers be reheated?",
+    "a": "Reheat covered with a splash of stock at 325°F for 20 minutes, or warm in a pan over low heat."
+   }
+  ],
+  "imageAlt": "Wild rice pilaf with dried cranberries, toasted pecans, and chopped parsley",
+  "relatedIds": [
+   "honey-glazed-carrots",
+   "roasted-root-vegetables",
+   "orange-cranberry-relish",
+   "green-beans-almondine",
+   "braised-red-cabbage",
+   "creamed-spinach"
+  ]
  },
  {
   "id": "creamed-spinach",
   "slug": "creamed-spinach",
-  "title": "How to Make Creamed Spinach",
+  "title": "How to Make Creamed Spinach (45 Minutes)",
   "status": "draft",
   "category": "Vegetarian",
   "tags": [
@@ -1194,7 +1670,7 @@
    "Christmas dinner vegetable"
   ],
   "image": "assets/images/recipes/creamed-spinach-generated.svg",
-  "description": "Tender spinach folded through a garlicky cream sauce with cheese and a light golden breadcrumb top, baked until bubbling.",
+  "description": "Bake creamed spinach in a garlicky cheese sauce with a golden breadcrumb top until bubbling. Ready in 45 minutes and serves 6 as a side dish.",
   "prepTime": "PT15M",
   "cookTime": "PT30M",
   "totalTime": "PT45M",
@@ -1208,17 +1684,17 @@
    "45 g (3 tablespoons) unsalted butter",
    "1 small onion, very finely diced",
    "3 garlic cloves, minced",
-   "3 tablespoons plain (all-purpose) flour",
+   "3 tablespoons all-purpose flour",
    "480 ml (2 cups) whole milk",
-   "120 ml (1/2 cup) double (heavy) cream",
-   "60 g (2/3 cup) grated Gruy\u00e8re or cheddar, plus 30 g (1/3 cup) for the top",
+   "120 ml (1/2 cup) heavy cream",
+   "60 g (2/3 cup) grated Gruyère or cheddar, plus 30 g (1/3 cup) for the top",
    "1/4 teaspoon grated nutmeg",
    "1 teaspoon fine salt",
    "1/2 teaspoon black pepper",
    "40 g (1/2 cup) fresh breadcrumbs"
   ],
   "instructions": [
-   "Heat the oven to 200\u00b0C (400\u00b0F) and butter a 20 cm (8 inch) baking dish. Wilt fresh spinach in batches in a large dry pan for 2 to 3 minutes, then drain; if using frozen, thaw completely. Squeeze the spinach very dry in a clean tea towel and chop roughly.",
+   "Heat the oven to 200°C (400°F) and butter a 20 cm (8 inch) baking dish. Wilt fresh spinach in batches in a large dry pan for 2 to 3 minutes, then drain; if using frozen, thaw completely. Squeeze the spinach very dry in a clean kitchen towel and chop roughly.",
    "Melt the butter in a saucepan over medium heat and cook the onion for 5 minutes until soft. Add the garlic for 30 seconds, then stir in the flour and cook for 1 minute.",
    "Gradually whisk in the milk and cream, then simmer for 3 to 4 minutes, stirring, until the sauce thickens enough to coat the back of a spoon.",
    "Remove from the heat and stir in the 60 g cheese, nutmeg, salt and pepper until melted. Fold in the chopped spinach until evenly coated.",
@@ -1237,12 +1713,12 @@
   ],
   "substitutions": [
    "Use kale or chard instead of spinach, blanching first.",
-   "Swap Gruy\u00e8re for Parmesan or mature cheddar.",
+   "Swap Gruyère for Parmesan or mature cheddar.",
    "Add a pinch of chilli flakes or lemon zest for brightness."
   ],
   "storage": [
    "Refrigerate for up to 3 days.",
-   "Reheat covered at 175\u00b0C (350\u00b0F) for 20 minutes until piping hot.",
+   "Reheat covered at 175°C (350°F) for 20 minutes until piping hot.",
    "Assemble a day ahead without the topping; add crumbs before baking."
   ],
   "nutrition": {
@@ -1255,12 +1731,46 @@
    "sodium": "640 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Creamed spinach turns a generous pile of greens into a rich, spoonable side that fits a holiday table or a steak dinner. Fresh spinach is wilted in batches, or frozen spinach is thawed, then squeezed very dry and chopped. Butter, onion and garlic start the sauce, flour thickens the milk and heavy cream, and grated Gruyere or cheddar melts in with a little nutmeg. Once the spinach is folded through, the mixture bakes under fresh breadcrumbs and more cheese until bubbling and golden. A short rest lets the sauce settle before serving.",
+  "whyTitle": "Why squeezing the spinach dry matters",
+  "whyText": "Spinach holds a surprising amount of water, and any left in the leaves thins the cheese sauce into a puddle at the bottom of the dish. Squeezing it firmly in a clean kitchen towel keeps the sauce creamy and helps the breadcrumb top stay crisp. Simmering the milk and cream until they coat a spoon before adding cheese also matters, because boiling a cheese sauce hard can make it grainy. Salt and nutmeg bring the greens forward.",
+  "faqs": [
+   {
+    "q": "Can I use frozen spinach for creamed spinach?",
+    "a": "Yes. Use 600 g (1 lb 5 oz) frozen spinach, thawed completely, then squeeze it very dry and chop it before folding it into the sauce."
+   },
+   {
+    "q": "Why is my creamed spinach watery?",
+    "a": "Wet spinach is the usual cause. Squeeze fresh or frozen spinach firmly in a clean kitchen towel before adding it to the thickened sauce."
+   },
+   {
+    "q": "What cheese can I use instead of Gruyere?",
+    "a": "Cheddar is listed in the recipe, and Parmesan or mature cheddar can also replace the Gruyere."
+   },
+   {
+    "q": "Can I assemble creamed spinach ahead of time?",
+    "a": "Yes. Assemble it a day ahead without the topping, then add the breadcrumbs and remaining cheese before baking."
+   },
+   {
+    "q": "How do I reheat leftover creamed spinach?",
+    "a": "Refrigerate it for up to 3 days. Reheat covered at 350 degrees F for 20 minutes, until piping hot throughout."
+   }
+  ],
+  "imageAlt": "Baked creamed spinach in a dish with a golden breadcrumb and cheese topping",
+  "relatedIds": [
+   "green-beans-almondine",
+   "cauliflower-cheese-bake",
+   "wild-rice-pilaf",
+   "honey-glazed-carrots",
+   "roasted-root-vegetables",
+   "braised-red-cabbage"
+  ]
  },
  {
   "id": "cauliflower-cheese-bake",
   "slug": "cauliflower-cheese-bake",
-  "title": "How to Make Cauliflower Cheese Bake",
+  "title": "How to Make Cauliflower Cheese Bake (50 Minutes)",
   "status": "draft",
   "category": "Vegetarian",
   "tags": [
@@ -1280,7 +1790,7 @@
    "Christmas dinner vegetable"
   ],
   "image": "assets/images/recipes/cauliflower-cheese-bake-generated.svg",
-  "description": "Cauliflower florets baked in a smooth cheese sauce with mozzarella and Parmesan until golden and bubbling at the edges.",
+  "description": "Cauliflower cheese bake in a smooth mozzarella and Parmesan sauce, baked golden and bubbling. Ready in 50 minutes and serves 6 people as a side.",
   "prepTime": "PT15M",
   "cookTime": "PT35M",
   "totalTime": "PT50M",
@@ -1292,7 +1802,7 @@
   "ingredients": [
    "1 large cauliflower, about 1 kg (2 lb 3 oz), cut into florets",
    "45 g (3 tablespoons) unsalted butter",
-   "3 tablespoons plain (all-purpose) flour",
+   "3 tablespoons all-purpose flour",
    "600 ml (2 1/2 cups) whole milk, warmed",
    "1 teaspoon Dijon mustard",
    "100 g (1 cup) grated mozzarella",
@@ -1303,7 +1813,7 @@
    "2 tablespoons chopped fresh parsley, to serve"
   ],
   "instructions": [
-   "Heat the oven to 200\u00b0C (400\u00b0F) and butter a 23 cm (9 inch) baking dish. Cook the cauliflower florets in boiling salted water for 5 to 6 minutes until just tender but still firm, then drain very well and leave to steam dry.",
+   "Heat the oven to 200°C (400°F) and butter a 23 cm (9 inch) baking dish. Cook the cauliflower florets in boiling salted water for 5 to 6 minutes until just tender but still firm, then drain very well and leave to steam dry.",
    "Melt the butter in a saucepan over medium heat, stir in the flour and cook for 1 to 2 minutes without browning.",
    "Gradually whisk in the warm milk, then simmer for 3 to 4 minutes, stirring constantly, until smooth and thick enough to coat a spoon.",
    "Remove from the heat and stir in the mustard, mozzarella, half the Parmesan, nutmeg, salt and pepper until the cheese melts into a glossy sauce.",
@@ -1313,7 +1823,7 @@
   "tips": [
    "Par-cook the cauliflower so it is tender, not crunchy, after baking.",
    "Warm milk whisked in gradually keeps the sauce lump-free.",
-   "Mustard sharpens the cheese flavour without tasting mustardy."
+   "Mustard sharpens the cheese flavor without tasting mustardy."
   ],
   "commonMistakes": [
    "Overcooking the cauliflower until it collapses and waters down the sauce.",
@@ -1321,13 +1831,13 @@
    "Baking too long, which splits the cheese sauce."
   ],
   "substitutions": [
-   "Use mature cheddar instead of mozzarella for a classic British flavour.",
+   "Use mature cheddar instead of mozzarella for a classic British flavor.",
    "Add broccoli florets for a mixed bake.",
    "Scatter buttered breadcrumbs over the top for crunch."
   ],
   "storage": [
    "Refrigerate for up to 3 days.",
-   "Reheat covered at 175\u00b0C (350\u00b0F) for 25 minutes until piping hot and bubbling.",
+   "Reheat covered at 175°C (350°F) for 25 minutes until piping hot and bubbling.",
    "Assemble a day ahead and bake from chilled, adding 10 minutes."
   ],
   "nutrition": {
@@ -1340,12 +1850,46 @@
    "sodium": "680 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Cauliflower cheese bake wraps tender florets in a smooth cheese sauce and bakes the dish until golden and bubbling at the edges. The cauliflower par-cooks briefly first, so it is tender rather than crunchy after baking, then drains and steam-dries so it does not thin the sauce. Butter, flour and warm milk build a lump-free base, sharpened with Dijon mustard and nutmeg, with mozzarella melted through and Parmesan split between the sauce and the top. Rested briefly and scattered with parsley, it serves six in about 50 minutes as a rich vegetarian side.",
+  "whyTitle": "Why the sauce stays smooth",
+  "whyText": "A cheese sauce turns lumpy when liquid hits the roux too fast, so warm milk whisked in gradually keeps it glossy. Simmering for a few minutes cooks out the raw flour taste and thickens the sauce enough to coat a spoon, which means it clings to the florets instead of pooling. Draining the par-cooked cauliflower well and letting it steam dry protects that consistency. Mustard sharpens the cheese flavor without tasting mustardy, and the Parmesan on top browns into golden patches.",
+  "faqs": [
+   {
+    "q": "Why par-cook the cauliflower before baking?",
+    "a": "Cooking the florets 5 to 6 minutes in boiling salted water makes them just tender but still firm, so they finish properly in the oven instead of staying crunchy."
+   },
+   {
+    "q": "How do I keep the cheese sauce lump-free?",
+    "a": "Whisk warm milk into the butter and flour mixture gradually, then simmer 3 to 4 minutes, stirring constantly, until smooth and thick enough to coat a spoon."
+   },
+   {
+    "q": "Can I use a different cheese?",
+    "a": "Yes. Sharp cheddar can replace the mozzarella for a classic British flavor. Broccoli florets can join the cauliflower, and buttered breadcrumbs add crunch on top."
+   },
+   {
+    "q": "Can cauliflower cheese be assembled ahead?",
+    "a": "Assemble it a day ahead and bake from chilled, adding 10 minutes to the baking time. Bake until bubbling and golden in patches, then rest 5 minutes."
+   },
+   {
+    "q": "How should leftovers be reheated?",
+    "a": "Refrigerate for up to 3 days. Reheat covered at 175°C (350°F) for 25 minutes until piping hot and bubbling, then scatter with parsley to serve."
+   }
+  ],
+  "imageAlt": "Cauliflower cheese bake with golden bubbling cheese sauce and chopped parsley on top",
+  "relatedIds": [
+   "roasted-root-vegetables",
+   "creamed-spinach",
+   "green-beans-almondine",
+   "honey-glazed-carrots",
+   "crispy-roast-potatoes",
+   "braised-red-cabbage"
+  ]
  },
  {
   "id": "roasted-root-vegetables",
   "slug": "roasted-root-vegetables",
-  "title": "How to Make Roasted Root Vegetables",
+  "title": "How to Make Roasted Root Vegetables (1 Hour)",
   "status": "draft",
   "category": "Vegetarian",
   "tags": [
@@ -1366,7 +1910,7 @@
    "sheet pan root vegetables"
   ],
   "image": "assets/images/recipes/roasted-root-vegetables-generated.svg",
-  "description": "Carrots, parsnips, sweet potato and red onion roasted with garlic and herbs until caramelised and tender.",
+  "description": "Roasted root vegetables with carrots, parsnips, sweet potato and red onion, caramelized with herbs. Ready in 1 hour and serves 6 people as a side.",
   "prepTime": "PT15M",
   "cookTime": "PT45M",
   "totalTime": "PT1H",
@@ -1389,11 +1933,11 @@
    "2 tablespoons chopped fresh parsley"
   ],
   "instructions": [
-   "Heat the oven to 220\u00b0C (425\u00b0F) and line a large roasting tray. Cut the vegetables into similar-sized pieces so they finish cooking together.",
+   "Heat the oven to 220°C (425°F) and line a large roasting tray. Cut the vegetables into similar-sized pieces so they finish cooking together.",
    "Tip everything onto the tray with the olive oil, garlic, herbs, salt and pepper, and toss until every piece is coated.",
-   "Spread into a single layer with space between the pieces; use two trays if needed. Crowding is the enemy of caramelisation.",
+   "Spread into a single layer with space between the pieces; use two trays if needed. Crowding is the enemy of caramelization.",
    "Roast for 25 minutes, then turn the vegetables and drizzle with honey if using.",
-   "Roast for a further 15 to 20 minutes until tender all the way through and caramelised at the edges.",
+   "Roast for a further 15 to 20 minutes until tender all the way through and caramelized at the edges.",
    "Discard the herb stems, scatter with parsley and serve hot."
   ],
   "tips": [
@@ -1413,7 +1957,7 @@
   ],
   "storage": [
    "Refrigerate leftovers for up to 3 days.",
-   "Reheat at 220\u00b0C (425\u00b0F) for 10 to 12 minutes to restore the edges.",
+   "Reheat at 220°C (425°F) for 10 to 12 minutes to restore the edges.",
    "Chop vegetables a day ahead and store covered in the fridge."
   ],
   "nutrition": {
@@ -1426,12 +1970,46 @@
    "sodium": "460 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Roasted root vegetables are the dependable holiday side that fills the tray with color: carrots, parsnips, sweet potato and red onion wedges roasted at high heat with olive oil, garlic, rosemary and thyme. Cutting everything into similar-sized pieces means it finishes cooking together, and spreading it in a single layer with space between pieces lets the edges caramelize instead of steaming. A drizzle of honey near the end adds shine and light sweetness without burning. Finished with chopped parsley, the tray serves six in about 1 hour, with very little hands-on work.",
+  "whyTitle": "Why space and timing matter",
+  "whyText": "Caramelization needs dry heat and room to breathe, so crowding the tray is the fastest way to pale, steamed vegetables. A single layer in a very hot oven at 425°F gives proper browned edges while the centers turn tender. Similar-sized pieces keep carrots, parsnips and sweet potato on the same schedule. Adding the honey only after the first 25 minutes lets it glaze the vegetables in the final stretch instead of scorching during the full roast.",
+  "faqs": [
+   {
+    "q": "How do I get caramelized edges on root vegetables?",
+    "a": "Roast at 220°C (425°F) in a single layer with space between pieces, using two trays if needed. Crowding traps steam and prevents the edges from browning."
+   },
+   {
+    "q": "Why add the honey partway through roasting?",
+    "a": "Honey added near the end glazes the vegetables instead of burning. Turn the vegetables after 25 minutes, drizzle with honey if using, then roast 15 to 20 minutes more."
+   },
+   {
+    "q": "Can I swap any of the vegetables?",
+    "a": "Yes. Butternut squash or beetroot can replace the sweet potato, maple syrup can stand in for the honey, and crumbled feta with toasted seeds makes a good finish."
+   },
+   {
+    "q": "Can the vegetables be prepped ahead?",
+    "a": "Chop the vegetables a day ahead and store them covered in the fridge. Then toss with oil, garlic and herbs and roast as directed when you are ready."
+   },
+   {
+    "q": "How should leftovers be reheated?",
+    "a": "Refrigerate leftovers for up to 3 days. Reheat at 220°C (425°F) for 10 to 12 minutes to restore the caramelized edges before serving hot."
+   }
+  ],
+  "imageAlt": "Roasted root vegetables with carrots, parsnips, sweet potato and red onion wedges and herbs",
+  "relatedIds": [
+   "wild-rice-pilaf",
+   "cauliflower-cheese-bake",
+   "braised-red-cabbage",
+   "honey-glazed-carrots",
+   "green-beans-almondine",
+   "crispy-roast-potatoes"
+  ]
  },
  {
   "id": "braised-red-cabbage",
   "slug": "braised-red-cabbage",
-  "title": "How to Make Braised Red Cabbage",
+  "title": "How to Make Braised Red Cabbage (1 Hour 15 Minutes)",
   "status": "draft",
   "category": "Vegetarian",
   "tags": [
@@ -1452,7 +2030,7 @@
    "easy red cabbage recipe"
   ],
   "image": "assets/images/recipes/braised-red-cabbage-generated.svg",
-  "description": "Red cabbage slowly braised with apple, onion and warm spices in a sweet-sour glaze, a jewel-coloured Christmas classic.",
+  "description": "Braise red cabbage slowly with apple, onion, vinegar and warm spices in a sweet-sour glaze. Ready in 1 hour 15 minutes and serves 8 as a side.",
   "prepTime": "PT15M",
   "cookTime": "PT1H",
   "totalTime": "PT1H15M",
@@ -1484,13 +2062,13 @@
    "Discard the bay leaf and cloves, taste and balance sweet and sour, then serve warm."
   ],
   "tips": [
-   "Vinegar preserves the bright colour as well as adding tang.",
+   "Vinegar preserves the bright color as well as adding tang.",
    "It tastes even better reheated the next day, so make it ahead.",
    "Shred finely for a silky, even braise."
   ],
   "commonMistakes": [
    "Cooking uncovered the whole time, leaving it dry and tough.",
-   "Skipping the acid, which dulls both colour and flavour.",
+   "Skipping the acid, which dulls both color and flavor.",
    "Rushing the braise; cabbage needs the full hour to turn tender."
   ],
   "substitutions": [
@@ -1499,7 +2077,7 @@
    "Swap butter for olive oil to make it vegan."
   ],
   "storage": [
-   "Refrigerate for up to 5 days; flavour improves with resting.",
+   "Refrigerate for up to 5 days; flavor improves with resting.",
    "Reheat gently in a covered pan with a splash of water.",
    "Freeze for up to 2 months; thaw overnight and reheat thoroughly."
   ],
@@ -1513,12 +2091,46 @@
    "sodium": "360 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Braised red cabbage is a jewel-colored holiday classic that balances rich roasts with sweet and sour flavor. Finely shredded cabbage and tart apple are added in handfuls to softened onion in butter or olive oil, wilting down until everything fits the pan. Brown sugar, red wine vinegar, red wine or apple juice, allspice, a bay leaf and optional cloves season the braise. Covered on the lowest heat for 45 to 55 minutes, the cabbage turns silky and tender, then the lid comes off so the juices reduce to a light glaze before serving warm.",
+  "whyTitle": "Why vinegar keeps the color vivid",
+  "whyText": "Red cabbage pigment shifts toward dull blue in neutral or alkaline cooking liquid, and vinegar keeps it a vivid red-purple while adding the tang that defines the dish. Skipping the acid dulls both color and flavor. The long, covered braise is equally important: finely shredded cabbage needs the full time to turn silky, and cooking uncovered throughout would leave it dry and tough. Removing the lid only at the end concentrates the juices into a glaze.",
+  "faqs": [
+   {
+    "q": "Can I make braised red cabbage ahead of time?",
+    "a": "Yes. It tastes even better reheated the next day, and it keeps refrigerated for up to 5 days as the flavor improves with resting."
+   },
+   {
+    "q": "Why did my red cabbage turn blue?",
+    "a": "Without enough acid, the pigment dulls toward blue. The vinegar in the recipe keeps the cabbage vivid red-purple as it braises."
+   },
+   {
+    "q": "Can I make braised red cabbage without wine?",
+    "a": "Yes. Apple juice or water can replace the red wine, and balsamic vinegar gives a rounder sweetness if you prefer it."
+   },
+   {
+    "q": "How can I make this recipe vegan?",
+    "a": "Swap the butter for olive oil. Raisins or dried cranberries can also be added for festive sweetness."
+   },
+   {
+    "q": "Can I freeze braised red cabbage?",
+    "a": "Yes. Freeze it for up to 2 months, thaw overnight, and reheat gently in a covered pan with a splash of water until thoroughly hot."
+   }
+  ],
+  "imageAlt": "Braised red cabbage with apple in a glossy sweet-sour glaze, served warm in a bowl",
+  "relatedIds": [
+   "wild-rice-pilaf",
+   "roasted-root-vegetables",
+   "honey-glazed-carrots",
+   "green-beans-almondine",
+   "creamed-spinach",
+   "cauliflower-cheese-bake"
+  ]
  },
  {
   "id": "christmas-cranberry-salad",
   "slug": "christmas-cranberry-salad",
-  "title": "How to Make Christmas Cranberry Salad",
+  "title": "How to Make Christmas Cranberry Salad (15 Minutes)",
   "status": "draft",
   "category": "Salad",
   "tags": [
@@ -1539,7 +2151,7 @@
    "poppy seed dressing salad"
   ],
   "image": "assets/images/recipes/christmas-cranberry-salad-generated.svg",
-  "description": "Baby spinach and greens with apple, mandarin, dried cranberries, feta and pecans in a light poppy seed dressing.",
+  "description": "Make Christmas cranberry salad with spinach, apple, mandarin, feta and pecans in poppy seed dressing. Ready in 15 minutes and serves 6 people.",
   "prepTime": "PT15M",
   "cookTime": "PT0M",
   "totalTime": "PT15M",
@@ -1565,14 +2177,14 @@
   ],
   "instructions": [
    "Whisk the olive oil, vinegar, honey, mustard, poppy seeds, salt and pepper in a small bowl until emulsified. Taste and adjust the sweet-tart balance.",
-   "Put the spinach and greens in a large wide serving bowl or platter; a wide bowl shows off the colours and avoids crushing the leaves.",
+   "Put the spinach and greens in a large wide serving bowl or platter; a wide bowl shows off the colors and avoids crushing the leaves.",
    "Arrange the apple slices and mandarin segments over the greens, then scatter the dried cranberries, feta and toasted pecans.",
    "Drizzle with about half the dressing just before serving and toss very gently, or leave layered for the table and pass the rest of the dressing separately.",
    "Serve immediately while the leaves are crisp and the apple is fresh."
   ],
   "tips": [
    "Dress at the last moment so the leaves stay crisp.",
-   "Toast the pecans to deepen their flavour.",
+   "Toast the pecans to deepen their flavor.",
    "Toss apple slices in a little dressing to slow browning if preparing ahead."
   ],
   "commonMistakes": [
@@ -1583,7 +2195,7 @@
   "substitutions": [
    "Swap feta for goat cheese or shaved Parmesan.",
    "Use walnuts or candied pecans instead of plain pecans.",
-   "Replace mandarin with pomegranate seeds for extra jewel colour."
+   "Replace mandarin with pomegranate seeds for extra jewel color."
   ],
   "storage": [
    "Keep components separate and assemble just before serving.",
@@ -1600,7 +2212,41 @@
    "sodium": "340 mg"
   },
   "datePublished": "2026-12-19",
-  "author": "Thejan Mahakumbura"
+  "author": "Thejan Mahakumbura",
+  "intro": "Christmas cranberry salad brings a fresh, crisp contrast to a table full of rich holiday dishes. Baby spinach and mixed greens form the base, while thin apple slices and mandarin segments add juicy sweetness in every forkful. Dried cranberries echo the red and green colors, crumbled feta gives a salty bite, and toasted pecans add crunch. The dressing is a simple whisk of olive oil, apple cider vinegar, honey, Dijon mustard and poppy seeds, so it tastes bright without covering the fruit. Assemble it in a wide bowl, drizzle lightly at the last moment, and pass extra dressing separately.",
+  "whyTitle": "Why dress it at the last moment",
+  "whyText": "Spinach and tender mixed greens wilt quickly once vinegar, salt and oil touch them, so waiting until serving keeps the leaves crisp and the colors bright. Using only about half the dressing at first also prevents the apple, feta and pecans from sliding into a soggy layer at the bottom. Toasting the pecans matters too, because their deeper flavor stands up to the tangy feta and sweet cranberries. Guests who want more dressing can add it themselves.",
+  "faqs": [
+   {
+    "q": "Can I make Christmas cranberry salad ahead of time?",
+    "a": "Keep the greens, fruit, feta, pecans and dressing separate, then assemble just before serving. The dressing keeps for 5 days refrigerated; shake it before use."
+   },
+   {
+    "q": "How do I stop the apple slices from browning?",
+    "a": "Toss the slices in a little of the dressing if you prepare them ahead, and serve the salad soon after assembling it."
+   },
+   {
+    "q": "What can I use instead of feta?",
+    "a": "Goat cheese or shaved Parmesan can replace the feta. Walnuts or candied pecans can also replace the plain pecans."
+   },
+   {
+    "q": "Can I swap the mandarin for something else?",
+    "a": "Yes. Pomegranate seeds give a similar jewel-like color, or use the segments from 1 orange instead of 2 mandarins."
+   },
+   {
+    "q": "How long do dressed leftovers keep?",
+    "a": "Dressed leftovers are best eaten the same day, because the leaves soften and the apple loses its fresh bite."
+   }
+  ],
+  "imageAlt": "Christmas cranberry salad with spinach, apple slices, mandarin segments, dried cranberries, feta and toasted pecans",
+  "relatedIds": [
+   "waldorf-salad",
+   "orange-cranberry-relish",
+   "wild-rice-pilaf",
+   "homemade-cranberry-sauce",
+   "cranberry-christmas-mocktail",
+   "christmas-cranberry-punch"
+  ]
  },
  {
   "id": "waldorf-salad",
