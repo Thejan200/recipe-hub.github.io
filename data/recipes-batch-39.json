@@ -504,7 +504,7 @@
    "creamy feta dip",
    "festive cheese appetizer"
   ],
-  "image": "assets/images/recipes/whipped-feta-hot-honey-crostini-generated.svg",
+  "image": "assets/images/recipes/whipped-feta-hot-honey-crostini.svg",
   "description": "Blend feta, cream cheese, yogurt, lemon, and garlic, then spoon it onto crisp crostini with hot honey. Ready in 25 minutes, this appetizer serves 8.",
   "prepTime": "PT15M",
   "cookTime": "PT10M",
@@ -626,7 +626,7 @@
    "Christmas cookie tray ideas",
    "soft sugar cookies"
   ],
-  "image": "assets/images/recipes/grinch-cookies-generated.svg",
+  "image": "assets/images/recipes/grinch-cookies.svg",
   "description": "Soft green Grinch cookies with red candy hearts, optional peppermint and tender centers, ready in 45 minutes for Christmas parties and cookie trays.",
   "prepTime": "PT20M",
   "cookTime": "PT10M",
@@ -749,7 +749,7 @@
    "easy holiday cookies",
    "rum extract cookies"
   ],
-  "image": "assets/images/recipes/eggnog-cookies-generated.svg",
+  "image": "assets/images/recipes/eggnog-cookies.svg",
   "description": "Soft eggnog cookies with nutmeg, cinnamon and a sweet eggnog glaze in every bite. 20 minutes prep, 12 minutes baking, makes 24 cookies for sharing.",
   "prepTime": "PT20M",
   "cookTime": "PT12M",
@@ -873,7 +873,7 @@
    "easy Christmas appetizer",
    "marinara dip bread"
   ],
-  "image": "assets/images/recipes/christmas-tree-pull-apart-bread-generated.svg",
+  "image": "assets/images/recipes/christmas-tree-pull-apart-bread.svg",
   "description": "Cheesy Christmas tree pull-apart bread with garlic butter and warm marinara, ready in 50 minutes as a festive appetizer for 8 holiday guests.",
   "prepTime": "PT25M",
   "cookTime": "PT25M",
@@ -990,7 +990,7 @@
    "cracker house appetizer",
    "holiday grazing board"
   ],
-  "image": "assets/images/recipes/charcuterie-gingerbread-house-generated.svg",
+  "image": "assets/images/recipes/charcuterie-gingerbread-house.svg",
   "description": "Build a savory charcuterie gingerbread house with crispbread walls, salami shingles and pretzel logs in 75 minutes for a festive party centerpiece.",
   "prepTime": "PT45M",
   "cookTime": "PT0M",
@@ -1111,7 +1111,7 @@
    "make ahead Christmas drink",
    "cinnamon coconut drink"
   ],
-  "image": "assets/images/recipes/coquito-generated.svg",
+  "image": "assets/images/recipes/coquito.svg",
   "description": "Blend creamy coquito with coconut milk, cream of coconut, warm spices, and optional rum for holiday serving. It takes 4 hours 15 minutes and serves 12.",
   "prepTime": "PT15M",
   "cookTime": "PT0M",
