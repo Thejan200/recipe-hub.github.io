@@ -262,7 +262,7 @@
    "summer chicken dinner",
    "high protein chicken"
   ],
-  "image": "assets/images/recipes/greek-chicken-generated.svg",
+  "image": "assets/images/recipes/greek-chicken.webp",
   "description": "Lemon, oregano and garlic marinated chicken, grilled until charred at the edges and served over a tomato, cucumber, olive and feta salad with warm pita.",
   "prepTime": "PT45M",
   "cookTime": "PT20M",
@@ -1068,7 +1068,7 @@
    "chicken and pasta dinner",
    "comfort food recipe"
   ],
-  "image": "assets/images/recipes/easy-chicken-parmesan-generated.svg",
+  "image": "assets/images/recipes/easy-chicken-parmesan.webp",
   "description": "Make easy chicken Parmesan with crisp panko chicken, garlic tomato sauce, and mozzarella in 46 minutes. This baked family dinner serves 4 people.",
   "prepTime": "PT18M",
   "cookTime": "PT28M",

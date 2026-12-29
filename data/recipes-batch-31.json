@@ -743,7 +743,7 @@
    "easy chicken slow cooker dinner",
    "herby creamy crockpot chicken"
   ],
-  "image": "assets/images/recipes/easy-crockpot-chicken-generated.svg",
+  "image": "assets/images/recipes/easy-crockpot-chicken.webp",
   "description": "Creamy herby crockpot chicken with ranch-style seasoning, peas and parsley in 4 hours 40 minutes. Serve over mash or noodles; serves 6. Comforting and simple.",
   "prepTime": "PT10M",
   "cookTime": "PT4H30M",
@@ -1908,7 +1908,7 @@
    "freezer friendly chicken broth",
    "sipping chicken bone broth mug"
   ],
-  "image": "assets/images/recipes/golden-chicken-bone-broth-generated.svg",
+  "image": "assets/images/recipes/golden-chicken-bone-broth.webp",
   "description": "Golden chicken bone broth from roasted bones, vegetables and herbs, simmered gently for 8 hours 15 minutes total. This recipe makes 8 servings.",
   "prepTime": "PT15M",
   "cookTime": "PT8H",
