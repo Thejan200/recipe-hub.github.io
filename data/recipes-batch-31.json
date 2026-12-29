@@ -262,7 +262,7 @@
    "comforting chicken soup dinner",
    "chicken tomato vegetable soup"
   ],
-  "image": "assets/images/recipes/chicken-vegetable-soup-generated.svg",
+  "image": "assets/images/recipes/chicken-vegetable-soup.webp",
   "description": "Chicken vegetable soup with potatoes, carrots, celery, green beans and tomatoes, ready in 53 minutes. This hearty one-pot soup serves 6. Bread for dipping included.",
   "prepTime": "PT15M",
   "cookTime": "PT38M",
@@ -384,7 +384,7 @@
    "panera style wild rice soup",
    "hearty chicken soup recipe"
   ],
-  "image": "assets/images/recipes/chicken-wild-rice-soup-generated.svg",
+  "image": "assets/images/recipes/chicken-wild-rice-soup.webp",
   "description": "Creamy chicken wild rice soup with mushrooms, carrots, celery and thyme, ready in 1 hour 5 minutes. This hearty soup recipe serves 6 people.",
   "prepTime": "PT15M",
   "cookTime": "PT50M",
@@ -506,7 +506,7 @@
    "chipotle chicken marinade recipe",
    "smoky honey chicken thighs"
   ],
-  "image": "assets/images/recipes/chipotle-honey-chicken-generated.svg",
+  "image": "assets/images/recipes/chipotle-honey-chicken.webp",
   "description": "Make chipotle honey chicken with smoky chipotle, lime, garlic, and a sticky honey glaze on tender thighs. It takes 54 minutes and serves 4 people.",
   "prepTime": "PT32M",
   "cookTime": "PT22M",
@@ -2150,7 +2150,7 @@
    "authentic style chicken pad thai home",
    "sweet sour chicken pad thai"
   ],
-  "image": "assets/images/recipes/chicken-pad-thai-generated.svg",
+  "image": "assets/images/recipes/chicken-pad-thai.webp",
   "description": "Chicken pad thai with rice noodles, egg, bean sprouts and peanuts in a sweet, sour tamarind sauce. Ready in 35 minutes and serves 4 people at home.",
   "prepTime": "PT20M",
   "cookTime": "PT15M",
