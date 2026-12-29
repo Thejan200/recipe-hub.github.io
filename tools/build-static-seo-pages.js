@@ -46,12 +46,23 @@ const isoDuration = minutes => `PT${Math.max(0, Number(minutes) || 0)}M`;
 // A concise, descriptive label for Recipe/HowToStep structured data. This is
 // intentionally derived from the visible instruction, so the JSON-LD remains
 // faithful to the on-page recipe content without adding editorial claims.
+// Temperatures always show both units: main unit outside, exact converted
+// unit in brackets (F = C*9/5+32, C = (F-32)*5/9, nearest whole degree).
+// Truncating a step label must never leave a single-unit temperature.
+const pairTemperatures = text => text
+  .replace(/\s*\(\d*°?[CF]?…?$/, '')
+  .replace(/(?<![(\d–—-])(\d+)°([CF])(?!\s*\(\d+(?:[–—-]\d+)?°[CF]\))/g, (match, value, unit) => {
+    const converted = unit === 'C'
+      ? Math.round(Number(value) * 9 / 5 + 32)
+      : Math.round((Number(value) - 32) * 5 / 9);
+    return `${value}°${unit} (${converted}°${unit === 'C' ? 'F' : 'C'})`;
+  });
 const stepName = instruction => {
   const text = String(instruction ?? '').replace(/\s+/g, ' ').trim();
   const clause = text.split(/[.;]|,\s+(?:then|before|while|until|and)\s+/i)[0].trim();
   const words = clause.split(' ').filter(Boolean);
   const label = words.slice(0, 12).join(' ');
-  return label.length > 90 ? `${label.slice(0, 87).trimEnd()}…` : (label || 'Prepare the recipe');
+  return pairTemperatures(label.length > 90 ? `${label.slice(0, 87).trimEnd()}…` : (label || 'Prepare the recipe'));
 };
 const publishedDateFallbacks = {
   'lemon-chicken-pasta': '2026-08-31', 'avocado-toast': '2026-08-31',

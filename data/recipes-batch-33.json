@@ -92,7 +92,7 @@
   "faqs": [
    {
     "q": "How do I know when chicken gizzards are tender?",
-    "a": "They should pierce easily with a knife after 45 to 50 minutes of gentle simmering. Temperature alone is not the test, because they are well past 165°F before they turn tender."
+    "a": "They should pierce easily with a knife after 45 to 50 minutes of gentle simmering. Temperature alone is not the test, because they are well past 165°F (74°C) before they turn tender."
    },
    {
     "q": "Why should I brown the gizzards in batches?",
@@ -207,7 +207,7 @@
   "author": "Thejan Mahakumbura",
   "intro": "Chicken liver pate is rich and silky, with a melted butter seal that keeps the surface from darkening. The livers soak in milk, then are drained and patted dry so they sear rather than stew. Onion, garlic and thyme build the base before the livers cook just until done, because overcooking makes pate grainy. Brandy or stock lifts the browned bits from the pan, then cream, salt, pepper and nutmeg go into the blender. Chill in ramekins for at least four hours and serve with toasted baguette and cornichons; it serves six.",
   "whyTitle": "Why the texture stays silky",
-  "whyText": "Soaking in milk softens the liver flavor, while drying the livers well helps them brown instead of steam. Cooking only to 165°F in the thickest piece avoids the grainy, bitter result of overcooked liver. Blending for a full minute, and sieving for an extra-smooth finish, removes lumps. The butter seal protects the surface during chilling and adds richness to each bite.",
+  "whyText": "Soaking in milk softens the liver flavor, while drying the livers well helps them brown instead of steam. Cooking only to 165°F (74°C) in the thickest piece avoids the grainy, bitter result of overcooked liver. Blending for a full minute, and sieving for an extra-smooth finish, removes lumps. The butter seal protects the surface during chilling and adds richness to each bite.",
   "faqs": [
    {
     "q": "Why soak livers in milk?",
@@ -289,15 +289,15 @@
   "instructions": [
    "Whisk the buttermilk and hot sauce in a large bowl, add the chicken pieces and turn them until every piece is coated. Cover and marinate in the fridge for at least 2 hours, ideally overnight.",
    "Stir the flour, cornstarch, smoked paprika, garlic powder and salt together in a wide shallow dish. Lift each piece of chicken from the marinade, let the excess drip off, and dredge firmly in the flour mixture, pressing the coating into every crevice.",
-   "Rest the coated chicken on a rack for 10 minutes so the coating hydrates and clings. Meanwhile pour about 5 cm (2 inches) of oil into a deep, heavy pan and heat it to 170°C (340°F).",
+   "Rest the coated chicken on a rack for 10 minutes so the coating hydrates and clings. Meanwhile pour about 5 cm (2 inches) of oil into a deep, heavy pan and heat it to 170°C (338°F).",
    "Fry the chicken in batches without crowding, turning occasionally, for 12 to 15 minutes depending on the size of the pieces, until deeply crisp and golden and the thickest part reads 74°C (165°F) on a thermometer, away from the bone.",
-   "Drain the chicken on a clean rack, not paper towels, so the crust stays crisp while you fry the remaining batches, letting the oil return to 170°C (340°F) between batches.",
+   "Drain the chicken on a clean rack, not paper towels, so the crust stays crisp while you fry the remaining batches, letting the oil return to 170°C (338°F) between batches.",
    "Warm the honey, chili flakes and vinegar in a small pan over low heat until runny and fragrant, about 2 minutes. Do not let it boil hard or the honey will darken and turn bitter.",
    "Drizzle the hot honey generously over the fried chicken just before serving and bring it to the table with pickles to cut through the richness."
   ],
   "tips": [
    "Press the coating on firmly and rest it; that pause is what stops it sliding off in the oil.",
-   "Keep the oil at 170°C (340°F); cooler oil makes greasy chicken, hotter oil burns the crust first.",
+   "Keep the oil at 170°C (338°F); cooler oil makes greasy chicken, hotter oil burns the crust first.",
    "Drizzle the honey at the table so the crust stays shatteringly crisp."
   ],
   "commonMistakes": [
@@ -312,7 +312,7 @@
   ],
   "storage": [
    "Refrigerate leftovers for up to 3 days, keeping the honey separate.",
-   "Re-crisp in a 200°C (400°F) oven for 10 to 12 minutes until hot throughout.",
+   "Re-crisp in a 200°C (392°F) oven for 10 to 12 minutes until hot throughout.",
    "Freeze cooked pieces for up to 2 months and reheat from thawed in the oven."
   ],
   "nutrition": {
@@ -328,7 +328,7 @@
   "author": "Thejan Mahakumbura",
   "intro": "Hot honey fried chicken marinates bone-in chicken pieces in buttermilk and hot sauce, coats them in seasoned flour and cornstarch, then fries them until deeply crisp and golden. A warm drizzle of honey, chili flakes, and apple cider vinegar goes over the chicken just before serving, with pickles alongside. The recipe takes 2 hours 42 minutes and serves 4, including at least 2 hours of marinating. Pressing the coating firmly into every crevice and resting it for 10 minutes helps the crust stay attached during frying. Let the oil return to temperature between batches so each piece fries evenly.",
   "whyTitle": "Crisp crust, glossy heat",
-  "whyText": "Cornstarch in the dredge supports a shattering crust, while smoked paprika and garlic powder season the coating. Keeping the oil at 340°F and frying in batches prevents greasy chicken and burnt crust. Draining on a rack rather than paper towels keeps the underside crisp. Hot honey should be warmed only until runny and fragrant, not boiled hard, so it stays glossy without turning bitter. Drizzle it at the table and serve pickles to cut through the richness.",
+  "whyText": "Cornstarch in the dredge supports a shattering crust, while smoked paprika and garlic powder season the coating. Keeping the oil at 340°F (171°C) and frying in batches prevents greasy chicken and burnt crust. Draining on a rack rather than paper towels keeps the underside crisp. Hot honey should be warmed only until runny and fragrant, not boiled hard, so it stays glossy without turning bitter. Drizzle it at the table and serve pickles to cut through the richness.",
   "faqs": [
    {
     "q": "How long should the chicken marinate?",
@@ -336,7 +336,7 @@
    },
    {
     "q": "How do I know fried chicken is done?",
-    "a": "The thickest part should read 165°F on a thermometer, away from the bone. Do not judge by color alone."
+    "a": "The thickest part should read 165°F (74°C) on a thermometer, away from the bone. Do not judge by color alone."
    },
    {
     "q": "Can I use boneless thighs?",
@@ -344,7 +344,7 @@
    },
    {
     "q": "How should leftovers be reheated?",
-    "a": "Refrigerate them for up to 3 days with honey separate. Re-crisp at 400°F for 10 to 12 minutes until hot throughout."
+    "a": "Refrigerate them for up to 3 days with honey separate. Re-crisp at 400°F (204°C) for 10 to 12 minutes until hot throughout."
    },
    {
     "q": "Can hot honey fried chicken be frozen?",
@@ -659,7 +659,7 @@
    "Fresh parsley, chopped, to finish"
   ],
   "instructions": [
-   "Heat the oven to 190°C (375°F) and butter a large casserole dish. Cook the egg noodles in well-salted boiling water for 2 minutes less than the packet time, then drain. They will finish cooking in the sauce, so they should still have a firm bite.",
+   "Heat the oven to 190°C (374°F) and butter a large casserole dish. Cook the egg noodles in well-salted boiling water for 2 minutes less than the packet time, then drain. They will finish cooking in the sauce, so they should still have a firm bite.",
    "Melt the 40 g (3 tablespoons) butter in a large pan over medium heat and cook the onion for 5 minutes until soft. Add the garlic for 30 seconds, then stir in the flour and cook for 1 minute, stirring constantly.",
    "Gradually whisk in the chicken stock, a little at a time at first, then stir in the cream. Simmer for 3 to 4 minutes, whisking often, until the sauce thickens enough to coat the back of a spoon.",
    "Take the pan off the heat and stir in the cheddar, dried herbs, salt and pepper until the cheese melts into a smooth sauce. Taste before adding more salt; the cheese and stock already bring plenty.",
@@ -685,7 +685,7 @@
   ],
   "storage": [
    "Refrigerate leftovers for up to 3 days in a sealed container.",
-   "Reheat covered at 180°C (350°F) until bubbling and hot in the center.",
+   "Reheat covered at 180°C (356°F) until bubbling and hot in the center.",
    "Assemble a day ahead, refrigerate, and add 10 minutes to the baking time."
   ],
   "nutrition": {
@@ -701,7 +701,7 @@
   "author": "Thejan Mahakumbura",
   "intro": "Easy chicken noodle casserole combines egg noodles, cubed cooked chicken, and peas in a creamy cheddar sauce, then finishes with a golden breadcrumb topping. It is a dependable family dinner and a useful way to use rotisserie or leftover roast chicken. The recipe takes 50 minutes and serves 6. Cooking the noodles 2 minutes less than the package time leaves them firm enough to finish in the sauce without collapsing. A shallow, wide dish gives more crisp crumb in each serving, and a short rest lets the sauce settle before scooping. Leftovers reheat covered until bubbling, making the dish useful for planned second dinners.",
   "whyTitle": "Creamy sauce with a crisp top",
-  "whyText": "The contrast between soft noodles, tender chicken, sweet peas, and buttery crumbs makes this casserole satisfying without complicated steps. Whisking stock into the flour mixture gradually helps create a smooth sauce, and melting cheddar off the heat reduces the risk of graininess. Dried herbs, garlic, and onion season the base, while parsley freshens the finished dish. Bake until the edges bubble, the crumb is golden, and the center is at least 165°F. Serve directly from the dish after resting.",
+  "whyText": "The contrast between soft noodles, tender chicken, sweet peas, and buttery crumbs makes this casserole satisfying without complicated steps. Whisking stock into the flour mixture gradually helps create a smooth sauce, and melting cheddar off the heat reduces the risk of graininess. Dried herbs, garlic, and onion season the base, while parsley freshens the finished dish. Bake until the edges bubble, the crumb is golden, and the center is at least 165°F (74°C). Serve directly from the dish after resting.",
   "faqs": [
    {
     "q": "Can I assemble chicken noodle casserole ahead?",
@@ -717,7 +717,7 @@
    },
    {
     "q": "How long do leftovers keep?",
-    "a": "Refrigerate them in a sealed container for up to 3 days. Reheat covered at 350°F until bubbling and hot in the center."
+    "a": "Refrigerate them in a sealed container for up to 3 days. Reheat covered at 350°F (177°C) until bubbling and hot in the center."
    },
    {
     "q": "Can I swap the cheese or peas?",
@@ -778,7 +778,7 @@
    "Celery sticks, carrot sticks and tortilla chips, to serve"
   ],
   "instructions": [
-   "Heat the oven to 190°C (375°F). Beat the softened cream cheese and sour cream together in a large bowl until completely smooth, with no lumps left.",
+   "Heat the oven to 190°C (374°F). Beat the softened cream cheese and sour cream together in a large bowl until completely smooth, with no lumps left.",
    "Stir in the buffalo hot sauce, garlic powder and onion powder until the mixture is an even, glossy orange.",
    "Fold in the shredded chicken, grated cheddar and half the crumbled blue cheese, mixing until the chicken is thoroughly coated.",
    "Spread the dip in a small ovenproof skillet or baking dish, level the surface, and scatter the remaining blue cheese over the top.",
@@ -802,7 +802,7 @@
   ],
   "storage": [
    "Refrigerate leftovers for up to 3 days in a sealed container.",
-   "Reheat at 180°C (350°F) until bubbling hot throughout, stirring once.",
+   "Reheat at 180°C (356°F) until bubbling hot throughout, stirring once.",
    "Assemble a day ahead, cover and bake fresh before guests arrive."
   ],
   "nutrition": {
@@ -822,7 +822,7 @@
   "faqs": [
    {
     "q": "How long does the dip bake?",
-    "a": "Bake at 375°F for 18 to 22 minutes, until the edges bubble, the top is golden in spots and the center is at least 165°F."
+    "a": "Bake at 375°F (191°C) for 18 to 22 minutes, until the edges bubble, the top is golden in spots and the center is at least 165°F (74°C)."
    },
    {
     "q": "Why split the blue cheese?",
@@ -838,7 +838,7 @@
    },
    {
     "q": "How should leftovers be reheated?",
-    "a": "Refrigerate for up to 3 days and reheat at 350°F until bubbling hot throughout, stirring once."
+    "a": "Refrigerate for up to 3 days and reheat at 350°F (177°C) until bubbling hot throughout, stirring once."
    }
   ],
   "imageAlt": "Baked buffalo chicken dip with melted blue cheese, scallions, celery sticks and tortilla chips",
@@ -900,7 +900,7 @@
    "Melt the butter in a large, heavy pan over medium-low heat, add the sliced onions with the sugar and a pinch of salt, and cook for 22 to 25 minutes, stirring often, until deep golden, soft and sweet. Do not rush this stage; the onions are the sauce.",
    "Stir in the garlic and thyme for 30 seconds, then pour in the stock and balsamic vinegar. Simmer for about 3 minutes, scraping the pan, until the liquid reduces to a glossy, syrupy coating on the onions.",
    "While the onions finish, season the chicken breasts with the salt and pepper. Heat a separate ovenproof skillet over medium-high heat with a drizzle of oil and sear the chicken for 5 to 6 minutes per side until golden and cooked through to 74°C (165°F) in the thickest part.",
-   "Heat the oven grill (broiler) to 220°C (425°F). Spoon the caramelized onions generously over the chicken in the skillet, covering each breast completely.",
+   "Heat the oven grill (broiler) to 220°C (428°F). Spoon the caramelized onions generously over the chicken in the skillet, covering each breast completely.",
    "Scatter the grated Gruyere over the onions and grill for 3 to 4 minutes, watching closely, until the cheese is melted, bubbling and golden in spots.",
    "Scatter over the parsley and serve at once with crusty bread for the onion juices."
   ],
@@ -921,7 +921,7 @@
   ],
   "storage": [
    "Refrigerate leftovers for up to 3 days in a sealed container.",
-   "Reheat covered at 180°C (350°F) until the chicken is hot throughout, then grill briefly to refresh the cheese.",
+   "Reheat covered at 180°C (356°F) until the chicken is hot throughout, then grill briefly to refresh the cheese.",
    "Caramelise the onions a day ahead and refrigerate; the rest of the dish comes together quickly."
   ],
   "nutrition": {
@@ -957,7 +957,7 @@
    },
    {
     "q": "How should leftovers be reheated?",
-    "a": "Refrigerate leftovers for up to 3 days in a sealed container. Reheat covered at 180°C (350°F) until the chicken is hot throughout, then broil briefly to refresh the cheese."
+    "a": "Refrigerate leftovers for up to 3 days in a sealed container. Reheat covered at 180°C (356°F) until the chicken is hot throughout, then broil briefly to refresh the cheese."
    }
   ],
   "imageAlt": "French onion chicken breasts topped with caramelized onions and melted golden Gruyère",
@@ -1059,7 +1059,7 @@
   "faqs": [
    {
     "q": "How do I know the chicken is cooked?",
-    "a": "Cook it until golden and the thickest pieces reach 165°F."
+    "a": "Cook it until golden and the thickest pieces reach 165°F (74°C)."
    },
    {
     "q": "Can I use chicken breast?",
@@ -1220,7 +1220,7 @@
    "Cooked rice and steamed greens, to serve"
   ],
   "instructions": [
-   "Heat the oven to 190°C (375°F) and lightly grease a casserole dish. Whisk the sour cream, condensed chicken soup, lemon juice, garlic powder and black pepper in a large bowl until smooth.",
+   "Heat the oven to 190°C (374°F) and lightly grease a casserole dish. Whisk the sour cream, condensed chicken soup, lemon juice, garlic powder and black pepper in a large bowl until smooth.",
    "Fold in the cubed cooked chicken until every piece is coated in the creamy sauce, then spread the mixture evenly in the prepared dish.",
    "Stir the crushed crackers, melted butter and poppy seeds together until the crumbs look evenly damp, like wet sand.",
    "Scatter the crumb mixture over the chicken in an even layer, right to the edges, so every serving gets some of the crisp topping.",
@@ -1244,7 +1244,7 @@
   ],
   "storage": [
    "Refrigerate leftovers for up to 3 days in a sealed container.",
-   "Reheat covered at 180°C (350°F) until bubbling, then uncover briefly to re-crisp the top.",
+   "Reheat covered at 180°C (356°F) until bubbling, then uncover briefly to re-crisp the top.",
    "Assemble without the topping a day ahead; add the crumb just before baking."
   ],
   "nutrition": {
@@ -1260,7 +1260,7 @@
   "author": "Thejan Mahakumbura",
   "intro": "Cooked chicken is folded into a smooth sauce of sour cream, condensed chicken soup, lemon juice, garlic powder, and black pepper. The topping is what gives the casserole its contrast: coarsely crushed buttery crackers mixed with melted butter and poppy seeds until evenly damp. Scattering the crumb edge to edge means every serving gets crisp topping and the sauce does not bubble up through bare spots. Bake until bubbling and golden, rest briefly, then serve over rice with steamed greens. Frozen peas or sweet corn can be folded into the chicken layer.",
   "whyTitle": "Coarse Crumbs Stay Crisp",
-  "whyText": "Finely ground cracker dust can turn pasty, while a mix of crumbs and small pieces keeps the topping crunchy. Enough melted butter helps the crumb brown instead of leaving dry, pale patches. Spreading it to the edges protects the sauce underneath. Resting the casserole for 5 minutes lets servings hold together, and the center should be at least 165°F. Parsley adds a fresh finish after resting.",
+  "whyText": "Finely ground cracker dust can turn pasty, while a mix of crumbs and small pieces keeps the topping crunchy. Enough melted butter helps the crumb brown instead of leaving dry, pale patches. Spreading it to the edges protects the sauce underneath. Resting the casserole for 5 minutes lets servings hold together, and the center should be at least 165°F (74°C). Parsley adds a fresh finish after resting.",
   "faqs": [
    {
     "q": "How long does the casserole take?",
@@ -1268,7 +1268,7 @@
    },
    {
     "q": "What temperature should the center reach?",
-    "a": "The center should be piping hot, at least 165°F, with sauce bubbling at the edges."
+    "a": "The center should be piping hot, at least 165°F (74°C), with sauce bubbling at the edges."
    },
    {
     "q": "Can I assemble it ahead?",
@@ -1280,7 +1280,7 @@
    },
    {
     "q": "How do I reheat leftovers?",
-    "a": "Reheat covered at 350°F until bubbling, then uncover briefly to re-crisp the top. Refrigerate leftovers for up to 3 days."
+    "a": "Reheat covered at 350°F (177°C) until bubbling, then uncover briefly to re-crisp the top. Refrigerate leftovers for up to 3 days."
    }
   ],
   "imageAlt": "Poppy seed chicken casserole with golden buttery cracker topping and parsley",
@@ -1506,7 +1506,7 @@
    },
    {
     "q": "Can I use chicken breast?",
-    "a": "Yes. Check it a few minutes earlier so it does not dry out, and cook to 165°F."
+    "a": "Yes. Check it a few minutes earlier so it does not dry out, and cook to 165°F (74°C)."
    },
    {
     "q": "What can replace chipotles in adobo?",
@@ -1553,7 +1553,7 @@
    "meal prep chicken breast"
   ],
   "image": "assets/images/recipes/sous-vide-chicken-breast.webp",
-  "description": "Cook sous vide chicken breast at 150°F with garlic, thyme, and lemon, then finish with a butter sear. It takes 1 hour 40 minutes and serves 4 people.",
+  "description": "Cook sous vide chicken breast at 150°F (66°C) with garlic, thyme, and lemon, then finish with a butter sear. It takes 1 hour 40 minutes and serves 4 people.",
   "prepTime": "PT10M",
   "cookTime": "PT1H30M",
   "totalTime": "PT1H40M",
@@ -1576,8 +1576,8 @@
   ],
   "instructions": [
    "Season the chicken breasts all over with the salt and pepper. Place them in sous vide bags in a single layer with the olive oil, smashed garlic, thyme sprigs and lemon slices, then seal the bags removing as much air as possible, using a vacuum sealer or the water displacement method.",
-   "Heat a water bath with a sous vide circulator to 65°C (150°F). Once it reaches temperature, submerge the bags fully, making sure the chicken stays below the surface and the bags do not block the circulator.",
-   "Cook for 1 1/2 hours. Holding the chicken at 65°C (150°F) for the full time pasteurizes it while keeping it juicy; do not shorten the bath. For a firmer, more traditional texture, cook at 68°C (155°F) instead.",
+   "Heat a water bath with a sous vide circulator to 65°C (149°F). Once it reaches temperature, submerge the bags fully, making sure the chicken stays below the surface and the bags do not block the circulator.",
+   "Cook for 1 1/2 hours. Holding the chicken at 65°C (149°F) for the full time pasteurizes it while keeping it juicy; do not shorten the bath. For a firmer, more traditional texture, cook at 68°C (154°F) instead.",
    "Lift the chicken from the bags, discard the bag juices and aromatics, and pat the breasts very dry with paper towels. A dry surface is what browns in the pan.",
    "Heat a skillet over high heat, add the butter, and when it foams sear the chicken for about 1 minute per side until golden. You are only coloring the outside now; the inside is already cooked.",
    "Rest the chicken for 5 minutes, slice thickly against the grain, scatter over the parsley, and serve with asparagus and lemon wedges."
@@ -1585,7 +1585,7 @@
   "tips": [
    "Keep the breasts in a single layer in the bag so they cook evenly edge to edge.",
    "Pat the chicken completely dry before searing or it will steam instead of browning.",
-   "Use the full 1 1/2 hours at 65°C (150°F); the holding time is part of the safety of this method."
+   "Use the full 1 1/2 hours at 65°C (149°F); the holding time is part of the safety of this method."
   ],
   "commonMistakes": [
    "Shortening the water bath, which leaves the center undercooked for this temperature.",
@@ -1613,17 +1613,17 @@
   },
   "datePublished": "2026-12-18",
   "author": "Thejan Mahakumbura",
-  "intro": "Sous vide chicken breast cooks gently in a 150°F water bath with olive oil, smashed garlic, thyme, and lemon slices, then gets a quick butter sear for color. The method suits cooks who want evenly cooked, juicy chicken for dinner, salads, or sandwiches. The recipe takes 1 hour 40 minutes and serves 4, including 1 1/2 hours in the bath. Keeping the breasts in a single layer helps them cook evenly, and patting them very dry before searing is essential for browning. Slice against the grain and serve with asparagus and lemon wedges. The sliced chicken also works cold in salads and sandwiches straight from the refrigerator.",
+  "intro": "Sous vide chicken breast cooks gently in a 150°F (66°C) water bath with olive oil, smashed garlic, thyme, and lemon slices, then gets a quick butter sear for color. The method suits cooks who want evenly cooked, juicy chicken for dinner, salads, or sandwiches. The recipe takes 1 hour 40 minutes and serves 4, including 1 1/2 hours in the bath. Keeping the breasts in a single layer helps them cook evenly, and patting them very dry before searing is essential for browning. Slice against the grain and serve with asparagus and lemon wedges. The sliced chicken also works cold in salads and sandwiches straight from the refrigerator.",
   "whyTitle": "Gentle cooking, quick golden finish",
-  "whyText": "The long, controlled bath is the point of this recipe: holding the chicken at 150°F for the full time pasteurizes it while keeping the meat juicy. Do not shorten that stage. For a firmer, more traditional texture, the recipe gives 155°F as an alternative. The final minute per side in foaming butter only colors the outside, so a dry surface matters more than extra pan time. Parsley, lemon, and asparagus keep the plate bright.",
+  "whyText": "The long, controlled bath is the point of this recipe: holding the chicken at 150°F (66°C) for the full time pasteurizes it while keeping the meat juicy. Do not shorten that stage. For a firmer, more traditional texture, the recipe gives 155°F (68°C) as an alternative. The final minute per side in foaming butter only colors the outside, so a dry surface matters more than extra pan time. Parsley, lemon, and asparagus keep the plate bright.",
   "faqs": [
    {
     "q": "Can I shorten the sous vide cooking time?",
-    "a": "No. Cook for the full 1 1/2 hours at 150°F; the holding time is part of the safety of this method."
+    "a": "No. Cook for the full 1 1/2 hours at 150°F (66°C); the holding time is part of the safety of this method."
    },
    {
     "q": "What if I prefer firmer chicken?",
-    "a": "Cook it at 155°F instead of 150°F for a firmer, more traditional texture."
+    "a": "Cook it at 155°F (68°C) instead of 150°F (66°C) for a firmer, more traditional texture."
    },
    {
     "q": "Can I use chicken thighs?",
@@ -1697,7 +1697,7 @@
    "Whisk the buttermilk and hot sauce in a large bowl, add the drumsticks and turn them until coated. Cover and marinate in the refrigerator for at least 1 hour.",
    "Stir the flour, cornstarch, smoked paprika, garlic powder, onion powder, salt and pepper together in a wide shallow dish.",
    "Lift each drumstick from the marinade, let the excess drip off, and dredge firmly in the flour mixture, pressing the coating on all over.",
-   "Rest the coated drumsticks on a rack for 10 minutes while you preheat the air fryer to 200°C (400°F). The rest helps the coating set so it stays crisp.",
+   "Rest the coated drumsticks on a rack for 10 minutes while you preheat the air fryer to 200°C (392°F). The rest helps the coating set so it stays crisp.",
    "Spray the air fryer basket and the drumsticks generously with oil, then arrange them in a single layer with space between each piece. Cook in two batches if they do not fit comfortably.",
    "Air fry for 13 minutes, flip each drumstick, spray again, and cook for 11 to 13 minutes more until the coating is deep golden and crisp and the thickest part reads 74°C (165°F), away from the bone.",
    "Rest for 5 minutes and serve with ranch dressing and celery sticks."
@@ -1719,7 +1719,7 @@
   ],
   "storage": [
    "Refrigerate leftovers for up to 3 days in a sealed container.",
-   "Re-crisp in the air fryer at 190°C (375°F) for 5 to 6 minutes until hot throughout.",
+   "Re-crisp in the air fryer at 190°C (374°F) for 5 to 6 minutes until hot throughout.",
    "Freeze cooked drumsticks for up to 2 months and reheat from thawed."
   ],
   "nutrition": {
@@ -1733,7 +1733,7 @@
   },
   "datePublished": "2026-12-18",
   "author": "Thejan Mahakumbura",
-  "intro": "Air fryer crispy chicken drumsticks start with a buttermilk and hot sauce marinade that seasons the meat before it ever meets the coating. After at least 1 hour in the refrigerator, each drumstick is dredged in flour and cornstarch with smoked paprika, garlic powder and onion powder, then rested so the crust can set. A generous spray of oil and space between the pieces help the hot air crisp every side at 200°C (400°F). The recipe makes 8 drumsticks for 4 servings in about 1 hour 42 minutes, including marinating, and is served with ranch dressing and celery sticks.",
+  "intro": "Air fryer crispy chicken drumsticks start with a buttermilk and hot sauce marinade that seasons the meat before it ever meets the coating. After at least 1 hour in the refrigerator, each drumstick is dredged in flour and cornstarch with smoked paprika, garlic powder and onion powder, then rested so the crust can set. A generous spray of oil and space between the pieces help the hot air crisp every side at 200°C (392°F). The recipe makes 8 drumsticks for 4 servings in about 1 hour 42 minutes, including marinating, and is served with ranch dressing and celery sticks.",
   "whyTitle": "Why the coating stays crisp",
   "whyText": "Cornstarch mixed with the flour lightens the coating, while pressing the mixture firmly onto each drumstick helps it cling instead of falling away in the basket. Resting the coated chicken for 10 minutes gives the flour time to hydrate and set. Oil spray is equally important: it browns the surface and covers dry flour patches that would otherwise stay pale. Cooking in a single layer, in two batches if needed, keeps the drumsticks crisping rather than steaming.",
   "faqs": [
@@ -1755,7 +1755,7 @@
    },
    {
     "q": "How do I reheat leftover drumsticks so they crisp again?",
-    "a": "Refrigerate leftovers in a sealed container for up to 3 days. Re-crisp them in the air fryer at 190°C (375°F) for 5 to 6 minutes, until the coating is crisp again and the chicken is hot throughout."
+    "a": "Refrigerate leftovers in a sealed container for up to 3 days. Re-crisp them in the air fryer at 190°C (374°F) for 5 to 6 minutes, until the coating is crisp again and the chicken is hot throughout."
    }
   ],
   "imageAlt": "Crispy golden air fryer chicken drumsticks with spiced coating, ranch dressing and celery sticks",
@@ -1816,7 +1816,7 @@
    "A pinch of salt, for the dip"
   ],
   "instructions": [
-   "Heat the oven to 220°C (425°F). Set a wire rack over a baking tray and spray it lightly with oil; baking on a rack keeps the underside of the tenders crisp.",
+   "Heat the oven to 220°C (428°F). Set a wire rack over a baking tray and spray it lightly with oil; baking on a rack keeps the underside of the tenders crisp.",
    "Set up three shallow dishes: the flour in the first, the beaten eggs in the second, and the panko mixed with the Parmesan, Italian herbs, garlic powder, salt and pepper in the third.",
    "Coat each tenderloin in flour and shake off the excess, dip it in egg, then press it firmly into the panko mixture on all sides so the crust is thick and even.",
    "Arrange the tenders on the rack with a little space between them and spray the tops well with oil. The spray is what turns the panko golden in the oven.",
@@ -1841,7 +1841,7 @@
   ],
   "storage": [
    "Refrigerate leftovers for up to 3 days in a sealed container.",
-   "Re-crisp at 200°C (400°F) for 6 to 8 minutes until hot throughout.",
+   "Re-crisp at 200°C (392°F) for 6 to 8 minutes until hot throughout.",
    "Freeze cooked tenders for up to 2 months and reheat from frozen, adding a few minutes."
   ],
   "nutrition": {
@@ -1857,7 +1857,7 @@
   "author": "Thejan Mahakumbura",
   "intro": "Chicken tenderloins get a thick, even crust from a three-step coating of flour, beaten egg, and panko mixed with Parmesan, Italian herbs, garlic powder, salt, and pepper. Baking them on a rack lets air circulate underneath, so the underside crisps instead of steaming against the tray. A generous spray of oil helps the panko turn deep golden in the oven. While the tenders bake, tomato passata simmers with garlic into a warm marinara dip. Parsley finishes the platter. Honey mustard or ranch can stand in for the marinara dip. Serve hot.",
   "whyTitle": "Flour, Egg, Then Firmly Pressed Panko",
-  "whyText": "Skipping the flour stage can make the egg and crumbs slide off the chicken. Pressing the panko mixture firmly onto every side builds the crust that defines these tenders. Space on the rack and oil spray help both sides brown. Baking to 165°F in the thickest tender is the goal; cooking far past that while chasing color can dry the chicken.",
+  "whyText": "Skipping the flour stage can make the egg and crumbs slide off the chicken. Pressing the panko mixture firmly onto every side builds the crust that defines these tenders. Space on the rack and oil spray help both sides brown. Baking to 165°F (74°C) in the thickest tender is the goal; cooking far past that while chasing color can dry the chicken.",
   "faqs": [
    {
     "q": "How long do the tenders take?",
@@ -1869,7 +1869,7 @@
    },
    {
     "q": "What temperature should the chicken reach?",
-    "a": "The thickest tender should read 165°F."
+    "a": "The thickest tender should read 165°F (74°C)."
    },
    {
     "q": "Can I use chicken breast instead of tenderloins?",
@@ -1877,7 +1877,7 @@
    },
    {
     "q": "How do I re-crisp leftovers?",
-    "a": "Reheat at 400°F for 6 to 8 minutes until hot throughout. Refrigerate leftovers for up to 3 days."
+    "a": "Reheat at 400°F (204°C) for 6 to 8 minutes until hot throughout. Refrigerate leftovers for up to 3 days."
    }
   ],
   "imageAlt": "Baked Parmesan panko chicken tenders with marinara dip",
@@ -1937,7 +1937,7 @@
   ],
   "instructions": [
    "Toss the chicken chunks with the cornstarch, salt and pepper until every piece is evenly coated, then rest them for 10 minutes so the coating hydrates and clings.",
-   "Pour about 2.5 cm (1 inch) of oil into a deep, heavy pan and heat it to 175°C (350°F).",
+   "Pour about 2.5 cm (1 inch) of oil into a deep, heavy pan and heat it to 175°C (347°F).",
    "Fry the chicken in batches without crowding for 5 to 6 minutes, turning once, until crisp and golden and cooked through to 74°C (165°F). Drain on a rack while you fry the rest, letting the oil return to temperature between batches.",
    "Whisk the mayonnaise, sweet chili sauce, hot sauce, honey and lime juice in a large bowl until smooth and glossy. Taste and adjust the heat and lime to your liking.",
    "Add the hot fried chicken to the sauce and toss quickly, just before serving, so every piece is coated but the crust stays crisp.",
@@ -1945,7 +1945,7 @@
   ],
   "tips": [
    "Toss the chicken in sauce at the very last moment to protect the crisp crust.",
-   "Keep the oil at 175°C (350°F) and fry in batches for an even golden coating.",
+   "Keep the oil at 175°C (347°F) and fry in batches for an even golden coating.",
    "Balance the sauce before the chicken goes in: sweet, spicy, creamy and sharp."
   ],
   "commonMistakes": [
@@ -1956,11 +1956,11 @@
   "substitutions": [
    "Use chicken breast chunks and fry for a minute less.",
    "Swap the mayonnaise for Greek yogurt for a lighter sauce with more tang.",
-   "Air fry the coated chicken at 200°C (400°F) for 12 to 14 minutes, spraying with oil."
+   "Air fry the coated chicken at 200°C (392°F) for 12 to 14 minutes, spraying with oil."
   ],
   "storage": [
    "Store leftover chicken and sauce separately in the fridge for up to 3 days.",
-   "Re-crisp the chicken at 200°C (400°F) for 8 minutes, then toss in fresh sauce.",
+   "Re-crisp the chicken at 200°C (392°F) for 8 minutes, then toss in fresh sauce.",
    "Do not freeze the sauced chicken; the coating loses its crispness."
   ],
   "nutrition": {
@@ -1974,25 +1974,25 @@
   },
   "datePublished": "2026-12-18",
   "author": "Thejan Mahakumbura",
-  "intro": "Bang bang chicken coats chunks of chicken thigh in seasoned cornstarch, fries them until crisp and golden, then tosses them at the last moment in a creamy sauce of mayonnaise, sweet chili sauce, hot sauce, honey, and lime juice. Served over shredded lettuce with rice, green onions, and sesame seeds, it makes a lively weeknight dinner. The recipe takes 34 minutes and serves 4. Resting the coated chicken for 10 minutes helps the crust cling, and frying in batches at 350°F keeps the coating crisp instead of steamed. Extra sauce can be adjusted with more lime or hot sauce before the chicken is added.",
+  "intro": "Bang bang chicken coats chunks of chicken thigh in seasoned cornstarch, fries them until crisp and golden, then tosses them at the last moment in a creamy sauce of mayonnaise, sweet chili sauce, hot sauce, honey, and lime juice. Served over shredded lettuce with rice, green onions, and sesame seeds, it makes a lively weeknight dinner. The recipe takes 34 minutes and serves 4. Resting the coated chicken for 10 minutes helps the crust cling, and frying in batches at 350°F (177°C) keeps the coating crisp instead of steamed. Extra sauce can be adjusted with more lime or hot sauce before the chicken is added.",
   "whyTitle": "Sauce at the last moment",
   "whyText": "The timing of the sauce is what protects the crust: toss the hot chicken just before serving so each piece is glossy but still crisp. Sweet chili sauce and honey balance the heat, mayonnaise gives the sauce body, and lime keeps it from tasting heavy. Taste and adjust the hot sauce and lime before adding the chicken. Shredded lettuce adds cool crunch under the warm pieces, while rice makes the dish a complete meal. Serve immediately for the best contrast.",
   "faqs": [
    {
     "q": "Can I air-fry bang bang chicken?",
-    "a": "Yes. Air-fry the coated chicken at 400°F for 12 to 14 minutes, spraying it with oil, then toss in sauce."
+    "a": "Yes. Air-fry the coated chicken at 400°F (204°C) for 12 to 14 minutes, spraying it with oil, then toss in sauce."
    },
    {
     "q": "What temperature should the chicken reach?",
-    "a": "Fry it until crisp, golden, and cooked through to 165°F."
+    "a": "Fry it until crisp, golden, and cooked through to 165°F (74°C)."
    },
    {
     "q": "How should leftovers be stored?",
-    "a": "Store chicken and sauce separately in the refrigerator for up to 3 days. Re-crisp the chicken at 400°F for 8 minutes before saucing."
+    "a": "Store chicken and sauce separately in the refrigerator for up to 3 days. Re-crisp the chicken at 400°F (204°C) for 8 minutes before saucing."
    },
    {
     "q": "Can I use chicken breast?",
-    "a": "Yes. Use breast chunks and fry them for about a minute less, checking that they reach 165°F."
+    "a": "Yes. Use breast chunks and fry them for about a minute less, checking that they reach 165°F (74°C)."
    },
    {
     "q": "Can bang bang chicken be frozen?",
@@ -2182,11 +2182,11 @@
   "whyText": "Cooking the chicken directly in the buffalo sauce and ranch lets it absorb flavor while it becomes tender enough to shred. Cubed cream cheese melts evenly into the sauce without lumps, coating every strand of chicken. Adding the cheddar and mozzarella after shredding gives a smooth, glossy finish instead of an oily top. Keeping the cooker on warm for serving holds the dip at a scoopable texture for hours during a party.",
   "faqs": [
    {
-    "a": "Cook on low for 2 hours, until the chicken shreds easily with a fork and reads at least 165°F in the thickest part. Then shred it in the pot and stir until the cream cheese melts completely into the sauce.",
+    "a": "Cook on low for 2 hours, until the chicken shreds easily with a fork and reads at least 165°F (74°C) in the thickest part. Then shred it in the pot and stir until the cream cheese melts completely into the sauce.",
     "q": "How do I know the chicken is cooked through?"
    },
    {
-    "a": "Yes. Boneless chicken thighs make a richer dip and shred just as easily after slow cooking. Keep the same cream cheese, buffalo hot sauce, ranch dressing, and cheese amounts, and check that the chicken reaches 165°F before shredding.",
+    "a": "Yes. Boneless chicken thighs make a richer dip and shred just as easily after slow cooking. Keep the same cream cheese, buffalo hot sauce, ranch dressing, and cheese amounts, and check that the chicken reaches 165°F (74°C) before shredding.",
     "q": "Can I use chicken thighs instead of breast?"
    },
    {
