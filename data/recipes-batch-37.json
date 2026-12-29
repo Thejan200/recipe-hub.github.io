@@ -24,7 +24,7 @@
    "holiday chocolate bark",
    "easy Christmas treat"
   ],
-  "image": "assets/images/recipes/peppermint-bark-generated.svg",
+  "image": "assets/images/recipes/peppermint-bark.webp",
   "description": "Make peppermint bark with dark and white chocolate and crushed candy cane for gifting or holiday snacking. Ready in 25 minutes and makes 24 pieces.",
   "prepTime": "PT25M",
   "cookTime": "PT0M",
@@ -263,7 +263,7 @@
    "linzer eyes cookies",
    "easy linzer cookies"
   ],
-  "image": "assets/images/recipes/linzer-cookies-generated.svg",
+  "image": "assets/images/recipes/linzer-cookies.webp",
   "description": "Bake buttery almond linzer cookies sandwiched with raspberry jam and dusted with powdered sugar. Ready in 2 hours 12 minutes, makes 20 cookies.",
   "prepTime": "PT2H",
   "cookTime": "PT12M",
@@ -742,7 +742,7 @@
    "easy molasses cookie recipe",
    "molasses crackle cookies"
   ],
-  "image": "assets/images/recipes/molasses-crinkle-cookies-generated.svg",
+  "image": "assets/images/recipes/molasses-crinkle-cookies.webp",
   "description": "Chewy molasses crinkle cookies with ginger, cinnamon and cloves, rolled in sugar for sparkly cracked tops. Makes 24 in 1 hour 27 minutes. Great for cookie tins.",
   "prepTime": "PT1H15M",
   "cookTime": "PT12M",
@@ -1510,7 +1510,7 @@
    "easy pfeffernusse",
    "German Christmas baking"
   ],
-  "image": "assets/images/recipes/pfeffernusse-cookies-generated.svg",
+  "image": "assets/images/recipes/pfeffernusse-cookies.webp",
   "description": "Bake German pfeffernusse cookies with cinnamon, ginger, cloves, black pepper, honey, molasses, and white glaze. They take 2 hours 44 minutes and make 36.",
   "prepTime": "PT2H30M",
   "cookTime": "PT14M",
@@ -1885,7 +1885,7 @@
    "traditional pizzelle",
    "lacy Italian cookies"
   ],
-  "image": "assets/images/recipes/pizzelle-cookies-generated.svg",
+  "image": "assets/images/recipes/pizzelle-cookies.webp",
   "description": "Crisp pizzelle cookies with vanilla and anise, pressed thin in a pizzelle iron in 32 minutes. Dust with powdered sugar; makes 24 cookies. Light and crisp.",
   "prepTime": "PT30M",
   "cookTime": "PT2M",

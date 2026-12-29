@@ -349,7 +349,7 @@
    "roast chicken and gravy",
    "easy roast chicken"
   ],
-  "image": "assets/images/recipes/perfect-roast-chicken-generated.svg",
+  "image": "assets/images/recipes/perfect-roast-chicken.webp",
   "description": "Roast a whole chicken for 6 in 1 hour 35 minutes, starting hot for crisp golden skin, with lemon, garlic, thyme, and quick pan gravy for a classic family roast.",
   "prepTime": "PT15M",
   "cookTime": "PT1H20M",
@@ -468,7 +468,7 @@
    "easy weeknight chicken",
    "low carb chicken dinner"
   ],
-  "image": "assets/images/recipes/mediterranean-chicken-breast-generated.svg",
+  "image": "assets/images/recipes/mediterranean-chicken-breast.webp",
   "description": "Paprika and oregano chicken breast simmered with tomatoes, green olives, lemon, basil and feta in 32 minutes. This one-pan dinner serves 4. Easy cleanup too.",
   "prepTime": "PT12M",
   "cookTime": "PT20M",
@@ -951,7 +951,7 @@
    "glazed chicken thighs",
    "weeknight baked chicken"
   ],
-  "image": "assets/images/recipes/oven-baked-chicken-thighs-generated.svg",
+  "image": "assets/images/recipes/oven-baked-chicken-thighs.webp",
   "description": "Bone-in chicken thighs roasted with honey, Dijon, lemon, garlic and rosemary until deeply golden in 48 minutes. This easy dinner serves 4. Great with potatoes.",
   "prepTime": "PT10M",
   "cookTime": "PT38M",
@@ -1188,7 +1188,7 @@
    "easy chicken bake",
    "make ahead dinner"
   ],
-  "image": "assets/images/recipes/million-dollar-chicken-casserole-generated.svg",
+  "image": "assets/images/recipes/million-dollar-chicken-casserole.webp",
   "description": "Million dollar chicken casserole with cream cheese, cheddar and a buttery cracker topping. Ready in 53 minutes, this creamy baked dinner serves 6 people.",
   "prepTime": "PT15M",
   "cookTime": "PT38M",
@@ -1308,7 +1308,7 @@
    "high protein chicken",
    "weeknight chicken recipe"
   ],
-  "image": "assets/images/recipes/parmesan-crusted-chicken-generated.svg",
+  "image": "assets/images/recipes/parmesan-crusted-chicken.webp",
   "description": "Make Parmesan crusted chicken with a crunchy panko and Parmesan coating, lemon wedges, and parsley. Ready in 37 minutes, this easy dinner serves 4 people.",
   "prepTime": "PT15M",
   "cookTime": "PT22M",
@@ -1869,7 +1869,7 @@
    "american chicken recipe",
    "weekend cooking project"
   ],
-  "image": "assets/images/recipes/nashville-hot-chicken-generated.svg",
+  "image": "assets/images/recipes/nashville-hot-chicken.webp",
   "description": "Fry Nashville hot chicken marinated in buttermilk, then brush it with fiery cayenne hot oil. Ready in 2 hours 45 minutes and serves 4 people.",
   "prepTime": "PT2H20M",
   "cookTime": "PT25M",
