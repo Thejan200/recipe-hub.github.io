@@ -14,7 +14,7 @@
       "Vegetarian"
     ],
     "country": "USA",
-    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Finished%20tomato%20soup.jpg",
+    "image": "assets/images/recipes/tomato-soup.webp",
     "description": "A bright, classic tomato soup made with pantry tomatoes, aromatic vegetables, and basil for an easy American comfort-food lunch.",
     "prepTime": "PT15M",
     "cookTime": "PT35M",
@@ -95,7 +95,7 @@
       "Vegetarian"
     ],
     "country": "USA",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Cream_of_Tomato_Soup.JPG",
+    "image": "assets/images/recipes/creamy-tomato-soup.webp",
     "description": "Silky creamy tomato soup with garlic, basil, Parmesan, and a gentle splash of cream for a rich, cozy bowl.",
     "prepTime": "PT10M",
     "cookTime": "PT30M",
@@ -254,7 +254,7 @@
       "Vegetarian"
     ],
     "country": "USA",
-    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Broccoli%20cheddar%20soup%20and%20grilled%20cheese%20sandwich.jpg",
+    "image": "assets/images/recipes/broccoli-cheddar-soup.webp",
     "description": "Creamy broccoli cheddar soup packed with tender florets, carrots, and freshly grated sharp cheese in every spoonful.",
     "prepTime": "PT20M",
     "cookTime": "PT30M",
@@ -334,7 +334,7 @@
       "Seafood"
     ],
     "country": "USA",
-    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Clam%20chowder%20with%20black%20pepper%20-%20Massachusetts.jpg",
+    "image": "assets/images/recipes/clam-chowder.webp",
     "description": "New England-style clam chowder with tender clams, potatoes, bacon, and a creamy savory broth seasoned with thyme.",
     "prepTime": "PT20M",
     "cookTime": "PT40M",
@@ -583,7 +583,7 @@
       "Comfort Food"
     ],
     "country": "USA",
-    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/French%20onion%20soup%20-%20Boston%2C%20MA.jpg",
+    "image": "assets/images/recipes/french-onion-soup.webp",
     "description": "Deeply caramelized onion soup with savory beef broth, toasted baguette, and a bubbling Gruyère cheese cap.",
     "prepTime": "PT20M",
     "cookTime": "PT1H20M",
@@ -748,7 +748,7 @@
       "Pork"
     ],
     "country": "USA",
-    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Amy%27s%20split%20pea%20soup.jpg",
+    "image": "assets/images/recipes/split-pea-soup.webp",
     "description": "Classic split pea soup simmered with smoky ham, tender vegetables, and herbs until naturally thick and comforting.",
     "prepTime": "PT15M",
     "cookTime": "PT1H20M",

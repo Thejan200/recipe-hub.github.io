@@ -1152,7 +1152,7 @@
    "title": "Baked Brie with Honey: A Party Story",
    "description": "A whole wheel of brie baked until it slumps, finished with honey, toasted walnuts and thyme.",
    "recipeId": "baked-brie-with-honey",
-   "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Baked%20Brie.jpg",
+   "poster": "assets/images/recipes/baked-brie-with-honey.webp",
    "slides": [
     {
      "eyebrow": "NEW YEAR PARTY FOOD",
@@ -1192,7 +1192,7 @@
    "title": "Cocktail Meatballs: A Party Story",
    "description": "Small, tender beef and pork meatballs simmered in a sweet, tangy glaze for cocktail sticks.",
    "recipeId": "cocktail-meatballs",
-   "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Filipino%20bola-bola%20%28meatballs%29.jpg",
+   "poster": "assets/images/recipes/cocktail-meatballs.webp",
    "slides": [
     {
      "eyebrow": "NEW YEAR PARTY FOOD",
@@ -1232,7 +1232,7 @@
    "title": "Jalape\u00f1o Poppers: A Party Story",
    "description": "Fresh jalape\u00f1os filled with a cheesy, garlicky centre, crumbed and baked until crisp and golden.",
    "recipeId": "jalapeno-poppers",
-   "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cooking-food-stuffed-jalapenos-peppers.jpg",
+   "poster": "assets/images/recipes/jalapeno-poppers.webp",
    "slides": [
     {
      "eyebrow": "NEW YEAR PARTY FOOD",
@@ -1392,7 +1392,7 @@
    "title": "Chocolate Fondue: A Party Story",
    "description": "A pot of glossy melted chocolate for dipping strawberries, banana, marshmallows and cake cubes.",
    "recipeId": "chocolate-fondue",
-   "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Chocolate%20strawberries.jpg",
+   "poster": "assets/images/recipes/chocolate-fondue.webp",
    "slides": [
     {
      "eyebrow": "NEW YEAR DESSERT",
