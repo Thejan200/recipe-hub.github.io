@@ -40,99 +40,6 @@
     primaryNav.innerHTML='<a href="index.html">Home</a><a href="stories/">Stories</a><a href="recipes.html">All Recipes</a><a href="categories.html" data-nav-categories>Categories</a><a href="category.html?category=Quick%20%26%20Easy">Quick &amp; Easy</a><a href="books.html">Books</a><a href="https://bitesparksblog.com/" target="_blank" rel="noopener">Our Blog</a><details class="nav-dropdown"><summary>Legal &amp; Privacy <span aria-hidden="true">⌄</span></summary><div class="nav-dropdown-menu"><a href="about.html">About</a><a href="whos-thejan-mahakumbura.html">Who’s Thejan Mahakumbura</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="disclaimer.html">Disclaimer</a><a href="cookie-policy.html">Cookie Policy</a><a href="editorial-standards.html">Editorial Standards</a></div></details>';
   }
 
-  // Christmas decorations expire at 2026-12-29 23:15 Asia/Colombo (UTC+05:30).
-  const christmasExpiry=Date.parse('2026-12-29T23:15:00+05:30');
-  function removeChristmasDecorations(){
-    document.body.classList.remove('christmas-season-active');
-    document.querySelectorAll('.christmas-season-banner,.christmas-season-feature,#christmas-promotion-popup,link[href*="christmas-sitewide.css"],link[href*="christmas-season.css"],link[href*="christmas-popup.css"]').forEach(el=>el.remove());
-  }
-  function christmasDecorationsActive(){
-    const now=new Date();
-    const today=`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
-    return today>='2026-11-09'&&Date.now()<christmasExpiry;
-  }
-  function applyChristmasSitewideTheme(){
-    if(!christmasDecorationsActive()){removeChristmasDecorations();return}
-    document.body.classList.add('christmas-season-active');
-    setTimeout(removeChristmasDecorations,Math.max(0,christmasExpiry-Date.now()));
-    const style=document.createElement('link');
-    style.rel='stylesheet';
-    style.href='assets/css/christmas-sitewide.css?v=2';
-    style.dataset.christmasSitewideStyle='true';
-    document.head.appendChild(style);
-  }
-
-  applyChristmasSitewideTheme();
-
-  function addChristmasSitewideBanner(){
-    if(!document.body.classList.contains('christmas-season-active')||document.querySelector('.christmas-season-banner'))return;
-    const header=document.querySelector('.site-header');
-    if(!header)return;
-    const banner=document.createElement('aside');
-    banner.className='christmas-season-banner';
-    banner.setAttribute('aria-label','Christmas recipes at BiteSparks');
-    banner.innerHTML='<div class="container christmas-season-banner-inner"><span class="christmas-banner-mark" aria-hidden="true">✦</span><p><strong>Christmas at BiteSparks</strong><span>Festive recipes for your table, your people, and your season.</span></p><a href="/categories/christmas/">Explore the collection <span aria-hidden="true">→</span></a></div>';
-    header.insertAdjacentElement('afterend',banner);
-  }
-
-  addChristmasSitewideBanner();
-
-  function addChristmasSeasonFeature(){
-    const isHome=location.pathname==='/'||location.pathname.endsWith('/index.html');
-    const hero=document.querySelector('main>.hero');
-    if(!christmasDecorationsActive()||!isHome||!hero||document.querySelector('.christmas-season-feature'))return;
-    if(!document.querySelector('link[data-christmas-season-style]')){
-      const style=document.createElement('link');
-      style.rel='stylesheet';
-      style.href='assets/css/christmas-season.css?v=3';
-      style.dataset.christmasSeasonStyle='true';
-      document.head.appendChild(style);
-    }
-    const feature=document.createElement('section');
-    feature.className='christmas-season-feature';
-    feature.setAttribute('aria-label','Christmas recipes');
-    feature.innerHTML='<div class="container"><div class="christmas-season-card"><div class="christmas-season-copy"><p class="eyebrow">CHRISTMAS MENU IDEAS</p><h2>Christmas starts around the table.</h2><p>Explore festive mains, comforting bakes, and sweet recipes thoughtfully collected for gatherings, gifting, and slow holiday mornings.</p><a class="btn btn-primary" href="categories/christmas/">Explore Christmas recipes</a></div><a class="christmas-season-image" href="categories/christmas/" aria-label="Explore Christmas recipes"><img src="assets/images/categories/christmas-turkey-feast-generated.webp" alt="Festive Christmas meal on a holiday table" width="1600" height="900" loading="lazy" decoding="async"></a></div></div>';
-    hero.insertAdjacentElement('afterend',feature);
-  }
-
-  function addChristmasPromotionPopup(){
-    const isHome=location.pathname==='/'||location.pathname.endsWith('/index.html');
-    const campaignEnd='2026-12-25';
-    const specialMessages={
-      '2026-12-01':{title:'Start planning your Christmas menu.',body:'Festive mains, cozy bakes, and sweet recipes are ready for your December table.'},
-      '2026-12-10':{title:'Bake, share, and celebrate.',body:'Find Christmas cookies, comforting bakes, and dishes made for sharing.'},
-      '2026-12-20':{title:'Last-minute Christmas ideas.',body:'Find easy holiday recipes for the days leading up to your celebration.'},
-      '2026-12-25':{title:'Merry Christmas from BiteSparks.',body:'Make something special with festive mains, cozy bakes, and holiday sweets.'}
-    };
-    const date=new Date();
-    const today=`${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`;
-    const special=specialMessages[today];
-    const seenKey='bs-christmas-popup-v2-seen';
-    const specialDateKey='bs-christmas-popup-v2-special-date';
-    let seen='';let specialDate='';
-    try{seen=localStorage.getItem(seenKey)||'';specialDate=localStorage.getItem(specialDateKey)||'';}catch{}
-    if(!christmasDecorationsActive()||!isHome||today>campaignEnd||(!special&&seen==='2026-season')||(special&&specialDate===today)||document.getElementById('christmas-promotion-popup'))return;
-    const copy=special||{title:'Make something festive.',body:'Find cozy bakes, holiday desserts, and recipes for your Christmas table.'};
-    const markSeen=()=>{try{localStorage.setItem(seenKey,'2026-season');if(special)localStorage.setItem(specialDateKey,today);}catch{}};
-    const stylesheet=document.createElement('link');
-    stylesheet.rel='stylesheet';
-    stylesheet.href='assets/css/christmas-popup.css?v=4';
-    document.head.appendChild(stylesheet);
-    const show=()=>{
-      const popup=document.createElement('aside');
-      popup.id='christmas-promotion-popup';
-      popup.className='christmas-promotion-popup';
-      popup.setAttribute('role','dialog');
-      popup.setAttribute('aria-label','Christmas recipes');
-      popup.innerHTML=`<button class="christmas-popup-close" type="button" aria-label="Close Christmas recipes message">×</button><img src="assets/images/seasonal/christmas-popup.webp" alt="" aria-hidden="true" width="420" height="420"><div class="christmas-popup-copy"><p class="eyebrow">CHRISTMAS AT BITESPARKS</p><h2>${copy.title}</h2><p>${copy.body}</p><a class="btn btn-primary" href="categories/christmas/">Explore Christmas Recipes</a></div>`;
-      const close=()=>{markSeen();popup.remove();};
-      popup.querySelector('.christmas-popup-close').addEventListener('click',close);
-      popup.querySelector('a').addEventListener('click',markSeen);
-      document.addEventListener('keydown',event=>{if(event.key==='Escape'&&document.body.contains(popup))close();},{once:true});
-      document.body.appendChild(popup);
-    };
-    setTimeout(show,650);
-  }
   // Audited recipe fallback remains implemented in site-core.js: result.id==='veggie-soup'
 
   function addSearchClearStyles(){
@@ -210,8 +117,6 @@
     if(lead)lead.insertAdjacentElement('afterend',line);else heroCopy.appendChild(line);
   }
 
-  addChristmasSeasonFeature();
-  addChristmasPromotionPopup();
   setupSearchClearButtons();
   addRecipePublishedDate();
   const searchObserver=new MutationObserver(()=>{
