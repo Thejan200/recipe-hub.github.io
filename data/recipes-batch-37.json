@@ -385,7 +385,7 @@
    "vanilla thumbprint cookies",
    "cookie exchange cookies"
   ],
-  "image": "assets/images/recipes/jam-thumbprint-cookies-generated.svg",
+  "image": "assets/images/recipes/jam-thumbprint-cookies.webp",
   "description": "Bake 24 jam thumbprint cookies in 58 minutes, with tender vanilla butter dough, a sparkling sugar edge, and glossy raspberry or apricot jam.",
   "prepTime": "PT45M",
   "cookTime": "PT13M",
@@ -1635,7 +1635,7 @@
    "easy lebkuchen recipe",
    "Nuremberg lebkuchen style"
   ],
-  "image": "assets/images/recipes/lebkuchen-generated.svg",
+  "image": "assets/images/recipes/lebkuchen.webp",
   "description": "Bake soft German lebkuchen with honey, warm spices, ground almonds and a dark chocolate coating. Ready in 3 hours 15 minutes, makes 24 cookies.",
   "prepTime": "PT3H",
   "cookTime": "PT15M",
@@ -1760,7 +1760,7 @@
    "pillowy ricotta cookies",
    "ricotta cookies with glaze"
   ],
-  "image": "assets/images/recipes/italian-ricotta-cookies-generated.svg",
+  "image": "assets/images/recipes/italian-ricotta-cookies.webp",
   "description": "Italian ricotta cookies with lemon zest, a simple glaze and Christmas sprinkles, soft and pillowy. About 1 hour 13 minutes, makes 36 cookies.",
   "prepTime": "PT1H",
   "cookTime": "PT13M",

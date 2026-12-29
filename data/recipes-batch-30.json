@@ -711,7 +711,7 @@
    "weeknight chicken breast",
    "low carb chicken"
   ],
-  "image": "assets/images/recipes/juicy-boneless-chicken-breast-generated.svg",
+  "image": "assets/images/recipes/juicy-boneless-chicken-breast.webp",
   "description": "Juicy boneless chicken breast in 28 minutes: evenly pounded, pan-seared until golden, with garlic, Dijon and lemon pan sauce for an easy weeknight dinner.",
   "prepTime": "PT10M",
   "cookTime": "PT18M",
@@ -1664,7 +1664,7 @@
    "meal prep chicken breast",
    "summer grilling recipe"
   ],
-  "image": "assets/images/recipes/healthy-grilled-chicken-breast-generated.svg",
+  "image": "assets/images/recipes/healthy-grilled-chicken-breast.webp",
   "description": "Chicken breast marinated in Greek yogurt, lemon and herbs, grilled until char-marked and juicy, then sliced over salad leaves with tomatoes and cucumber.",
   "prepTime": "PT42M",
   "cookTime": "PT16M",
@@ -1749,7 +1749,7 @@
    "chicken and rice dinner",
    "sticky chicken recipe"
   ],
-  "image": "assets/images/recipes/honey-chicken-generated.svg",
+  "image": "assets/images/recipes/honey-chicken.webp",
   "description": "Make crisp honey chicken tossed in a sticky honey, soy, garlic, and ginger glaze with sesame and green onions. Ready in 32 minutes, it serves 4 people.",
   "prepTime": "PT12M",
   "cookTime": "PT20M",
