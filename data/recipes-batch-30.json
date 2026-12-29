@@ -21,7 +21,7 @@
    "weeknight chicken casserole",
    "chicken and rice dinner"
   ],
-  "image": "assets/images/recipes/creamy-soup-baked-chicken-generated.svg",
+  "image": "assets/images/recipes/creamy-soup-baked-chicken.webp",
   "description": "Creamy soup-baked chicken with mushrooms, onion, thyme and a Parmesan top over rice. Ready in 57 minutes, this covered oven dinner serves 4 people easily.",
   "prepTime": "PT12M",
   "cookTime": "PT45M",
@@ -1544,7 +1544,7 @@
    "chicken and rice bowl",
    "meal prep chicken"
   ],
-  "image": "assets/images/recipes/crockpot-honey-garlic-chicken-generated.svg",
+  "image": "assets/images/recipes/crockpot-honey-garlic-chicken.webp",
   "description": "Crockpot honey garlic chicken thighs in a sticky soy, ginger and chili sauce over rice. Ready in 4 hours 55 minutes, this slow cooker dinner serves 6.",
   "prepTime": "PT10M",
   "cookTime": "PT4H45M",
@@ -2195,7 +2195,7 @@
    "one pot dinner",
    "cold weather recipe"
   ],
-  "image": "assets/images/recipes/classic-chicken-noodle-soup-generated.svg",
+  "image": "assets/images/recipes/classic-chicken-noodle-soup.webp",
   "description": "Classic stovetop chicken noodle soup with clear golden broth, shredded thighs, carrots, celery and egg noodles. Ready in 55 minutes and serves 6.",
   "prepTime": "PT15M",
   "cookTime": "PT40M",
