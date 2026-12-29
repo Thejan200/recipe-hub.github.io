@@ -138,7 +138,7 @@ for seasonal_name in seasonal_expected:
 for name in ("index.html", "recipes.html", "categories.html", "favorites.html"):
     text = (root / name).read_text(encoding="utf-8")
     assert 'assets/js/site.js?v=19' in text, f"Stale site.js cache version on {name}"
-    assert 'assets/js/app.js?v=17' in text, f"Stale app.js cache version on {name}"
+    assert 'assets/js/app.js?v=18' in text, f"Stale app.js cache version on {name}"
 
 # BiteSparks is the public brand. The legacy repository URL remains valid until a separate URL migration.
 brand_files = (
@@ -158,6 +158,14 @@ site = (root / "assets/js/site.js").read_text(encoding="utf-8")
 app = (root / "assets/js/app.js").read_text(encoding="utf-8")
 assert "Recipe Hub" not in site and "Recipe Hub" not in app, "Legacy runtime brand text remains in JavaScript"
 assert "bs-saved" in app, "BiteSparks saved-recipe storage key is missing"
+# Saved count belongs on the saved-recipes page only, never in the header nav.
+favorites = (root / "favorites.html").read_text(encoding="utf-8")
+assert 'id="saved-count"' in favorites, "Saved-recipes page must show the saved count"
+assert "saved-count" in app, "app.js must update the saved-recipes page count"
+assert "♡ Saved</a>" in favorites, "Header Saved link must not carry a count"
+for header_source in ("assets/js/app.js", "assets/js/site.js", "assets/js/site-core.js", "assets/js/static-pages.js", "tools/build-static-seo-pages.js"):
+    header_text = (root / header_source).read_text(encoding="utf-8")
+    assert "Saved (" not in header_text and "Saved ${" not in header_text, f"Header saved-count logic must not return in {header_source}"
 cookie_consent = (root / "assets/js/cookieconsent-config.js").read_text(encoding="utf-8")
 assert "CookieConsent.run" in cookie_consent, "CookieConsent configuration is missing"
 assert "CookieConsent.showPreferences()" in cookie_consent, "Cookie settings control must reopen preferences"

@@ -70,7 +70,10 @@
       const saved=document.getElementById('saved-results');
       if(saved){
         const page=Number(new URLSearchParams(location.search).get('page'))||1;
-        renderCollection(saved,recipes.filter(recipe=>getSaved().includes(recipe.id)),page);
+        const savedList=recipes.filter(recipe=>getSaved().includes(recipe.id));
+        renderCollection(saved,savedList,page);
+        const savedCount=document.getElementById('saved-count');
+        if(savedCount)savedCount.textContent=`${savedList.length} saved recipe${savedList.length===1?'':'s'}`;
       }
     };
   }
