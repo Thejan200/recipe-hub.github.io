@@ -50,9 +50,9 @@ for path in all_recipe_files:
 # These are the same intentional image overrides used by the runtime batch loader.
 effective_image_overrides = {
     "easy-lasagna": "https://images.unsplash.com/photo-1709429790175-b02bb1b19207?auto=format&fit=crop&w=1200&q=82",
-    "spaghetti-and-meatballs": "https://images.unsplash.com/photo-1714383611462-f730359f9145?auto=format&fit=crop&w=1200&q=82",
-    "awesome-slow-cooker-pot-roast": "https://images.unsplash.com/photo-1603185730021-ddc0c8097059?auto=format&fit=crop&w=1200&q=82",
-    "classic-chicken-pot-pie": "https://images.unsplash.com/photo-1650917331384-1fd06afa3230?auto=format&fit=crop&w=1200&q=82",
+    "spaghetti-and-meatballs": "assets/images/recipes/classic-spaghetti-and-meatballs.webp",
+    "awesome-slow-cooker-pot-roast": "assets/images/recipes/classic-slow-cooker-pot-roast.webp",
+    "classic-chicken-pot-pie": "assets/images/recipes/classic-chicken-pot-pie.webp",
     "beef-enchiladas": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Gfp-enchiladas.jpg",
     "breakfast-casserole": "assets/images/recipes/breakfast-casserole.webp",
     "sausage-breakfast-casserole": "assets/images/recipes/sausage-breakfast-casserole.webp",
