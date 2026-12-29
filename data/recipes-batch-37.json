@@ -140,7 +140,7 @@
    "classic gingerbread men",
    "spiced Christmas cookies"
   ],
-  "image": "assets/images/recipes/gingerbread-men-cookies-generated.svg",
+  "image": "assets/images/recipes/gingerbread-men-cookies.webp",
   "description": "Gingerbread men cookies with molasses, ginger and cinnamon, iced with piped details. Ready in 2 hours 40 minutes, this holiday batch makes 24 cookies.",
   "prepTime": "PT2H30M",
   "cookTime": "PT10M",
@@ -2125,7 +2125,7 @@
    "Christmas cookie exchange",
    "fruit and nut cookies"
   ],
-  "image": "assets/images/recipes/fruitcake-cookies-generated.svg",
+  "image": "assets/images/recipes/fruitcake-cookies.webp",
   "description": "Bake chunky fruitcake cookies loaded with dates, candied cherries, pineapple, raisins, and pecans. Ready in 59 minutes, this batch makes 30 cookies.",
   "prepTime": "PT45M",
   "cookTime": "PT14M",
@@ -2249,7 +2249,7 @@
    "gingerbread cookie recipe",
    "festive crinkle cookies"
   ],
-  "image": "assets/images/recipes/gingerbread-crinkle-cookies-generated.svg",
+  "image": "assets/images/recipes/gingerbread-crinkle-cookies.webp",
   "description": "Bake 24 soft gingerbread crinkle cookies in 1 hour 41 minutes, with molasses, warm spices, and a snowy powdered-sugar coating that cracks for holiday trays.",
   "prepTime": "PT1H30M",
   "cookTime": "PT11M",

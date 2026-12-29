@@ -842,7 +842,7 @@
    "rotisserie chicken pot pie",
    "cozy chicken dinner"
   ],
-  "image": "assets/images/recipes/easy-chicken-pot-pie-generated.svg",
+  "image": "assets/images/recipes/easy-chicken-pot-pie.webp",
   "description": "Easy chicken pot pie with flaky puff pastry over creamy chicken, peas, carrots and thyme. Ready in 1 hour and serves 6, perfect for leftover chicken.",
   "prepTime": "PT25M",
   "cookTime": "PT35M",
@@ -1563,7 +1563,7 @@
    "lemon garlic chicken thighs",
    "family chicken dinner"
   ],
-  "image": "assets/images/recipes/golden-chicken-thighs-generated.svg",
+  "image": "assets/images/recipes/golden-chicken-thighs.webp",
   "description": "Roast 8 golden chicken thighs for 4 servings in 45 minutes, with crisp skin, smoked paprika, garlic, lemon, and thyme pan juices for a simple family dinner.",
   "prepTime": "PT10M",
   "cookTime": "PT35M",

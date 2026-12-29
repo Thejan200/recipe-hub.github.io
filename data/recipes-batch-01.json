@@ -74,7 +74,7 @@
     "status": "draft",
     "category": "Dinner",
     "tags": ["Pasta", "Beef", "Italian"],
-    "image": "assets/images/recipes/easy-lasagna-generated.svg",
+    "image": "assets/images/recipes/easy-lasagna.webp",
     "description": "Easy homemade lasagna with rich meat sauce, creamy ricotta and mozzarella. Ready in 1 hr 15 min, serves 10 — step-by-step with video.",
     "prepTime": "PT25M","cookTime": "PT50M","totalTime": "PT75M","servings": 10,"calories": 560,"cuisine": "Italian-American","course": "Dinner","difficulty": "Easy",
     "ingredients": ["1 lb Italian sausage","1 lb lean ground beef","1 medium onion, diced","2 cloves garlic, minced","2 tbsp tomato paste","28 oz crushed tomatoes","15 oz tomato sauce","1 tbsp sugar","2 tsp Italian seasoning","1 tsp dried basil","12 lasagna noodles","15 oz ricotta","1 large egg","1/2 cup grated Parmesan","2 tbsp chopped parsley","16 oz shredded mozzarella","Salt and black pepper"],

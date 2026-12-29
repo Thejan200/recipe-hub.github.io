@@ -269,7 +269,7 @@
    "general tso chicken with rice",
    "sticky chinese chicken recipe"
   ],
-  "image": "assets/images/recipes/general-tsos-chicken-generated.svg",
+  "image": "assets/images/recipes/general-tsos-chicken.webp",
   "description": "Crisp fried chicken pieces tossed in a glossy sweet and spicy sauce with dried chillies, served over steamed rice.",
   "prepTime": "PT18M",
   "cookTime": "PT20M",
@@ -719,7 +719,7 @@
    "chicken marinade recipe",
    "grilled chicken for salads"
   ],
-  "image": "assets/images/recipes/garlic-herb-grilled-chicken-breast-generated.svg",
+  "image": "assets/images/recipes/garlic-herb-grilled-chicken-breast.webp",
   "description": "Garlic-herb grilled chicken breast marinated with lemon, rosemary, thyme and smoked paprika. Ready in 58 minutes, this grilled dinner serves 4 with vegetables.",
   "prepTime": "PT42M",
   "cookTime": "PT16M",

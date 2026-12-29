@@ -630,7 +630,7 @@
    "creamy cheddar noodle bake",
    "leftover chicken casserole"
   ],
-  "image": "assets/images/recipes/easy-chicken-noodle-casserole-generated.svg",
+  "image": "assets/images/recipes/easy-chicken-noodle-casserole.webp",
   "description": "Make easy chicken noodle casserole with egg noodles, peas, creamy cheddar sauce, and a buttery crumb. It takes 50 minutes and serves 6 for family dinner.",
   "prepTime": "PT16M",
   "cookTime": "PT34M",
@@ -871,7 +871,7 @@
    "french onion chicken breasts",
    "bistro style chicken dinner"
   ],
-  "image": "assets/images/recipes/french-onion-chicken-generated.svg",
+  "image": "assets/images/recipes/french-onion-chicken.webp",
   "description": "French onion chicken with caramelized onions and bubbling Gruyère over golden chicken breasts. Ready in 56 minutes and serves 4 people for dinner.",
   "prepTime": "PT14M",
   "cookTime": "PT42M",
@@ -991,7 +991,7 @@
    "weeknight chicken dinner",
    "garlic butter chicken with lemon"
   ],
-  "image": "assets/images/recipes/garlic-butter-chicken-generated.svg",
+  "image": "assets/images/recipes/garlic-butter-chicken.webp",
   "description": "Golden chicken thigh pieces tossed in garlic butter with lemon and parsley make an easy 30-minute skillet dinner. This recipe serves 4 people.",
   "prepTime": "PT12M",
   "cookTime": "PT18M",
@@ -2030,7 +2030,7 @@
    "one pan cheese chicken dinner",
    "chicken with tomatoes and spinach"
   ],
-  "image": "assets/images/recipes/garlic-herb-cheese-chicken-generated.svg",
+  "image": "assets/images/recipes/garlic-herb-cheese-chicken.webp",
   "description": "Golden chicken breasts simmered in a silky garlic and herb soft cheese sauce with cherry tomatoes and spinach, all in one pan.",
   "prepTime": "PT12M",
   "cookTime": "PT24M",
@@ -2117,7 +2117,7 @@
    "game day slow cooker dip",
    "buffalo dip with ranch and cheddar"
   ],
-  "image": "assets/images/recipes/easy-slow-cooker-buffalo-chicken-dip-generated.svg",
+  "image": "assets/images/recipes/easy-slow-cooker-buffalo-chicken-dip.webp",
   "description": "Easy slow cooker buffalo chicken dip with ranch, cheddar and mozzarella, hot and creamy in about 2 hours 25 minutes for game day and parties.",
   "prepTime": "PT10M",
   "cookTime": "PT2H15M",

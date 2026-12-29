@@ -137,7 +137,7 @@
    "buttery mashed potatoes",
    "Christmas dinner sides"
   ],
-  "image": "assets/images/recipes/garlic-mashed-potatoes-generated.svg",
+  "image": "assets/images/recipes/garlic-mashed-potatoes.webp",
   "description": "Silky garlic mashed potatoes with butter, sour cream and chives, ready in 35 minutes for 6 servings. Warm garlic milk keeps them fluffy. Perfect beside roast meats.",
   "prepTime": "PT15M",
   "cookTime": "PT20M",
@@ -610,7 +610,7 @@
    "Christmas dinner vegetable",
    "toasted almond green beans"
   ],
-  "image": "assets/images/recipes/green-beans-almondine-generated.svg",
+  "image": "assets/images/recipes/green-beans-almondine.webp",
   "description": "Make green beans almondine for 6 in 20 minutes, blanched bright green and tossed in lemon butter with garlic and golden toasted almonds for a holiday side dish.",
   "prepTime": "PT10M",
   "cookTime": "PT10M",
