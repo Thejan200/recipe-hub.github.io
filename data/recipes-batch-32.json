@@ -1323,7 +1323,7 @@
    "weeknight air fryer dinner",
    "crispy drumsticks recipe"
   ],
-  "image": "assets/images/recipes/air-fryer-honey-garlic-drumsticks-generated.svg",
+  "image": "assets/images/recipes/air-fryer-honey-garlic-drumsticks.webp",
   "description": "Crisp air-fried chicken drumsticks tossed in a sticky honey, garlic and soy glaze with sesame seeds and spring onions.",
   "prepTime": "PT10M",
   "cookTime": "PT26M",
@@ -1409,7 +1409,7 @@
    "lemon pepper chicken dinner",
    "healthy air fryer chicken"
   ],
-  "image": "assets/images/recipes/air-fryer-lemon-pepper-chicken-legs-generated.svg",
+  "image": "assets/images/recipes/air-fryer-lemon-pepper-chicken-legs.webp",
   "description": "Air fry 8 lemon-pepper chicken legs for 4 in 36 minutes, with crackling skin, lemon zest, cracked pepper, garlic, and very little oil for an easy weeknight dinner.",
   "prepTime": "PT10M",
   "cookTime": "PT26M",
@@ -1528,7 +1528,7 @@
    "oven chicken strips recipe",
    "family chicken tenders"
   ],
-  "image": "assets/images/recipes/baked-chicken-tenderloins-generated.svg",
+  "image": "assets/images/recipes/baked-chicken-tenderloins.webp",
   "description": "Crisp panko chicken tenderloins with herbs, garlic and smoked paprika, plus honey mustard dip. Ready in 32 minutes and serving 4 for an easy family dinner.",
   "prepTime": "PT14M",
   "cookTime": "PT18M",
@@ -1649,7 +1649,7 @@
    "crispy skin chicken breast",
    "family roast chicken recipe"
   ],
-  "image": "assets/images/recipes/bone-in-chicken-breast-with-garlic-butter-generated.svg",
+  "image": "assets/images/recipes/bone-in-chicken-breast-with-garlic-butter.webp",
   "description": "Bone-in chicken breasts roasted with garlic and herb butter tucked under the skin, so the meat stays juicy and the skin turns deep gold.",
   "prepTime": "PT12M",
   "cookTime": "PT42M",
@@ -1853,7 +1853,7 @@
    "spicy chicken lunch idea",
    "family wrap night recipe"
   ],
-  "image": "assets/images/recipes/buffalo-chicken-wraps-generated.svg",
+  "image": "assets/images/recipes/buffalo-chicken-wraps.webp",
   "description": "Buffalo chicken wraps with ranch, lettuce and tomato in warm flour tortillas, plus celery. Ready in 31 minutes, this spicy handheld dinner serves 4 people.",
   "prepTime": "PT15M",
   "cookTime": "PT16M",
@@ -2095,7 +2095,7 @@
    "meal prep chicken sweet potato",
    "family sheet pan style dinner"
   ],
-  "image": "assets/images/recipes/chicken-and-sweet-potato-skillet-generated.svg",
+  "image": "assets/images/recipes/chicken-and-sweet-potato-skillet.webp",
   "description": "Chicken and sweet potato skillet with smoked paprika, cumin, spinach, lime and cilantro. Ready in 42 minutes, this one-pan roasted dinner serves 4 people.",
   "prepTime": "PT14M",
   "cookTime": "PT28M",
@@ -2215,7 +2215,7 @@
    "authentic dim sum dish",
    "gelatinous chicken feet recipe"
   ],
-  "image": "assets/images/recipes/braised-chicken-feet-generated.svg",
+  "image": "assets/images/recipes/braised-chicken-feet.webp",
   "description": "Dim sum style braised chicken feet in a glossy black bean sauce with ginger, garlic and red chilies. Ready in 1 hour 30 minutes, serves 4 people.",
   "prepTime": "PT20M",
   "cookTime": "PT1H10M",

@@ -1042,7 +1042,7 @@
    "sweet savoury pork",
    "spiral pork loin"
   ],
-  "image": "assets/images/recipes/apple-stuffed-pork-loin-generated.svg",
+  "image": "assets/images/recipes/apple-stuffed-pork-loin.webp",
   "description": "Roast apple stuffed pork loin rolled with onion, sage, breadcrumbs, and raisins for a sweet-savory spiral. It takes 1 hour 50 minutes and serves 8 people.",
   "prepTime": "PT35M",
   "cookTime": "PT1H15M",
@@ -1787,7 +1787,7 @@
    "traditional canadian christmas",
    "christmas dinner recipes"
   ],
-  "image": "assets/images/recipes/canadian-tourtiere-generated.svg",
+  "image": "assets/images/recipes/canadian-tourtiere.webp",
   "description": "Canadian tourtiere with pork, beef, potato and warm spices under a flaky double crust in 2 hours 10 minutes. Serve with cranberry sauce; serves 8.",
   "prepTime": "PT40M",
   "cookTime": "PT1H30M",

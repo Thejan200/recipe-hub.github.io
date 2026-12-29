@@ -141,7 +141,7 @@
    "healthy creamy chicken dinner",
    "chicken breast spinach sauce"
   ],
-  "image": "assets/images/recipes/chicken-and-spinach-skillet-generated.svg",
+  "image": "assets/images/recipes/chicken-and-spinach-skillet.webp",
   "description": "Cook chicken and spinach skillet for 4 in 34 minutes, with golden breasts, creamy garlic Parmesan sauce, lemon zest, and baby spinach for an easy one-pan dinner.",
   "prepTime": "PT12M",
   "cookTime": "PT22M",
@@ -1422,7 +1422,7 @@
    "buffalo slow cooker chicken",
    "meal prep slow cooker chicken"
   ],
-  "image": "assets/images/recipes/10-best-slow-cooker-chicken-dinners-generated.svg",
+  "image": "assets/images/recipes/10-best-slow-cooker-chicken-dinners.webp",
   "description": "Make 10 slow cooker chicken dinners from one base for 6 in 4 hours 57 minutes, then finish with sauces from honey garlic to curry for flexible family meals.",
   "prepTime": "PT12M",
   "cookTime": "PT4H45M",
@@ -1550,7 +1550,7 @@
    "golden chicken tenders dipping sauce",
    "quick chicken tenders dinner"
   ],
-  "image": "assets/images/recipes/air-fryer-chicken-tenders-generated.svg",
+  "image": "assets/images/recipes/air-fryer-chicken-tenders.webp",
   "description": "Crispy air fryer chicken tenders with a seasoned panko crust, ready in 29 minutes for 4. Juicy inside, golden outside, and made for honey mustard dipping.",
   "prepTime": "PT15M",
   "cookTime": "PT14M",
@@ -1666,7 +1666,7 @@
    "family chicken biscuit casserole",
    "golden biscuits creamy chicken"
   ],
-  "image": "assets/images/recipes/chicken-and-biscuits-generated.svg",
+  "image": "assets/images/recipes/chicken-and-biscuits.webp",
   "description": "Chicken and biscuits with creamy chicken stew, vegetables and fluffy buttermilk biscuits baked on top. About 1 hour 7 minutes, serves 6 for dinner.",
   "prepTime": "PT25M",
   "cookTime": "PT42M",
@@ -1788,7 +1788,7 @@
    "baked chicken rice broccoli cheese",
    "weeknight casserole chicken rice"
   ],
-  "image": "assets/images/recipes/chicken-and-broccoli-rice-casserole-generated.svg",
+  "image": "assets/images/recipes/chicken-and-broccoli-rice-casserole.webp",
   "description": "Chicken and broccoli rice casserole with cheddar, smoked paprika and a creamy sauce. Ready in 56 minutes, this bubbling baked family dinner serves 6 people.",
   "prepTime": "PT18M",
   "cookTime": "PT38M",
@@ -2027,7 +2027,7 @@
    "southern style chicken dumpling soup",
    "cozy chicken soup recipe"
   ],
-  "image": "assets/images/recipes/chicken-and-dumpling-soup-generated.svg",
+  "image": "assets/images/recipes/chicken-and-dumpling-soup.webp",
   "description": "Chicken and dumpling soup with tender shredded chicken, vegetables, peas and fluffy dumplings poached in the pot. One-pot comfort that serves 6 in 1 hour 5 minutes.",
   "prepTime": "PT20M",
   "cookTime": "PT45M",
