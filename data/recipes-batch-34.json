@@ -265,7 +265,7 @@
    "christmas starter",
    "festive appetizer"
   ],
-  "image": "assets/images/recipes/pigs-in-blankets-generated.svg",
+  "image": "assets/images/recipes/pigs-in-blankets.webp",
   "description": "Wrap 30 cocktail sausages in bacon and finish them with a honey glaze in 45 minutes. These salty-sweet pigs in blankets serve 10 as an appetizer.",
   "prepTime": "PT15M",
   "cookTime": "PT30M",
@@ -867,7 +867,7 @@
    "christmas starter",
    "festive appetizer"
   ],
-  "image": "assets/images/recipes/pomegranate-guacamole-generated.svg",
+  "image": "assets/images/recipes/pomegranate-guacamole.webp",
   "description": "Make pomegranate guacamole with chunky avocado, lime, cilantro, jalapeno, and ruby pomegranate seeds for dipping. Ready in 15 minutes, it serves 8 people.",
   "prepTime": "PT15M",
   "cookTime": "PT0M",
@@ -1106,7 +1106,7 @@
    "christmas starter",
    "festive appetizer"
   ],
-  "image": "assets/images/recipes/mini-beef-wellingtons-generated.svg",
+  "image": "assets/images/recipes/mini-beef-wellingtons.webp",
   "description": "Bite-size beef tenderloin and mushroom duxelles wrapped in golden puff pastry, a showpiece Christmas appetizer in miniature.",
   "prepTime": "PT35M",
   "cookTime": "PT16M",
@@ -1922,7 +1922,7 @@
    "christmas starter",
    "festive appetizer"
   ],
-  "image": "assets/images/recipes/parmesan-cheese-straws-generated.svg",
+  "image": "assets/images/recipes/parmesan-cheese-straws.webp",
   "description": "Bake crisp Parmesan cheese straws with cayenne, mustard, and garlic in twisted puff pastry for drinks or parties. They take 35 minutes and serve 12 people.",
   "prepTime": "PT20M",
   "cookTime": "PT15M",

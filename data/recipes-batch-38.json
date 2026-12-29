@@ -743,7 +743,7 @@
    "festive peppermint cake",
    "easy christmas dessert"
   ],
-  "image": "assets/images/recipes/peppermint-cheesecake-generated.svg",
+  "image": "assets/images/recipes/peppermint-cheesecake.webp",
   "description": "No-bake peppermint cheesecake on a chocolate cookie crust with crushed candy cane and white chocolate. 30 minutes prep, then chills 6 hours.",
   "prepTime": "PT30M",
   "cookTime": "PT0M",
@@ -1609,7 +1609,7 @@
    "winter warmer drink",
    "christmas party mulled wine"
   ],
-  "image": "assets/images/recipes/mulled-wine-generated.svg",
+  "image": "assets/images/recipes/mulled-wine.webp",
   "description": "Make mulled wine for 6 adults in 35 minutes, gently warmed with orange, cinnamon, cloves, star anise, cardamom, and optional brandy for a cozy adult holiday drink.",
   "prepTime": "PT10M",
   "cookTime": "PT25M",
@@ -1730,7 +1730,7 @@
    "apple cider with star anise",
    "festive alcohol free drink"
   ],
-  "image": "assets/images/recipes/mulled-apple-cider-generated.svg",
+  "image": "assets/images/recipes/mulled-apple-cider.webp",
   "description": "Alcohol-free mulled apple cider simmered with cinnamon, cloves, star anise, orange and ginger in 40 minutes. This warm holiday drink serves 8.",
   "prepTime": "PT10M",
   "cookTime": "PT30M",
@@ -1851,7 +1851,7 @@
    "festive cocoa recipe",
    "peppermint mocha style drink"
   ],
-  "image": "assets/images/recipes/peppermint-hot-chocolate-generated.svg",
+  "image": "assets/images/recipes/peppermint-hot-chocolate.webp",
   "description": "Make peppermint hot chocolate with real melted chocolate, cocoa, steamed milk, whipped cream, and candy cane. Ready in 15 minutes, it serves 4 people.",
   "prepTime": "PT5M",
   "cookTime": "PT10M",
@@ -2335,7 +2335,7 @@
    "easy leftover christmas baking",
    "panettone pudding with custard"
   ],
-  "image": "assets/images/recipes/panettone-bread-pudding-generated.svg",
+  "image": "assets/images/recipes/panettone-bread-pudding.webp",
   "description": "Turn leftover panettone into bread pudding for 8 in 1 hour, soaked in vanilla custard with marmalade and baked with a crisp sugar top for a warm holiday dessert.",
   "prepTime": "PT20M",
   "cookTime": "PT30M",

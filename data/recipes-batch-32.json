@@ -359,7 +359,7 @@
    "healthy chicken dinner",
    "roasted chicken with olives"
   ],
-  "image": "assets/images/recipes/mediterranean-lemon-olive-chicken-generated.svg",
+  "image": "assets/images/recipes/mediterranean-lemon-olive-chicken.webp",
   "description": "Roast Mediterranean lemon-olive chicken for 4 in 53 minutes, with cherry tomatoes, green olives, red onion, garlic, and couscous for a bright one-pan dinner.",
   "prepTime": "PT15M",
   "cookTime": "PT38M",
@@ -481,7 +481,7 @@
    "dump and go chicken",
    "creamy slow cooker chicken"
   ],
-  "image": "assets/images/recipes/mississippi-style-ranch-chicken-generated.svg",
+  "image": "assets/images/recipes/mississippi-style-ranch-chicken.webp",
   "description": "Mississippi-style ranch chicken slow-cooked with pepperoncini and cream cheese sauce. Ready in 4 hours 40 minutes, this creamy dinner serves 6 over mash.",
   "prepTime": "PT10M",
   "cookTime": "PT4H30M",

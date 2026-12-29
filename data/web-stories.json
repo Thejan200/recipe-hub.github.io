@@ -1512,7 +1512,7 @@
    "title": "Orange Chicken: A BiteSparks Recipe Story",
    "description": "Crisp golden chicken pieces coated in a bright, sticky orange sauce with ginger and a gentle chili warmth, ready to serve over jasmine rice with steamed broccoli.",
    "recipeId": "orange-chicken",
-   "poster": "assets/images/recipes/orange-chicken-generated.svg",
+   "poster": "assets/images/recipes/orange-chicken.webp",
    "slides": [
     {
      "eyebrow": "CRISP AND STICKY",
@@ -2352,7 +2352,7 @@
    "title": "Perfect Roast Chicken: A Step-by-Step Story",
    "description": "A whole chicken roasted hot then gentle for crisp, golden skin and juicy meat, stuffed with lemon, garlic and thyme, with a quick pan gravy.",
    "recipeId": "perfect-roast-chicken",
-   "poster": "assets/images/recipes/perfect-roast-chicken-generated.svg",
+   "poster": "assets/images/recipes/perfect-roast-chicken.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPE",
@@ -2392,7 +2392,7 @@
    "title": "Mediterranean Chicken Breast: A Step-by-Step Story",
    "description": "Chicken breast seared with paprika and oregano, then simmered in a tomato and olive sauce and finished with lemon, basil and feta.",
    "recipeId": "mediterranean-chicken-breast",
-   "poster": "assets/images/recipes/mediterranean-chicken-breast-generated.svg",
+   "poster": "assets/images/recipes/mediterranean-chicken-breast.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPE",
@@ -2552,7 +2552,7 @@
    "title": "Oven-Baked Chicken Thighs: A Step-by-Step Story",
    "description": "Bone-in, skin-on chicken thighs roasted with a honey and Dijon glaze, lemon, garlic and rosemary until the skin turns deep golden.",
    "recipeId": "oven-baked-chicken-thighs",
-   "poster": "assets/images/recipes/oven-baked-chicken-thighs-generated.svg",
+   "poster": "assets/images/recipes/oven-baked-chicken-thighs.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPE",
@@ -2632,7 +2632,7 @@
    "title": "Million Dollar Chicken Casserole: A Step-by-Step Story",
    "description": "Cooked chicken folded through cream cheese, sour cream and cheddar, baked under a buttery crushed-cracker topping until bubbling and golden.",
    "recipeId": "million-dollar-chicken-casserole",
-   "poster": "assets/images/recipes/million-dollar-chicken-casserole-generated.svg",
+   "poster": "assets/images/recipes/million-dollar-chicken-casserole.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPE",
@@ -2672,7 +2672,7 @@
    "title": "Parmesan Crusted Chicken: A Step-by-Step Story",
    "description": "Chicken breasts in a crunchy Parmesan and panko crust, pan-fried until deep golden and served with lemon wedges and parsley.",
    "recipeId": "parmesan-crusted-chicken",
-   "poster": "assets/images/recipes/parmesan-crusted-chicken-generated.svg",
+   "poster": "assets/images/recipes/parmesan-crusted-chicken.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPE",
@@ -2872,7 +2872,7 @@
    "title": "Nashville Hot Chicken: A Step-by-Step Story",
    "description": "Buttermilk-marinated fried chicken brushed with a fiery cayenne hot oil, served Nashville style on white bread with pickles.",
    "recipeId": "nashville-hot-chicken",
-   "poster": "assets/images/recipes/nashville-hot-chicken-generated.svg",
+   "poster": "assets/images/recipes/nashville-hot-chicken.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPE",
@@ -3277,7 +3277,7 @@
    "title": "Marry Me Chicken Pasta: A Chicken Recipe Story",
    "description": "Creamy sun-dried tomato sauce, golden chicken and tender penne in one pan. This is the well-loved marry me chicken, written as a reliable pasta dinner.",
    "recipeId": "marry-me-chicken-pasta",
-   "poster": "assets/images/recipes/marry-me-chicken-pasta-generated.svg",
+   "poster": "assets/images/recipes/marry-me-chicken-pasta.webp",
    "slides": [
     {
      "eyebrow": "PASTA DINNER",
@@ -3817,7 +3817,7 @@
    "title": "Mediterranean Lemon-Olive Chicken: A Chicken Recipe Story",
    "description": "Golden chicken thighs roasted with olives, cherry tomatoes and lemon, served over couscous that catches the pan juices.",
    "recipeId": "mediterranean-lemon-olive-chicken",
-   "poster": "assets/images/recipes/mediterranean-lemon-olive-chicken-generated.svg",
+   "poster": "assets/images/recipes/mediterranean-lemon-olive-chicken.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPES",
@@ -3857,7 +3857,7 @@
    "title": "Mississippi-Style Ranch Chicken: A Chicken Recipe Story",
    "description": "Tangy, buttery slow-cooker chicken with pepperoncini peppers, shredded into a creamy ranch sauce for serving over mashed potatoes.",
    "recipeId": "mississippi-style-ranch-chicken",
-   "poster": "assets/images/recipes/mississippi-style-ranch-chicken-generated.svg",
+   "poster": "assets/images/recipes/mississippi-style-ranch-chicken.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPES",
@@ -4977,7 +4977,7 @@
    "title": "Mexican Shredded Chicken: A BiteSparks Story",
    "description": "Chicken thighs simmered in a smoky tomato and chipotle sauce until they fall into strands, ready for tacos, burritos and rice bowls.",
    "recipeId": "mexican-shredded-chicken",
-   "poster": "assets/images/recipes/mexican-shredded-chicken-generated.svg",
+   "poster": "assets/images/recipes/mexican-shredded-chicken.webp",
    "slides": [
     {
      "eyebrow": "MEXICAN SHREDDED CHICKEN",
@@ -5337,7 +5337,7 @@
    "title": "Pigs in Blankets: A BiteSparks Recipe Story",
    "description": "Small pork sausages wrapped in streaky bacon and finished with honey, the salty-sweet Christmas classic that disappears first.",
    "recipeId": "pigs-in-blankets",
-   "poster": "assets/images/recipes/pigs-in-blankets-generated.svg",
+   "poster": "assets/images/recipes/pigs-in-blankets.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS APPETIZER",
@@ -5537,7 +5537,7 @@
    "title": "Pomegranate Guacamole: A BiteSparks Recipe Story",
    "description": "Chunky guacamole with lime, cilantro and jalapeno, studded with ruby pomegranate seeds for a fresh red-and-green Christmas dip.",
    "recipeId": "pomegranate-guacamole",
-   "poster": "assets/images/recipes/pomegranate-guacamole-generated.svg",
+   "poster": "assets/images/recipes/pomegranate-guacamole.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS APPETIZER",
@@ -5617,7 +5617,7 @@
    "title": "Mini Beef Wellingtons: A BiteSparks Recipe Story",
    "description": "Bite-size beef tenderloin and mushroom duxelles wrapped in golden puff pastry, a showpiece Christmas appetizer in miniature.",
    "recipeId": "mini-beef-wellingtons",
-   "poster": "assets/images/recipes/mini-beef-wellingtons-generated.svg",
+   "poster": "assets/images/recipes/mini-beef-wellingtons.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS APPETIZER",
@@ -5897,7 +5897,7 @@
    "title": "Parmesan Cheese Straws: A BiteSparks Recipe Story",
    "description": "Twisted puff pastry straws layered with parmesan, cayenne and mustard, baked crisp and golden for Christmas drinks.",
    "recipeId": "parmesan-cheese-straws",
-   "poster": "assets/images/recipes/parmesan-cheese-straws-generated.svg",
+   "poster": "assets/images/recipes/parmesan-cheese-straws.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS APPETIZER",
@@ -6257,7 +6257,7 @@
    "title": "Pineapple Glazed Baked Ham: A BiteSparks Recipe Story",
    "description": "A fully cooked ham baked under pineapple rings and cherries with a brown sugar and pineapple glaze that turns glossy and caramelised at the edges.",
    "recipeId": "pineapple-glazed-baked-ham",
-   "poster": "assets/images/recipes/pineapple-glazed-baked-ham-generated.svg",
+   "poster": "assets/images/recipes/pineapple-glazed-baked-ham.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS MAIN",
@@ -7217,7 +7217,7 @@
    "title": "Orange Cranberry Relish: A BiteSparks Recipe Story",
    "description": "A fresh, no-cook relish of raw cranberries and whole orange, sweetened and chilled until the flavours marry.",
    "recipeId": "orange-cranberry-relish",
-   "poster": "assets/images/recipes/orange-cranberry-relish-generated.svg",
+   "poster": "assets/images/recipes/orange-cranberry-relish.webp",
    "slides": [
     {
      "eyebrow": "FRESH AND BRIGHT",
@@ -7657,7 +7657,7 @@
    "title": "Peppermint Bark: A BiteSparks Recipe Story",
    "description": "Snappy layers of dark and white chocolate with cool peppermint and a shower of crushed candy cane, made for gifting and nibbling straight from the tin.",
    "recipeId": "peppermint-bark",
-   "poster": "assets/images/recipes/peppermint-bark-generated.svg",
+   "poster": "assets/images/recipes/peppermint-bark.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS COOKIES",
@@ -7737,7 +7737,7 @@
    "title": "Linzer Cookies: A BiteSparks Recipe Story",
    "description": "Buttery almond sandwich cookies with a snowy dusting of icing sugar and a bright raspberry jam window in every top.",
    "recipeId": "linzer-cookies",
-   "poster": "assets/images/recipes/linzer-cookies-generated.svg",
+   "poster": "assets/images/recipes/linzer-cookies.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS COOKIES",
@@ -7897,7 +7897,7 @@
    "title": "Molasses Crinkle Cookies: A BiteSparks Recipe Story",
    "description": "Dark, chewy molasses cookies with warm ginger and cloves, rolled in sugar so the tops split into a sparkly crinkle as they bake.",
    "recipeId": "molasses-crinkle-cookies",
-   "poster": "assets/images/recipes/molasses-crinkle-cookies-generated.svg",
+   "poster": "assets/images/recipes/molasses-crinkle-cookies.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS COOKIES",
@@ -8177,7 +8177,7 @@
    "title": "Pfeffernusse Cookies: A BiteSparks Recipe Story",
    "description": "Small German spice cookies with a whisper of black pepper under the cinnamon and cloves, finished with a thin white glaze.",
    "recipeId": "pfeffernusse-cookies",
-   "poster": "assets/images/recipes/pfeffernusse-cookies-generated.svg",
+   "poster": "assets/images/recipes/pfeffernusse-cookies.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS COOKIES",
@@ -8297,7 +8297,7 @@
    "title": "Pizzelle Cookies: A BiteSparks Recipe Story",
    "description": "Crisp, lacy Italian waffle cookies scented with anise and vanilla, pressed thin in a pizzelle iron and dusted with icing sugar.",
    "recipeId": "pizzelle-cookies",
-   "poster": "assets/images/recipes/pizzelle-cookies-generated.svg",
+   "poster": "assets/images/recipes/pizzelle-cookies.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS COOKIES",
@@ -8697,7 +8697,7 @@
    "title": "Peppermint Cheesecake: A Christmas Recipe Story",
    "description": "A quick visual guide to making Peppermint Cheesecake for Christmas.",
    "recipeId": "peppermint-cheesecake",
-   "poster": "assets/images/recipes/peppermint-cheesecake-generated.svg",
+   "poster": "assets/images/recipes/peppermint-cheesecake.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",
@@ -8977,7 +8977,7 @@
    "title": "Mulled Wine: A Christmas Recipe Story",
    "description": "A quick visual guide to making Mulled Wine for Christmas.",
    "recipeId": "mulled-wine",
-   "poster": "assets/images/recipes/mulled-wine-generated.svg",
+   "poster": "assets/images/recipes/mulled-wine.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",
@@ -9017,7 +9017,7 @@
    "title": "Mulled Apple Cider: A Christmas Recipe Story",
    "description": "A quick visual guide to making Mulled Apple Cider for Christmas.",
    "recipeId": "mulled-apple-cider",
-   "poster": "assets/images/recipes/mulled-apple-cider-generated.svg",
+   "poster": "assets/images/recipes/mulled-apple-cider.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",
@@ -9057,7 +9057,7 @@
    "title": "Peppermint Hot Chocolate: A Christmas Recipe Story",
    "description": "A quick visual guide to making Peppermint Hot Chocolate for Christmas.",
    "recipeId": "peppermint-hot-chocolate",
-   "poster": "assets/images/recipes/peppermint-hot-chocolate-generated.svg",
+   "poster": "assets/images/recipes/peppermint-hot-chocolate.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",
@@ -9217,7 +9217,7 @@
    "title": "Panettone Bread Pudding: A Christmas Recipe Story",
    "description": "A quick visual guide to making Panettone Bread Pudding for Christmas.",
    "recipeId": "panettone-bread-pudding",
-   "poster": "assets/images/recipes/panettone-bread-pudding-generated.svg",
+   "poster": "assets/images/recipes/panettone-bread-pudding.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",
@@ -9257,7 +9257,7 @@
    "title": "Peanut Butter Buckeyes: A Christmas Recipe Story",
    "description": "A quick visual guide to making Peanut Butter Buckeyes for Christmas.",
    "recipeId": "peanut-butter-buckeyes",
-   "poster": "assets/images/recipes/peanut-butter-buckeyes-generated.svg",
+   "poster": "assets/images/recipes/peanut-butter-buckeyes.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",
