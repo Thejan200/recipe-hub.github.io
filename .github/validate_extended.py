@@ -163,6 +163,12 @@ favorites = (root / "favorites.html").read_text(encoding="utf-8")
 assert 'id="saved-count"' in favorites, "Saved-recipes page must show the saved count"
 assert "saved-count" in app, "app.js must update the saved-recipes page count"
 assert "♡ Saved</a>" in favorites, "Header Saved link must not carry a count"
+# Saved cards must keep the normal homepage recipe-card grid/size, never a wide banner.
+assert 'id="saved-results" class="recipe-grid"' in favorites, "Saved results must use the homepage recipe-grid"
+assert "#saved-results.recipe-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px" in favorites, "Saved grid must match the homepage 3-column recipe grid"
+assert "#saved-results .recipe-image{aspect-ratio:16/9" in favorites, "Saved card images must keep the homepage 16/9 aspect"
+assert "@media(max-width:850px){#saved-results.recipe-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}" in favorites, "Saved grid must match the homepage tablet columns"
+assert "@media(max-width:520px){#saved-results.recipe-grid{grid-template-columns:minmax(0,1fr)}}" in favorites, "Saved grid must match the homepage mobile column"
 for header_source in ("assets/js/app.js", "assets/js/site.js", "assets/js/site-core.js", "assets/js/static-pages.js", "tools/build-static-seo-pages.js"):
     header_text = (root / header_source).read_text(encoding="utf-8")
     assert "Saved (" not in header_text and "Saved ${" not in header_text, f"Header saved-count logic must not return in {header_source}"
