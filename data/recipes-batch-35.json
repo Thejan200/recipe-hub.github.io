@@ -320,7 +320,7 @@
    "holiday roast goose",
    "christmas dinner recipes"
   ],
-  "image": "assets/images/recipes/roast-goose-with-apples-generated.svg",
+  "image": "assets/images/recipes/roast-goose-with-apples.webp",
   "description": "Roast goose with apples, thyme and sage, crisp skin and rich pan juices for a festive table. Ready in 3 hours 30 minutes, this holiday roast serves 6.",
   "prepTime": "PT30M",
   "cookTime": "PT3H",
@@ -680,7 +680,7 @@
    "slow cooked ham",
    "festive ham recipe"
   ],
-  "image": "assets/images/recipes/slow-cooker-christmas-ham-generated.svg",
+  "image": "assets/images/recipes/slow-cooker-christmas-ham.webp",
   "description": "Slow cooker Christmas ham in a honey, brown sugar and Dijon glaze frees the oven and stays juicy. 15 minutes prep, about 4 hours on low, serves 12.",
   "prepTime": "PT15M",
   "cookTime": "PT4H",
@@ -1165,7 +1165,7 @@
    "boursin salmon recipe",
    "christmas fish recipe"
   ],
-  "image": "assets/images/recipes/salmon-en-croute-generated.svg",
+  "image": "assets/images/recipes/salmon-en-croute.webp",
   "description": "Salmon en croute with leeks and garlic-herb cheese wrapped in golden puff pastry, ready in 1 hour 10 minutes. This centerpiece serves 4. Slice and serve warm.",
   "prepTime": "PT25M",
   "cookTime": "PT35M",
@@ -2039,7 +2039,7 @@
    "holiday turkey breast",
    "christmas dinner recipes"
   ],
-  "image": "assets/images/recipes/roast-turkey-breast-generated.svg",
+  "image": "assets/images/recipes/roast-turkey-breast.webp",
   "description": "A bone-in turkey breast rubbed with garlic, herbs and paprika and roasted until the skin is crisp and the slices are juicy: Christmas for a smaller table.",
   "prepTime": "PT20M",
   "cookTime": "PT1H45M",

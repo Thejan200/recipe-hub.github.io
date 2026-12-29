@@ -19,7 +19,7 @@
    "chicken offal recipe",
    "gizzards in tomato sauce"
   ],
-  "image": "assets/images/recipes/savory-chicken-gizzards-generated.svg",
+  "image": "assets/images/recipes/savory-chicken-gizzards.webp",
   "description": "Braise savory chicken gizzards with onions, red pepper and tomatoes until tender in a rich sauce. Ready in 1 hour 10 minutes and serves 4 people.",
   "prepTime": "PT15M",
   "cookTime": "PT55M",
@@ -1196,7 +1196,7 @@
    "poppy seed chicken bake",
    "family chicken casserole dinner"
   ],
-  "image": "assets/images/recipes/poppy-seed-chicken-casserole-generated.svg",
+  "image": "assets/images/recipes/poppy-seed-chicken-casserole.webp",
   "description": "Bake poppy seed chicken casserole for 6 in 48 minutes, with creamy sour cream sauce, buttery cracker crumb, lemon, garlic, and parsley for a family dinner.",
   "prepTime": "PT14M",
   "cookTime": "PT34M",
@@ -1314,7 +1314,7 @@
    "shredded ranch chicken",
    "creamy slow cooker chicken"
   ],
-  "image": "assets/images/recipes/slow-cooker-creamy-ranch-chicken-generated.svg",
+  "image": "assets/images/recipes/slow-cooker-creamy-ranch-chicken.webp",
   "description": "Slow cooker creamy ranch chicken with cream cheese, cheddar and bacon, shredded in the pot for rice, potatoes or rolls. Serves 6 with 10 minutes of prep.",
   "prepTime": "PT10M",
   "cookTime": "PT4H30M",

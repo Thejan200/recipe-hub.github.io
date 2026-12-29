@@ -20,7 +20,7 @@
    "balsamic chicken livers",
    "tender chicken livers"
   ],
-  "image": "assets/images/recipes/savory-chicken-livers-with-onions-generated.svg",
+  "image": "assets/images/recipes/savory-chicken-livers-with-onions.webp",
   "description": "Savory chicken livers seared with golden onions, garlic, smoked paprika and balsamic vinegar. Ready in 53 minutes, this recipe serves 4 on toast or mash.",
   "prepTime": "PT35M",
   "cookTime": "PT18M",
@@ -1220,7 +1220,7 @@
    "sunday whole roast chicken",
    "crispy skin whole chicken oven"
   ],
-  "image": "assets/images/recipes/rotisserie-style-chicken-generated.svg",
+  "image": "assets/images/recipes/rotisserie-style-chicken.webp",
   "description": "Rotisserie-style chicken with paprika-herb rub, roasted hot then lower for bronzed skin in 1 hour 35 minutes. This whole chicken serves 6. Carve at the table.",
   "prepTime": "PT15M",
   "cookTime": "PT1H20M",
@@ -1338,7 +1338,7 @@
    "quick chicken pasta cream sauce",
    "restaurant style chicken alfredo home"
   ],
-  "image": "assets/images/recipes/simple-chicken-alfredo-generated.svg",
+  "image": "assets/images/recipes/simple-chicken-alfredo.webp",
   "description": "A true, simple Alfredo of butter, cream, Parmesan and garlic, tossed with golden chicken and fettuccine. Rich, silky and ready fast, with no flour or shortcuts in the sauce.",
   "prepTime": "PT12M",
   "cookTime": "PT22M",

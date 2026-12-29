@@ -253,7 +253,7 @@
    "Christmas side dish",
    "potato gratin style bake"
   ],
-  "image": "assets/images/recipes/scalloped-potatoes-generated.svg",
+  "image": "assets/images/recipes/scalloped-potatoes.webp",
   "description": "Layer russet potatoes with onion, Parmesan, dill, and seasoned cream for scalloped potatoes in 1 hour 20 minutes. This golden side serves 8.",
   "prepTime": "PT20M",
   "cookTime": "PT1H",
@@ -373,7 +373,7 @@
    "holiday side dish",
    "garlic cream potatoes"
   ],
-  "image": "assets/images/recipes/potato-gratin-dauphinoise-generated.svg",
+  "image": "assets/images/recipes/potato-gratin-dauphinoise.webp",
   "description": "Classic potato gratin dauphinoise with thin slices baked in garlic cream, thyme and nutmeg until golden. Ready in 1 hour 35 minutes, serves 8.",
   "prepTime": "PT20M",
   "cookTime": "PT1H15M",
@@ -1429,7 +1429,7 @@
    "easy sausage dressing",
    "sage and onion stuffing"
   ],
-  "image": "assets/images/recipes/sausage-and-sage-stuffing-generated.svg",
+  "image": "assets/images/recipes/sausage-and-sage-stuffing.webp",
   "description": "Bake sausage and sage stuffing with herbed bread cubes, onion, and celery in 1 hour 10 minutes. Crisp-edged and savory, it serves 8 people at the table.",
   "prepTime": "PT20M",
   "cookTime": "PT50M",
@@ -1909,7 +1909,7 @@
    "herb roasted root veg",
    "sheet pan root vegetables"
   ],
-  "image": "assets/images/recipes/roasted-root-vegetables-generated.svg",
+  "image": "assets/images/recipes/roasted-root-vegetables.webp",
   "description": "Roasted root vegetables with carrots, parsnips, sweet potato and red onion, caramelized with herbs. Ready in 1 hour and serves 6 people as a side.",
   "prepTime": "PT15M",
   "cookTime": "PT45M",
