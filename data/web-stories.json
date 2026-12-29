@@ -1792,7 +1792,7 @@
    "title": "Easy Chicken Pot Pie: A BiteSparks Recipe Story",
    "description": "Flaky pastry over a creamy filling of chicken, peas, carrots and herbs \u2014 the coziest way to turn leftover chicken into a celebration.",
    "recipeId": "easy-chicken-pot-pie",
-   "poster": "assets/images/recipes/easy-chicken-pot-pie-generated.svg",
+   "poster": "assets/images/recipes/easy-chicken-pot-pie.webp",
    "slides": [
     {
      "eyebrow": "COZY AND GOLDEN",
@@ -2032,7 +2032,7 @@
    "title": "Golden Chicken Thighs: A BiteSparks Recipe Story",
    "description": "Bone-in thighs roasted until the skin turns deep gold, with garlic and herbs tucked underneath for extra flavour.",
    "recipeId": "golden-chicken-thighs",
-   "poster": "assets/images/recipes/golden-chicken-thighs-generated.svg",
+   "poster": "assets/images/recipes/golden-chicken-thighs.webp",
    "slides": [
     {
      "eyebrow": "DEEP GOLD SKIN",
@@ -2312,7 +2312,7 @@
    "title": "Greek Chicken: A Step-by-Step Story",
    "description": "Lemon, oregano and garlic marinated chicken, grilled until charred at the edges and served over a tomato, cucumber, olive and feta salad with warm pita.",
    "recipeId": "greek-chicken",
-   "poster": "assets/images/recipes/greek-chicken-generated.svg",
+   "poster": "assets/images/recipes/greek-chicken.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPE",
@@ -2592,7 +2592,7 @@
    "title": "Easy Chicken Parmesan: A Step-by-Step Story",
    "description": "Crisp panko-crumbed chicken topped with a quick garlic tomato sauce and bubbling mozzarella, baked until golden and served with basil.",
    "recipeId": "easy-chicken-parmesan",
-   "poster": "assets/images/recipes/easy-chicken-parmesan-generated.svg",
+   "poster": "assets/images/recipes/easy-chicken-parmesan.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPE",
@@ -3242,7 +3242,7 @@
    "title": "Easy Crockpot Chicken: A Chicken Recipe Story",
    "description": "Herby, creamy slow-cooker chicken with almost no prep. Shred it over mashed potato, rice or buttered noodles and spoon plenty of the sauce over the top.",
    "recipeId": "easy-crockpot-chicken",
-   "poster": "assets/images/recipes/easy-crockpot-chicken-generated.svg",
+   "poster": "assets/images/recipes/easy-crockpot-chicken.webp",
    "slides": [
     {
      "eyebrow": "SLOW COOKER",
@@ -3592,7 +3592,7 @@
    "title": "Golden Chicken Bone Broth: A Chicken Recipe Story",
    "description": "A slow-simmered broth with a deep golden colour from roasted chicken bones, vegetables and herbs. Sip it from a mug or use it to enrich soups, sauces and grains.",
    "recipeId": "golden-chicken-bone-broth",
-   "poster": "assets/images/recipes/golden-chicken-bone-broth-generated.svg",
+   "poster": "assets/images/recipes/golden-chicken-bone-broth.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN SOUP",
@@ -3777,7 +3777,7 @@
    "title": "General Tso's Chicken: A Chicken Recipe Story",
    "description": "Crisp fried chicken pieces tossed in a glossy sweet and spicy sauce with dried chillies, served over steamed rice.",
    "recipeId": "general-tsos-chicken",
-   "poster": "assets/images/recipes/general-tsos-chicken-generated.svg",
+   "poster": "assets/images/recipes/general-tsos-chicken.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPES",
@@ -3937,7 +3937,7 @@
    "title": "Garlic-Herb Grilled Chicken Breast: A Chicken Recipe Story",
    "description": "Chicken breast in a garlic, herb and lemon marinade, grilled until charred at the edges and juicy in the middle.",
    "recipeId": "garlic-herb-grilled-chicken-breast",
-   "poster": "assets/images/recipes/garlic-herb-grilled-chicken-breast-generated.svg",
+   "poster": "assets/images/recipes/garlic-herb-grilled-chicken-breast.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPES",
@@ -4697,7 +4697,7 @@
    "title": "Easy Chicken Noodle Casserole: A BiteSparks Story",
    "description": "Egg noodles, chicken and peas folded through a creamy cheddar sauce under a buttery crumb, baked until bubbling and golden.",
    "recipeId": "easy-chicken-noodle-casserole",
-   "poster": "assets/images/recipes/easy-chicken-noodle-casserole-generated.svg",
+   "poster": "assets/images/recipes/easy-chicken-noodle-casserole.webp",
    "slides": [
     {
      "eyebrow": "EASY CHICKEN NOODLE CASSEROLE",
@@ -4777,7 +4777,7 @@
    "title": "French Onion Chicken: A BiteSparks Story",
    "description": "Golden chicken breasts under sweet caramelised onions and bubbling Gruyere, like French onion soup turned into a main course.",
    "recipeId": "french-onion-chicken",
-   "poster": "assets/images/recipes/french-onion-chicken-generated.svg",
+   "poster": "assets/images/recipes/french-onion-chicken.webp",
    "slides": [
     {
      "eyebrow": "FRENCH ONION CHICKEN",
@@ -4817,7 +4817,7 @@
    "title": "Garlic Butter Chicken: A BiteSparks Story",
    "description": "Bite-size chicken thigh pieces seared until golden, then tossed in foaming garlic butter with lemon and parsley for an easy skillet dinner.",
    "recipeId": "garlic-butter-chicken",
-   "poster": "assets/images/recipes/garlic-butter-chicken-generated.svg",
+   "poster": "assets/images/recipes/garlic-butter-chicken.webp",
    "slides": [
     {
      "eyebrow": "GARLIC BUTTER CHICKEN",
@@ -5177,7 +5177,7 @@
    "title": "Garlic-Herb Cheese Chicken: A BiteSparks Story",
    "description": "Golden chicken breasts simmered in a silky garlic and herb soft cheese sauce with cherry tomatoes and spinach, all in one pan.",
    "recipeId": "garlic-herb-cheese-chicken",
-   "poster": "assets/images/recipes/garlic-herb-cheese-chicken-generated.svg",
+   "poster": "assets/images/recipes/garlic-herb-cheese-chicken.webp",
    "slides": [
     {
      "eyebrow": "GARLIC-HERB CHEESE CHICKEN",
@@ -5217,7 +5217,7 @@
    "title": "Easy Slow Cooker Buffalo Chicken Dip: A BiteSparks Story",
    "description": "Everything goes into the slow cooker and two hours later this buffalo chicken dip is hot, creamy and ready to scoop with chips and vegetables.",
    "recipeId": "easy-slow-cooker-buffalo-chicken-dip",
-   "poster": "assets/images/recipes/easy-slow-cooker-buffalo-chicken-dip-generated.svg",
+   "poster": "assets/images/recipes/easy-slow-cooker-buffalo-chicken-dip.webp",
    "slides": [
     {
      "eyebrow": "EASY SLOW COOKER BUFFALO CHICKEN DIP",
@@ -6897,7 +6897,7 @@
    "title": "Garlic Mashed Potatoes: A BiteSparks Recipe Story",
    "description": "Silky mashed potatoes whipped with garlic-infused milk, butter and a touch of sour cream, finished with chives.",
    "recipeId": "garlic-mashed-potatoes",
-   "poster": "assets/images/recipes/garlic-mashed-potatoes-generated.svg",
+   "poster": "assets/images/recipes/garlic-mashed-potatoes.webp",
    "slides": [
     {
      "eyebrow": "SILKY AND BUTTERY",
@@ -7057,7 +7057,7 @@
    "title": "Green Beans Almondine: A BiteSparks Recipe Story",
    "description": "Bright green beans tossed in lemon butter with golden toasted almonds and garlic, an elegant five-ingredient Christmas side.",
    "recipeId": "green-beans-almondine",
-   "poster": "assets/images/recipes/green-beans-almondine-generated.svg",
+   "poster": "assets/images/recipes/green-beans-almondine.webp",
    "slides": [
     {
      "eyebrow": "BRIGHT AND ELEGANT",
@@ -7697,7 +7697,7 @@
    "title": "Gingerbread Men Cookies: A BiteSparks Recipe Story",
    "description": "Warmly spiced, sturdy gingerbread men with crisp edges and a gentle chew in the middle, ready for simple white icing faces and buttons.",
    "recipeId": "gingerbread-men-cookies",
-   "poster": "assets/images/recipes/gingerbread-men-cookies-generated.svg",
+   "poster": "assets/images/recipes/gingerbread-men-cookies.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS COOKIES",
@@ -8377,7 +8377,7 @@
    "title": "Fruitcake Cookies: A BiteSparks Recipe Story",
    "description": "All the candied fruit, dates and pecans of a Christmas fruitcake, baked into chunky, chewy cookies that need no maturing time.",
    "recipeId": "fruitcake-cookies",
-   "poster": "assets/images/recipes/fruitcake-cookies-generated.svg",
+   "poster": "assets/images/recipes/fruitcake-cookies.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS COOKIES",
@@ -8417,7 +8417,7 @@
    "title": "Gingerbread Crinkle Cookies: A BiteSparks Recipe Story",
    "description": "Soft gingerbread-spiced cookies rolled in icing sugar, so the tops crack into snowy white fissures as they bake.",
    "recipeId": "gingerbread-crinkle-cookies",
-   "poster": "assets/images/recipes/gingerbread-crinkle-cookies-generated.svg",
+   "poster": "assets/images/recipes/gingerbread-crinkle-cookies.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS COOKIES",
@@ -8577,7 +8577,7 @@
    "title": "German Christmas Stollen: A Christmas Recipe Story",
    "description": "A quick visual guide to making German Christmas Stollen for Christmas.",
    "recipeId": "german-christmas-stollen",
-   "poster": "assets/images/recipes/german-christmas-stollen-generated.svg",
+   "poster": "assets/images/recipes/german-christmas-stollen.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",
@@ -8657,7 +8657,7 @@
    "title": "Eggnog Cheesecake: A Christmas Recipe Story",
    "description": "A quick visual guide to making Eggnog Cheesecake for Christmas.",
    "recipeId": "eggnog-cheesecake",
-   "poster": "assets/images/recipes/eggnog-cheesecake-generated.svg",
+   "poster": "assets/images/recipes/eggnog-cheesecake.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",
@@ -8737,7 +8737,7 @@
    "title": "Gingerbread Cheesecake: A Christmas Recipe Story",
    "description": "A quick visual guide to making Gingerbread Cheesecake for Christmas.",
    "recipeId": "gingerbread-cheesecake",
-   "poster": "assets/images/recipes/gingerbread-cheesecake-generated.svg",
+   "poster": "assets/images/recipes/gingerbread-cheesecake.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",
@@ -8817,7 +8817,7 @@
    "title": "Gingerbread Pancakes: A Christmas Recipe Story",
    "description": "A quick visual guide to making Gingerbread Pancakes for Christmas.",
    "recipeId": "gingerbread-pancakes",
-   "poster": "assets/images/recipes/gingerbread-pancakes-generated.svg",
+   "poster": "assets/images/recipes/gingerbread-pancakes.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",
@@ -8857,7 +8857,7 @@
    "title": "Eggnog French Toast Bake: A Christmas Recipe Story",
    "description": "A quick visual guide to making Eggnog French Toast Bake for Christmas.",
    "recipeId": "eggnog-french-toast-bake",
-   "poster": "assets/images/recipes/eggnog-french-toast-bake-generated.svg",
+   "poster": "assets/images/recipes/eggnog-french-toast-bake.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",
@@ -9457,7 +9457,7 @@
    "title": "Grinch Cookies: A Christmas Recipe Story",
    "description": "A quick visual guide to making Grinch Cookies for Christmas.",
    "recipeId": "grinch-cookies",
-   "poster": "assets/images/recipes/grinch-cookies.svg",
+   "poster": "assets/images/recipes/grinch-cookies.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",
@@ -9497,7 +9497,7 @@
    "title": "Eggnog Cookies: A Christmas Recipe Story",
    "description": "A quick visual guide to making Eggnog Cookies for Christmas.",
    "recipeId": "eggnog-cookies",
-   "poster": "assets/images/recipes/eggnog-cookies.svg",
+   "poster": "assets/images/recipes/eggnog-cookies.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",

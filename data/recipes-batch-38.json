@@ -363,7 +363,7 @@
    "christmas bread germany",
    "icing sugar stollen"
   ],
-  "image": "assets/images/recipes/german-christmas-stollen-generated.svg",
+  "image": "assets/images/recipes/german-christmas-stollen.webp",
   "description": "Bake German Christmas stollen with rum-soaked raisins, spices, almonds, marzipan, and a snowy sugar coat. It takes 4 hours and serves 12 people well.",
   "prepTime": "PT50M",
   "cookTime": "PT40M",
@@ -617,7 +617,7 @@
    "rum eggnog cheesecake",
    "festive cheesecake recipe"
   ],
-  "image": "assets/images/recipes/eggnog-cheesecake-generated.svg",
+  "image": "assets/images/recipes/eggnog-cheesecake.webp",
   "description": "Bake eggnog cheesecake with nutmeg, cinnamon, optional rum, and whipped cream on a graham crust. It takes 8 hours including chilling and serves 12 people.",
   "prepTime": "PT30M",
   "cookTime": "PT60M",
@@ -864,7 +864,7 @@
    "spiced cream cheese dessert",
    "christmas ginger dessert"
   ],
-  "image": "assets/images/recipes/gingerbread-cheesecake-generated.svg",
+  "image": "assets/images/recipes/gingerbread-cheesecake.webp",
   "description": "No-bake gingerbread cheesecake on a buttery gingersnap crust, spiced with ginger, cinnamon and molasses. 30 minutes prep, then chills 6 hours.",
   "prepTime": "PT30M",
   "cookTime": "PT0M",
@@ -1109,7 +1109,7 @@
    "easy gingerbread breakfast",
    "warm spice pancakes"
   ],
-  "image": "assets/images/recipes/gingerbread-pancakes-generated.svg",
+  "image": "assets/images/recipes/gingerbread-pancakes.webp",
   "description": "Gingerbread pancakes with molasses, ginger, cinnamon, cloves and nutmeg for a cozy breakfast. Ready in 30 minutes, this spiced stack recipe serves 4 people.",
   "prepTime": "PT15M",
   "cookTime": "PT15M",
@@ -1234,7 +1234,7 @@
    "easy christmas brunch",
    "spiced eggnog casserole"
   ],
-  "image": "assets/images/recipes/eggnog-french-toast-bake-generated.svg",
+  "image": "assets/images/recipes/eggnog-french-toast-bake.webp",
   "description": "Eggnog French toast bake with cinnamon, nutmeg and a pecan crumble for a holiday morning. Ready in 8 hours 5 minutes with chilling, serving 8 people.",
   "prepTime": "PT20M",
   "cookTime": "PT45M",
