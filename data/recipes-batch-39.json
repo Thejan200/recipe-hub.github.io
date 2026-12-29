@@ -873,7 +873,7 @@
    "easy Christmas appetizer",
    "marinara dip bread"
   ],
-  "image": "assets/images/recipes/christmas-tree-pull-apart-bread.svg",
+  "image": "assets/images/recipes/christmas-tree-pull-apart-bread.webp",
   "description": "Cheesy Christmas tree pull-apart bread with garlic butter and warm marinara, ready in 50 minutes as a festive appetizer for 8 holiday guests.",
   "prepTime": "PT25M",
   "cookTime": "PT25M",
@@ -1111,7 +1111,7 @@
    "make ahead Christmas drink",
    "cinnamon coconut drink"
   ],
-  "image": "assets/images/recipes/coquito.svg",
+  "image": "assets/images/recipes/coquito.webp",
   "description": "Blend creamy coquito with coconut milk, cream of coconut, warm spices, and optional rum for holiday serving. It takes 4 hours 15 minutes and serves 12.",
   "prepTime": "PT15M",
   "cookTime": "PT0M",

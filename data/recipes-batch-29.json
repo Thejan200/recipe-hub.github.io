@@ -1086,7 +1086,7 @@
    "chicken pasta recipe",
    "family pasta dinner"
   ],
-  "image": "assets/images/recipes/creamy-chicken-pasta-generated.svg",
+  "image": "assets/images/recipes/creamy-chicken-pasta.webp",
   "description": "Creamy chicken pasta in a silky garlic-Parmesan sauce with sweet peas and basil, ready in 34 minutes for 4. A simple weeknight penne or fusilli dinner.",
   "prepTime": "PT12M",
   "cookTime": "PT22M",
@@ -1325,7 +1325,7 @@
    "baked drumsticks recipe",
    "chicken legs in the oven"
   ],
-  "image": "assets/images/recipes/crispy-baked-chicken-legs-generated.svg",
+  "image": "assets/images/recipes/crispy-baked-chicken-legs.webp",
   "description": "Bake 8 crispy chicken legs for 4 in 52 minutes, coated with smoked paprika, garlic, brown sugar, chili, and a crackling golden skin with lemon wedges to serve.",
   "prepTime": "PT10M",
   "cookTime": "PT42M",
@@ -2042,7 +2042,7 @@
    "easy chicken bake",
    "comfort food casserole"
   ],
-  "image": "assets/images/recipes/classic-chicken-casserole-generated.svg",
+  "image": "assets/images/recipes/classic-chicken-casserole.webp",
   "description": "Classic chicken casserole with vegetables and rice or pasta in creamy sauce under a cheesy crumb. Ready in 58 minutes and serves 6 people for dinner.",
   "prepTime": "PT18M",
   "cookTime": "PT40M",

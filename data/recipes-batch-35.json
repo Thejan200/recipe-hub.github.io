@@ -22,7 +22,7 @@
    "turkey roasting time",
    "christmas dinner recipes"
   ],
-  "image": "assets/images/recipes/classic-roast-turkey-generated.svg",
+  "image": "assets/images/recipes/classic-roast-turkey.webp",
   "description": "Classic roast turkey with lemon herb butter under the skin for juicy breast meat and crisp skin. Ready in 3 hours 30 minutes, this holiday bird serves 10.",
   "prepTime": "PT30M",
   "cookTime": "PT3H",
@@ -441,7 +441,7 @@
    "crackling duck skin",
    "christmas dinner recipes"
   ],
-  "image": "assets/images/recipes/crispy-roast-duck-generated.svg",
+  "image": "assets/images/recipes/crispy-roast-duck.webp",
   "description": "Crispy roast duck with orange, garlic and thyme, roasted low then hot in 2 hours 40 minutes. Crackling skin and rich meat serve 4 people. Serve it right away.",
   "prepTime": "PT25M",
   "cookTime": "PT2H15M",
@@ -918,7 +918,7 @@
    "herb rubbed pork",
    "showpiece pork roast"
   ],
-  "image": "assets/images/recipes/crown-roast-of-pork-generated.svg",
+  "image": "assets/images/recipes/crown-roast-of-pork.webp",
   "description": "Crown roast of pork with herb rub and apple breadcrumb stuffing in the center. Ready in 2 hours 40 minutes, this frenched holiday roast serves 10 people.",
   "prepTime": "PT40M",
   "cookTime": "PT2H",
