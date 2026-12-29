@@ -588,7 +588,7 @@
    "sweet sour sauce recipe",
    "chicken and rice dinner"
   ],
-  "image": "assets/images/recipes/sweet-and-sour-chicken-generated.svg",
+  "image": "assets/images/recipes/sweet-and-sour-chicken.webp",
   "description": "Make sweet and sour chicken for 4 in 38 minutes, with crisp cornstarch-coated thighs, pineapple, peppers, onion, and glossy sauce over rice.",
   "prepTime": "PT18M",
   "cookTime": "PT20M",
@@ -2110,7 +2110,7 @@
    "low carb chicken recipe",
    "impressive weeknight dinner"
   ],
-  "image": "assets/images/recipes/stuffed-chicken-breast-generated.svg",
+  "image": "assets/images/recipes/stuffed-chicken-breast.webp",
   "description": "Chicken breasts filled with spinach, cream cheese and mozzarella, seared until golden and baked until the centre turns molten.",
   "prepTime": "PT20M",
   "cookTime": "PT28M",

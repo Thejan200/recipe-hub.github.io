@@ -114,7 +114,7 @@
       popup.className='christmas-promotion-popup';
       popup.setAttribute('role','dialog');
       popup.setAttribute('aria-label','Christmas recipes');
-      popup.innerHTML=`<button class="christmas-popup-close" type="button" aria-label="Close Christmas recipes message">×</button><img src="assets/images/seasonal/christmas-popup-illustration-optimized.png" alt="" aria-hidden="true" width="420" height="420"><div class="christmas-popup-copy"><p class="eyebrow">CHRISTMAS AT BITESPARKS</p><h2>${copy.title}</h2><p>${copy.body}</p><a class="btn btn-primary" href="categories/christmas/">Explore Christmas Recipes</a></div>`;
+      popup.innerHTML=`<button class="christmas-popup-close" type="button" aria-label="Close Christmas recipes message">×</button><img src="assets/images/seasonal/christmas-popup.webp" alt="" aria-hidden="true" width="420" height="420"><div class="christmas-popup-copy"><p class="eyebrow">CHRISTMAS AT BITESPARKS</p><h2>${copy.title}</h2><p>${copy.body}</p><a class="btn btn-primary" href="categories/christmas/">Explore Christmas Recipes</a></div>`;
       const close=()=>{markSeen();popup.remove();};
       popup.querySelector('.christmas-popup-close').addEventListener('click',close);
       popup.querySelector('a').addEventListener('click',markSeen);
