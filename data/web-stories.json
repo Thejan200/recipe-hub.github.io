@@ -1552,7 +1552,7 @@
    "title": "Chicken Spaghetti: A BiteSparks Recipe Story",
    "description": "A comforting baked spaghetti with tender chicken, sweet peppers and a creamy tomato-cheese sauce that stays saucy, never dry.",
    "recipeId": "chicken-spaghetti",
-   "poster": "assets/images/recipes/chicken-spaghetti-generated.svg",
+   "poster": "assets/images/recipes/chicken-spaghetti.webp",
    "slides": [
     {
      "eyebrow": "COMFORT IN A DISH",
@@ -1632,7 +1632,7 @@
    "title": "Chicken Shawarma: A BiteSparks Recipe Story",
    "description": "Warmly spiced chicken with crisp edges, garlic yogurt and crunchy salad, wrapped in soft flatbread for a generous homemade shawarma.",
    "recipeId": "chicken-shawarma",
-   "poster": "assets/images/recipes/chicken-shawarma-generated.svg",
+   "poster": "assets/images/recipes/chicken-shawarma.webp",
    "slides": [
     {
      "eyebrow": "WRAPPED AND WARM",
@@ -1752,7 +1752,7 @@
    "title": "Chipotle Chicken: A BiteSparks Recipe Story",
    "description": "Smoky, tangy and just spicy enough, this chipotle chicken is perfect sliced over rice bowls with corn, beans and avocado.",
    "recipeId": "chipotle-chicken",
-   "poster": "assets/images/recipes/chipotle-chicken-generated.svg",
+   "poster": "assets/images/recipes/chipotle-chicken.webp",
    "slides": [
     {
      "eyebrow": "SMOKY AND TANGY",
@@ -2512,7 +2512,7 @@
    "title": "Chicken Sausage and Peppers: A Step-by-Step Story",
    "description": "Chicken sausages browned, then braised with sweet peppers, onion and tomatoes with smoked paprika and oregano, ready for rolls or polenta.",
    "recipeId": "chicken-sausage-and-peppers",
-   "poster": "assets/images/recipes/chicken-sausage-and-peppers-generated.svg",
+   "poster": "assets/images/recipes/chicken-sausage-and-peppers.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPE",
@@ -3102,7 +3102,7 @@
    "title": "Chicken Vegetable Soup: A Chicken Recipe Story",
    "description": "A garden-full soup of tender chicken, potatoes, carrots, celery, green beans and tomatoes in a herby broth. Hearty enough for dinner and gentle enough for any day.",
    "recipeId": "chicken-vegetable-soup",
-   "poster": "assets/images/recipes/chicken-vegetable-soup-generated.svg",
+   "poster": "assets/images/recipes/chicken-vegetable-soup.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN SOUP",
@@ -3137,7 +3137,7 @@
    "title": "Chicken Wild Rice Soup: A Chicken Recipe Story",
    "description": "Nutty wild rice, tender shredded chicken, mushrooms and herbs in a creamy broth. A cosy, filling bowl that works for lunch or dinner with good bread.",
    "recipeId": "chicken-wild-rice-soup",
-   "poster": "assets/images/recipes/chicken-wild-rice-soup-generated.svg",
+   "poster": "assets/images/recipes/chicken-wild-rice-soup.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN SOUP",
@@ -3172,7 +3172,7 @@
    "title": "Chipotle Honey Chicken: A Chicken Recipe Story",
    "description": "Sweet honey meets smoky chipotle in a sticky glaze that caramelises at the edges of tender chicken thighs. Serve with lime rice, charred corn or a crunchy slaw.",
    "recipeId": "chipotle-honey-chicken",
-   "poster": "assets/images/recipes/chipotle-honey-chicken-generated.svg",
+   "poster": "assets/images/recipes/chipotle-honey-chicken.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN DINNER",
@@ -3662,7 +3662,7 @@
    "title": "Chicken Pad Thai: A Chicken Recipe Story",
    "description": "Sweet, sour and savoury rice noodles with chicken, egg, crunchy peanuts and bean sprouts, finished with plenty of lime. A balanced homemade pad thai from one wok.",
    "recipeId": "chicken-pad-thai",
-   "poster": "assets/images/recipes/chicken-pad-thai-generated.svg",
+   "poster": "assets/images/recipes/chicken-pad-thai.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN DINNER",
@@ -3697,7 +3697,7 @@
    "title": "Chicken Pot Pie with Biscuits: A Chicken Recipe Story",
    "description": "A creamy chicken and vegetable filling baked under golden buttermilk biscuits that soak up a little of the sauce as they cook.",
    "recipeId": "chicken-pot-pie-with-biscuits",
-   "poster": "assets/images/recipes/chicken-pot-pie-with-biscuits-generated.svg",
+   "poster": "assets/images/recipes/chicken-pot-pie-with-biscuits.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPES",
@@ -4657,7 +4657,7 @@
    "title": "Chicken Vindaloo: A BiteSparks Story",
    "description": "Fiery, tangy Goan chicken vindaloo with vinegar, garlic and warm spices, balanced at the table with basmati rice and a cool cucumber salad.",
    "recipeId": "chicken-vindaloo",
-   "poster": "assets/images/recipes/chicken-vindaloo-generated.svg",
+   "poster": "assets/images/recipes/chicken-vindaloo.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN VINDALOO",
@@ -5297,7 +5297,7 @@
    "title": "Christmas Cheese Ball: A BiteSparks Recipe Story",
    "description": "A creamy cheddar cheese ball rolled in cranberries, pecans and parsley, made ahead for easy Christmas grazing with crackers.",
    "recipeId": "christmas-cheese-ball",
-   "poster": "assets/images/recipes/christmas-cheese-ball-generated.svg",
+   "poster": "assets/images/recipes/christmas-cheese-ball.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS APPETIZER",
@@ -5577,7 +5577,7 @@
    "title": "Christmas Hummus Wreath: A BiteSparks Recipe Story",
    "description": "Creamy hummus shaped into a wreath and decorated with parsley, feta, cherry tomatoes and a cucumber bow, with pita chips for scooping.",
    "recipeId": "christmas-hummus-wreath",
-   "poster": "assets/images/recipes/christmas-hummus-wreath-generated.svg",
+   "poster": "assets/images/recipes/christmas-hummus-wreath.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS APPETIZER",
@@ -5737,7 +5737,7 @@
    "title": "Christmas Snack Mix: A BiteSparks Recipe Story",
    "description": "A savoury oven-baked mix of cereals, pretzels, nuts and bagel chips coated in buttery Worcestershire seasoning.",
    "recipeId": "christmas-snack-mix",
-   "poster": "assets/images/recipes/christmas-snack-mix-generated.svg",
+   "poster": "assets/images/recipes/christmas-snack-mix.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS APPETIZER",
@@ -5937,7 +5937,7 @@
    "title": "Christmas Sausage Rolls: A BiteSparks Recipe Story",
    "description": "Pork sausage rolls with cranberry sauce, Brie and bacon in flaky puff pastry, cut into party-size pieces.",
    "recipeId": "christmas-sausage-rolls",
-   "poster": "assets/images/recipes/christmas-sausage-rolls-generated.svg",
+   "poster": "assets/images/recipes/christmas-sausage-rolls.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS APPETIZER",
@@ -6137,7 +6137,7 @@
    "title": "Christmas Prime Rib Roast: A BiteSparks Recipe Story",
    "description": "A standing rib roast with a garlic, rosemary and cracked pepper crust, roasted gently then blasted hot for a rosy centre and a proper Christmas centrepiece.",
    "recipeId": "christmas-prime-rib-roast",
-   "poster": "assets/images/recipes/christmas-prime-rib-roast-generated.svg",
+   "poster": "assets/images/recipes/christmas-prime-rib-roast.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS MAIN",
@@ -6337,7 +6337,7 @@
    "title": "Christmas Beef Tenderloin: A BiteSparks Recipe Story",
    "description": "A whole tenderloin seared hard, roasted to a rosy centre and finished with garlic herb butter: the easiest showpiece roast on the Christmas table.",
    "recipeId": "christmas-beef-tenderloin",
-   "poster": "assets/images/recipes/christmas-beef-tenderloin-generated.svg",
+   "poster": "assets/images/recipes/christmas-beef-tenderloin.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS MAIN",
@@ -6497,7 +6497,7 @@
    "title": "Christmas Eve Cioppino: A BiteSparks Recipe Story",
    "description": "The Italian-American Christmas Eve seafood stew: cod, shrimp, mussels and clams simmered in a fennel, tomato and white wine broth, with grilled bread for the juices.",
    "recipeId": "christmas-eve-cioppino",
-   "poster": "assets/images/recipes/christmas-eve-cioppino-generated.svg",
+   "poster": "assets/images/recipes/christmas-eve-cioppino.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS MAIN",
@@ -6697,7 +6697,7 @@
    "title": "Christmas Tamales: A BiteSparks Recipe Story",
    "description": "Red chile pork wrapped in soft masa and corn husks, steamed until tender: a festive project best made with family, music and a big pot.",
    "recipeId": "christmas-tamales",
-   "poster": "assets/images/recipes/christmas-tamales-generated.svg",
+   "poster": "assets/images/recipes/christmas-tamales.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS MAIN",
@@ -6817,7 +6817,7 @@
    "title": "Christmas Seafood Paella: A BiteSparks Recipe Story",
    "description": "Saffron rice cooked in a wide pan with shrimp, mussels, clams and squid, finished with peas, red pepper and lemon: a bright, generous Christmas main.",
    "recipeId": "christmas-seafood-paella",
-   "poster": "assets/images/recipes/christmas-seafood-paella-generated.svg",
+   "poster": "assets/images/recipes/christmas-seafood-paella.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS MAIN",
@@ -7577,7 +7577,7 @@
    "title": "Christmas Cranberry Salad: A BiteSparks Recipe Story",
    "description": "Baby spinach and greens with apple, mandarin, dried cranberries, feta and pecans in a light poppy seed dressing.",
    "recipeId": "christmas-cranberry-salad",
-   "poster": "assets/images/recipes/christmas-cranberry-salad-generated.svg",
+   "poster": "assets/images/recipes/christmas-cranberry-salad.webp",
    "slides": [
     {
      "eyebrow": "FRESH AND FESTIVE",
@@ -7937,7 +7937,7 @@
    "title": "Christmas Shortbread Cookies: A BiteSparks Recipe Story",
    "description": "Pale, buttery shortbread stars and rounds that snap cleanly, then melt away, with just enough salt to keep them interesting.",
    "recipeId": "christmas-shortbread-cookies",
-   "poster": "assets/images/recipes/christmas-shortbread-cookies-generated.svg",
+   "poster": "assets/images/recipes/christmas-shortbread-cookies.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS COOKIES",
@@ -8057,7 +8057,7 @@
    "title": "Chocolate Peppermint Cookies: A BiteSparks Recipe Story",
    "description": "Dark cocoa cookies with cool peppermint running through them and crushed candy cane pressed on top while they are still warm.",
    "recipeId": "chocolate-peppermint-cookies",
-   "poster": "assets/images/recipes/chocolate-peppermint-cookies-generated.svg",
+   "poster": "assets/images/recipes/chocolate-peppermint-cookies.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS COOKIES",
@@ -8497,7 +8497,7 @@
    "title": "Chocolate Yule Log: A Christmas Recipe Story",
    "description": "A quick visual guide to making Chocolate Yule Log for Christmas.",
    "recipeId": "chocolate-yule-log",
-   "poster": "assets/images/recipes/chocolate-yule-log-generated.svg",
+   "poster": "assets/images/recipes/chocolate-yule-log.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",
@@ -8937,7 +8937,7 @@
    "title": "Christmas Cranberry Punch: A Christmas Recipe Story",
    "description": "A quick visual guide to making Christmas Cranberry Punch for Christmas.",
    "recipeId": "christmas-cranberry-punch",
-   "poster": "assets/images/recipes/christmas-cranberry-punch-generated.svg",
+   "poster": "assets/images/recipes/christmas-cranberry-punch.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",
@@ -9097,7 +9097,7 @@
    "title": "Christmas Sangria: A Christmas Recipe Story",
    "description": "A quick visual guide to making Christmas Sangria for Christmas.",
    "recipeId": "christmas-sangria",
-   "poster": "assets/images/recipes/christmas-sangria-generated.svg",
+   "poster": "assets/images/recipes/christmas-sangria.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",
@@ -9177,7 +9177,7 @@
    "title": "Christmas Morning Strata: A Christmas Recipe Story",
    "description": "A quick visual guide to making Christmas Morning Strata for Christmas.",
    "recipeId": "christmas-morning-strata",
-   "poster": "assets/images/recipes/christmas-morning-strata-generated.svg",
+   "poster": "assets/images/recipes/christmas-morning-strata.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",
@@ -9297,7 +9297,7 @@
    "title": "Christmas Crack Saltine Toffee: A Christmas Recipe Story",
    "description": "A quick visual guide to making Christmas Crack Saltine Toffee for Christmas.",
    "recipeId": "christmas-crack-saltine-toffee",
-   "poster": "assets/images/recipes/christmas-crack-saltine-toffee-generated.svg",
+   "poster": "assets/images/recipes/christmas-crack-saltine-toffee.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",

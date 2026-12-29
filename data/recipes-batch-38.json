@@ -144,7 +144,7 @@
    "rolled chocolate cake christmas",
    "yule log decorating ideas"
   ],
-  "image": "assets/images/recipes/chocolate-yule-log-generated.svg",
+  "image": "assets/images/recipes/chocolate-yule-log.webp",
   "description": "A light chocolate sponge rolled around whipped chocolate cream and coated in fork-ridged ganache, dusted with icing sugar like fresh snow on bark.",
   "prepTime": "PT45M",
   "cookTime": "PT12M",
@@ -1487,7 +1487,7 @@
    "new year punch recipe",
    "cranberry citrus punch"
   ],
-  "image": "assets/images/recipes/christmas-cranberry-punch-generated.svg",
+  "image": "assets/images/recipes/christmas-cranberry-punch.webp",
   "description": "Easy alcohol-free Christmas cranberry punch with pomegranate, orange and lime, topped with sparkling cider. 15 minutes, 16 festive party servings.",
   "prepTime": "PT15M",
   "cookTime": "PT0M",
@@ -1970,7 +1970,7 @@
    "easy holiday cocktail pitcher",
    "spiced christmas sangria"
   ],
-  "image": "assets/images/recipes/christmas-sangria-generated.svg",
+  "image": "assets/images/recipes/christmas-sangria.webp",
   "description": "Christmas sangria with red wine, cranberry, orange, apple and cinnamon, topped with sparkling water. 4 hours 15 minutes, serves 8 adults at parties.",
   "prepTime": "PT15M",
   "cookTime": "PT0M",
@@ -2210,7 +2210,7 @@
    "egg and bread casserole",
    "family christmas breakfast"
   ],
-  "image": "assets/images/recipes/christmas-morning-strata-generated.svg",
+  "image": "assets/images/recipes/christmas-morning-strata.webp",
   "description": "Christmas morning strata with sausage, peppers, spinach and cheddar soaked overnight in egg custard. About 8 hours 25 minutes, serves 10 for breakfast.",
   "prepTime": "PT30M",
   "cookTime": "PT55M",

@@ -111,7 +111,7 @@
    "chicken spaghetti recipe",
    "weeknight casserole"
   ],
-  "image": "assets/images/recipes/chicken-spaghetti-generated.svg",
+  "image": "assets/images/recipes/chicken-spaghetti.webp",
   "description": "Chicken spaghetti baked with tomatoes, cream cheese, cheddar and Parmesan until bubbling. Ready in 45 minutes, this cheesy pasta casserole serves 6 people.",
   "prepTime": "PT15M",
   "cookTime": "PT30M",
@@ -356,7 +356,7 @@
    "chicken thigh shawarma",
    "garlic yogurt chicken"
   ],
-  "image": "assets/images/recipes/chicken-shawarma-generated.svg",
+  "image": "assets/images/recipes/chicken-shawarma.webp",
   "description": "Homemade chicken shawarma marinated in yogurt and warm spices, roasted until crisp-edged in 1 hour 8 minutes. Wrapped in flatbread; serves 4.",
   "prepTime": "PT50M",
   "cookTime": "PT18M",
@@ -719,7 +719,7 @@
    "spicy grilled chicken",
    "chipotle chicken recipe"
   ],
-  "image": "assets/images/recipes/chipotle-chicken-generated.svg",
+  "image": "assets/images/recipes/chipotle-chicken.webp",
   "description": "Marinate chicken thighs in chipotle, lime, and honey, then sear until charred at the edges. Ready in 1 hour 3 minutes, this recipe serves 4.",
   "prepTime": "PT45M",
   "cookTime": "PT18M",

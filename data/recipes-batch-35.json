@@ -233,7 +233,7 @@
    "bone in rib roast",
    "festive prime rib"
   ],
-  "image": "assets/images/recipes/christmas-prime-rib-roast-generated.svg",
+  "image": "assets/images/recipes/christmas-prime-rib-roast.webp",
   "description": "A standing rib roast with a garlic, rosemary and cracked pepper crust, roasted gently then blasted hot for a rosy centre and a proper Christmas centrepiece.",
   "prepTime": "PT25M",
   "cookTime": "PT2H30M",
@@ -799,7 +799,7 @@
    "seared tenderloin",
    "beef fillet roast"
   ],
-  "image": "assets/images/recipes/christmas-beef-tenderloin-generated.svg",
+  "image": "assets/images/recipes/christmas-beef-tenderloin.webp",
   "description": "Christmas beef tenderloin seared, roasted and finished with garlic herb butter for slicing. Ready in 1 hour 5 minutes, this showpiece roast serves 8 people.",
   "prepTime": "PT20M",
   "cookTime": "PT45M",
@@ -1286,7 +1286,7 @@
    "holiday seafood stew",
    "san francisco cioppino"
   ],
-  "image": "assets/images/recipes/christmas-eve-cioppino-generated.svg",
+  "image": "assets/images/recipes/christmas-eve-cioppino.webp",
   "description": "Simmer cod, shrimp, mussels, and clams in a fennel, tomato, and white wine broth for Christmas Eve cioppino. Ready in 1 hour 10 minutes, it serves 6.",
   "prepTime": "PT25M",
   "cookTime": "PT45M",
@@ -1915,7 +1915,7 @@
    "traditional tamales",
    "tamale steaming time"
   ],
-  "image": "assets/images/recipes/christmas-tamales-generated.svg",
+  "image": "assets/images/recipes/christmas-tamales.webp",
   "description": "Christmas tamales with red chile pork in soft masa and corn husks, steamed until tender. About 4 hours total and serves 12 people at Christmas.",
   "prepTime": "PT1H",
   "cookTime": "PT3H",
@@ -2245,7 +2245,7 @@
    "paella cooking time",
    "seafood rice pan"
   ],
-  "image": "assets/images/recipes/christmas-seafood-paella-generated.svg",
+  "image": "assets/images/recipes/christmas-seafood-paella.webp",
   "description": "Christmas seafood paella with saffron rice, shrimp, mussels, clams and squid, plus peas and lemon. Ready in 1 hour 10 minutes and serving 6 from the pan.",
   "prepTime": "PT30M",
   "cookTime": "PT40M",

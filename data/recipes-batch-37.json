@@ -864,7 +864,7 @@
    "shortbread cookie recipe",
    "buttery Christmas biscuits"
   ],
-  "image": "assets/images/recipes/christmas-shortbread-cookies-generated.svg",
+  "image": "assets/images/recipes/christmas-shortbread-cookies.webp",
   "description": "Pale, buttery shortbread stars and rounds that snap cleanly, then melt away, with just enough salt to keep them interesting.",
   "prepTime": "PT1H30M",
   "cookTime": "PT18M",
@@ -1185,7 +1185,7 @@
    "peppermint cookie recipe",
    "chocolate Christmas cookies"
   ],
-  "image": "assets/images/recipes/chocolate-peppermint-cookies-generated.svg",
+  "image": "assets/images/recipes/chocolate-peppermint-cookies.webp",
   "description": "Chocolate peppermint cookies with dark cocoa, chocolate chips and crushed candy cane pressed on top. Ready in 56 minutes and makes 24 cookies.",
   "prepTime": "PT45M",
   "cookTime": "PT11M",
