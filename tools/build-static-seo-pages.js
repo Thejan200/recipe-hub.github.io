@@ -11,6 +11,9 @@ const root = path.resolve(__dirname, '..');
 const siteUrl = 'https://bitesparks.com/';
 const marker = '.bitesparks-static-output';
 const cookieConsentHead = prefix => `<link rel="stylesheet" href="${prefix}assets/vendor/cookieconsent.css?v=1">`;
+// Consent-gated Adsterra placements (incl. category in-feed + bottom native)
+// are injected by cookieconsent-config.js by pathname; keep this script on
+// every generated page so generated category/recipe pages keep their ads.
 const cookieConsentScript = prefix => `<script type="module" src="${prefix}assets/js/cookieconsent-config.js?v=2"></script>`;
 const staticCategoryNames = new Set(['Breakfast', 'Lunch', 'Dinner', 'Chicken', 'Beef', 'Pork', 'Seafood', 'Soup', 'Dessert', 'Pasta', 'Salad', 'Appetizer', 'Drinks', 'USA', 'Canada', 'Australia', 'UK', 'Germany', 'Italy', 'Healthy', 'Vegetarian', 'Quick & Easy', 'Christmas', 'New Year', 'Scary Halloween Recipes']);
 // The established exception is limited to the existing Halloween novelty pages.
