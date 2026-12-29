@@ -141,7 +141,7 @@
    "pate for toast points",
    "creamy liver pate"
   ],
-  "image": "assets/images/recipes/chicken-liver-pate-generated.svg",
+  "image": "assets/images/recipes/chicken-liver-pate.webp",
   "description": "Silky chicken liver pate with thyme, cream and a butter seal, chilled at least 4 hours. Ready in 4 hours 49 minutes and serves 6 with toast.",
   "prepTime": "PT15M",
   "cookTime": "PT14M",
@@ -755,7 +755,7 @@
    "spicy cheese dip",
    "buffalo dip for chips"
   ],
-  "image": "assets/images/recipes/buffalo-chicken-dip-with-blue-cheese-generated.svg",
+  "image": "assets/images/recipes/buffalo-chicken-dip-with-blue-cheese.webp",
   "description": "Buffalo chicken dip with blue cheese, cheddar and hot sauce, baked until bubbling. Ready in 34 minutes, this warm party dip serves 8 with chips and celery.",
   "prepTime": "PT12M",
   "cookTime": "PT22M",
@@ -1669,7 +1669,7 @@
    "easy drumstick dinner",
    "air fryer chicken with ranch"
   ],
-  "image": "assets/images/recipes/air-fryer-crispy-chicken-drumsticks-generated.svg",
+  "image": "assets/images/recipes/air-fryer-crispy-chicken-drumsticks.webp",
   "description": "Air fryer crispy chicken drumsticks marinated in buttermilk and hot sauce, coated in spiced flour and served with ranch and celery. Serves 4 in 1 hour 42 minutes.",
   "prepTime": "PT16M",
   "cookTime": "PT26M",
@@ -1789,7 +1789,7 @@
    "kid friendly chicken dinner",
    "oven crispy chicken tenders"
   ],
-  "image": "assets/images/recipes/baked-parmesan-chicken-tenders-generated.svg",
+  "image": "assets/images/recipes/baked-parmesan-chicken-tenders.webp",
   "description": "Bake Parmesan chicken tenders for 4 in 33 minutes, with a crisp panko crust, Italian herbs, garlic, and warm marinara for dipping for a family-friendly dinner.",
   "prepTime": "PT15M",
   "cookTime": "PT18M",
@@ -1910,7 +1910,7 @@
    "bang bang chicken with rice",
    "restaurant style bang bang chicken"
   ],
-  "image": "assets/images/recipes/bang-bang-chicken-generated.svg",
+  "image": "assets/images/recipes/bang-bang-chicken.webp",
   "description": "Make bang bang chicken with crisp fried pieces tossed in creamy sweet chili, hot sauce, honey, and lime. Ready in 34 minutes, this recipe serves 4 people.",
   "prepTime": "PT16M",
   "cookTime": "PT18M",

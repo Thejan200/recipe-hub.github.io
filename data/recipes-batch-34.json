@@ -747,7 +747,7 @@
    "christmas starter",
    "festive appetizer"
   ],
-  "image": "assets/images/recipes/baked-cranberry-brie-generated.svg",
+  "image": "assets/images/recipes/baked-cranberry-brie.webp",
   "description": "Baked cranberry Brie with honey, pecans, orange zest and rosemary, ready in 25 minutes. Serve molten with baguette and crackers; serves 8. A festive starter.",
   "prepTime": "PT10M",
   "cookTime": "PT15M",
@@ -1565,7 +1565,7 @@
    "christmas starter",
    "festive appetizer"
   ],
-  "image": "assets/images/recipes/candied-pecans-generated.svg",
+  "image": "assets/images/recipes/candied-pecans.webp",
   "description": "Candied pecans baked in cinnamon sugar until crisp and giftable, ready in 50 minutes. This sweet holiday snack makes 12 servings for sharing.",
   "prepTime": "PT10M",
   "cookTime": "PT40M",
@@ -2164,7 +2164,7 @@
    "christmas starter",
    "festive appetizer"
   ],
-  "image": "assets/images/recipes/bacon-cheddar-pinwheels-generated.svg",
+  "image": "assets/images/recipes/bacon-cheddar-pinwheels.webp",
   "description": "Bacon cheddar pinwheels with cream cheese and green onions in golden puff pastry, ready in 45 minutes. Makes 24 pinwheels for 12 servings. Serve them warm.",
   "prepTime": "PT20M",
   "cookTime": "PT25M",
