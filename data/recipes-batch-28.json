@@ -102,7 +102,7 @@
    "new years eve appetizer",
    "easy cheese appetizer"
   ],
-  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Baked%20Brie.jpg",
+  "image": "assets/images/recipes/baked-brie-with-honey.webp",
   "description": "A whole wheel of brie baked until it slumps, then finished with warm honey, toasted walnuts, and thyme for an easy party centrepiece.",
   "prepTime": "PT10M",
   "cookTime": "PT15M",
@@ -181,7 +181,7 @@
    "easy party meatballs",
    "sweet and tangy meatballs"
   ],
-  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Filipino%20bola-bola%20%28meatballs%29.jpg",
+  "image": "assets/images/recipes/cocktail-meatballs.webp",
   "description": "Small, tender beef and pork meatballs simmered in a sweet, tangy glaze, ready for cocktail sticks and a hungry party crowd.",
   "prepTime": "PT25M",
   "cookTime": "PT30M",
@@ -267,7 +267,7 @@
    "new years eve snacks",
    "crispy jalapeno poppers"
   ],
-  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cooking-food-stuffed-jalapenos-peppers.jpg",
+  "image": "assets/images/recipes/jalapeno-poppers.webp",
   "description": "Bake jalapeno poppers filled with cream cheese, cheddar, green onions, garlic, and paprika in crisp panko. They take 45 minutes and serve 6 people.",
   "prepTime": "PT25M",
   "cookTime": "PT20M",
@@ -694,7 +694,7 @@
    "party dessert recipe",
    "chocolate dipping sauce"
   ],
-  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Chocolate%20strawberries.jpg",
+  "image": "assets/images/recipes/chocolate-fondue.webp",
   "description": "A pot of glossy melted chocolate for dipping strawberries, banana, marshmallows, and cake cubes, made in minutes and kept warm at the table.",
   "prepTime": "PT15M",
   "cookTime": "PT10M",
