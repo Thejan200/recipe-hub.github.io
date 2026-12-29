@@ -88,7 +88,7 @@
       "Cinnamon"
     ],
     "country": "USA",
-    "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&fm=webp&w=1200&q=78",
+    "image": "assets/images/recipes/cinnamon-french-toast.webp",
     "description": "Warm cinnamon-spiced French toast with caramelized buttery edges and a tender custard center.",
     "prepTime": "PT10M",
     "cookTime": "PT15M",
@@ -466,7 +466,7 @@
       "Potato"
     ],
     "country": "USA",
-    "image": "https://images.unsplash.com/photo-1518013431117-eb1465fa5752?auto=format&fit=crop&fm=webp&w=1200&q=78",
+    "image": "assets/images/recipes/hash-browns.webp",
     "description": "Crispy skillet hash browns with deeply golden edges and tender shredded potato centers.",
     "prepTime": "PT15M",
     "cookTime": "PT15M",

@@ -18,7 +18,7 @@
    "new years eve dip",
    "baked spinach artichoke dip"
   ],
-  "image": "https://pd.w.org/2022/09/5826329e008a580d7.42929757.jpg",
+  "image": "assets/images/recipes/spinach-artichoke-dip.webp",
   "description": "Warm, cheesy spinach artichoke dip with a golden top, made for scooping with toasted bread, crackers, or crisp vegetable sticks.",
   "prepTime": "PT15M",
   "cookTime": "PT25M",
@@ -852,7 +852,7 @@
    "new years eve dessert",
    "mascarpone dessert"
   ],
-  "image": "https://pd.w.org/2026/04/27569f2114503a8b2.88800969.jpeg",
+  "image": "assets/images/recipes/tiramisu.webp",
   "description": "Coffee-soaked ladyfingers layered with a light mascarpone cream and a dusting of cocoa, chilled until the slices hold their shape.",
   "prepTime": "PT30M",
   "cookTime": "PT0M",
