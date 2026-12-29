@@ -43,7 +43,7 @@
   function applyChristmasSitewideTheme(){
     const now=new Date();
     const today=`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
-    if(today<'2026-11-09'||today>'2026-12-31')return;
+    if(today<'2026-11-09'||today>'2026-12-31'){document.querySelectorAll('.christmas-season-banner,.christmas-season-feature').forEach(el=>el.remove());return}
     document.body.classList.add('christmas-season-active');
     const style=document.createElement('link');
     style.rel='stylesheet';
