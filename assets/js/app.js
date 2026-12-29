@@ -59,20 +59,19 @@ async function loadCatalog(){try{const base=location.pathname.includes('/admin/'
   document.documentElement.setAttribute('data-theme',preferred);
 })();
 function setupTheme(){
-  if(document.querySelector('.theme-toggle'))return;
+  const existing=document.querySelector('.theme-toggle');
   const header=document.querySelector('.nav-wrap');
   if(!header)return;
-  const button=document.createElement('button');
+  const button=existing||document.createElement('button');
   button.type='button';
   button.className='theme-toggle';
   button.setAttribute('aria-label','Switch to dark mode');
   button.setAttribute('title','Switch theme');
   const sync=()=>{const dark=document.documentElement.getAttribute('data-theme')==='dark';button.innerHTML=`<span class="theme-icon" aria-hidden="true">${dark?'☀':'☾'}</span><span class="sr-only">${dark?'Switch to light mode':'Switch to dark mode'}</span>`;button.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode')};
   button.onclick=()=>{const dark=document.documentElement.getAttribute('data-theme')==='dark',next=dark?'light':'dark';document.documentElement.setAttribute('data-theme',next);try{localStorage.setItem('bs-theme',next)}catch{}sync()};
-  const saved=header.querySelector('.saved-link');
-  if(saved)saved.before(button);else header.appendChild(button);
+  if(!existing){const saved=header.querySelector('.saved-link');if(saved)saved.before(button);else header.appendChild(button)}
   sync();
 }
 const _setupMenu=setupMenu;setupMenu=function(){_setupMenu();setupTheme()};
-if(location.pathname.endsWith('recipe.html')||location.pathname.endsWith('recipes.html')||location.pathname.endsWith('favorites.html')||location.pathname.endsWith('category.html')||document.getElementById('featured'))loadCatalog();
+if(location.pathname.endsWith('recipe.html')||location.pathname.endsWith('recipes.html')||location.pathname.endsWith('favorites.html')||location.pathname.endsWith('category.html'))loadCatalog();else if(document.getElementById('featured')){const y=document.getElementById('year');if(y)y.textContent=new Date().getFullYear();setupMenu()}
 setupTheme();
