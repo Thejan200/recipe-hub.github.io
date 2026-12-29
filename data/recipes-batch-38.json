@@ -23,7 +23,7 @@
    "british christmas trifle",
    "trifle with sponge and custard"
   ],
-  "image": "assets/images/recipes/christmas-trifle-generated.svg",
+  "image": "assets/images/recipes/christmas-trifle.webp",
   "description": "Layer Christmas trifle with jammy sponge, berries, raspberry gelatin, vanilla custard and whipped cream. Ready in 4 hours 45 minutes, serves 10.",
   "prepTime": "PT35M",
   "cookTime": "PT10M",
@@ -987,7 +987,7 @@
    "family christmas breakfast",
    "quick holiday brunch recipe"
   ],
-  "image": "assets/images/recipes/cinnamon-roll-casserole-generated.svg",
+  "image": "assets/images/recipes/cinnamon-roll-casserole.webp",
   "description": "Cinnamon roll casserole baked in maple egg custard with pecans and warm icing drizzled over the top. Ready in 50 minutes and serves 8 for breakfast.",
   "prepTime": "PT15M",
   "cookTime": "PT35M",
@@ -1360,7 +1360,7 @@
    "tart cranberry muffins",
    "winter muffins recipe"
   ],
-  "image": "assets/images/recipes/cranberry-orange-muffins-generated.svg",
+  "image": "assets/images/recipes/cranberry-orange-muffins.webp",
   "description": "Bake tender cranberry orange muffins with tart berries, citrus zest, and a simple orange glaze. They take 42 minutes and make 12 muffins for breakfast.",
   "prepTime": "PT20M",
   "cookTime": "PT22M",
@@ -2094,7 +2094,7 @@
    "alcohol free christmas cocktail",
    "rosemary cranberry drink"
   ],
-  "image": "assets/images/recipes/cranberry-christmas-mocktail-generated.svg",
+  "image": "assets/images/recipes/cranberry-christmas-mocktail.webp",
   "description": "Sparkling cranberry Christmas mocktail with orange, lime, ginger and rosemary, ready in 10 minutes so every guest gets a festive alcohol-free glass.",
   "prepTime": "PT10M",
   "cookTime": "PT0M",

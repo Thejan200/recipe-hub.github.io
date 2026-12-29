@@ -21,7 +21,7 @@
    "easy roast potatoes",
    "roast potatoes for turkey"
   ],
-  "image": "assets/images/recipes/crispy-roast-potatoes-generated.svg",
+  "image": "assets/images/recipes/crispy-roast-potatoes.webp",
   "description": "Crispy roast potatoes with fluffy centers, garlic and rosemary, roasted in olive oil until deep golden. Ready in 1 hour 5 minutes, serves 6.",
   "prepTime": "PT15M",
   "cookTime": "PT50M",
@@ -1185,7 +1185,7 @@
    "baked bread dressing",
    "Christmas dinner stuffing"
   ],
-  "image": "assets/images/recipes/classic-bread-stuffing-generated.svg",
+  "image": "assets/images/recipes/classic-bread-stuffing.webp",
   "description": "Bake classic bread stuffing with butter, onion, celery, and fresh herbs until crisp on top. Ready in 1 hour 5 minutes, this side dish serves 8.",
   "prepTime": "PT20M",
   "cookTime": "PT45M",
@@ -1304,7 +1304,7 @@
    "Thanksgiving dressing",
    "baked cornbread dressing"
   ],
-  "image": "assets/images/recipes/cornbread-dressing-generated.svg",
+  "image": "assets/images/recipes/cornbread-dressing.webp",
   "description": "Bake Southern cornbread dressing with celery, peppers, sage and stock for a moist center and crisp top. Ready in 1 hour 15 minutes, serves 10.",
   "prepTime": "PT25M",
   "cookTime": "PT50M",
@@ -1669,7 +1669,7 @@
    "spinach gratin side",
    "Christmas dinner vegetable"
   ],
-  "image": "assets/images/recipes/creamed-spinach-generated.svg",
+  "image": "assets/images/recipes/creamed-spinach.webp",
   "description": "Bake creamed spinach in a garlicky cheese sauce with a golden breadcrumb top until bubbling. Ready in 45 minutes and serves 6 as a side dish.",
   "prepTime": "PT15M",
   "cookTime": "PT30M",
