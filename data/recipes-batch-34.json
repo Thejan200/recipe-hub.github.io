@@ -142,7 +142,7 @@
    "christmas starter",
    "festive appetizer"
   ],
-  "image": "assets/images/recipes/christmas-cheese-ball-generated.svg",
+  "image": "assets/images/recipes/christmas-cheese-ball.webp",
   "description": "Prepare a Christmas cheese ball for 12 in 2 hours 20 minutes, with cheddar, cranberries, toasted pecans, parsley, crackers, and apple slices.",
   "prepTime": "PT2H20M",
   "cookTime": "PT0M",
@@ -987,7 +987,7 @@
    "christmas starter",
    "festive appetizer"
   ],
-  "image": "assets/images/recipes/christmas-hummus-wreath-generated.svg",
+  "image": "assets/images/recipes/christmas-hummus-wreath.webp",
   "description": "Shape creamy hummus into a festive wreath with parsley, feta, tomatoes and a cucumber bow in 20 minutes. Serves 10 with pita chips for scooping.",
   "prepTime": "PT20M",
   "cookTime": "PT0M",
@@ -1443,7 +1443,7 @@
    "christmas starter",
    "festive appetizer"
   ],
-  "image": "assets/images/recipes/christmas-snack-mix-generated.svg",
+  "image": "assets/images/recipes/christmas-snack-mix.webp",
   "description": "Bake Christmas snack mix with cereals, pretzels, nuts, and bagel chips in buttery seasoned coating. Ready in 1 hour 15 minutes, it serves 16.",
   "prepTime": "PT15M",
   "cookTime": "PT60M",
@@ -2041,7 +2041,7 @@
    "christmas starter",
    "festive appetizer"
   ],
-  "image": "assets/images/recipes/christmas-sausage-rolls-generated.svg",
+  "image": "assets/images/recipes/christmas-sausage-rolls.webp",
   "description": "Bake Christmas sausage rolls with pork, cranberry sauce, Brie, bacon, sage, and sesame in flaky puff pastry. They take 53 minutes and serve 12 people.",
   "prepTime": "PT25M",
   "cookTime": "PT28M",
