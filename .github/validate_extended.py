@@ -138,7 +138,7 @@ for seasonal_name in seasonal_expected:
 for name in ("index.html", "recipes.html", "categories.html", "favorites.html"):
     text = (root / name).read_text(encoding="utf-8")
     assert 'assets/js/site.js?v=19' in text, f"Stale site.js cache version on {name}"
-    assert 'assets/js/app.js?v=17' in text, f"Stale app.js cache version on {name}"
+    assert 'assets/js/app.js?v=18' in text, f"Stale app.js cache version on {name}"
 
 # BiteSparks is the public brand. The legacy repository URL remains valid until a separate URL migration.
 brand_files = (
@@ -158,6 +158,27 @@ site = (root / "assets/js/site.js").read_text(encoding="utf-8")
 app = (root / "assets/js/app.js").read_text(encoding="utf-8")
 assert "Recipe Hub" not in site and "Recipe Hub" not in app, "Legacy runtime brand text remains in JavaScript"
 assert "bs-saved" in app, "BiteSparks saved-recipe storage key is missing"
+# Saved count belongs on the saved-recipes page only, never in the header nav.
+favorites = (root / "favorites.html").read_text(encoding="utf-8")
+assert 'id="saved-count"' in favorites, "Saved-recipes page must show the saved count"
+assert "saved-count" in app, "app.js must update the saved-recipes page count"
+assert "♡ Saved</a>" in favorites, "Header Saved link must not carry a count"
+# Saved cards must keep the normal homepage recipe-card grid/size, never a wide banner.
+assert 'id="saved-results" class="recipe-grid"' in favorites, "Saved results must use the homepage recipe-grid"
+assert "#saved-results.recipe-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px" in favorites, "Saved grid must match the homepage 3-column recipe grid"
+assert "#saved-results .recipe-image{aspect-ratio:16/9" in favorites, "Saved card images must keep the homepage 16/9 aspect"
+assert "@media(max-width:850px){#saved-results.recipe-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}" in favorites, "Saved grid must match the homepage tablet columns"
+assert "@media(max-width:520px){#saved-results.recipe-grid{grid-template-columns:minmax(0,1fr)}}" in favorites, "Saved grid must match the homepage mobile column"
+for header_source in ("assets/js/app.js", "assets/js/site.js", "assets/js/site-core.js", "assets/js/static-pages.js", "tools/build-static-seo-pages.js"):
+    header_text = (root / header_source).read_text(encoding="utf-8")
+    assert "Saved (" not in header_text and "Saved ${" not in header_text, f"Header saved-count logic must not return in {header_source}"
+# Temperatures must always carry the degree symbol (180°C / 350°F), never a
+# bare unit such as "180C", "180 C" or "165 degrees F" in source data or in
+# generated recipe/story/category pages.
+bare_temperature = re.compile(r"\d+\s+degrees?\s+[CF]\b|(?<![\w#.\-/])\d{2,3}\s?[CF](?![A-Za-z])")
+for temp_path in sorted(root.glob("data/*.json")) + sorted(root.glob("recipes/*/index.html")) + sorted(root.glob("stories/*/index.html")) + sorted(root.glob("categories/*/index.html")):
+    temp_match = bare_temperature.search(temp_path.read_text(encoding="utf-8"))
+    assert not temp_match, f"Bare temperature without degree symbol in {temp_path.relative_to(root)}: {temp_match.group(0) if temp_match else ''}"
 cookie_consent = (root / "assets/js/cookieconsent-config.js").read_text(encoding="utf-8")
 assert "CookieConsent.run" in cookie_consent, "CookieConsent configuration is missing"
 assert "CookieConsent.showPreferences()" in cookie_consent, "Cookie settings control must reopen preferences"
