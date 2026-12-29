@@ -332,7 +332,7 @@
    },
    {
     "q": "What temperature should the sausages reach?",
-    "a": "The center of a sausage should reach 160 degrees F, with the bacon crisp at the edges, before the honey glaze is added."
+    "a": "The center of a sausage should reach 160°F, with the bacon crisp at the edges, before the honey glaze is added."
    },
    {
     "q": "Can I use maple syrup instead of honey?",
@@ -344,7 +344,7 @@
    },
    {
     "q": "How should leftovers be stored and reheated?",
-    "a": "Refrigerate cooked leftovers for up to 3 days. Reheat at 375 degrees F for 8 to 10 minutes, until piping hot."
+    "a": "Refrigerate cooked leftovers for up to 3 days. Reheat at 375°F for 8 to 10 minutes, until piping hot."
    }
   ],
   "imageAlt": "Platter of bacon-wrapped cocktail sausages with a glossy honey glaze and black pepper",
@@ -709,7 +709,7 @@
    },
    {
     "q": "How should leftovers be reheated?",
-    "a": "Refrigerate leftovers for up to 3 days. Reheat at 375 degrees F for 6 to 8 minutes to crisp the pastry again."
+    "a": "Refrigerate leftovers for up to 3 days. Reheat at 375°F for 6 to 8 minutes to crisp the pastry again."
    }
   ],
   "imageAlt": "Golden spinach puff pastry pinwheels with green spinach and cream cheese spirals on a serving plate",
@@ -1274,7 +1274,7 @@
    },
    {
     "q": "How do I know the mushrooms are done?",
-    "a": "Bake for 15 to 18 minutes until the caps are tender, the filling is hot through at 165 degrees F, and the crumb topping is golden."
+    "a": "Bake for 15 to 18 minutes until the caps are tender, the filling is hot through at 165°F, and the crumb topping is golden."
    },
    {
     "q": "Can stuffed mushrooms be frozen before baking?",
@@ -1282,7 +1282,7 @@
    },
    {
     "q": "How should leftovers be reheated?",
-    "a": "Refrigerate leftovers for up to 2 days. Reheat at 350 degrees F for 8 to 10 minutes, until piping hot."
+    "a": "Refrigerate leftovers for up to 2 days. Reheat at 350°F for 8 to 10 minutes, until piping hot."
    }
   ],
   "imageAlt": "Baked crab stuffed mushroom caps with golden Parmesan crumbs, parsley, and lemon wedges on a platter",
@@ -1394,11 +1394,11 @@
    },
    {
     "q": "Can I make hot crab dip ahead of time?",
-    "a": "Unbaked dip can be frozen for up to 1 month and thawed before baking. Bake it until the edges bubble and the center reaches 165 degrees F."
+    "a": "Unbaked dip can be frozen for up to 1 month and thawed before baking. Bake it until the edges bubble and the center reaches 165°F."
    },
    {
     "q": "What can I serve with hot crab dip?",
-    "a": "Serve it hot with crostini and sturdy crackers. During a party, keep the dip warm above 140 degrees F."
+    "a": "Serve it hot with crostini and sturdy crackers. During a party, keep the dip warm above 140°F."
    },
    {
     "q": "Can I change the cheese in crab dip?",
@@ -1406,7 +1406,7 @@
    },
    {
     "q": "How do I reheat leftover crab dip?",
-    "a": "Refrigerate leftovers for up to 3 days. Reheat covered at 350 degrees F until the center reaches 165 degrees F."
+    "a": "Refrigerate leftovers for up to 3 days. Reheat covered at 350°F until the center reaches 165°F."
    }
   ],
   "imageAlt": "Hot crab dip baked until golden and bubbling in a dish, served with crostini",
@@ -1524,7 +1524,7 @@
    },
    {
     "q": "What if the snack mix goes stale?",
-    "a": "Refresh it at 300 degrees F for 8 minutes, then let it cool completely again before storing or serving."
+    "a": "Refresh it at 300°F for 8 minutes, then let it cool completely again before storing or serving."
    },
    {
     "q": "When should I check the salt level?",
@@ -1766,7 +1766,7 @@
    },
    {
     "q": "How long do rosemary roasted nuts keep?",
-    "a": "Store them airtight at room temperature for up to 2 weeks, or freeze for up to 3 months. Refresh softened nuts at 325 degrees F for 6 minutes."
+    "a": "Store them airtight at room temperature for up to 2 weeks, or freeze for up to 3 months. Refresh softened nuts at 325°F for 6 minutes."
    }
   ],
   "imageAlt": "Rosemary roasted mixed nuts with cashews, almonds, walnuts and pecans coated in a glossy glaze",
