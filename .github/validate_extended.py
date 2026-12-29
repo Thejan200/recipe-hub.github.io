@@ -257,4 +257,51 @@ for path in root.rglob("*.webp"):
     raw = path.read_bytes()
     assert len(raw) >= 12 and raw[:4] == b"RIFF" and raw[8:12] == b"WEBP", f"Invalid WebP asset: {path.relative_to(root)}"
 
+# Every visible temperature shows both units: main unit outside, exact
+# converted unit in brackets (F = C*9/5+32, C = (F-32)*5/9, nearest whole
+# degree). No single-unit temperatures and no approximate oven-table pairs.
+import math
+
+_deg = r"(?:°|\\u00b0)"
+_temp_range_pair = re.compile(r"(\d+)[–—-](\d+)" + _deg + r"([CF]) \((\d+)[–—-](\d+)" + _deg + r"([CF])\)")
+_temp_pair = re.compile(r"(\d+)" + _deg + r"([CF]) ?\((\d+)" + _deg + r"([CF])\)")
+_temp_single = re.compile(r"(\d+)" + _deg + r"([CF])")
+
+
+def _converted(value, unit):
+    return math.floor(value * 9 / 5 + 32 + 0.5) if unit == "C" else math.floor((value - 32) * 5 / 9 + 0.5)
+
+
+_temp_files = (
+    list(root.glob("data/*.json"))
+    + list(root.rglob("*.html"))
+    + [root / "assets/js/app.js"]
+)
+for _path in _temp_files:
+    _text = _path.read_text(encoding="utf-8", errors="ignore")
+    if "°" not in _text and "\\u00b0" not in _text:
+        continue
+    _spans = []
+    for _m in _temp_range_pair.finditer(_text):
+        _spans.append(_m.span())
+        _a, _b, _u, _c, _d, _bu = int(_m.group(1)), int(_m.group(2)), _m.group(3), int(_m.group(4)), int(_m.group(5)), _m.group(6)
+        assert _u != _bu and _converted(_a, _u) == _c and _converted(_b, _u) == _d, (
+            f"Inexact temperature range pair '{_m.group(0)}' in {_path.relative_to(root)}; "
+            "use the exact formula conversion rounded to the nearest degree"
+        )
+    for _m in _temp_pair.finditer(_text):
+        if any(_s <= _m.start() < _e for _s, _e in _spans):
+            continue
+        _spans.append(_m.span())
+        _a, _u, _b, _bu = int(_m.group(1)), _m.group(2), int(_m.group(3)), _m.group(4)
+        assert _u != _bu and _converted(_a, _u) == _b, (
+            f"Inexact temperature pair '{_m.group(0)}' in {_path.relative_to(root)}; "
+            "use the exact formula conversion rounded to the nearest degree"
+        )
+    for _m in _temp_single.finditer(_text):
+        assert any(_s <= _m.start() < _e for _s, _e in _spans), (
+            f"Single-unit temperature '{_m.group(0)}' in {_path.relative_to(root)}; "
+            "show both units, e.g. 180°C (356°F) or 350°F (177°C)"
+        )
+
 print(f"EXTENDED OK: {len(runtime_published)} runtime-published recipes, complete video coverage, sitemap coverage, BiteSparks brand consistency, American- and British-classics quality gates, cache-version consistency, canonical/navigation checks, inline JavaScript syntax, and image-file integrity PASS.")
