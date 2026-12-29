@@ -40,11 +40,21 @@
     primaryNav.innerHTML='<a href="index.html">Home</a><a href="stories/">Stories</a><a href="recipes.html">All Recipes</a><a href="categories.html" data-nav-categories>Categories</a><a href="category.html?category=Quick%20%26%20Easy">Quick &amp; Easy</a><a href="books.html">Books</a><a href="https://bitesparksblog.com/" target="_blank" rel="noopener">Our Blog</a><details class="nav-dropdown"><summary>Legal &amp; Privacy <span aria-hidden="true">⌄</span></summary><div class="nav-dropdown-menu"><a href="about.html">About</a><a href="whos-thejan-mahakumbura.html">Who’s Thejan Mahakumbura</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="disclaimer.html">Disclaimer</a><a href="cookie-policy.html">Cookie Policy</a><a href="editorial-standards.html">Editorial Standards</a></div></details>';
   }
 
-  function applyChristmasSitewideTheme(){
+  // Christmas decorations expire at 2026-12-29 23:15 Asia/Colombo (UTC+05:30).
+  const christmasExpiry=Date.parse('2026-12-29T23:15:00+05:30');
+  function removeChristmasDecorations(){
+    document.body.classList.remove('christmas-season-active');
+    document.querySelectorAll('.christmas-season-banner,.christmas-season-feature,#christmas-promotion-popup,link[href*="christmas-sitewide.css"],link[href*="christmas-season.css"],link[href*="christmas-popup.css"]').forEach(el=>el.remove());
+  }
+  function christmasDecorationsActive(){
     const now=new Date();
     const today=`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
-    if(today<'2026-11-09'||today>'2026-12-31'){document.querySelectorAll('.christmas-season-banner,.christmas-season-feature').forEach(el=>el.remove());return}
+    return today>='2026-11-09'&&Date.now()<christmasExpiry;
+  }
+  function applyChristmasSitewideTheme(){
+    if(!christmasDecorationsActive()){removeChristmasDecorations();return}
     document.body.classList.add('christmas-season-active');
+    setTimeout(removeChristmasDecorations,Math.max(0,christmasExpiry-Date.now()));
     const style=document.createElement('link');
     style.rel='stylesheet';
     style.href='assets/css/christmas-sitewide.css?v=2';
@@ -70,7 +80,7 @@
   function addChristmasSeasonFeature(){
     const isHome=location.pathname==='/'||location.pathname.endsWith('/index.html');
     const hero=document.querySelector('main>.hero');
-    if(!isHome||!hero||document.querySelector('.christmas-season-feature'))return;
+    if(!christmasDecorationsActive()||!isHome||!hero||document.querySelector('.christmas-season-feature'))return;
     if(!document.querySelector('link[data-christmas-season-style]')){
       const style=document.createElement('link');
       style.rel='stylesheet';
@@ -101,7 +111,7 @@
     const specialDateKey='bs-christmas-popup-v2-special-date';
     let seen='';let specialDate='';
     try{seen=localStorage.getItem(seenKey)||'';specialDate=localStorage.getItem(specialDateKey)||'';}catch{}
-    if(!isHome||today>campaignEnd||(!special&&seen==='2026-season')||(special&&specialDate===today)||document.getElementById('christmas-promotion-popup'))return;
+    if(!christmasDecorationsActive()||!isHome||today>campaignEnd||(!special&&seen==='2026-season')||(special&&specialDate===today)||document.getElementById('christmas-promotion-popup'))return;
     const copy=special||{title:'Make something festive.',body:'Find cozy bakes, holiday desserts, and recipes for your Christmas table.'};
     const markSeen=()=>{try{localStorage.setItem(seenKey,'2026-season');if(special)localStorage.setItem(specialDateKey,today);}catch{}};
     const stylesheet=document.createElement('link');
