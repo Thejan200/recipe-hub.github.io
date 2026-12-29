@@ -94,7 +94,7 @@
    },
    {
     "q": "How long do the livers cook?",
-    "a": "They sear for 2 to 3 minutes per side, until browned outside, tender inside and cooked through to 165°F at the thickest part."
+    "a": "They sear for 2 to 3 minutes per side, until browned outside, tender inside and cooked through to 165°F (74°C) at the thickest part."
    },
    {
     "q": "What can I serve with them?",
@@ -207,7 +207,7 @@
   "author": "Thejan Mahakumbura",
   "intro": "Chicken breasts are seared until deeply golden, then rested while a creamy spinach sauce is built in the same pan. Onion softens in the browned chicken bits, garlic cooks briefly, and chicken stock with heavy cream simmers into a sauce. Parmesan melts in before baby spinach is added a handful at a time so it wilts without overflowing the skillet. Returning the chicken and its resting juices warms everything through. Lemon zest and optional red pepper flakes finish the pan for rice, pasta, or crusty bread. Kale can replace spinach when a longer-cooking green is preferred instead.",
   "whyTitle": "Rest the Chicken, Wilt Spinach Gradually",
-  "whyText": "Moving chicken too soon can prevent a golden crust from forming, and resting it while the sauce cooks helps it stay juicy. The cream sauce should simmer gently because hard boiling can make it split or turn oily. Spinach wilts down far more than it first appears, so adding it in handfuls keeps the pan manageable. The chicken should reach 165°F in the thickest part.",
+  "whyText": "Moving chicken too soon can prevent a golden crust from forming, and resting it while the sauce cooks helps it stay juicy. The cream sauce should simmer gently because hard boiling can make it split or turn oily. Spinach wilts down far more than it first appears, so adding it in handfuls keeps the pan manageable. The chicken should reach 165°F (74°C) in the thickest part.",
   "faqs": [
    {
     "q": "How long does the skillet take?",
@@ -215,11 +215,11 @@
    },
    {
     "q": "What temperature should the chicken reach?",
-    "a": "The thickest part of each breast should reach 165°F."
+    "a": "The thickest part of each breast should reach 165°F (74°C)."
    },
    {
     "q": "Can I use chicken thighs?",
-    "a": "Yes. Cook thighs to 165°F instead of using breasts."
+    "a": "Yes. Cook thighs to 165°F (74°C) instead of using breasts."
    },
    {
     "q": "What greens can replace spinach?",
@@ -334,7 +334,7 @@
   "faqs": [
    {
     "q": "Can I use chicken breast?",
-    "a": "Yes. Simmer until it reaches 165°F."
+    "a": "Yes. Simmer until it reaches 165°F (74°C)."
    },
    {
     "q": "What can replace potatoes?",
@@ -582,7 +582,7 @@
    },
    {
     "q": "What temperature should chipotle honey chicken reach?",
-    "a": "Cook the thighs until deeply browned and 165°F in the thickest part."
+    "a": "Cook the thighs until deeply browned and 165°F (74°C) in the thickest part."
    },
    {
     "q": "How long do leftovers keep?",
@@ -590,7 +590,7 @@
    },
    {
     "q": "Can I use chicken breast?",
-    "a": "Yes. Pound breast evenly and cook it to 165°F, watching closely during the honey glaze stage."
+    "a": "Yes. Pound breast evenly and cook it to 165°F (74°C), watching closely during the honey glaze stage."
    }
   ],
   "imageAlt": "Glazed chipotle honey chicken thighs garnished with cilantro and lime wedges",
@@ -701,7 +701,7 @@
    },
    {
     "q": "Can I use chicken breast?",
-    "a": "Yes. Check that it reaches 165°F before shredding."
+    "a": "Yes. Check that it reaches 165°F (74°C) before shredding."
    },
    {
     "q": "Why rest the dish?",
@@ -812,7 +812,7 @@
   "faqs": [
    {
     "q": "How long does it cook on low or high?",
-    "a": "About 4 1/2 hours on low or 2 1/2 hours on high, until the chicken reaches 165°F."
+    "a": "About 4 1/2 hours on low or 2 1/2 hours on high, until the chicken reaches 165°F (74°C)."
    },
    {
     "q": "What can replace ranch seasoning?",
@@ -1050,7 +1050,7 @@
   "author": "Thejan Mahakumbura",
   "intro": "This soup combines the comfort of a creamy chicken broth with pillowy potato gnocchi and tender vegetables. Onion, carrots, and celery soften first, then garlic and Italian herb seasoning add fragrance before chicken stock goes into the pot. Once the carrots are tender, cream and shredded cooked chicken join the broth. The gnocchi cook quickly at the end and signal they are ready by floating to the surface. Baby spinach and Parmesan are folded in just before serving, with extra Parmesan for each bowl. White beans can add extra body if a heartier bowl is wanted.",
   "whyTitle": "Gentle Heat Keeps Gnocchi Tender",
-  "whyText": "Gnocchi need only 3 to 4 minutes and can break apart if the soup boils hard. Keeping the broth at a gentle simmer after adding cream also protects the texture of the soup. Spinach goes in near the end so it wilts without overcooking or darkening. Shredding the chicken fairly fine helps distribute it through every spoonful, and the chicken should be heated through to 165°F.",
+  "whyText": "Gnocchi need only 3 to 4 minutes and can break apart if the soup boils hard. Keeping the broth at a gentle simmer after adding cream also protects the texture of the soup. Spinach goes in near the end so it wilts without overcooking or darkening. Shredding the chicken fairly fine helps distribute it through every spoonful, and the chicken should be heated through to 165°F (74°C).",
   "faqs": [
    {
     "q": "How many servings does the soup make?",
@@ -1127,7 +1127,7 @@
    "120 ml (1/2 cup) chicken stock"
   ],
   "instructions": [
-   "Heat the oven to 215°C (420°F). Mix the olive oil, rosemary, thyme, garlic, lemon zest, salt and black pepper in a small bowl to make a loose herb paste.",
+   "Heat the oven to 215°C (419°F). Mix the olive oil, rosemary, thyme, garlic, lemon zest, salt and black pepper in a small bowl to make a loose herb paste.",
    "Pat the chicken thighs dry. Gently loosen the skin on each thigh with your fingers and rub the herb mixture over the meat under the skin as well as over the skin itself, so the flavor reaches the chicken and the skin still crisps.",
    "Scatter the onion wedges and lemon slices in a roasting pan. Arrange the thighs skin-side up on top in a single layer, leaving a little space between them, and pour the chicken stock around the onions, not over the skin.",
    "Roast for 35 to 40 minutes until the skin is deep golden and crisp and the thickest part of the chicken, away from the bone, reaches 74°C (165°F).",
@@ -1151,7 +1151,7 @@
   ],
   "storage": [
    "Refrigerate leftovers in a sealed container for up to 3 days.",
-   "Reheat in a hot oven at 200°C (400°F) until piping hot and the skin crisps again.",
+   "Reheat in a hot oven at 200°C (392°F) until piping hot and the skin crisps again.",
    "Freeze cooked thighs for up to 2 months, thawing overnight in the fridge."
   ],
   "nutrition": {
@@ -1175,7 +1175,7 @@
    },
    {
     "q": "How long do the thighs roast?",
-    "a": "Roast at 420°F for 35 to 40 minutes, until the skin is deep golden and crisp and the thickest part, away from bone, reaches 165°F."
+    "a": "Roast at 420°F (216°C) for 35 to 40 minutes, until the skin is deep golden and crisp and the thickest part, away from bone, reaches 165°F (74°C)."
    },
    {
     "q": "Can I use dried herbs?",
@@ -1183,11 +1183,11 @@
    },
    {
     "q": "What else can I roast this way?",
-    "a": "Skin-on chicken drumsticks work with the same paste, roasted until they reach 165°F. Orange can replace the lemon."
+    "a": "Skin-on chicken drumsticks work with the same paste, roasted until they reach 165°F (74°C). Orange can replace the lemon."
    },
    {
     "q": "How should leftovers be stored?",
-    "a": "Refrigerate for up to 3 days and reheat at 400°F until piping hot and the skin crisps again."
+    "a": "Refrigerate for up to 3 days and reheat at 400°F (204°C) until piping hot and the skin crisps again."
    }
   ],
   "imageAlt": "Herb-roasted chicken thighs with crisp skin over roasted onion wedges and lemon slices",
@@ -1244,10 +1244,10 @@
    "1 lemon, halved"
   ],
   "instructions": [
-   "Heat the oven to 220°C (425°F). Pat the chicken very dry inside and out with paper towels; dry skin browns and crisps far better.",
+   "Heat the oven to 220°C (428°F). Pat the chicken very dry inside and out with paper towels; dry skin browns and crisps far better.",
    "Mix the smoked paprika, garlic powder, onion powder, dried thyme, salt, brown sugar and black pepper. Rub the chicken all over with the olive oil, then massage the seasoning over every surface, including under the skin over the breast if you can loosen it gently.",
    "Place the onion quarters and lemon halves inside the cavity. Tie the legs together with kitchen string and tuck the wing tips under the bird so it roasts evenly.",
-   "Set the chicken breast-side up on a rack in a roasting pan. Roast for 25 minutes at the high heat to start the skin bronzing, then reduce the oven to 190°C (375°F).",
+   "Set the chicken breast-side up on a rack in a roasting pan. Roast for 25 minutes at the high heat to start the skin bronzing, then reduce the oven to 190°C (374°F).",
    "Roast for 45 to 55 minutes more, basting once with the pan juices, until the thickest part of the thigh reaches 74°C (165°F) and the juices run clear.",
    "Rest the chicken, loosely covered, for 15 minutes before carving so the juices redistribute. Serve with the pan juices and your favorite sides."
   ],
@@ -1268,7 +1268,7 @@
   ],
   "storage": [
    "Refrigerate leftover chicken in a sealed container for up to 3 days.",
-   "Reheat portions covered at 170°C (340°F) until piping hot throughout.",
+   "Reheat portions covered at 170°C (338°F) until piping hot throughout.",
    "Freeze carved meat for up to 3 months; save the carcass for broth."
   ],
   "nutrition": {
@@ -1284,11 +1284,11 @@
   "author": "Thejan Mahakumbura",
   "intro": "Rotisserie-style chicken brings the bronzed skin and savory seasoning of a store bird to a home oven. A whole chicken is patted very dry, rubbed with olive oil, then coated with smoked paprika, garlic and onion powders, thyme, salt, brown sugar and black pepper. Onion and lemon go inside the cavity, the legs are tied, and the bird roasts on a rack. A hot start begins the browning before the temperature drops to finish cooking. Rest it loosely covered before carving and serve with pan juices; it serves six.",
   "whyTitle": "Why the skin bronzes",
-  "whyText": "Dry skin browns and crisps far better than wet skin, so patting the chicken dry inside and out is not a throwaway step. The first 25 minutes at 425°F start the color, then 375°F finishes the meat more gently. A rack lifts the bird for even roasting, and resting for fifteen minutes lets juices redistribute before carving instead of running onto the board.",
+  "whyText": "Dry skin browns and crisps far better than wet skin, so patting the chicken dry inside and out is not a throwaway step. The first 25 minutes at 425°F (218°C) start the color, then 375°F (191°C) finishes the meat more gently. A rack lifts the bird for even roasting, and resting for fifteen minutes lets juices redistribute before carving instead of running onto the board.",
   "faqs": [
    {
     "q": "How do I know the chicken is done?",
-    "a": "The thickest part of the thigh should reach 165°F and juices should run clear; avoid touching bone with the thermometer."
+    "a": "The thickest part of the thigh should reach 165°F (74°C) and juices should run clear; avoid touching bone with the thermometer."
    },
    {
     "q": "Can I make the rub milder?",
@@ -1495,7 +1495,7 @@
   "author": "Thejan Mahakumbura",
   "intro": "This recipe uses one herby slow-cooker base to create ten different chicken dinners. Boneless, skinless thighs cook over onion and garlic with chicken stock, smoked paprika, thyme, salt, and pepper until tender enough to shred. The shredded chicken stays in its cooking liquid, then one finish is stirred through, such as honey garlic, barbecue, salsa verde, buffalo, teriyaki, Tuscan cream, chipotle lime, or curry. A final 15 minutes on high brings everything together before serving over rice, mashed potatoes, noodles, or rolls. Frozen base portions make later finishes especially convenient for busy evenings ahead.",
   "whyTitle": "One Base, Ten Finishes",
-  "whyText": "Chicken thighs shred well and stay juicy through long cooking, while breast needs earlier checking so it does not dry out. Keeping some cooking liquid helps the shredded meat stay moist, but ladling off a little before a creamy finish keeps the sauce rich. Creamy ingredients belong at the end rather than the start of the long cook. The chicken should reach 165°F and pull apart easily.",
+  "whyText": "Chicken thighs shred well and stay juicy through long cooking, while breast needs earlier checking so it does not dry out. Keeping some cooking liquid helps the shredded meat stay moist, but ladling off a little before a creamy finish keeps the sauce rich. Creamy ingredients belong at the end rather than the start of the long cook. The chicken should reach 165°F (74°C) and pull apart easily.",
   "faqs": [
    {
     "q": "How many servings does the base make?",
@@ -1503,7 +1503,7 @@
    },
    {
     "q": "How long does the chicken cook?",
-    "a": "Cook on low for about 4 1/2 hours or on high for about 2 1/2 hours, until tender and 165°F."
+    "a": "Cook on low for about 4 1/2 hours or on high for about 2 1/2 hours, until tender and 165°F (74°C)."
    },
    {
     "q": "What are the ten finishes?",
@@ -1575,7 +1575,7 @@
   "instructions": [
    "Set up three shallow bowls: flour in the first, beaten eggs in the second, and panko mixed with the smoked paprika, garlic powder, salt and black pepper in the third.",
    "Coat each tenderloin in flour, shaking off the excess, then dip in egg and let the extra drip away. Press firmly into the seasoned panko on all sides so the crust sticks.",
-   "Preheat the air fryer to 200°C (400°F) for a few minutes and spray the basket lightly with oil.",
+   "Preheat the air fryer to 200°C (392°F) for a few minutes and spray the basket lightly with oil.",
    "Arrange the tenders in a single layer with space between them, working in batches if needed. Spray the tops lightly with oil.",
    "Air fry for 7 minutes, then flip each tender, spray again and cook for 5 to 7 minutes more until deep golden, crisp and cooked through to 74°C (165°F) at the thickest part.",
    "Rest the tenders on a rack for 3 minutes so the crust stays crisp. Serve hot with honey mustard, barbecue sauce or your favorite dip."
@@ -1597,7 +1597,7 @@
   ],
   "storage": [
    "Refrigerate leftovers in a sealed container for up to 3 days.",
-   "Reheat in the air fryer at 190°C (375°F) for 4 to 5 minutes until crisp and hot.",
+   "Reheat in the air fryer at 190°C (374°F) for 4 to 5 minutes until crisp and hot.",
    "Freeze cooked tenders for up to 2 months and reheat from frozen."
   ],
   "nutrition": {
@@ -1611,13 +1611,13 @@
   },
   "datePublished": "2026-12-18",
   "author": "Thejan Mahakumbura",
-  "intro": "These air fryer chicken tenders are built for dipping: tenderloins get a three-bowl coating of flour, beaten egg, and panko seasoned with smoked paprika and garlic powder, then cook at 400°F with only a light spray of oil. Prep takes 15 minutes and cooking about 14 minutes, for 29 minutes total and 4 servings. Pressing the panko on firmly and leaving space between pieces lets hot air reach every side, while flipping halfway and resting the tenders on a rack for 3 minutes keeps the crust crisp instead of steaming soft on a plate.",
+  "intro": "These air fryer chicken tenders are built for dipping: tenderloins get a three-bowl coating of flour, beaten egg, and panko seasoned with smoked paprika and garlic powder, then cook at 400°F (204°C) with only a light spray of oil. Prep takes 15 minutes and cooking about 14 minutes, for 29 minutes total and 4 servings. Pressing the panko on firmly and leaving space between pieces lets hot air reach every side, while flipping halfway and resting the tenders on a rack for 3 minutes keeps the crust crisp instead of steaming soft on a plate.",
   "whyTitle": "Why the panko crust stays crisp",
   "whyText": "Panko's coarse flakes create a craggy coating with more surface area than fine breadcrumbs, so the tenders brown and crunch without deep frying. The flour layer helps the egg grip the chicken, and the egg in turn holds the seasoned panko in place. A light oil spray encourages even browning, spacing prevents steaming, and the short rack rest lets excess moisture escape rather than softening the underside before serving.",
   "faqs": [
    {
     "q": "How do I know air fryer chicken tenders are done?",
-    "a": "Cook until the crust is deep golden and the thickest part of a tender reads 165°F (74°C) on an instant-read thermometer. That is about 7 minutes before flipping, then 5 to 7 minutes more at 400°F."
+    "a": "Cook until the crust is deep golden and the thickest part of a tender reads 165°F (74°C) on an instant-read thermometer. That is about 7 minutes before flipping, then 5 to 7 minutes more at 400°F (204°C)."
    },
    {
     "q": "Can I use chicken breast instead of tenderloins?",
@@ -1629,7 +1629,7 @@
    },
    {
     "q": "How should I store and reheat leftover tenders?",
-    "a": "Refrigerate leftovers in a sealed container for up to 3 days. Reheat in the air fryer at 375°F (190°C) for 4 to 5 minutes until crisp, steaming hot, and back to a safe serving temperature."
+    "a": "Refrigerate leftovers in a sealed container for up to 3 days. Reheat in the air fryer at 375°F (191°C) for 4 to 5 minutes until crisp, steaming hot, and back to a safe serving temperature."
    },
    {
     "q": "Can I freeze cooked chicken tenders?",
@@ -1695,7 +1695,7 @@
    "1/2 teaspoon black pepper"
   ],
   "instructions": [
-   "Heat the oven to 200°C (400°F). Melt the butter in a large pot over medium heat and cook the onion, carrots and celery for about 7 minutes until softened. Add the garlic and cook for 30 seconds.",
+   "Heat the oven to 200°C (392°F). Melt the butter in a large pot over medium heat and cook the onion, carrots and celery for about 7 minutes until softened. Add the garlic and cook for 30 seconds.",
    "Stir in the all-purpose flour and cook for 1 minute, stirring constantly, so the sauce will thicken without a raw flour taste.",
    "Gradually whisk in the chicken stock and cream, a little at a time at first, to keep the sauce smooth. Simmer for about 4 minutes until thickened enough to coat a spoon.",
    "Stir in the cooked chicken, peas, thyme, half the salt and the black pepper. Simmer until the chicken is heated through to 74°C (165°F), then pour the hot stew into a baking dish and keep it hot.",
@@ -1719,7 +1719,7 @@
   ],
   "storage": [
    "Refrigerate leftovers in a sealed container for up to 3 days.",
-   "Reheat covered at 180°C (350°F) until piping hot throughout.",
+   "Reheat covered at 180°C (356°F) until piping hot throughout.",
    "Freeze the stew without biscuits for up to 3 months."
   ],
   "nutrition": {
@@ -1747,7 +1747,7 @@
    },
    {
     "q": "How long does chicken and biscuits bake?",
-    "a": "Bake 18 to 22 minutes at 200°C (400°F), until the biscuits are golden and cooked through and the stew bubbles at the edges. Rest 5 minutes before serving."
+    "a": "Bake 18 to 22 minutes at 200°C (392°F), until the biscuits are golden and cooked through and the stew bubbles at the edges. Rest 5 minutes before serving."
    },
    {
     "q": "Can I use leftover or rotisserie chicken?",
@@ -1755,7 +1755,7 @@
    },
    {
     "q": "How should leftovers be stored?",
-    "a": "Refrigerate leftovers in a sealed container for up to 3 days and reheat covered at 180°C (350°F) until piping hot. Freeze the stew without biscuits for up to 3 months."
+    "a": "Refrigerate leftovers in a sealed container for up to 3 days and reheat covered at 180°C (356°F) until piping hot. Freeze the stew without biscuits for up to 3 months."
    }
   ],
   "imageAlt": "Chicken and biscuits with golden buttermilk biscuits over creamy chicken and vegetable stew",
@@ -1815,7 +1815,7 @@
    "2 tablespoons chopped fresh parsley"
   ],
   "instructions": [
-   "Heat the oven to 190°C (375°F). Cook the rice in salted boiling water until just tender, then drain well. It will finish absorbing sauce in the oven, so do not cook it completely soft.",
+   "Heat the oven to 190°C (374°F). Cook the rice in salted boiling water until just tender, then drain well. It will finish absorbing sauce in the oven, so do not cook it completely soft.",
    "Blanch the broccoli florets in boiling water for 2 minutes, then drain and let the steam escape so they do not water down the casserole.",
    "Melt the butter in a large pan over medium heat. Cook the onion for about 5 minutes until soft, then add the garlic and flour and cook for 1 minute, stirring constantly.",
    "Gradually whisk in the chicken stock and cream. Simmer for about 4 minutes, stirring, until the sauce thickens enough to coat a spoon. Season with the smoked paprika, salt and black pepper.",
@@ -1839,7 +1839,7 @@
   ],
   "storage": [
    "Refrigerate leftovers in a sealed container for up to 3 days.",
-   "Reheat covered at 180°C (350°F) until piping hot throughout.",
+   "Reheat covered at 180°C (356°F) until piping hot throughout.",
    "Freeze portions for up to 2 months; thaw overnight before reheating."
   ],
   "nutrition": {
@@ -1867,7 +1867,7 @@
    },
    {
     "q": "How long does the casserole bake?",
-    "a": "Bake at 375°F for 22 to 25 minutes, until bubbling, golden on top and 165°F in the center."
+    "a": "Bake at 375°F (191°C) for 22 to 25 minutes, until bubbling, golden on top and 165°F (74°C) in the center."
    },
    {
     "q": "What can replace broccoli or cheddar?",
@@ -1933,7 +1933,7 @@
    "Fine salt, to finish"
   ],
   "instructions": [
-   "Heat the oven to 220°C (425°F). Spread the chicken bones in a roasting pan and roast for about 30 minutes until deeply browned. This roasting step gives the broth its golden color and extra flavor.",
+   "Heat the oven to 220°C (428°F). Spread the chicken bones in a roasting pan and roast for about 30 minutes until deeply browned. This roasting step gives the broth its golden color and extra flavor.",
    "Tip the roasted bones and any browned juices into a large pot. Add the onions, carrots, celery, garlic, vinegar, bay leaves, parsley, thyme and peppercorns, then cover with the cold water and rest for 20 minutes.",
    "Bring the pot slowly to the barest simmer over medium-low heat. Skim off any foam that rises to the surface for a clearer broth.",
    "Reduce the heat to the lowest setting and simmer very gently for 6 to 8 hours, topping up with water as needed to keep the bones covered. Do not let it boil hard, which makes the broth cloudy and greasy.",
