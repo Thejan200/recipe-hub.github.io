@@ -174,7 +174,7 @@
       "Comfort Food"
     ],
     "country": "USA",
-    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Potato%20soup%2C%20Aachen.jpg",
+    "image": "assets/images/recipes/potato-soup.webp",
     "description": "Thick loaded potato soup with tender russets, smoky bacon, cheddar, and a creamy broth that stays hearty rather than gluey.",
     "prepTime": "PT20M",
     "cookTime": "PT40M",
@@ -418,7 +418,7 @@
       "Chicken"
     ],
     "country": "USA",
-    "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Sopa%20de%20tortilla%2C%20Mazatl%C3%A1n%2C%2015%20de%20noviembre%20de%202022.jpg",
+    "image": "assets/images/recipes/chicken-tortilla-soup.webp",
     "description": "A zesty chicken tortilla soup with tomatoes, black beans, corn, smoky spices, and crisp tortilla strips for topping.",
     "prepTime": "PT20M",
     "cookTime": "PT35M",

@@ -385,7 +385,7 @@
    "new years eve appetizer",
    "garlic tomato toast"
   ],
-  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/FreshMozzarellaBruschetta.jpg",
+  "image": "assets/images/recipes/tomato-bruschetta.webp",
   "description": "Tomato bruschetta with garlic-rubbed baguette, ripe tomatoes, basil and balsamic, assembled at the last minute. 28 minutes, serves 6 people.",
   "prepTime": "PT20M",
   "cookTime": "PT8M",
@@ -499,7 +499,7 @@
    "new years eve appetizer",
    "make ahead party food"
   ],
-  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Quiche%20lorraine%2004.jpg",
+  "image": "assets/images/recipes/mini-quiches.webp",
   "description": "Mini quiches with spinach, sweet pepper and Gruyère in golden pastry cases, baked until just set. Ready in 52 minutes, 12 quiches for 8 servings.",
   "prepTime": "PT30M",
   "cookTime": "PT22M",
@@ -617,7 +617,7 @@
    "party finger food",
    "almond stuffed dates"
   ],
-  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Grilled%20dates%2C%20wrapped%20in%20prosciutto%2C%20stuffed%20with%20blue%20cheese%20-%20San%20Francisco%2C%20CA.jpg",
+  "image": "assets/images/recipes/bacon-wrapped-dates.webp",
   "description": "Sweet Medjool dates stuffed with almonds, wrapped in streaky bacon, and roasted until the bacon crisps and the edges caramelise.",
   "prepTime": "PT20M",
   "cookTime": "PT18M",
@@ -772,7 +772,7 @@
    "sparkling fruit punch",
    "easy party drink"
   ],
-  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Fruit%20drink.jpg",
+  "image": "assets/images/recipes/sparkling-party-punch.webp",
   "description": "A bright, fizzy non-alcoholic punch with cranberry, orange, and pineapple, poured over ice so everyone can raise a glass at midnight.",
   "prepTime": "PT10M",
   "cookTime": "PT0M",

@@ -1072,7 +1072,7 @@
    "title": "Spaghetti Carbonara: A Roman Classic Story",
    "description": "Silky Roman spaghetti carbonara with crisp guanciale, Pecorino Romano, egg yolks and cracked black pepper, with no cream.",
    "recipeId": "spaghetti-carbonara",
-   "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Spaghetti%20alla%20Carbonara.jpg",
+   "poster": "assets/images/recipes/spaghetti-carbonara.webp",
    "slides": [
     {
      "eyebrow": "ITALIAN CLASSICS",
@@ -1272,7 +1272,7 @@
    "title": "Tomato Bruschetta: A Party Story",
    "description": "Crisp garlic-rubbed toast piled with juicy tomatoes, basil and olive oil, assembled at the last minute.",
    "recipeId": "tomato-bruschetta",
-   "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/FreshMozzarellaBruschetta.jpg",
+   "poster": "assets/images/recipes/tomato-bruschetta.webp",
    "slides": [
     {
      "eyebrow": "NEW YEAR PARTY FOOD",
@@ -1312,7 +1312,7 @@
    "title": "Mini Quiches: A Party Story",
    "description": "Little pastry cases filled with soft egg custard, cheese, spinach and sweet peppers, baked until just set.",
    "recipeId": "mini-quiches",
-   "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Quiche%20lorraine%2004.jpg",
+   "poster": "assets/images/recipes/mini-quiches.webp",
    "slides": [
     {
      "eyebrow": "NEW YEAR PARTY FOOD",
@@ -1352,7 +1352,7 @@
    "title": "Bacon Wrapped Dates: A Party Story",
    "description": "Sweet Medjool dates stuffed with almonds, wrapped in streaky bacon and roasted until crisp and caramelised.",
    "recipeId": "bacon-wrapped-dates",
-   "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Grilled%20dates%2C%20wrapped%20in%20prosciutto%2C%20stuffed%20with%20blue%20cheese%20-%20San%20Francisco%2C%20CA.jpg",
+   "poster": "assets/images/recipes/bacon-wrapped-dates.webp",
    "slides": [
     {
      "eyebrow": "NEW YEAR PARTY FOOD",
@@ -1432,7 +1432,7 @@
    "title": "Sparkling Party Punch: A Party Story",
    "description": "A bright, fizzy non-alcoholic punch with cranberry, orange and pineapple, poured over ice.",
    "recipeId": "sparkling-party-punch",
-   "poster": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Fruit%20drink.jpg",
+   "poster": "assets/images/recipes/sparkling-party-punch.webp",
    "slides": [
     {
      "eyebrow": "NEW YEAR PARTY DRINK",
