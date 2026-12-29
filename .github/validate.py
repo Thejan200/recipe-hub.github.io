@@ -49,14 +49,14 @@ for path in all_recipe_files:
 
 # These are the same intentional image overrides used by the runtime batch loader.
 effective_image_overrides = {
-    "easy-lasagna": "https://images.unsplash.com/photo-1709429790175-b02bb1b19207?auto=format&fit=crop&w=1200&q=82",
+    "easy-lasagna": "assets/images/recipes/easy-lasagna.webp",
     "spaghetti-and-meatballs": "assets/images/recipes/classic-spaghetti-and-meatballs.webp",
     "awesome-slow-cooker-pot-roast": "assets/images/recipes/classic-slow-cooker-pot-roast.webp",
     "classic-chicken-pot-pie": "assets/images/recipes/classic-chicken-pot-pie.webp",
-    "beef-enchiladas": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Gfp-enchiladas.jpg",
+    "beef-enchiladas": "assets/images/recipes/beef-enchiladas.webp",
     "breakfast-casserole": "assets/images/recipes/breakfast-casserole.webp",
     "sausage-breakfast-casserole": "assets/images/recipes/sausage-breakfast-casserole.webp",
-    "breakfast-tacos": "https://images.unsplash.com/photo-1632370339733-759652742546?auto=format&fit=crop&fm=webp&w=1200&q=78"
+    "breakfast-tacos": "assets/images/recipes/breakfast-tacos-generated-v2.webp"
 }
 
 catalog_ids = set(); catalog_slugs = set(); catalog_titles = set(); catalog_images = set()
