@@ -141,7 +141,7 @@
    "chicken noodle soup recipe",
    "healthy chicken soup"
   ],
-  "image": "assets/images/recipes/slow-cooker-chicken-soup-generated.svg",
+  "image": "assets/images/recipes/slow-cooker-chicken-soup.webp",
   "description": "Hands-off slow cooker chicken soup with shredded thighs, carrots, celery, peas and egg noodles. Six hours on low, finished with lemon, serves 6.",
   "prepTime": "PT15M",
   "cookTime": "PT6H20M",
@@ -1426,7 +1426,7 @@
    "roasted chicken dinner",
    "minimal washing up dinner"
   ],
-  "image": "assets/images/recipes/sheet-pan-chicken-and-potatoes-generated.svg",
+  "image": "assets/images/recipes/sheet-pan-chicken-and-potatoes.webp",
   "description": "Make sheet pan chicken and potatoes for 4 in 57 minutes, with smoked paprika, thyme, red onion, lemon, and crisp baby potato edges for an easy family dinner.",
   "prepTime": "PT15M",
   "cookTime": "PT42M",
@@ -1991,7 +1991,7 @@
    "easy chicken sandwiches",
    "crowd feeding recipe"
   ],
-  "image": "assets/images/recipes/pulled-chicken-sandwiches-generated.svg",
+  "image": "assets/images/recipes/pulled-chicken-sandwiches.webp",
   "description": "Make pulled chicken sandwiches with smoky barbecue sauce, coleslaw, and pickles in toasted brioche buns. Ready in 47 minutes, the recipe serves 6 people.",
   "prepTime": "PT12M",
   "cookTime": "PT35M",

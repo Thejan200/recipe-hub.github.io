@@ -1592,7 +1592,7 @@
    "title": "Savory Ground Chicken Skillet: A BiteSparks Recipe Story",
    "description": "A fast, flexible ground chicken dinner with garlic, ginger and crunchy vegetables, ready to spoon into lettuce cups, rice bowls or warm flatbreads.",
    "recipeId": "savory-ground-chicken-skillet",
-   "poster": "assets/images/recipes/savory-ground-chicken-skillet-generated.svg",
+   "poster": "assets/images/recipes/savory-ground-chicken-skillet.webp",
    "slides": [
     {
      "eyebrow": "ONE PAN, BIG FLAVOUR",
@@ -2152,7 +2152,7 @@
    "title": "Secret Chicken Sandwich Sauce: A BiteSparks Recipe Story",
    "description": "A tangy, smoky, honey-kissed sauce for crispy chicken sandwiches, with a simple crunchy chicken fillet to carry it.",
    "recipeId": "secret-chicken-sandwich-sauce",
-   "poster": "assets/images/recipes/secret-chicken-sandwich-sauce-generated.svg",
+   "poster": "assets/images/recipes/secret-chicken-sandwich-sauce.webp",
    "slides": [
     {
      "eyebrow": "THE SECRET IS THE SAUCE",
@@ -2272,7 +2272,7 @@
    "title": "Slow Cooker Chicken Soup: A Step-by-Step Story",
    "description": "A hands-off slow cooker chicken soup with carrots, celery, peas and egg noodles, finished with lemon and parsley so it tastes fresh, not flat.",
    "recipeId": "slow-cooker-chicken-soup",
-   "poster": "assets/images/recipes/slow-cooker-chicken-soup-generated.svg",
+   "poster": "assets/images/recipes/slow-cooker-chicken-soup.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPE",
@@ -2712,7 +2712,7 @@
    "title": "Sheet Pan Chicken and Potatoes: A Step-by-Step Story",
    "description": "Chicken thighs and baby potatoes roasted on one tray with smoked paprika, thyme, red onion and lemon, served straight from the pan.",
    "recipeId": "sheet-pan-chicken-and-potatoes",
-   "poster": "assets/images/recipes/sheet-pan-chicken-and-potatoes-generated.svg",
+   "poster": "assets/images/recipes/sheet-pan-chicken-and-potatoes.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPE",
@@ -2912,7 +2912,7 @@
    "title": "Pulled Chicken Sandwiches: A Step-by-Step Story",
    "description": "Chicken thighs simmered in smoky barbecue sauce until they pull apart, shredded back into the sauce and piled into brioche buns with slaw and pickles.",
    "recipeId": "pulled-chicken-sandwiches",
-   "poster": "assets/images/recipes/pulled-chicken-sandwiches-generated.svg",
+   "poster": "assets/images/recipes/pulled-chicken-sandwiches.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPE",
@@ -3032,7 +3032,7 @@
    "title": "Savory Chicken Livers with Onions: A Chicken Recipe Story",
    "description": "Rich, deeply savoury chicken livers seared fast with sweet golden onions, garlic, smoked paprika and a splash of balsamic vinegar. Serve them on toast or over creamy mashed potato.",
    "recipeId": "savory-chicken-livers-with-onions",
-   "poster": "assets/images/recipes/savory-chicken-livers-with-onions-generated.svg",
+   "poster": "assets/images/recipes/savory-chicken-livers-with-onions.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN DINNER",
@@ -3382,7 +3382,7 @@
    "title": "Rotisserie-Style Chicken: A Chicken Recipe Story",
    "description": "All the savoury, bronzed flavour of a rotisserie bird from a home oven, with a paprika-herb rub and a hot start for crisp skin. Rest it well and carve at the table.",
    "recipeId": "rotisserie-style-chicken",
-   "poster": "assets/images/recipes/rotisserie-style-chicken-generated.svg",
+   "poster": "assets/images/recipes/rotisserie-style-chicken.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN DINNER",
@@ -3417,7 +3417,7 @@
    "title": "Simple Chicken Alfredo: A Chicken Recipe Story",
    "description": "A true, simple Alfredo of butter, cream, Parmesan and garlic, tossed with golden chicken and fettuccine. Rich, silky and ready fast, with no flour or shortcuts in the sauce.",
    "recipeId": "simple-chicken-alfredo",
-   "poster": "assets/images/recipes/simple-chicken-alfredo-generated.svg",
+   "poster": "assets/images/recipes/simple-chicken-alfredo.webp",
    "slides": [
     {
      "eyebrow": "PASTA DINNER",
@@ -4017,7 +4017,7 @@
    "title": "Rotisserie Chicken Salad: A Chicken Recipe Story",
    "description": "Shredded rotisserie chicken folded into a creamy dressing with grapes, celery and toasted pecans, for sandwiches or over greens.",
    "recipeId": "rotisserie-chicken-salad",
-   "poster": "assets/images/recipes/rotisserie-chicken-salad-generated.svg",
+   "poster": "assets/images/recipes/rotisserie-chicken-salad.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPES",
@@ -4057,7 +4057,7 @@
    "title": "Sheet Pan Chicken Fajitas: A Chicken Recipe Story",
    "description": "Smoky chicken strips roasted with sweet peppers and onion on one tray, ready to wrap in warm tortillas with lime and coriander.",
    "recipeId": "sheet-pan-chicken-fajitas",
-   "poster": "assets/images/recipes/sheet-pan-chicken-fajitas-generated.svg",
+   "poster": "assets/images/recipes/sheet-pan-chicken-fajitas.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPES",
@@ -4297,7 +4297,7 @@
    "title": "Smoky Glazed Chicken Thighs: A Chicken Recipe Story",
    "description": "Boneless chicken thighs seared until deeply browned, then finished in a smoky honey, soy and chipotle glaze.",
    "recipeId": "smoky-glazed-chicken-thighs",
-   "poster": "assets/images/recipes/smoky-glazed-chicken-thighs-generated.svg",
+   "poster": "assets/images/recipes/smoky-glazed-chicken-thighs.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPES",
@@ -4377,7 +4377,7 @@
    "title": "Slow Cooker Chicken and Dressing: A Chicken Recipe Story",
    "description": "Southern-style chicken thighs slow-cooked over herbed cornbread dressing that soaks up the savoury cooking juices.",
    "recipeId": "slow-cooker-chicken-and-dressing",
-   "poster": "assets/images/recipes/slow-cooker-chicken-and-dressing-generated.svg",
+   "poster": "assets/images/recipes/slow-cooker-chicken-and-dressing.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPES",
@@ -4497,7 +4497,7 @@
    "title": "Savory Chicken Gizzards: A BiteSparks Story",
    "description": "Chicken gizzards braised low and slow with onions, red pepper and tomatoes until tender, in a rich savoury sauce made for crusty bread.",
    "recipeId": "savory-chicken-gizzards",
-   "poster": "assets/images/recipes/savory-chicken-gizzards-generated.svg",
+   "poster": "assets/images/recipes/savory-chicken-gizzards.webp",
    "slides": [
     {
      "eyebrow": "SAVORY CHICKEN GIZZARDS",
@@ -4897,7 +4897,7 @@
    "title": "Poppy Seed Chicken Casserole: A BiteSparks Story",
    "description": "Creamy chicken in a sour cream sauce under a buttery poppy-seed cracker crumb, baked until bubbling at the edges and golden on top.",
    "recipeId": "poppy-seed-chicken-casserole",
-   "poster": "assets/images/recipes/poppy-seed-chicken-casserole-generated.svg",
+   "poster": "assets/images/recipes/poppy-seed-chicken-casserole.webp",
    "slides": [
     {
      "eyebrow": "POPPY SEED CHICKEN CASSEROLE",
@@ -4937,7 +4937,7 @@
    "title": "Slow Cooker Creamy Ranch Chicken: A BiteSparks Story",
    "description": "Slow cooker ranch chicken with cream cheese, bacon and cheddar, shredded straight in the pot for rice, potatoes or warm rolls.",
    "recipeId": "slow-cooker-creamy-ranch-chicken",
-   "poster": "assets/images/recipes/slow-cooker-creamy-ranch-chicken-generated.svg",
+   "poster": "assets/images/recipes/slow-cooker-creamy-ranch-chicken.webp",
    "slides": [
     {
      "eyebrow": "SLOW COOKER CREAMY RANCH CHICKEN",
@@ -5817,7 +5817,7 @@
    "title": "Rosemary Roasted Mixed Nuts: A BiteSparks Recipe Story",
    "description": "Mixed nuts roasted with rosemary, maple, brown sugar and a little cayenne for a warm, salty-sweet Christmas nibble.",
    "recipeId": "rosemary-roasted-mixed-nuts",
-   "poster": "assets/images/recipes/rosemary-roasted-mixed-nuts-generated.svg",
+   "poster": "assets/images/recipes/rosemary-roasted-mixed-nuts.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS APPETIZER",
@@ -6177,7 +6177,7 @@
    "title": "Roast Goose with Apples: A BiteSparks Recipe Story",
    "description": "Rich, dark goose roasted slowly so the fat renders away and the skin crisps, with apples and onion in the cavity and roasted apple wedges around it.",
    "recipeId": "roast-goose-with-apples",
-   "poster": "assets/images/recipes/roast-goose-with-apples-generated.svg",
+   "poster": "assets/images/recipes/roast-goose-with-apples.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS MAIN",
@@ -6297,7 +6297,7 @@
    "title": "Slow Cooker Christmas Ham: A BiteSparks Recipe Story",
    "description": "A spiral ham warmed slowly in a honey, brown sugar and mustard glaze, freeing the oven for everything else and staying spoon-tender and juicy.",
    "recipeId": "slow-cooker-christmas-ham",
-   "poster": "assets/images/recipes/slow-cooker-christmas-ham-generated.svg",
+   "poster": "assets/images/recipes/slow-cooker-christmas-ham.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS MAIN",
@@ -6457,7 +6457,7 @@
    "title": "Salmon en Croute: A BiteSparks Recipe Story",
    "description": "A skinless side of salmon topped with softened leeks and garlic-herb cheese, wrapped in golden puff pastry for an easy Christmas centrepiece that slices beautifully.",
    "recipeId": "salmon-en-croute",
-   "poster": "assets/images/recipes/salmon-en-croute-generated.svg",
+   "poster": "assets/images/recipes/salmon-en-croute.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS MAIN",
@@ -6737,7 +6737,7 @@
    "title": "Roast Turkey Breast: A BiteSparks Recipe Story",
    "description": "A bone-in turkey breast rubbed with garlic, herbs and paprika and roasted until the skin is crisp and the slices are juicy: Christmas for a smaller table.",
    "recipeId": "roast-turkey-breast",
-   "poster": "assets/images/recipes/roast-turkey-breast-generated.svg",
+   "poster": "assets/images/recipes/roast-turkey-breast.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS MAIN",
@@ -6937,7 +6937,7 @@
    "title": "Scalloped Potatoes: A BiteSparks Recipe Story",
    "description": "Thinly sliced russet potatoes layered with onion, Parmesan and fresh dill, baked in cream until golden and bubbling.",
    "recipeId": "scalloped-potatoes",
-   "poster": "assets/images/recipes/scalloped-potatoes-generated.svg",
+   "poster": "assets/images/recipes/scalloped-potatoes.webp",
    "slides": [
     {
      "eyebrow": "CREAMY LAYERS",
@@ -6977,7 +6977,7 @@
    "title": "Potato Gratin Dauphinoise: A BiteSparks Recipe Story",
    "description": "The classic French gratin: fine potato slices slowly baked in garlic cream with thyme and nutmeg until meltingly tender.",
    "recipeId": "potato-gratin-dauphinoise",
-   "poster": "assets/images/recipes/potato-gratin-dauphinoise-generated.svg",
+   "poster": "assets/images/recipes/potato-gratin-dauphinoise.webp",
    "slides": [
     {
      "eyebrow": "THE FRENCH CLASSIC",
@@ -7337,7 +7337,7 @@
    "title": "Sausage and Sage Stuffing: A BiteSparks Recipe Story",
    "description": "Savoury sausage meat folded through herbed bread cubes with onion and celery, baked until golden and crisp-edged.",
    "recipeId": "sausage-and-sage-stuffing",
-   "poster": "assets/images/recipes/sausage-and-sage-stuffing-generated.svg",
+   "poster": "assets/images/recipes/sausage-and-sage-stuffing.webp",
    "slides": [
     {
      "eyebrow": "SAVOURY AND GOLDEN",
@@ -7497,7 +7497,7 @@
    "title": "Roasted Root Vegetables: A BiteSparks Recipe Story",
    "description": "Carrots, parsnips, sweet potato and red onion roasted with garlic and herbs until caramelised and tender.",
    "recipeId": "roasted-root-vegetables",
-   "poster": "assets/images/recipes/roasted-root-vegetables-generated.svg",
+   "poster": "assets/images/recipes/roasted-root-vegetables.webp",
    "slides": [
     {
      "eyebrow": "CARAMELISED EDGES",
@@ -9337,7 +9337,7 @@
    "title": "Raspberry Almond Thumbprint Cookies: A Christmas Recipe Story",
    "description": "A quick visual guide to making Raspberry Almond Thumbprint Cookies for Christmas.",
    "recipeId": "raspberry-almond-thumbprint-cookies",
-   "poster": "assets/images/recipes/raspberry-almond-thumbprint-cookies-generated.svg",
+   "poster": "assets/images/recipes/raspberry-almond-thumbprint-cookies.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",

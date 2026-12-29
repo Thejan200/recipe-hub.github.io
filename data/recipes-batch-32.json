@@ -960,7 +960,7 @@
    "meal prep chicken salad",
    "best homemade chicken salad"
   ],
-  "image": "assets/images/recipes/rotisserie-chicken-salad-generated.svg",
+  "image": "assets/images/recipes/rotisserie-chicken-salad.webp",
   "description": "Rotisserie chicken salad with grapes, celery and toasted pecans in a creamy Dijon and yogurt dressing. Ready in 55 minutes and serves 4 for lunch.",
   "prepTime": "PT45M",
   "cookTime": "PT10M",
@@ -1080,7 +1080,7 @@
    "one tray chicken dinner",
    "homemade fajitas recipe"
   ],
-  "image": "assets/images/recipes/sheet-pan-chicken-fajitas-generated.svg",
+  "image": "assets/images/recipes/sheet-pan-chicken-fajitas.webp",
   "description": "Roast sheet pan chicken fajitas with smoky spices, bell peppers, onion, lime, cilantro, and warm tortillas. Ready in 39 minutes, the recipe serves 4 people.",
   "prepTime": "PT15M",
   "cookTime": "PT24M",
@@ -1733,7 +1733,7 @@
    "smoky chicken recipe",
    "one pan chicken thighs"
   ],
-  "image": "assets/images/recipes/smoky-glazed-chicken-thighs-generated.svg",
+  "image": "assets/images/recipes/smoky-glazed-chicken-thighs.webp",
   "description": "Smoky glazed chicken thighs seared, then coated in honey, soy, lime and chipotle glaze. Ready in 32 minutes, this one-pan weeknight dinner serves 4 people.",
   "prepTime": "PT12M",
   "cookTime": "PT20M",
@@ -1974,7 +1974,7 @@
    "dump and go slow cooker meal",
    "family slow cooker dinner"
   ],
-  "image": "assets/images/recipes/slow-cooker-chicken-and-dressing-generated.svg",
+  "image": "assets/images/recipes/slow-cooker-chicken-and-dressing.webp",
   "description": "Make slow cooker chicken and dressing with herbed cornbread, sage, thyme, and tender chicken thighs. It takes 4 hours 45 minutes and serves 6 people.",
   "prepTime": "PT15M",
   "cookTime": "PT4H30M",
