@@ -490,7 +490,7 @@
    "Christmas side dish",
    "southern sweet potato casserole"
   ],
-  "image": "assets/images/recipes/sweet-potato-casserole-generated.svg",
+  "image": "assets/images/recipes/sweet-potato-casserole.webp",
   "description": "Sweet potato casserole with vanilla, cinnamon and crunchy pecan topping, ready in 1 hour 5 minutes. This holiday side dish serves 8 people. A holiday favorite.",
   "prepTime": "PT20M",
   "cookTime": "PT45M",
@@ -1550,7 +1550,7 @@
    "Christmas dinner rice",
    "herb wild rice pilaf"
   ],
-  "image": "assets/images/recipes/wild-rice-pilaf-generated.svg",
+  "image": "assets/images/recipes/wild-rice-pilaf.webp",
   "description": "Cook wild rice pilaf with garlic, thyme, dried cranberries, toasted pecans, and parsley for a nutty side dish. It takes 1 hour and serves 6 people.",
   "prepTime": "PT10M",
   "cookTime": "PT50M",
@@ -2271,7 +2271,7 @@
    "Waldorf salad with yogurt",
    "festive fruit salad side"
   ],
-  "image": "assets/images/recipes/waldorf-salad-generated.svg",
+  "image": "assets/images/recipes/waldorf-salad.webp",
   "description": "Crisp apples, celery, grapes and walnuts folded through a lemony yogurt and mayonnaise dressing on lettuce leaves.",
   "prepTime": "PT15M",
   "cookTime": "PT0M",

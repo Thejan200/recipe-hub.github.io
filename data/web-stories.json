@@ -1712,7 +1712,7 @@
    "title": "Tuscan Chicken: A BiteSparks Recipe Story",
    "description": "Golden chicken simmered in a creamy garlic sauce with sun-dried tomatoes and spinach \u2014 it tastes like a restaurant dish but comes together in one pan.",
    "recipeId": "tuscan-chicken",
-   "poster": "assets/images/recipes/tuscan-chicken-generated.svg",
+   "poster": "assets/images/recipes/tuscan-chicken.webp",
    "slides": [
     {
      "eyebrow": "ONE PAN, RESTAURANT FEEL",
@@ -2432,7 +2432,7 @@
    "title": "Sweet and Sour Chicken: A Step-by-Step Story",
    "description": "Crisp cornstarch-coated chicken tossed in a glossy sweet and sour pineapple sauce with peppers and onion, served over rice.",
    "recipeId": "sweet-and-sour-chicken",
-   "poster": "assets/images/recipes/sweet-and-sour-chicken-generated.svg",
+   "poster": "assets/images/recipes/sweet-and-sour-chicken.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPE",
@@ -2952,7 +2952,7 @@
    "title": "Stuffed Chicken Breast: A Step-by-Step Story",
    "description": "Chicken breasts filled with spinach, cream cheese and mozzarella, seared until golden and baked until the centre turns molten.",
    "recipeId": "stuffed-chicken-breast",
-   "poster": "assets/images/recipes/stuffed-chicken-breast-generated.svg",
+   "poster": "assets/images/recipes/stuffed-chicken-breast.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPE",
@@ -4097,7 +4097,7 @@
    "title": "Thin-Sliced Chicken Piccata: A Chicken Recipe Story",
    "description": "Thin chicken cutlets in a bright lemon, caper and butter sauce, served over angel hair pasta.",
    "recipeId": "thin-sliced-chicken-piccata",
-   "poster": "assets/images/recipes/thin-sliced-chicken-piccata-generated.svg",
+   "poster": "assets/images/recipes/thin-sliced-chicken-piccata.webp",
    "slides": [
     {
      "eyebrow": "CHICKEN RECIPES",
@@ -4577,7 +4577,7 @@
    "title": "Trending Hot Honey Fried Chicken: A BiteSparks Story",
    "description": "Crispy buttermilk fried chicken with a shattering spiced crust, juicy meat and a glossy drizzle of chilli honey, served with pickles.",
    "recipeId": "trending-hot-honey-fried-chicken",
-   "poster": "assets/images/recipes/trending-hot-honey-fried-chicken-generated.svg",
+   "poster": "assets/images/recipes/trending-hot-honey-fried-chicken.webp",
    "slides": [
     {
      "eyebrow": "TRENDING HOT HONEY FRIED CHICKEN",
@@ -5017,7 +5017,7 @@
    "title": "Sous Vide Chicken Breast: A BiteSparks Story",
    "description": "Chicken breasts cooked gently in a 65\u00b0C (150\u00b0F) water bath with garlic, thyme and lemon, then finished with a quick golden butter sear.",
    "recipeId": "sous-vide-chicken-breast",
-   "poster": "assets/images/recipes/sous-vide-chicken-breast-generated.svg",
+   "poster": "assets/images/recipes/sous-vide-chicken-breast.webp",
    "slides": [
     {
      "eyebrow": "SOUS VIDE CHICKEN BREAST",
@@ -5457,7 +5457,7 @@
    "title": "Spinach Puff Pastry Pinwheels: A BiteSparks Recipe Story",
    "description": "Golden puff pastry spirals wrapped around spinach, cream cheese and parmesan, baked until crisp for a warm Christmas appetizer.",
    "recipeId": "spinach-puff-pastry-pinwheels",
-   "poster": "assets/images/recipes/spinach-puff-pastry-pinwheels-generated.svg",
+   "poster": "assets/images/recipes/spinach-puff-pastry-pinwheels.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS APPETIZER",
@@ -5857,7 +5857,7 @@
    "title": "White Chocolate Christmas Popcorn: A BiteSparks Recipe Story",
    "description": "Popcorn and pretzels coated in white chocolate with red and green sprinkles and candy pieces, broken into festive clusters.",
    "recipeId": "white-chocolate-christmas-popcorn",
-   "poster": "assets/images/recipes/white-chocolate-christmas-popcorn-generated.svg",
+   "poster": "assets/images/recipes/white-chocolate-christmas-popcorn.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS APPETIZER",
@@ -6537,7 +6537,7 @@
    "title": "Turkey Pot Pie: A BiteSparks Recipe Story",
    "description": "Leftover Christmas turkey folded into a creamy thyme sauce with carrots, celery and peas under a golden double crust: the best reason to roast a big bird.",
    "recipeId": "turkey-pot-pie",
-   "poster": "assets/images/recipes/turkey-pot-pie-generated.svg",
+   "poster": "assets/images/recipes/turkey-pot-pie.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS MAIN",
@@ -7017,7 +7017,7 @@
    "title": "Sweet Potato Casserole: A BiteSparks Recipe Story",
    "description": "Whipped sweet potatoes with vanilla and warm spice under a crunchy brown sugar pecan topping, a Christmas dinner favourite.",
    "recipeId": "sweet-potato-casserole",
-   "poster": "assets/images/recipes/sweet-potato-casserole-generated.svg",
+   "poster": "assets/images/recipes/sweet-potato-casserole.webp",
    "slides": [
     {
      "eyebrow": "SWEET AND CRUNCHY",
@@ -7377,7 +7377,7 @@
    "title": "Wild Rice Pilaf: A BiteSparks Recipe Story",
    "description": "Nutty wild rice simmered in stock with garlic and herbs, folded with dried cranberries, pecans and parsley.",
    "recipeId": "wild-rice-pilaf",
-   "poster": "assets/images/recipes/wild-rice-pilaf-generated.svg",
+   "poster": "assets/images/recipes/wild-rice-pilaf.webp",
    "slides": [
     {
      "eyebrow": "NUTTY AND FESTIVE",
@@ -7617,7 +7617,7 @@
    "title": "Waldorf Salad: A BiteSparks Recipe Story",
    "description": "Crisp apples, celery, grapes and walnuts folded through a lemony yogurt and mayonnaise dressing on lettuce leaves.",
    "recipeId": "waldorf-salad",
-   "poster": "assets/images/recipes/waldorf-salad-generated.svg",
+   "poster": "assets/images/recipes/waldorf-salad.webp",
    "slides": [
     {
      "eyebrow": "CRISP AND CLASSIC",
@@ -7817,7 +7817,7 @@
    "title": "Snowball Cookies: A BiteSparks Recipe Story",
    "description": "Melt-in-the-mouth pecan butter balls rolled twice in icing sugar so they look like little snowballs on the cookie plate.",
    "recipeId": "snowball-cookies",
-   "poster": "assets/images/recipes/snowball-cookies-generated.svg",
+   "poster": "assets/images/recipes/snowball-cookies.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS COOKIES",
@@ -7857,7 +7857,7 @@
    "title": "Snickerdoodle Cookies: A BiteSparks Recipe Story",
    "description": "Soft, puffy sugar cookies rolled in cinnamon sugar, with crackled tops and that gentle tang that makes a snickerdoodle a snickerdoodle.",
    "recipeId": "snickerdoodle-cookies",
-   "poster": "assets/images/recipes/snickerdoodle-cookies-generated.svg",
+   "poster": "assets/images/recipes/snickerdoodle-cookies.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS COOKIES",
@@ -8017,7 +8017,7 @@
    "title": "White Chocolate Cranberry Cookies: A BiteSparks Recipe Story",
    "description": "Soft golden cookies with creamy white chocolate chips and tart cranberries in every bite, a Christmas colour combination that never fails.",
    "recipeId": "white-chocolate-cranberry-cookies",
-   "poster": "assets/images/recipes/white-chocolate-cranberry-cookies-generated.svg",
+   "poster": "assets/images/recipes/white-chocolate-cranberry-cookies.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS COOKIES",
@@ -8137,7 +8137,7 @@
    "title": "Stained Glass Cookies: A BiteSparks Recipe Story",
    "description": "Buttery vanilla biscuits with jewel-bright candy windows that glow when you hold them up to the Christmas tree lights.",
    "recipeId": "stained-glass-cookies",
-   "poster": "assets/images/recipes/stained-glass-cookies-generated.svg",
+   "poster": "assets/images/recipes/stained-glass-cookies.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS COOKIES",
@@ -8537,7 +8537,7 @@
    "title": "Traditional Christmas Fruitcake: A Christmas Recipe Story",
    "description": "A quick visual guide to making Traditional Christmas Fruitcake for Christmas.",
    "recipeId": "traditional-christmas-fruitcake",
-   "poster": "assets/images/recipes/traditional-christmas-fruitcake-generated.svg",
+   "poster": "assets/images/recipes/traditional-christmas-fruitcake.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",
@@ -9417,7 +9417,7 @@
    "title": "Whipped Feta Hot Honey Crostini: A Christmas Recipe Story",
    "description": "A quick visual guide to making Whipped Feta Hot Honey Crostini for Christmas.",
    "recipeId": "whipped-feta-hot-honey-crostini",
-   "poster": "assets/images/recipes/whipped-feta-hot-honey-crostini.svg",
+   "poster": "assets/images/recipes/whipped-feta-hot-honey-crostini.webp",
    "slides": [
     {
      "eyebrow": "CHRISTMAS RECIPES",

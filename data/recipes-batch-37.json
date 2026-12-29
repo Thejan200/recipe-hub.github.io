@@ -505,7 +505,7 @@
    "pecan sandies snowballs",
    "melt in mouth cookies"
   ],
-  "image": "assets/images/recipes/snowball-cookies-generated.svg",
+  "image": "assets/images/recipes/snowball-cookies.webp",
   "description": "Snowball cookies with toasted pecans, rolled twice in powdered sugar for a thick snowy coat. Ready in 1 hour 10 minutes and makes 30 cookies.",
   "prepTime": "PT55M",
   "cookTime": "PT15M",
@@ -622,7 +622,7 @@
    "old fashioned snickerdoodles",
    "snickerdoodle cookie recipe"
   ],
-  "image": "assets/images/recipes/snickerdoodle-cookies-generated.svg",
+  "image": "assets/images/recipes/snickerdoodle-cookies.webp",
   "description": "Soft snickerdoodle cookies rolled in cinnamon sugar with crackled tops, ready in 41 minutes. This classic recipe makes 24 cookies for sharing.",
   "prepTime": "PT30M",
   "cookTime": "PT11M",
@@ -1066,7 +1066,7 @@
    "cookie exchange cookies",
    "white chocolate cookie recipe"
   ],
-  "image": "assets/images/recipes/white-chocolate-cranberry-cookies-generated.svg",
+  "image": "assets/images/recipes/white-chocolate-cranberry-cookies.webp",
   "description": "Bake 24 white chocolate cranberry cookies in 52 minutes, with soft golden centers, creamy chips, tart dried cranberries, and vanilla for Christmas cookie trays.",
   "prepTime": "PT40M",
   "cookTime": "PT12M",
@@ -1392,7 +1392,7 @@
    "festive sugar cookies",
    "stained glass biscuits"
   ],
-  "image": "assets/images/recipes/stained-glass-cookies-generated.svg",
+  "image": "assets/images/recipes/stained-glass-cookies.webp",
   "description": "Stained glass cookies with buttery vanilla dough and bright melted candy windows in red, green and amber. About 2 hours 12 minutes, makes 24.",
   "prepTime": "PT2H",
   "cookTime": "PT12M",
