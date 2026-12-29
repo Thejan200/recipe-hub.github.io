@@ -24,6 +24,18 @@ cookie_consent = (root / "assets/js/cookieconsent-config.js").read_text(encoding
 for key in ("bs-saved", "bs-theme"):
     assert key in app or key in site, f"Expected BiteSparks browser-storage key {key!r} is missing"
 assert "CookieConsent.run" in cookie_consent, "CookieConsent configuration is missing"
+# Consent-gated ad placements must stay wired for every page type, and the
+# existing Social Bar must not be dropped.
+for token in (
+    "adsterra-social-bar-script",
+    "isCategoriesIndexPage",
+    "isCategoryDetailPage",
+    "isStoriesIndexPage",
+    "isBooksPage",
+    "isSavedPage",
+    "loadPageDisplayAds",
+):
+    assert token in cookie_consent, f"Ad placement wiring {token!r} is missing"
 
 site_data = (root / "assets/js/site-data.js").read_text(encoding="utf-8")
 seo = (root / "assets/js/seo.js").read_text(encoding="utf-8")
