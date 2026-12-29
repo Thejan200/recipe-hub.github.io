@@ -145,7 +145,7 @@
    "bone in turkey crown",
    "christmas dinner recipes"
   ],
-  "image": "assets/images/recipes/herb-butter-turkey-crown-generated.svg",
+  "image": "assets/images/recipes/herb-butter-turkey-crown.webp",
   "description": "All the best of Christmas turkey without the whole bird: a bone-in crown basted in garlic herb butter, roasted until golden and carved into thick, juicy slices.",
   "prepTime": "PT20M",
   "cookTime": "PT1H45M",
@@ -1539,7 +1539,7 @@
    "holiday leftover dinner",
    "christmas dinner recipes"
   ],
-  "image": "assets/images/recipes/leftover-turkey-curry-generated.svg",
+  "image": "assets/images/recipes/leftover-turkey-curry.webp",
   "description": "Turn leftover turkey into a tomato-coconut curry for 4 in 45 minutes, with peppers, spinach, warm spices, lemon, and basmati rice to serve for an easy reset dinner.",
   "prepTime": "PT15M",
   "cookTime": "PT30M",
@@ -1665,7 +1665,7 @@
    "easy ham casserole",
    "festive leftover bake"
   ],
-  "image": "assets/images/recipes/ham-and-potato-bake-generated.svg",
+  "image": "assets/images/recipes/ham-and-potato-bake.webp",
   "description": "Turn leftover ham into a creamy ham and potato bake with garlic, Dijon mustard, and cheddar. This comforting dinner takes 1 hour 25 minutes and serves 6.",
   "prepTime": "PT25M",
   "cookTime": "PT1H",
@@ -2125,7 +2125,7 @@
    "boxing day ham",
    "mustard glaze ham"
   ],
-  "image": "assets/images/recipes/honey-mustard-roast-ham-generated.svg",
+  "image": "assets/images/recipes/honey-mustard-roast-ham.webp",
   "description": "Honey mustard roast ham simmered until tender, scored with cloves and glazed until glossy. Ready in 2 hours 50 minutes, this festive joint serves 10 people.",
   "prepTime": "PT20M",
   "cookTime": "PT2H30M",

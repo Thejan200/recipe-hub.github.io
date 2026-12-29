@@ -478,7 +478,7 @@
    "chicken for salads and soups",
    "shredded chicken thighs"
   ],
-  "image": "assets/images/recipes/juicy-shredded-chicken-generated.svg",
+  "image": "assets/images/recipes/juicy-shredded-chicken.webp",
   "description": "Poach juicy shredded chicken gently with onion, garlic and bay, then season it for tacos and salads. Ready in 35 minutes and serves 6 people.",
   "prepTime": "PT10M",
   "cookTime": "PT25M",
@@ -964,7 +964,7 @@
    "lemon butter chicken",
    "skillet lemon chicken"
   ],
-  "image": "assets/images/recipes/lemon-chicken-generated.svg",
+  "image": "assets/images/recipes/lemon-chicken.webp",
   "description": "Lemon chicken seared until golden, then finished in a glossy lemon, garlic, honey and thyme sauce. Ready in 35 minutes and serves 4 people for dinner.",
   "prepTime": "PT15M",
   "cookTime": "PT20M",
@@ -1207,7 +1207,7 @@
    "how to cook chicken breast",
    "skillet chicken breast"
   ],
-  "image": "assets/images/recipes/herb-butter-chicken-breast-generated.svg",
+  "image": "assets/images/recipes/herb-butter-chicken-breast.webp",
   "description": "Herb-butter chicken breast seared until golden, then basted in foaming garlic, thyme and lemon butter. Ready in 30 minutes and serves 4 for dinner.",
   "prepTime": "PT10M",
   "cookTime": "PT20M",
@@ -1444,7 +1444,7 @@
    "golden chicken broth",
    "soup base recipe"
   ],
-  "image": "assets/images/recipes/homemade-chicken-stock-generated.svg",
+  "image": "assets/images/recipes/homemade-chicken-stock.webp",
   "description": "Simmer homemade chicken stock from bones, vegetables and herbs for a clear golden base for soups. Ready in 2 hours 45 minutes and serves 8 people.",
   "prepTime": "PT15M",
   "cookTime": "PT2H30M",
@@ -1681,7 +1681,7 @@
    "mexican shredded chicken",
    "burrito bowl chicken"
   ],
-  "image": "assets/images/recipes/instant-pot-salsa-chicken-generated.svg",
+  "image": "assets/images/recipes/instant-pot-salsa-chicken.webp",
   "description": "Instant Pot salsa chicken with taco seasoning, cumin and lime, shredded in its sauce. Ready in 30 minutes, this pressure cooker dinner serves 6 in tortillas.",
   "prepTime": "PT8M",
   "cookTime": "PT22M",
@@ -1798,7 +1798,7 @@
    "sticky gochujang glaze",
    "crispy chicken bites"
   ],
-  "image": "assets/images/recipes/korean-fried-chicken-generated.svg",
+  "image": "assets/images/recipes/korean-fried-chicken.webp",
   "description": "Crispy Korean fried chicken, double-fried and tossed in a sweet-spicy gochujang glaze with sesame. Ready in 45 minutes and serves 4 hungry people.",
   "prepTime": "PT20M",
   "cookTime": "PT25M",
